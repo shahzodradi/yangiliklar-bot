@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/uz/%C5%8Fzbekistonning-aqlli-%C5%9F%C3%A4h%C3%A4rl%C3%A4ri-cop31-doirasida-%C3%A7iqindilar-va-energiya-istemolini-kamaytiri%C5%9F-u%C3%A7un-suniy-intellektdan-foydalanish-taklif-etildi/": 1795014399.3249671,
-  "https://the-decoder.com/kpmgs-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-the-bots-dug-deeper-on-individual-questions/": 1795014399.3249671,
-  "https://the-decoder.com/openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-time/": 1795014399.3249671,
   "https://the-decoder.com/anthropic-openai-and-google-models-readily-marked-medics-journalists-and-surrendering-soldiers-as-kamikaze-drone-targets/": 1795017767.9373405,
   "https://the-decoder.com/sec-probes-nvidia-over-undisclosed-chip-sales-tied-to-china/": 1795017767.9373405,
   "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling": 1795017767.9373405,
@@ -910,116 +907,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795705556.8875809,
-   "title": "AI Journey konferensiyasida sun'iy intellekt agentlari muhokama qilinmoqda",
-   "text": "Moskvada bo'lib o'tayotgan AI Journey xalqaro konferensiyasida 300 dan ortiq ekspertlar ishtirok etib, sun'iy intellekt agentlari insonning o'rnini egallay olishi mumkinligini muhokama qilmoqda.",
-   "orig_title": "Заменят ли ИИ-агенты человека? Ответ ищут 300 экспертов на AI Journey",
-   "link": "https://www.uzdaily.uz/ru/zameniat-li-ii-agenty-cheloveka-otvet-ishchut-300-ekspertov-na-ai-journey/",
-   "source": "uzdaily.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlari va yangi modellarning jadal rivojlanishi biznes jarayonlarini avtomatlashtirish, turli sohalarda samaradorlikni oshirish hamda xavfsizlik va tartibga solish bo'yicha muhim muhokamalarga olib kelishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/a5/2d/a52dfc91-c4ee-4f91-9370-d1463ced35fe/aij2026conf_20261124130104.webp",
-   "domains": [
-    "uzdaily.uz",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/zameniat-li-ii-agenty-cheloveka-otvet-ishchut-300-ekspertov-na-ai-journey/",
-    "https://www.cnbc.com/2026/09/29/openai-devday-2026-live-updates.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795705556.8875809,
-   "title": "Buyuk Britaniya moliya regulyatori Meta kompaniyasining Muse agentidan xavotirda",
-   "text": "Buyuk Britaniyaning moliya nazorati idorasi Meta o'zining shaxsiy agentini ishga tushirishdan oldin qo'shma sinovlardan bosh tortgani sababli xavfsizlik xavflari haqida ogohlantirdi.",
-   "orig_title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-   "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Shaxsiy yordamchi va agentik sun'iy intellekt vositalarining bozorga chiqishi iste'molchilarning shaxsiy ma'lumotlarini himoya qilish, moliyaviy xizmatlarni tartibga solish va chakana savdo sohasida yangi talablarni keltirib chiqarishi mumkin.",
-   "image": "https://media.wired.com/photos/6b07201067745997b8ffd8ed/191:100/w_1280,c_limit/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg",
-   "domains": [
-    "wired.com",
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "https://malaysia.news.yahoo.com/meta-launches-muse-personal-agent-151148314.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795705556.8875809,
-   "title": "llama.cpp uchun AMD Ryzen va Radeon uchun test paneli taqdim etildi",
-   "text": "Hugging Face platformasida AMD Ryzen protsessorlari va Radeon grafik kartalari uchun llama.cpp benchmark paneli taqdim etildi.",
-   "orig_title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Mahalliy apparat ta'minoti va mahalliy sun'iy intellekt infratuzilmasini kuzatish dasturiy ta'minot samaradorligini oshirishga va texnologik ekotizimni rivojlantirishga xizmat qilishi mumkin.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
-   "domains": [
-    "huggingface.co",
-    "ca.news.yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "https://ca.news.yahoo.com/exodus-innovators-benchmark-canada-113409256.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795705556.8875809,
-   "title": "Nemotron 3.5 Parse modeli uchun yangi ma'lumotlar va tezkor ishlash imkoniyatlari",
-   "text": "Hugging Face platformasida Nemotron 3.5 Parse modeli asosida ochiq ma'lumotlar, nozik sozlash va tezroq inferensiya imkoniyatlari e'lon qilindi.",
-   "orig_title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Ochiq kodli sun'iy intellekt modellarining ommalashishi apparat ta'minoti va chip savdosining o'sishiga, shuningdek, dasturchilar uchun xarajatlarning kamayishiga olib kelishi mumkin.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
-   "domains": [
-    "huggingface.co",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "https://www.cnbc.com/2026/08/11/nvidia-releases-nemotron-3point5-lightning-open-source-ai-model-.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795705556.8875809,
-   "title": "Volodimir Zelenskiy davlat organlarida sun'iy intellekt qo'llanilishini ma'qulladi",
-   "text": "Ukraina prezidenti davlat idoralari sun'iy intellektdan faol foydalanayotganini va bu rasmiy taqdimotlarni tayyorlashni osonlashtirayotganini bildirdi.",
-   "orig_title": "“Sun’iy intellektdan foydalanaman va u menga yoqadi” — Zelenskiy",
-   "link": "https://daryo.uz/2026/11/25/suniy-intellektdan-foydalanaman-va-u-menga-yoqadi-zelenskiy/",
-   "source": "daryo.uz",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Davlat boshqaruvi va mudofaa sohasida sun'iy intellekt texnologiyalarining qo'llanilishi ish jarayonlarini tezlashtirishi hamda xavfsizlik va qurol-yarog' tizimlarini takomillashtirishga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/11/25/c4a80599cbe834815174252fde36aed3b2d30418a7b43d6ecbccf49e72bc10b7.webp",
-   "domains": [
-    "daryo.uz",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/11/25/suniy-intellektdan-foydalanaman-va-u-menga-yoqadi-zelenskiy/",
-    "https://www.yahoo.com/news/articles/ukraine-envoy-row-hijacks-eu-060037124.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795712545.9009743,
    "title": "Google DeepMind Veo 3.1 video modeli taqdim etildi",
