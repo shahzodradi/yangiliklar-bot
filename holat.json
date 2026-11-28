@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature": 1795010502.875698,
   "https://www.uzdaily.uz/uz/%C5%8Fzbekistonning-aqlli-%C5%9F%C3%A4h%C3%A4rl%C3%A4ri-cop31-doirasida-%C3%A7iqindilar-va-energiya-istemolini-kamaytiri%C5%9F-u%C3%A7un-suniy-intellektdan-foydalanish-taklif-etildi/": 1795014399.3249671,
   "https://the-decoder.com/kpmgs-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-the-bots-dug-deeper-on-individual-questions/": 1795014399.3249671,
   "https://the-decoder.com/openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-time/": 1795014399.3249671,
@@ -330,11 +329,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795529019.6448472,
-   "title": "From Film Sets to Animated Dramas: How AI Is Reshaping Film Production",
-   "soha": "AI tanlov"
-  },
   {
    "t": 1795576003.1548922,
    "title": "Jamin Tasker’s ‘Everything Soft’ film wins Grand Prix at TBWA\\Australia’s DISRUPT AI Film Festival",
