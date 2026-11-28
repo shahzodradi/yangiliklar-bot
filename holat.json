@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/": 1795003288.0055163,
   "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/": 1795007185.7900019,
   "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature": 1795010502.875698,
   "https://www.uzdaily.uz/uz/%C5%8Fzbekistonning-aqlli-%C5%9F%C3%A4h%C3%A4rl%C3%A4ri-cop31-doirasida-%C3%A7iqindilar-va-energiya-istemolini-kamaytiri%C5%9F-u%C3%A7un-suniy-intellektdan-foydalanish-taklif-etildi/": 1795014399.3249671,
@@ -912,53 +911,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795694488.268267,
-   "title": "Microsoft taqdim etgan ARTEX sun’iy intellekt tizimi kiberhujumlarni avtomatlashtirmoqda",
-   "text": "Microsoft kompaniyasi Xitoy va Shimoliy Koreya davlat xakerlari tomonidan foydalanilayotgan ARTEX sun’iy intellekt kiberhujumlar tizimining texnik arxitekturasini e'lon qildi.",
-   "orig_title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-   "link": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kiberhujumlarni avtomatlashtiruvchi vositalar tezligi himoyachilarning imkoniyatlarini pasaytirishi va korxonalarning xavfsizlik tizimlariga jiddiy tahdid solishi mumkin. Ushbu texnologiyalar tarmoqlarga tezkor kirish va ma'lumotlarni o'g'irlash holatlarini ko'paytirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/microsoft_human_touch.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-    "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-    "https://www.yahoo.com/news/us/articles/fbi-reissues-warning-ai-powered-081358572.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795694488.268267,
-   "title": "AQShning eksport cheklovlari ortidan Nvidia Janubi-Sharqiy Osiyoga serverlar jo'natishni to'xtatdi",
-   "text": "Nvidia kompaniyasi Malayziya, Singapur, Tailand va Indoneziyadagi hamkorlariga serverlar yetkazib berishni to'xtatishni buyurdi.",
-   "orig_title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-   "link": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AQShning eksport nazorati choralari Janubi-Sharqiy Osiyoda bulutli xizmatlar bozorida noaniqlik va muammolarni keltirib chiqarishi mumkin. Xalqaro infratuzilma loyihalari va kreditlash jarayonlarining to'xtashiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-ai-server-105910523.html",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-stops-shipping-ai-servers-062916311.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795698161.4741561,
    "title": "ElevenLabs muzokara olib bormoqda",
