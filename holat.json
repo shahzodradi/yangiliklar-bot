@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/": 1795007185.7900019,
   "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature": 1795010502.875698,
   "https://www.uzdaily.uz/uz/%C5%8Fzbekistonning-aqlli-%C5%9F%C3%A4h%C3%A4rl%C3%A4ri-cop31-doirasida-%C3%A7iqindilar-va-energiya-istemolini-kamaytiri%C5%9F-u%C3%A7un-suniy-intellektdan-foydalanish-taklif-etildi/": 1795014399.3249671,
   "https://the-decoder.com/kpmgs-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-the-bots-dug-deeper-on-individual-questions/": 1795014399.3249671,
@@ -326,7 +325,8 @@
   "https://www.gazeta.uz/oz/2026/11/27/infinbank-uz/": 1795849501.6107714,
   "https://www.24-7pressrelease.com/press-release/540874/magi-2co-announces-online-availability-of-its-1080p-ai-video-generator": 1795852865.5676074,
   "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/": 1795864037.4923882,
-  "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": 1795867268.789745
+  "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": 1795867268.789745,
+  "https://gcn.com/developers-open-source-tools-google-flow/23585/": 1795874470.4300895
  },
  "fails": 0,
  "sent": [
@@ -904,6 +904,11 @@
    "t": 1795867268.789745,
    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
    "soha": "AI"
+  },
+  {
+   "t": 1795874470.4300895,
+   "title": "Developers build open source tools around Google’s closed Flow app",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -911,52 +916,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795698161.4741561,
-   "title": "ElevenLabs muzokara olib bormoqda",
-   "text": "ElevenLabs 33 milliard dollarlik bahoda yangi investitsiya jalb qilish bo'yicha dastlabki muzokaralarni boshladi.",
-   "orig_title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report)",
-   "link": "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/",
-   "source": "musicbusinessworldwide.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt sohasidagi startaplar qiymatining keskin oshishi investorlarning bu bozorga bo'lgan qiziqishini yanada kuchaytirishi va yetakchi kompaniyalarning ommaviy aksiyaga chiqish jarayonini tezlashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "uk.finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://uk.finance.yahoo.com/news/elevenlabs-targets-33b-valuation-early-203810543.html",
-    "https://www.businessinsider.com/meta-equity-ai-funding-stock-sale-2026-10"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795701665.3770628,
-   "title": "AI video generatorlarining televizor va raqamli kontent ishlab chiqarishga ta'siri",
-   "text": "Dreamina kontent yaratuvchilarga vizual g'oyalarni videoklipga aylantirish imkoniyatini taqdim etib, teleradieshittirishda yangi imkoniyatlar ochmoqda.",
-   "orig_title": "How are AI video generators affecting TV and digital content production?",
-   "link": "https://www.advanced-television.com/2026/11/26/how-are-ai-video-generators-affecting-tv-and-digital-content-production/",
-   "source": "advanced-television.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan video generatorlar va platformalarning rivojlanishi teleko'rsatuvlar hamda raqamli kontent ishlab chiqarish xarajatlarini kamaytirishi, yaratish jarayonini tezlashtirishi va ijodiy imkoniyatlarni kengaytirishi mumkin. Shuningdek, kattas hajmdagi kontentni tezkor tayyorlash imkoniyati raqobatni kuchaytirishi va yangi formatdagi ko'ngilochar loyihalarni paydo qilishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "advanced-television.com",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.advanced-television.com/2026/11/26/how-are-ai-video-generators-affecting-tv-and-digital-content-production/",
-    "https://www.businessinsider.com/mrbeast-plots-move-into-ai-native-entertainment-2026-4",
-    "https://www.wired.com/story/this-r-rated-film-studio-wants-to-be-the-hbo-of-ai/"
-   ],
-   "videos": []
-  },
   {
    "t": 1795705556.8875809,
    "title": "AI Journey konferensiyasida sun'iy intellekt agentlari muhokama qilinmoqda",
@@ -1966,6 +1925,29 @@
     "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
     "https://techcrunch.com/2025/08/01/google-rolls-out-gemini-deep-think-ai-a-reasoning-model-that-tests-multiple-ideas-in-parallel/",
     "https://finance.yahoo.com/technology/ai/articles/rehearsals-launches-human-behavior-bench-150500065.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1795874470.4300895,
+   "title": "Google Flow uchun ochiq kodli vositalar yaratildi",
+   "text": "Google Flow ochiq API ga ega emasligi sababli, dasturchilar uning Veo video modeli atrofida ochiq kodli wrapperlar va MCP serverlarni ishlab chiqishmoqda.",
+   "orig_title": "Developers build open source tools around Google’s closed Flow app",
+   "link": "https://gcn.com/developers-open-source-tools-google-flow/23585/",
+   "source": "gcn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Google Flow ilovasi uchun ochiq kodli vositalarning yaratilishi dasturchilar va mustaqil ijodkorlarga qo'shimcha qulayliklar taqdim etishi mumkin. Bu holat kelgusida sun'iy intellektga asoslangan video yaratish vositalaridan foydalanish ko'lamini yanada kengaytirishi ehtimoli bor.",
+   "image": "https://gcn.com/wp-content/uploads/2026/11/developers-open-source-tools-google-flow-photo.jpg",
+   "domains": [
+    "gcn.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://gcn.com/developers-open-source-tools-google-flow/23585/",
+    "https://finance.yahoo.com/quote/GOOG/",
+    "https://finance.yahoo.com/quote/TSLA/cash-flow/"
    ],
    "videos": []
   }
