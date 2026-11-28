@@ -319,7 +319,9 @@
   "https://www.24-7pressrelease.com/press-release/540874/magi-2co-announces-online-availability-of-its-1080p-ai-video-generator": 1795852865.5676074,
   "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/": 1795864037.4923882,
   "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": 1795867268.789745,
-  "https://gcn.com/developers-open-source-tools-google-flow/23585/": 1795874470.4300895
+  "https://gcn.com/developers-open-source-tools-google-flow/23585/": 1795874470.4300895,
+  "https://www.msn.com/en-in/news/other/from-kerala-to-goa-malayali-creators-make-their-mark-at-iffi-s-first-ai-filmathon/ar-AA2iqXiY": 1795888868.5369606,
+  "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/": 1795888868.5369606
  },
  "fails": 0,
  "sent": [
@@ -897,6 +899,16 @@
    "t": 1795874470.4300895,
    "title": "Developers build open source tools around Google’s closed Flow app",
    "soha": "AI video"
+  },
+  {
+   "t": 1795888868.5369606,
+   "title": "From Kerala to Goa: Malayali creators make their mark at IFFI’s first AI filmathon",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1795888868.5369606,
+   "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -904,29 +916,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795712545.9009743,
-   "title": "Google DeepMind Veo 3.1 video modeli taqdim etildi",
-   "text": "Google DeepMind kompaniyasining yangi Veo 3.1 video modeli yorug'lik va tabiiy muhitni aks ettirishda yuqori natijalarni ko'rsatmoqda.",
-   "orig_title": "Most Realistic AI Video Generators in 2027",
-   "link": "https://www.techloy.com/most-realistic-ai-video-generators-in-2027/",
-   "source": "techloy.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt asosida video yaratish vositalarining takomillashuvi kontent ishlab chiqaruvchilar va ijtimoiy tarmoq foydalanuvchilari uchun yanada realistik videolarni tezroq tayyorlash imkonini berishi mumkin. Raqobatning kuchayishi esa video muharrirlari va sun'iy intellekt modellari bozorida narxlar va xizmat shartlarining o'zgarishiga olib kelishi ehtimoli bor.",
-   "image": "https://storage.ghost.io/c/c1/a6/c1a6d111-d951-41ad-a392-c1e841210b93/content/images/size/w1200/2026/11/rea.png",
-   "domains": [
-    "techloy.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.techloy.com/most-realistic-ai-video-generators-in-2027/",
-    "https://techcrunch.com/2026/01/13/googles-update-for-veo-3-1-lets-users-create-vertical-videos-through-reference-images/",
-    "https://techcrunch.com/2025/10/15/google-releases-veo-3-1-adds-it-to-flow-video-editor/"
-   ],
-   "videos": []
-  },
   {
    "t": 1795716071.1635885,
    "title": "OpenAI xatoni tuzatgach, GPT-6.2 Astra foydalanuvchilari limiti tezroq tugay boshladi",
@@ -1828,6 +1817,65 @@
     "https://finance.yahoo.com/quote/TSLA/cash-flow/"
    ],
    "videos": []
+  },
+  {
+   "t": 1795888868.5369606,
+   "title": "Malayali ijodkorlari IFFI kinofestivalida mukofotlarni qo'lga kiritdi",
+   "text": "Hindiston xalqaro kinofestivalida rejissyor Syam Manohar 'Kuli' nomli Tamil tilidagi AI qisqa metrajli filmi uchun ikkinchi o'rinni egalladi, shuningdek Aswathi Naduthodi finalchilar safidan joy oldi.",
+   "orig_title": "From Kerala to Goa: Malayali creators make their mark at IFFI’s first AI filmathon",
+   "link": "https://www.msn.com/en-in/news/other/from-kerala-to-goa-malayali-creators-make-their-mark-at-iffi-s-first-ai-filmathon/ar-AA2iqXiY",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu kabi filmatonlar va sun'iy intellekt vositalarining taqdim etilishi kino sanoatida ijodiy jarayonlarni tezlashtirishi hamda yangi qatlamdagi ijodkorlarga o'z g'oyalarini kamroq xarajat bilan amalga oshirish imkonini berishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com",
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/ai-horror-short-sikkal-wins-125227823.html",
+    "https://ca.news.yahoo.com/ai-horror-short-sikkal-wins-125227823.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1795888868.5369606,
+   "title": "Terence Tao AI va \"Big Math\" konsepsiyasi haqida fikr bildirdi",
+   "text": "Matematik Terence Tao inson va sun'iy intellekt jamoalari minglab muammolarni tizimli hal qilishi mumkinligini ta'kidlab, yirik kompaniyalar taqdim etgan natijalarni tanqid qildi.",
+   "orig_title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+   "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Terence Tao",
+     "lavozim": "Matematik",
+     "fikr": "Sun'iy intellekt matematika sohasini tashkil etish uslubini tubdan o'zgartirishi va uni 'Big Math' modeliga olib kelishi mumkin.",
+     "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Sun'iy intellektning matematikaga faol kirib kelishi tadqiqotlarni tezlashtirishi va yirik hamkorliklarni keltirib chiqarishi mumkin, biroq sifatsiz va tushunarsiz isbotlar ilmiy jurnallar va tadqiqotlarga salbiy ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "forbes.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/11/20/ai-for-math-proofs-organized-monkeys-or-superhuman-genius/",
+    "https://tech.yahoo.com/ai/claude/articles/levent-alp-ge-reclusive-genius-110000102.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=sVEcpLAVykg",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
