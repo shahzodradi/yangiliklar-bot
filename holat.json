@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-favours-balanced-approach-to-ai-regulation/": 1795108153.5261927,
-  "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/": 1795108153.5261927,
-  "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation": 1795108153.5261927,
   "https://www.uzdaily.uz/en/uzbekistan-publishes-6bn-word-uzbek-language-corpus-for-ai/": 1795115001.4363093,
   "https://www.uzdaily.uz/ru/uzbekistan-predpochitaet-sbalansirovannoe-regulirovanie-ii/": 1795115001.4363093,
   "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq": 1795115001.4363093,
@@ -755,54 +752,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795799182.612519,
-   "title": "Meta va AMI Labs uchta tadqiqotda JEPA modellarini qo'llab-quvvatladi",
-   "text": "Yann LeCun boshchiligidagi AMI Labs startapi mashinalarga sabab-oqibat bog'liqligini tushuntiruvchi ichki dunyo modelini berishga intilmoqda. Uchta yangi tadqiqot robotlarni rejalashtirish va xatolarni tuzatishda o'sish borligini ko'rsatdi.",
-   "orig_title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-   "link": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt bozorida katta til modellaridan tashqari real dunyoni tushunishga qaratilgan dunyo modellari yo'nalishiga investitsiyalar keskin oshishi va yangi startaplar ko'payishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2025/08/ai_story_lecun.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-    "https://www.businessinsider.com/meta-superintelligence-labs-4-job-offers-hunt-advice-strategy-2026-11",
-    "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795799182.612519,
-   "title": "OpenAI \"Athena\" ma'lumotlar platformasini ishlab chiqmoqda",
-   "text": "OpenAI ChatGPT Work'dagi ma'lumotlar agenti aniqligini oshirish uchun \"Athena\" kod nomi ostida semantik qatlamni yaratmoqda. Yangi vosita agentlarga biznes metrikalari uchun standart ta'riflarni beradi.",
-   "orig_title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-   "link": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining biznes ma'lumotlari bilan ishlashdagi xatolari kamayishi va korporativ mijozlar uchun platformani almashtirish jarayoni qiyinlashishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
-   "domains": [
-    "the-decoder.com",
-    "uk.finance.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-    "https://uk.finance.yahoo.com/news/underappreciated-ai-beneficiary-zeta-global-164509491.html",
-    "https://finance.yahoo.com/markets/stocks/articles/securitize-corp-secz-q3-2026-145018842.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795806184.9444363,
    "title": "Yevroosiyo taraqqiyot banki O‘zbekiston sun’iy intellekt klasterini qo‘llab-quvvatlaydi",
