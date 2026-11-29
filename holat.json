@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-publishes-6bn-word-uzbek-language-corpus-for-ai/": 1795115001.4363093,
-  "https://www.uzdaily.uz/ru/uzbekistan-predpochitaet-sbalansirovannoe-regulirovanie-ii/": 1795115001.4363093,
-  "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq": 1795115001.4363093,
-  "https://daryo.uz/2026/11/19/tarixdagi-eng-yirik-ipo-claudeni-yaratgan-kompaniya-81-mlrd-dollar-jalb-qildi/": 1795115001.4363093,
-  "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use": 1795115001.4363093,
-  "https://www.wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents/": 1795115001.4363093,
   "https://www.msn.com/en-us/news/other/chroma-awards-return-for-a-bigger-second-year/ar-AA2hNAsA": 1795144011.1856623,
   "https://www.kucoin.com/news/flash/openai-s-gpt-6-2-astra-competes-with-bytedance-s-seedance-2-5-in-ai-video-test": 1795144011.1856623,
   "https://curiousrefuge.com/blog/topview-t1-ai-video-generator-honest-review": 1795144011.1856623,
@@ -281,26 +275,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795633381.3085434,
-   "title": "Чипы Nvidia, «зелёные» дата-центры и этика ИИ. О чём глава Минцифры рассказал депутатам",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795633381.3085434,
-   "title": "The Chicks & Willie Colón Join AI Music Lawsuit Against Suno: ‘Misappropriated Identities’",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795633381.3085434,
-   "title": "OpenAI wants companies to trust it with sensitive work by promising not to look at their data",
-   "soha": "AI"
-  },
-  {
-   "t": 1795633381.3085434,
-   "title": "Nothing offers a full look at its AI earbuds and charging case",
-   "soha": "AI"
-  },
   {
    "t": 1795662341.2942443,
    "title": "EloElo Group Introduces AI Platform to Simplify Film Production",
@@ -752,59 +726,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795806184.9444363,
-   "title": "Yevroosiyo taraqqiyot banki O‘zbekiston sun’iy intellekt klasterini qo‘llab-quvvatlaydi",
-   "text": "Yevroosiyo taraqqiyot banki O‘zbekiston Investitsiyalar, sanoat va savdo vazirligi huzurida sun’iy intellekt klasterini tashkil etish uchun texnik yordam ko‘rsatadi.",
-   "orig_title": "Eurasian Development Bank to support Uzbekistan AI cluster",
-   "link": "https://www.uzdaily.uz/en/eurasian-development-bank-to-support-uzbekistan-ai-cluster/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu tashabbus O‘zbekistonda sun'iy intellekt va raqamli infratuzilmani rivojlantirishga xorijiy investitsiyalarni keng jalb etishi hamda texnologik modernizatsiyani tezlashtirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/59/44/594457cd-b39f-4c7c-98a4-c0dc0b8a5cec/eabrmipt2711_20261127101019.webp",
-   "domains": [
-    "uzdaily.uz",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/eurasian-development-bank-to-support-uzbekistan-ai-cluster/",
-    "https://www.businessinsider.com/bank-of-america-hired-contractors-protect-software-rogue-ai-agents-2026-10",
-    "https://finance.yahoo.com/technology/ai/articles/ai-infrastructure-push-draws-6bn-120635508.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795806184.9444363,
-   "title": "Adobe Firefly uchun Black Friday 2026 chegirmalari e’lon qilindi",
-   "text": "Adobe sun’iy intellekt vositalari yaratish va tahrirlash uchun mo‘ljallangan Firefly pulli rejuslariga 60 foizgacha chegirmalarni taqdim etdi.",
-   "orig_title": "Adobe Firefly Black Friday 2026: Which Paid Plan Fits Your Workflow? Up to 60% Off Through Dec. 6",
-   "link": "https://en.softonic.com/articles/adobe-firefly-black-friday-2026-which-paid-plan-fits-your-workflow-up-to-60-off-through-dec-6",
-   "source": "en.softonic.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Mark Moerdler",
-     "lavozim": "Bernstein tahlilchisi",
-     "fikr": "Bernstein tahlilchisi Mark Moerdler Adobe aksiyalari uchun 373 dollarlik maqsadli narxni belgiladi.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-33-2026-slide-worth-174546119.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Chegirmalar va qisqa muddatli narx siyosatidan ko‘ra foydalanuvchilar qamrovini ustuvor ko‘rish Adobe kompaniyasining kelgusidagi daromadliligi va bozor qiymatiga uzoq muddatli ta'sir ko‘rsatishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/markets/stocks/articles/adobe-33-2026-slide-worth-174546119.html",
-    "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-stock-looks-bargain-171331328.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795834939.0534382,
    "title": "1 Billion Followers Summit mukofoti hakamlar hay’atini e’lon qildi",
