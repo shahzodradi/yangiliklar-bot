@@ -1,18 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-gb/video/other/how-i-use-higgsfield-wan-25-for-ai-video-creation/vi-AA2hLrHE": 1795082488.399293,
-  "https://www.marketscreener.com/news/kuaishou-swings-to-quarterly-loss-as-ai-spending-intensifies-ce785ed2d988fe2c": 1795082488.399293,
-  "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/": 1795082488.399293,
-  "https://www.wired.com/story/inside-nvidias-first-all-hands-without-jensen-huang-as-ceo/": 1795082488.399293,
-  "https://www.wired.com/story/artex-ai-hacking-tools/": 1795082488.399293,
-  "https://the-decoder.com/pangram-flags-99-percent-of-an-award-winning-peruvian-novel-as-ai-generated-but-the-publisher-stands-by-its-author/": 1795082488.399293,
-  "https://thedroidguy.com/midjourney-basic-vs-standard-vs-pro-vs-mega-1289604": 1795082488.399293,
-  "https://www.recordoftheday.com/news-and-press/sonilo-signs-music-licensing-deal-with-symphonic-enabling-independent-artists-to-join-the-ai-music-economy": 1795082488.399293,
-  "https://the-decoder.com/ocr-models-now-digitize-a-million-pages-for-under-130-as-costs-drop-fivefold-in-18-months/": 1795086399.1825829,
-  "https://www.wired.com/story/the-ai-chip-war-meets-the-jensen-huang-affair/": 1795086399.1825829,
-  "https://www.theverge.com/policy/1036935/congress-forced-arbitration-deepfakes-defiance-act": 1795086399.1825829,
-  "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/": 1795086399.1825829,
-  "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/": 1795086399.1825829,
   "https://www.msn.com/en-gb/technology/artificial-intelligence/how-i-use-higgsfield-wan-2-5-for-ai-video-creation/vi-AA2hLrHE": 1795089700.8831615,
   "https://www.wired.com/story/guys-really-we-got-this/": 1795089700.8831615,
   "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/": 1795089700.8831615,
@@ -297,30 +284,11 @@
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 1795892685.7835941,
   "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html": 1795921831.7108817,
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819,
-  "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673
+  "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673,
+  "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/": 1795950545.676944
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795600884.5654054,
-   "title": "Uzbekistan expands digitalisation of healthcare system",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795600884.5654054,
-   "title": "NVIDIA Releases Open Weights For Nemotron-Labs-Image-30B-A3B, An Autoregressive Image Generator That Outpaces GPT Image 2 And Only Needs 3B Active Parameters",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1795604770.4042807,
-   "title": "Enterprise Uzbekistan Londonda huquqiy modelini taqdim etdi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795604770.4042807,
-   "title": "Enterprise Uzbekistan presents legal framework in London",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1795619103.841279,
    "title": "Узбекистан передал OpenAI, Anthropic, Meta и другим компаниям корпус узбекского языка для обучения ИИ",
@@ -770,6 +738,11 @@
    "t": 1795946470.544673,
    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
    "soha": "AI"
+  },
+  {
+   "t": 1795950545.676944,
+   "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -777,50 +750,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795777367.8796756,
-   "title": "Pranav Bhasin's AI-themed film qualifies for Oscars",
-   "text": "Pranav Bhasin's short film We Were Here, exploring the impact of artificial intelligence, qualified for the 99th Oscars.",
-   "orig_title": "Pranav Bhasin’s ‘We Were Here’ qualifies for 99th Oscars in Live Action Short category",
-   "link": "https://www.telegraphindia.com/entertainment/pranav-bhasins-we-were-here-qualifies-for-99th-oscars-in-live-action-short-category/cid/2191619",
-   "source": "telegraphindia.com",
-   "soha": "AI tanlov",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning kapital qo'yilmalar prognozini qisqartirishi va quvvatlar yetkazib berilishidagi kechikishlar sun'iy intellekt infratuzilmasini rivojlantirish sur'atlariga vaqtinchalik ta'sir ko'rsatishi mumkin. Shuningdek, bu holat bulutli xizmatlar bozoridagi boshqa ishtirokchilarning ham xarajatlari va rejasiga o'zgartirishlar kiritish ehtimolini oshiradi.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/world/2026/nov/16/is-is-india-travel-boom-travel-and-leisure-women",
-    "https://www.businessinsider.com/microsoft-trims-ai-spending-plans-to-170b-as-azure-revenue-surges-2026-10"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795777367.8796756,
-   "title": "Alibaba Cloud expands AI partnerships in Indonesia",
-   "text": "Alibaba Cloud partnered with CBN, EMTEK's Vidio, and PT Cerita Inovasi Kopi Indonesia to expand AI infrastructure and services.",
-   "orig_title": "Alibaba Cloud Expands AI Ties with Three Indonesian Firms",
-   "link": "https://en.tempo.co/read/2124548/alibaba-cloud-expands-ai-ties-with-three-indonesian-firms",
-   "source": "en.tempo.co",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Xitoy bozoriga chip ijaraga berish bo'yicha cheklovlar va rahbar almashinuvi Nvidia kompaniyasining daromadlariga ma'lum xavflarni tug'dirishi mumkin. Shunga qaramay, yuqori talab va o'sish prognozining oshirilishi chip ishlab chiqaruvchining umumiy bozor mavqei va moliyaviy ko'rsatkichlarini yaxshilab borishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
-    "https://finance.yahoo.com/technology/articles/global-personal-computer-cards-modems-143100800.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795780865.6701424,
    "title": "AI qo‘rqinchli filmi WIF India va Google Flow tanlovida g‘olib chiqdi",
@@ -1639,6 +1568,30 @@
     "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
     "https://www.yahoo.com/news/warm-jupiter-exoplanet-300-light-150020363.html",
     "https://www.yahoo.com/news/articles/scientists-found-10-000-possible-130000577.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1795950545.676944,
+   "title": "GPT-6.2 tarixiy topishmoqni 22 daqiqada hal qildi",
+   "text": "GPT-6.2 Astra modeli kanadalik tarixchini yillar davomida qiynab kelgan 1808-yilgi anonim albom muallifini 22 daqiqada aniqladi va noma'lum kundalikni topdi.",
+   "orig_title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining ilmiy tadqiqotlar va tarixiy arxiblarni o'rganishdagi imkoniyatlari kengayishi mumkin. Shuningdek, yirik texnologiya kompaniyalari o'rtasidagi raqobat kuchayib, yangi versiyalarni chiqarish muddatlari tezlashishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "https://techcrunch.com/2026/09/29/openai-launches-gpt-6-1-sol-says-it-nearly-matches-gpt-6-astra-and-costs-less/",
+    "https://www.theverge.com/report/838857/openai-gpt-5-2-release-date-code-red-google-response"
    ],
    "videos": []
   }
