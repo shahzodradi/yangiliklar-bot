@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://en.apa.az/ict/uzbek-cybersecurity-official-un-unesco-and-itu-should-play-important-role-in-international-dialogue-on-artificial-intelligence-537137": 1795079336.648598,
-  "https://www.ciol.com/funding-acquistion-merger/lemonpeel-raises-1-million-ai-video-production-platform-12822704": 1795079336.648598,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/exclusive-we-need-to-label-originality-not-just-ai-adobe-s-ely-greenfield-on-c2pa-and-ai-content/ar-AA2hKSFO": 1795079336.648598,
-  "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/": 1795079336.648598,
-  "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/": 1795079336.648598,
-  "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/": 1795079336.648598,
-  "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/": 1795079336.648598,
-  "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview": 1795079336.648598,
   "https://www.msn.com/en-gb/video/other/how-i-use-higgsfield-wan-25-for-ai-video-creation/vi-AA2hLrHE": 1795082488.399293,
   "https://www.marketscreener.com/news/kuaishou-swings-to-quarterly-loss-as-ai-spending-intensifies-ce785ed2d988fe2c": 1795082488.399293,
   "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/": 1795082488.399293,
@@ -304,15 +296,11 @@
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/": 1795892685.7835941,
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 1795892685.7835941,
   "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html": 1795921831.7108817,
-  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819,
+  "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795597352.7167559,
-   "title": "Uzbekistan, China Discuss AI And Digital Technology In Agriculture",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1795600884.5654054,
    "title": "Uzbekistan expands digitalisation of healthcare system",
@@ -777,6 +765,11 @@
    "t": 1795935946.5680819,
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
    "soha": "AI"
+  },
+  {
+   "t": 1795946470.544673,
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -784,30 +777,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795770203.5510864,
-   "title": "EloElo Group Dolphin AI Film Studio'ni taqdim etdi",
-   "text": "EloElo Group Goa shahridagi IFFI 2026 festivalida ssenariydan tayyor video kontentgacha bo'lgan jarayonni ta'minlovchi Dolphin AI Film Studio platformasini taqdim etdi.",
-   "orig_title": "EloElo Group launches Dolphin AI Film Studio at IFFI 2026 with World Lock technology and micro-drama support",
-   "link": "https://www.moneycontrol.com/technology/eloelo-group-launches-dolphin-ai-film-studio-at-iffi-2026-with-world-lock-technology-and-micro-drama-support-article-14089912.html",
-   "source": "moneycontrol.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan ushbu platformalar kinoijodkorlarga post-produksiya jarayonlarini tezlashtirish va sahna ko'rinishlarini o'zgartirishda keng imkoniyatlar yaratishi mumkin.",
-   "image": "https://images.moneycontrol.com/static-mcnews/2026/06/20260611110618_artificial-intelligence.jpg",
-   "domains": [
-    "moneycontrol.com",
-    "sports.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.moneycontrol.com/technology/eloelo-group-launches-dolphin-ai-film-studio-at-iffi-2026-with-world-lock-technology-and-micro-drama-support-article-14089912.html",
-    "https://sports.yahoo.com/nba/article/nba-cup-2026-schedule-results-groups-format-and-what-to-know-for-this-years-in-season-tournament-114105794.html",
-    "https://finance.yahoo.com/technology/ai/articles/iqiyi-launches-chinas-first-ai-013900330.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795777367.8796756,
    "title": "Pranav Bhasin's AI-themed film qualifies for Oscars",
@@ -1649,6 +1618,29 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1795946470.544673,
+   "title": "Havaskor astronomlar OpenAI vositalari yordamida yangi ekzosayyoralarni aniqladi",
+   "text": "Ikki nafar havaskor astronom NASAning eski ma'lumotlarini o'rganish uchun OpenAI vositalaridan foydalandi. Mutaxassis ularning topilmalaridan ikkitasini tasdiqladi, biroq sayyoralar mavjudligi hali aniq emas.",
+   "orig_title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalari kosmik ma'lumotlarni tahlil qilish tezligini oshirishi va yangi sayyoralarni topish imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo_earth.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+    "https://www.yahoo.com/news/warm-jupiter-exoplanet-300-light-150020363.html",
+    "https://www.yahoo.com/news/articles/scientists-found-10-000-possible-130000577.html"
+   ],
+   "videos": []
   }
  ]
 }
