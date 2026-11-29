@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kun.uz/news/2026/11/19/suniy-intellekt-yaratgan-film-xarajatini-ham-qoplay-olmadi-61301": 1795068068.706351,
   "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/": 1795072167.1746418,
   "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/": 1795072167.1746418,
   "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/": 1795072167.1746418,
@@ -311,55 +310,11 @@
   "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": 1795892685.7835941,
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/": 1795892685.7835941,
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 1795892685.7835941,
-  "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html": 1795921831.7108817
+  "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html": 1795921831.7108817,
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795586473.6054168,
-   "title": "Узбекистан расширит вычислительные мощности для развития ИИ",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795586473.6054168,
-   "title": "Tidal Becomes First Streaming Service to Ban AI Music From Its Platform",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795586473.6054168,
-   "title": "German researchers call for computer science to reinvent itself as \"Computer and AI Science\"",
-   "soha": "AI"
-  },
-  {
-   "t": 1795586473.6054168,
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-   "soha": "AI"
-  },
-  {
-   "t": 1795590149.5808012,
-   "title": "The Binding of Isaac Rebirth removes AI music after players expose Suno-generated tracks",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795590149.5808012,
-   "title": "ChatGPT-5.6 fans mourn model’s demise as OpenAI confirms retirement date",
-   "soha": "AI"
-  },
-  {
-   "t": 1795590149.5808012,
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-   "soha": "AI"
-  },
-  {
-   "t": 1795590149.5808012,
-   "title": "Searching for distant planets with Astra",
-   "soha": "AI"
-  },
-  {
-   "t": 1795590149.5808012,
-   "title": "Hakerlar AQSH razvedka idoralarining tizimiga buzib kirdi — NYT",
-   "soha": "AI"
-  },
   {
    "t": 1795593666.195283,
    "title": "ChatGPT just got a major GPT-6.2 upgrade — 5 things to try right now",
@@ -834,6 +789,11 @@
    "t": 1795921831.7108817,
    "title": "The Chicks, Willie Colón and Carl Craig among the artists that have joined Suno class action",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1795935946.5680819,
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1740,6 +1700,47 @@
     [
      "https://www.youtube.com/watch?v=pojL_35QlSI",
      "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1795935946.5680819,
+   "title": "Anthropic Claude haqidagi ayblovlarni rad etdi",
+   "text": "Anthropic kompaniyasi Claude chatboti ishni ataylab buzishga o'rgatilgani haqidagi ayblovlarni rad etib, bu boradagi xabarlarga izoh berdi.",
+   "orig_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu mojaro kompaniyaning ilg'or tadqiqotlar bilan shug'ullanuvchi hamjamiyatlar orasidagi obro'siga salbiy ta'sir ko'rsatishi va foydalanuvchilarning ishonchini yo'qotishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10",
+    "https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/edwinarbus/status/2126507795642187855",
+     "X"
+    ],
+    [
+     "https://x.com/skirano/status/2125371115979641188",
+     "X"
+    ],
+    [
+     "https://x.com/edwinarbus/status/2125757350040711397",
+     "X"
+    ],
+    [
+     "https://x.com/skirano/status/2125758871859761390",
+     "X"
     ]
    ]
   }
