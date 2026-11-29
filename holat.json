@@ -285,7 +285,8 @@
   "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html": 1795921831.7108817,
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819,
   "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673,
-  "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/": 1795950545.676944
+  "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/": 1795950545.676944,
+  "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/": 1795953663.5423546
  },
  "fails": 0,
  "sent": [
@@ -742,6 +743,11 @@
   {
    "t": 1795950545.676944,
    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+   "soha": "AI"
+  },
+  {
+   "t": 1795953663.5423546,
+   "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
    "soha": "AI"
   }
  ],
@@ -1594,6 +1600,43 @@
     "https://www.theverge.com/report/838857/openai-gpt-5-2-release-date-code-red-google-response"
    ],
    "videos": []
+  },
+  {
+   "t": 1795953663.5423546,
+   "title": "Stripe ma'lumotlariga ko'ra AI agentlar Black Friday'da rekord darajada mablag' sarfladi",
+   "text": "Black Friday davrida AI xarid agentlari tranzaksiyalari o'tgan yilgiga nisbatan 36 foizga oshdi va iste'molchilarning uchdan bir qismi ulardan birinchi marta foydalandi.",
+   "orig_title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Emily Pfeiffer",
+     "lavozim": "Bosh tahlilchi",
+     "fikr": "Iste'molchi agent yordamida xarid qilganda barcha variantlarni ko'ra olmaydi, chunki ba'zi veb-saytlar mavjud emas.",
+     "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt xarid agentlari bozori tez kengayib, 2030 yilga borib AQShning o'zida 1 trillion dollargacha yetishi mumkin, biroq yirik platformalarning agentlarni cheklashi foydalanuvchilarda tushunmovchilik va qiyinchiliklar tug'dirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+    "https://finance.yahoo.com/media-advertising/articles/meta-disrupts-ai-driven-commerce-144918964.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ernietedeschi/status/2126761033972727947",
+     "X"
+    ]
+   ]
   }
  ]
 }
