@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-and-canada-discuss-cooperation-on-artificial-intelligence/": 1795060869.6064322,
-  "https://www.theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai": 1795060869.6064322,
-  "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/": 1795060869.6064322,
-  "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google": 1795060869.6064322,
-  "https://www.cnet.com/tech/services-and-software/openai-chatgpt-astra-6-2-microsoft-ignite-news/": 1795060869.6064322,
   "https://memeburn.com/best-ai-image-to-video-generator/": 1795064755.821135,
   "https://www.analyticsinsight.net/news/suno-brings-ai-music-videos-to-creators-with-new-visuals-feature-what-you-need-to-know": 1795064755.821135,
   "https://kun.uz/news/2026/11/19/suniy-intellekt-yaratgan-film-xarajatini-ham-qoplay-olmadi-61301": 1795068068.706351,
@@ -322,66 +317,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795579270.509654,
-   "title": "Uzbekistan to launch 7-exaflop AI computing cluster in 2027",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795579270.509654,
-   "title": "Tidal Bans Music Made Entirely With Artificial Intelligence",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795579270.509654,
-   "title": "Record companies add AI music clauses to contracts",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795579270.509654,
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-   "soha": "AI video"
-  },
-  {
-   "t": 1795579270.509654,
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1795579270.509654,
-   "title": "Novartis CEO says AI will shave four years off drug development, not cure all disease",
-   "soha": "AI"
-  },
-  {
-   "t": 1795579270.509654,
-   "title": "Dozens of insiders say OpenAI and Anthropic's unreleased models have outgrown their safety measures",
-   "soha": "AI"
-  },
-  {
-   "t": 1795582982.1548715,
-   "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-   "soha": "AI"
-  },
-  {
-   "t": 1795582982.1548715,
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "soha": "AI"
-  },
-  {
-   "t": 1795582982.1548715,
-   "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-   "soha": "AI"
-  },
-  {
-   "t": 1795582982.1548715,
-   "title": "Jensen Huang deepfakes are the hot new AI slop",
-   "soha": "AI video"
-  },
-  {
-   "t": 1795582982.1548715,
-   "title": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
-   "soha": "AI"
-  },
   {
    "t": 1795586473.6054168,
    "title": "Узбекистан расширит вычислительные мощности для развития ИИ",
@@ -908,114 +843,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795752061.496464,
-   "title": "Nvidia Janubiy Osiyoga chip yetkazib berishni to'xtatdi",
-   "text": "AQShning sun'iy intellekt chiplarini Xitoydan cheklash siyosati doirasida Nvidia Malayziya, Singapur, Tailand va Indoneziyaga server yetkazib berishni to'xtatdi.",
-   "orig_title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Janubi-Sharqiy Osiyo mamlakatlarida ma'lumotlar markazlari qurilishi va moliyalashtirilishi to'xtab qolishi, shuningdek, Xitoy kompaniyalarining masofaviy sun'iy intellekt quvvatlaridan foydalanish imkoniyati cheklanishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-ai-chip-111743617.html",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-chip-exports-south-091719430.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795755678.4438994,
-   "title": "Toshkentlik ko‘zi ojiz er-xotin sun’iy intellekt yordamida mustaqil hayot kechirmoqda",
-   "text": "Toshkentda yashovchi ko‘zi ojiz er-xotin kundalik hayotida sun’iy intellekt texnologiyalaridan qanday foydalanayotgani haqida so‘zlab berdi.",
-   "orig_title": "“Hassa tutsam, odamlar yordam bermay qo‘yadi”. Sun’iy intellekt ko‘magida mustaqil yashayotgan ko‘zi ojiz er-xotin hikoyasi",
-   "link": "https://daryo.uz/2026/11/26/hassa-tutsam-odamlar-yordam-bermay-qoyadi-suniy-intellekt-komagida-mustaqil-yashayotgan-kozi-ojiz-er-xotin-hikoyasi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun’iy intellekt va aqlli ko‘zoynaklarning rivojlanishi ko‘zi ojiz insonlarning mustaqil hayot kechirishini osonlashtirishi hamda inklyuziv gadjetlar bozorining tez sur’atlarda o‘sishiga turtki berishi mumkin.",
-   "image": "https://gocdn.daryo.uz/medium/2026/11/26/b3f94d0b6461633dbd64b5d2dec6b77d5e4a50b2350e8eef774778a2c95706c5.webp",
-   "domains": [
-    "daryo.uz",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/11/26/hassa-tutsam-odamlar-yordam-bermay-qoyadi-suniy-intellekt-komagida-mustaqil-yashayotgan-kozi-ojiz-er-xotin-hikoyasi/",
-    "https://www.businessinsider.com/envision-glasses-chatgpt-google-glass-help-blind-visually-impaired-2023-12",
-    "https://finance.yahoo.com/quote/INDB/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=w6zEre5Gab8",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1795755678.4438994,
-   "title": "Sobiq OpenAI tadqiqotchisi sun’iy intellektning matematik yutuqlari oqibatlaridan ogohlantirdi",
-   "text": "Skott Aaronson AI matematikadagi yutuqlari global iqtisodiyotni o‘zgartirishi yoki xavf tug‘dirishi mumkinligini aytib, laboratoriyalarda ilg‘or modellar borligini ta’kidladi.",
-   "orig_title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
-   "link": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Scott Aaronson",
-     "lavozim": "Kompyuter fanlari professori",
-     "fikr": "Riman gipotezasini isbotlashdan ko‘ra, sun’iy intellektning murakkab matematik vazifalarni bajara olish faktining o‘zi muhimroq bo‘lib, bu kundalik hayot va jahon iqtisodiyotiga mislsiz ta’sir ko‘rsatishi mumkin.",
-     "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Sun’iy intellektning nazariy fanlar va kriptografiyada kashfiyotlar qilishi ilmiy izlanishlar tezligini keskin oshirishi va an’anaviy tadqiqot usullari hamda shifrlash tizimlarini tubdan o‘zgartirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/math_geometry_openai_hodge-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-    "https://www.businessinsider.com/category/ai-insider",
-    "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795755678.4438994,
-   "title": "Qozog‘iston sun’iy intellektga tayyorlik global reytingida 58-o‘rinni egalladi",
-   "text": "Hukumatlarning sun’iy intellektni joriy etishga tayyorligi bo‘yicha global reytingda Qozog‘iston 58-o‘rinda qayd etildi.",
-   "orig_title": "Казахстан занял 58 место в глобальном рейтинге готовности к внедрению ИИ",
-   "link": "https://www.nur.kz/technologies/software/2461516-kazahstan-zanyal-58-mesto-v-globalnom-reytinge-gotovnosti-k-vnedreniyu-ii/",
-   "source": "nur.kz",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Hukumatlarning sun’iy intellektga investitsiyalari ortishi Markaziy Osiyo mintaqasida davlat xizmatlarini raqamlashtirishni tezlashtirishi va xorijiy texnologik sarmoyalarni jalb qilish imkonini kengaytirishi mumkin.",
-   "image": "https://cdn.nur.kz/images/1200x675/72f7718171948415.jpeg?version=1",
-   "domains": [
-    "nur.kz",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.nur.kz/technologies/software/2461516-kazahstan-zanyal-58-mesto-v-globalnom-reytinge-gotovnosti-k-vnedreniyu-ii/",
-    "https://www.businessinsider.com/chinese-ai-models-rankings-artificial-analysis-private-tests-anthropic-openai-2026-11",
-    "https://finance.yahoo.com/quote/FRHC/"
-   ],
-   "videos": []
-  },
   {
    "t": 1795763254.7116108,
    "title": "Qirg‘iziston AI tayyorgarligi reytingida O‘zbekistondan ortda qoldi",
