@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-gb/technology/artificial-intelligence/how-i-use-higgsfield-wan-2-5-for-ai-video-creation/vi-AA2hLrHE": 1795089700.8831615,
-  "https://www.wired.com/story/guys-really-we-got-this/": 1795089700.8831615,
-  "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/": 1795089700.8831615,
-  "https://www.theverge.com/tech/1035924/nvidia-visualized-revenue-profit-earnings-after-huang": 1795089700.8831615,
-  "https://www.theverge.com/ai-artificial-intelligence/1036776/nvidia-earnings-kress-jensen-huang-petition": 1795089700.8831615,
-  "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/": 1795089700.8831615,
   "https://the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago/": 1795093733.0938947,
   "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/": 1795093733.0938947,
   "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models": 1795093733.0938947,
@@ -756,29 +750,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795780865.6701424,
-   "title": "AI qo‘rqinchli filmi WIF India va Google Flow tanlovida g‘olib chiqdi",
-   "text": "Promita Banerjening 'Sikkal' nomli sun'iy intellekt yordamida yaratilgan qisqa metrajli qo'rqinchli filmi WIF India va Google Flow birinchi Filmathon tanlovida bosh mukofotni qo'lga kiritdi.",
-   "orig_title": "AI Horror Short ‘Sikkal’ Wins WIF India x Google Flow Filmathon as Director Promita Banerjee Aims to Make ‘Films With Humans’",
-   "link": "https://variety.com/2026/film/festivals/ai-horror-short-sikkal-wif-india-google-flow-filmathon-1236957898/",
-   "source": "variety.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan vositalarning ommalashuvi yangi va kichik shaharchalardagi ijodkorlarga ham kino bozoriga kirish imkonini berishi hamda kelgusida muqobil formatdagi filmlar soni oshishiga olib kelishi mumkin.",
-   "image": "https://variety.com/wp-content/uploads/2026/11/Google-Flow-winners.jpg?w=1000&h=563&crop=1",
-   "domains": [
-    "variety.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://variety.com/2026/film/festivals/ai-horror-short-sikkal-wif-india-google-flow-filmathon-1236957898/",
-    "https://www.yahoo.com/entertainment/movies/articles/ai-horror-short-sikkal-wins-125227823.html",
-    "https://www.yahoo.com/entertainment/movies/articles/ai-films-kerala-andaman-islands-081412610.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795784797.242966,
    "title": "LTX-2.5 yordamida video yaratish",
