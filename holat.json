@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago/": 1795093733.0938947,
-  "https://www.wired.com/story/anthropics-record-breaking-ipo-highlights-the-ai-giants-worst-enemy-itself/": 1795093733.0938947,
-  "https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models": 1795093733.0938947,
   "https://www.uzdaily.uz/uz/raqamli-davrda-geologiya-universitet-suniy-intellekt-3d-modellashtirish-va-muhim-minerallarga-pul-tikmoqda/": 1795096895.8013613,
   "https://finance.yahoo.com/technology/ai/articles/clinch-expands-generative-ai-capabilities-140000826.html": 1795100971.2257173,
   "https://klgadgetguy.com/alibaba-qwen4-max-malaysia-launch/": 1795100971.2257173,
@@ -750,38 +747,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795784797.242966,
-   "title": "LTX-2.5 yordamida video yaratish",
-   "text": "Hugging Face platformasida Trainium3 chiplaridan foydalangan holda LTX-2.5 modeli yordamida video generatsiya qilish jarayoni namoyish etildi.",
-   "orig_title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "link": "https://huggingface.co/blog/video-trainium3",
-   "source": "Hugging Face",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Mike Dever",
-     "lavozim": "asoschi va bosh direktor",
-     "fikr": "62 yoshda 3000 dollar olishni kutgan shaxs o'z Ijtimoiy ta'minot daromadini noto'g'ri hisoblagan.",
-     "url": "https://finance.yahoo.com/news/2-5-million-roth-ira-110000154.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt yordamida video va ovoz generatsiya qilish tezligi oshishi va yangi apparat ta'minotining sinovdan o'tkazilishi bulutli hisoblash hamda generative AI bozorida raqobatni yanada kuchaytirishi mumkin.",
-   "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg",
-   "domains": [
-    "huggingface.co",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/video-trainium3",
-    "https://finance.yahoo.com/news/2-5-million-roth-ira-110000154.html",
-    "https://www.businessinsider.com/gen-z-delays-work-marriage-children-homebuying-delayed-development-2025-4"
-   ],
-   "videos": []
-  },
   {
    "t": 1795791817.6167395,
    "title": "SAP sun'iy intellektga o'tish jarayonida kamida 10 ming ish o'rnini qisqartiradi",
