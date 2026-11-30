@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.ozodlik.org/a/central-asia-ai-race-data-centers-/33902523.html": 1795180243.5463223,
-  "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app": 1795180243.5463223,
   "https://www.entrepreneur.com/business-news/tech/expanding-possibilities-how-adobe-is-powering-a-new-era-of-creativity": 1795183334.803022,
   "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine/": 1795183334.803022,
   "https://ru.apa.az/ikt/bekzod-muminov-oon-yunesko-i-mse-dolzny-igrat-vaznuyu-rol-v-mezdunarodnom-dialoge-v-sfere-iskusstvennogo-intellekta-685256": 1795187202.6255264,
@@ -237,20 +235,16 @@
   "https://www.msn.com/en-in/news/other/anthropic-doesnt-like-hiring-chinese-half-of-openai-and-anthropic-employees-dating-each-other-researcher/ar-AA2iw3RU": 1796032863.9612157,
   "https://daryo.uz/en/2026/11/30/uzbekistan-startups-to-join-international-peers-at-expand-north-star-2026-in-dubai/": 1796036544.580236,
   "https://eadaily.com/ru/news/2026/11/30/uzbekistan-zapustil-ii-platformu-dlya-biznesa-na-fone-rosta-torgovli-s-kitaem": 1796040077.7217362,
-  "https://www.sports.kz/news/ii-nazval-tochnyiy-schet-matcha-uzbekistan-ispaniya-v-pley-off-yuchm-2026-po-futbolu": 1796040077.7217362
+  "https://www.sports.kz/news/ii-nazval-tochnyiy-schet-matcha-uzbekistan-ispaniya-v-pley-off-yuchm-2026-po-futbolu": 1796040077.7217362,
+  "https://www.metronews.ru/partners/press/reviews/konkurs-ai-challenge-2026-obedinil-esche-bolshe-molodyh-ii-talantov-so-vsego-mira-2194222/": 1796047275.1920884,
+  "https://www.msn.com/en-ph/news/other/kim-jaejoong-questions-ai-songs-winning-south-korean-music-shows/ar-AA2ivl4R": 1796047275.1920884,
+  "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/": 1796047275.1920884,
+  "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": 1796047275.1920884,
+  "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/": 1796047275.1920884,
+  "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/": 1796047275.1920884
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795698161.4741561,
-   "title": "ElevenLabs in early talks to raise at $33B valuation – more than six times that of AI music rival Suno (report)",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795701665.3770628,
-   "title": "How are AI video generators affecting TV and digital content production?",
-   "soha": "AI video"
-  },
   {
    "t": 1795705556.8875809,
    "title": "Заменят ли ИИ-агенты человека? Ответ ищут 300 экспертов на AI Journey",
@@ -585,6 +579,36 @@
    "t": 1796040077.7217362,
    "title": "ИИ назвал точный счет матча Испания — Узбекистан в плей-офф ЮЧМ-2026 по футболу",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Конкурс AI Challenge 2026 объединил ещё больше молодых ИИ-талантов со всего мира",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Kim Jaejoong questions AI songs winning South Korean music shows",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+   "soha": "AI"
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+   "soha": "AI"
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "AI Agent Swarm Startup Rival Exits Stealth With $10 Million In Funding",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -592,29 +616,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795874470.4300895,
-   "title": "Google Flow uchun ochiq kodli vositalar yaratildi",
-   "text": "Google Flow ochiq API ga ega emasligi sababli, dasturchilar uning Veo video modeli atrofida ochiq kodli wrapperlar va MCP serverlarni ishlab chiqishmoqda.",
-   "orig_title": "Developers build open source tools around Google’s closed Flow app",
-   "link": "https://gcn.com/developers-open-source-tools-google-flow/23585/",
-   "source": "gcn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Google Flow ilovasi uchun ochiq kodli vositalarning yaratilishi dasturchilar va mustaqil ijodkorlarga qo'shimcha qulayliklar taqdim etishi mumkin. Bu holat kelgusida sun'iy intellektga asoslangan video yaratish vositalaridan foydalanish ko'lamini yanada kengaytirishi ehtimoli bor.",
-   "image": "https://gcn.com/wp-content/uploads/2026/11/developers-open-source-tools-google-flow-photo.jpg",
-   "domains": [
-    "gcn.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://gcn.com/developers-open-source-tools-google-flow/23585/",
-    "https://finance.yahoo.com/quote/GOOG/",
-    "https://finance.yahoo.com/quote/TSLA/cash-flow/"
-   ],
-   "videos": []
-  },
   {
    "t": 1795888868.5369606,
    "title": "Malayali ijodkorlari IFFI kinofestivalida mukofotlarni qo'lga kiritdi",
@@ -1290,6 +1291,137 @@
     "https://www.sports.kz/news/ii-nazval-tochnyiy-schet-matcha-uzbekistan-ispaniya-v-pley-off-yuchm-2026-po-futbolu",
     "https://sports.yahoo.com/articles/world-cup-2026-spain-vs-104414906.html",
     "https://sports.yahoo.com/articles/france-vs-england-prediction-world-130001318.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "AI Challenge 2026 tanlovi butun dunyodan yosh sun'iy intellekt iqtidorlarini jamladi",
+   "text": "AI Challenge tanlovi turli yosh va tayyorgarlik darajasidagi ishtirokchilarni birlashtirdi. Bu yilgi eng yosh g'olib 10 yoshda bo'lib, boshlang'ich yo'nalishda qizlar ishtiroki yuqori bo'ldi.",
+   "orig_title": "Конкурс AI Challenge 2026 объединил ещё больше молодых ИИ-талантов со всего мира",
+   "link": "https://www.metronews.ru/partners/press/reviews/konkurs-ai-challenge-2026-obedinil-esche-bolshe-molodyh-ii-talantov-so-vsego-mira-2194222/",
+   "source": "metronews.ru",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bunday tanlovlar biotexnologiya va tibbiyot sohasida ilg‘or ishlanmalarni jadallashtirishi hamda yangi startaplarning yuzaga kelishini rag‘batlantirishi mumkin.",
+   "image": "https://ss.metronews.ru/img/metrobg.png",
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/healthcare/articles/mouser-congratulates-winners-2026-create-160800613.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Kim Jaejoong AI musiqasining Janubiy Koreya musiqa shouidagi g'alabasini tanqid qildi",
+   "text": "Janubiy Koreyada sun'iy intellekt yordamida yaratilgan qo'shiq ilk bor asosiy musiqa shousida birinchi o'rinni egallagach, xonanda Kim Jaejoong bu holat yuzasidan o'z munosabatini bildirdi.",
+   "orig_title": "Kim Jaejoong questions AI songs winning South Korean music shows",
+   "link": "https://www.msn.com/en-ph/news/other/kim-jaejoong-questions-ai-songs-winning-south-korean-music-shows/ar-AA2ivl4R",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan qo‘shiqlarning mukofotlarni qo‘lga kiritishi an'anaviy san'atkorlar va muhlislar orasida jiddiy noroziliklar hamda qoidalar bo‘yicha bahs-munozaralarga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://uk.news.yahoo.com/outcry-ai-generated-song-wins-115731731.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Amazon o'zining Trainium AI чипларини 2027 йил oxiridan boshlab tashqi datatsentrlarga sotadi",
+   "text": "Amazon kompaniyasi Nvidia, AMD va Google bilan raqobat qilish maqsadida o'zining sun'iy intellekt chiplarini to'g'ridan-to'g'ri boshqa kompaniyalarga sotishni rejalashtirmoqda.",
+   "orig_title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+   "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Amazonning o‘z chiplarini tashqi bozorga chiqarishi sun'iy intellekt apparat ta'minoti bozorida Nvidia hukmronligiga jiddiy raqobat tug‘dirishi va narxlarga ta'sir qilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot-1200x675.png",
+   "domains": [
+    "the-decoder.com",
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+    "https://uk.finance.yahoo.com/news/amazon-wants-nvidia-ai-chip-072848366.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Amazon Microsoft va Google bilan raqobat qilish uchun AI hujjat va jadvallar ilovalarini taqdim etdi",
+   "text": "AWS o'zining agentik AI ish maydonini yangilab, Quick Docs, Quick Sheets va Quick Slides mahsulotlarini o'z ichiga olgan mahsuldorlik ilovalarini ishga tushirdi.",
+   "orig_title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
+   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ofis dasturlari bozorida raqobatning keskinlashuvi foydalanuvchilar uchun sun'iy intellektga asoslangan yangi va qulayroq muqobil vositalar paydo bo‘lishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=p872D0NA-jE",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Emakashga tayangan Enact Intelligence 30 million dollar investitsiya jalb qildi",
+   "text": "Tsyurixda joylashgan robototexnika startapi robotlarga tushunish qobiliyatini berish uchun 30 million dollarlik pre-seed mablag'ini yig'di.",
+   "orig_title": "Greater Zurich: A frontier lab for physical AI",
+   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Katta investitsiyalar va ilmiy markazlarning yaqinligi mintaqada robototexnika hamda yuridik texnologiyalar sohasidagi startaplarning tezkor o‘sishiga va yangi ishlanmalar yaratilishiga olib kelishi mumkin.",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600",
+   "domains": [
+    "technologyreview.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796047275.1920884,
+   "title": "Rival Security agentlar klasteri startapi 10 million dollar mablag' oldi",
+   "text": "Korxonalarga davlat miqyosidagi hujumlardan mudofaa qilishga yordam beruvchi AI agent startapi yashirin rejimdan chiqib, 10 million dollar investitsiya jalb qildi.",
+   "orig_title": "AI Agent Swarm Startup Rival Exits Stealth With $10 Million In Funding",
+   "link": "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/",
+   "source": "forbes.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Korxonalarda sun'iy intellekt agentlarining ommalashuvi kiberxavfsizlik va agentlarni nazorat qilish bo‘yicha xizmatlarga bo‘lgan talabni keskin oshirishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/whitematter-startup-ai-agent-cybersecurity-funding-pitch-deck-2026-11"
    ],
    "videos": []
   }
