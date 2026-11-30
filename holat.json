@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing": 1795158402.4482796,
-  "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/": 1795158402.4482796,
   "https://www.gazeta.uz/oz/2026/11/20/un-e-gov-survey/": 1795161745.3864126,
   "https://www.techloy.com/how-to-make-an-ai-short-film-comparing-flova-runway-google-flow-and-luma-dream-machine/": 1795161745.3864126,
   "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/": 1795161745.3864126,
@@ -253,15 +251,11 @@
   "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html": 1795971956.489895,
   "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html": 1795971956.489895,
   "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495,
-  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796011265.709504
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796011265.709504,
+  "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M": 1796025676.3125818
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795680068.79551,
-   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-   "soha": "AI"
-  },
   {
    "t": 1795690955.59051,
    "title": "OpenAI’s GPT-6.2 Helped Design Proteins That Bound in Lab Tests",
@@ -591,6 +585,11 @@
    "t": 1796011265.709504,
    "title": "Jensen Huang scheduled to testify before Congress this week",
    "soha": "AI"
+  },
+  {
+   "t": 1796025676.3125818,
+   "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -598,67 +597,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795849501.6107714,
-   "title": "InfinBANK g‘aznachilik faoliyatida sun’iy intellektdan foydalanish haqida ma’lum qildi",
-   "text": "InfinBANK boshqaruvi raisi o‘rinbosari Ruslan Karimov g‘aznachilik faoliyatida risklarni boshqarish va moliyaviy qarorlar qabul qilishda AI texnologiyalari nima uchun kerakligini tushuntirdi.",
-   "orig_title": "“Har kuni taxminan 1 trln so‘mlik qarorlar qabul qilamiz”: InfinBANK boshqaruvi raisi o‘rinbosari — bank g‘aznachiligi qanday ishlashi haqida",
-   "link": "https://www.gazeta.uz/oz/2026/11/27/infinbank-uz/",
-   "source": "gazeta.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 5,
-   "experts": [],
-   "effect": "Bank g‘aznachiligi faoliyatining shaffoflashishi va sun’iy intellekt texnologiyalarining joriy etilishi valyuta operatsiyalari hamda moliyaviy xatarlarni boshqarish jarayonlarini yanada tezlashtirishi mumkin.",
-   "image": "https://www.gazeta.uz/media/img/2026/11/npdoibur3gafaPt7Kol17955093477433_b.webp?r=1795704829",
-   "domains": [
-    "gazeta.uz",
-    "finance.yahoo.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.gazeta.uz/oz/2026/11/27/infinbank-uz/",
-    "https://finance.yahoo.com/quote/AIQ/",
-    "https://www.forbes.com/councils/forbestechcouncil/2023/04/10/the-future-of-artificial-intelligence/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=qpDUB7iWgCY",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1795852865.5676074,
-   "title": "Magi-2.co 1080p sun'iy intellekt video generatorini taqdim etdi",
-   "text": "Brauzerga asoslangan vosita matnli so'rovlar yoki suratlarni ixtiyoriy generatsiya qilingan ovoz va kadr oxirini boshqarish imkoniyati bilan 1080p videolarga aylantiradi.",
-   "orig_title": "magi-2.co Announces Online Availability of Its 1080p AI Video Generator",
-   "link": "https://www.24-7pressrelease.com/press-release/540874/magi-2co-announces-online-availability-of-its-1080p-ai-video-generator",
-   "source": "24-7pressrelease.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Rhett Reese",
-     "lavozim": "Ssenariynavis",
-     "fikr": "Birgina shaxs kompyuter qarshisida o'tirib, Gollivud chiqarayotgan filmlardan farq qilmaydigan kino yaratishi ehtimoli bor.",
-     "url": "https://www.theguardian.com/film/2026/feb/13/new-ai-video-generator-seedance-tom-cruise-brad-pitt",
-     "domain": "theguardian.com"
-    }
-   ],
-   "effect": "Sun'iy intellektga asoslangan video generatorlarning ommalashuvi kontent yaratish jarayonini tezlashtirishi va mustaqil ijodkorlarga imkoniyatlar kengaytirishi mumkin. Shu bilan birga, mualliflik huquqi buzilishi bilan bog'liq e'tirozlar va huquqiy nizolar kuchayish ehtimoli bor.",
-   "image": "https://www.24-7pressrelease.com/images/icon-247pressrelease.jpg",
-   "domains": [
-    "24-7pressrelease.com",
-    "theverge.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.24-7pressrelease.com/press-release/540874/magi-2co-announces-online-availability-of-its-1080p-ai-video-generator",
-    "https://www.theverge.com/news/610876/adobe-generate-video-ai-public-beta-available",
-    "https://www.theguardian.com/film/2026/feb/13/new-ai-video-generator-seedance-tom-cruise-brad-pitt"
-   ],
-   "videos": []
-  },
   {
    "t": 1795864037.4923882,
    "title": "Robotlar uchun dunyo modeli yaratuvchi Embo startapi 110 mln dollar jalb qildi",
@@ -1269,6 +1207,28 @@
     "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
     "https://www.yahoo.com/news/politics/articles/lutnick-huang-testifying-trump-nvidia-212306832.html",
     "https://www.yahoo.com/news/videos/trump-says-pushed-jensen-huangs-230100550.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796025676.3125818,
+   "title": "Viddo AI 76 ta modelni ChatGPT va Claudega qo'shdi",
+   "text": "Viddo AI platformasi o'zining video, rasm va audio modellarini Model Context Protocol orqali ChatGPT, Claude, Cursor va Geminiga integratsiya qildi.",
+   "orig_title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
+   "link": "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamchilari va kod muharrirlari to'g'ridan-to'g'ri ko'plab video, rasm hamda audio modellardan foydalanish imkoniyatiga ega bo'lishi mumkin. Bu foydalanuvchilarning turli kontentlarni yaratish jarayonini sezilarli darajada soddalashtirishi va sun'iy intellekt vositalari o'rtasidagi integratsiyani yanada kuchaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "markets.businessinsider.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
+    "https://www.cnbc.com/news-videos/"
    ],
    "videos": []
   }
