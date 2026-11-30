@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.gazeta.uz/oz/2026/11/20/uzbek-words/": 1795154476.520971,
-  "https://www.okayafrica.com/the-ai-music-revolution-is-getting-stranger-by-the-day/1442058": 1795154476.520971,
-  "https://www.msn.com/en-in/news/other/adobe-firefly-expands-on-ai-audio-generation-tool-with-new-features/ar-AA2hH6KL": 1795154476.520971,
   "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing": 1795158402.4482796,
   "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/": 1795158402.4482796,
   "https://www.gazeta.uz/oz/2026/11/20/un-e-gov-survey/": 1795161745.3864126,
@@ -260,36 +257,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795672869.871753,
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "soha": "AI"
-  },
-  {
-   "t": 1795672869.871753,
-   "title": "Anthropic CEO Dario Amodei says letting AI govern society would be \"a bad idea\"",
-   "soha": "AI"
-  },
-  {
-   "t": 1795672869.871753,
-   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-   "soha": "AI"
-  },
-  {
-   "t": 1795672869.871753,
-   "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-   "soha": "AI"
-  },
-  {
-   "t": 1795672869.871753,
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "soha": "AI"
-  },
-  {
-   "t": 1795676535.4774277,
-   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-   "soha": "AI"
-  },
   {
    "t": 1795680068.79551,
    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
