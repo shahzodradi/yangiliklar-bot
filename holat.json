@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.entrepreneur.com/business-news/tech/expanding-possibilities-how-adobe-is-powering-a-new-era-of-creativity": 1795183334.803022,
-  "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine/": 1795183334.803022,
   "https://ru.apa.az/ikt/bekzod-muminov-oon-yunesko-i-mse-dolzny-igrat-vaznuyu-rol-v-mezdunarodnom-dialoge-v-sfere-iskusstvennogo-intellekta-685256": 1795187202.6255264,
   "https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/": 1795187202.6255264,
   "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/": 1795187202.6255264,
@@ -241,7 +239,10 @@
   "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/": 1796047275.1920884,
   "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": 1796047275.1920884,
   "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/": 1796047275.1920884,
-  "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/": 1796047275.1920884
+  "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/": 1796047275.1920884,
+  "https://spb.mk.ru/social/2026/11/30/student-iz-peterburga-pobedil-v-nominacii-sbera-v-mezhdunarodnom-konkurse-po-ii.html": 1796050992.7078335,
+  "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/": 1796050992.7078335,
+  "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/": 1796050992.7078335
  },
  "fails": 0,
  "sent": [
@@ -608,6 +609,21 @@
   {
    "t": 1796047275.1920884,
    "title": "AI Agent Swarm Startup Rival Exits Stealth With $10 Million In Funding",
+   "soha": "AI"
+  },
+  {
+   "t": 1796050992.7078335,
+   "title": "Студент из Петербурга победил в номинации Сбера в международном конкурсе по ИИ",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796050992.7078335,
+   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "soha": "AI"
+  },
+  {
+   "t": 1796050992.7078335,
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
    "soha": "AI"
   }
  ],
@@ -1422,6 +1438,74 @@
    ],
    "urls": [
     "https://www.businessinsider.com/whitematter-startup-ai-agent-cybersecurity-funding-pitch-deck-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796050992.7078335,
+   "title": "Sankt-peterburglik talaba xalqaro AI tanlovida g'olib bo'ldi",
+   "text": "Moskvada 16 mingdan ortiq ishtirokchini jamlagan sun'iy intellekt bo'yicha xalqaro AI Challenge tanlovi g'oliblari taqdirlandi.",
+   "orig_title": "Студент из Петербурга победил в номинации Сбера в международном конкурсе по ИИ",
+   "link": "https://spb.mk.ru/social/2026/11/30/student-iz-peterburga-pobedil-v-nominacii-sbera-v-mezhdunarodnom-konkurse-po-ii.html",
+   "source": "spb.mk.ru",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt sohasidagi xalqaro tanlovlar yosh iste'dodlarni kashf etish va ularni rag'batlantirish jarayonini tezlashtirishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/sport/2026/nov/20/world-chess-championship-2026-gukesh-sindarov-schedule-format-prize-money-explainer"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796050992.7078335,
+   "title": "Anthropic navbatdagi model relizlarini to'xtatdi",
+   "text": "Anthropic kompaniyasi yangi avlod modellarini oldindan o'qitish jarayonini kamida olti haftaga kechiktirdi va 100 dan ortiq xodimni xavfsizlik guruhlariga o'tkazdi.",
+   "orig_title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "link": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Model yaratish jarayonining vaqtincha to'xtatilishi va xavfsizlikka resurslarning yo'naltirilishi bozordagi raqobat va mahsulotlar chiqish tezligiga ta'sir qilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "https://www.cnbc.com/2026/11/14/meet-the-seven-co-founders-of-anthropic.html",
+    "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796050992.7078335,
+   "title": "Mutaxassislar Claude va ChatGPTga qaramlikni davolash dasturlarini boshlashdi",
+   "text": "Sun'iy intellekt texnologiyalariga haddan tashqari bog'lanib qolgan foydalanuvchilar uchun maxsus 12 bosqichli dasturlar tashkil etilmoqda.",
+   "orig_title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Chatbotlarga qaramlik muammosining kuchayishi foydalanuvchilar o'rtasida raqamli sobirlik dasturlariga talabni oshirishi va kompaniyalarni xavfsizlik choralarini kuchaytirishga majbur qilishi mumkin.",
+   "image": "https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/191:100/w_1280,c_limit/business_alcoholics_anonymous_ai.jpg",
+   "domains": [
+    "wired.com",
+    "cnbc.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "https://www.cnbc.com/2026/06/12/chatgpt-a-billion-monthly-app-users-despite-souring-public-ai-sentiment.html",
+    "https://www.theverge.com/ai-artificial-intelligence/989503/chatgpt-grok-claude-outage-down"
    ],
    "videos": []
   }
