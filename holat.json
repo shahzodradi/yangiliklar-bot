@@ -247,15 +247,15 @@
   "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/": 1796058172.715093,
   "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/": 1796058172.715093,
   "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/": 1796058172.715093,
-  "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html": 1796058172.715093
+  "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html": 1796058172.715093,
+  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/": 1796061693.1229384,
+  "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": 1796061693.1229384,
+  "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": 1796061693.1229384,
+  "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/": 1796061693.1229384,
+  "https://www.msn.com/en-us/money/general/startup-founded-by-music-biz-veterans-proposes-new-ai-licensing-model/ar-AA2iyE8t": 1796061693.1229384
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795716071.1635885,
-   "title": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error",
-   "soha": "AI"
-  },
   {
    "t": 1795748749.9861858,
    "title": "‘It’s Pushed My Imagination Further’ — Disrupt Film Festival Winner Jamin Tasker On AI’s Impact On Filmmaking",
@@ -645,6 +645,31 @@
    "t": 1796058172.715093,
    "title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
    "soha": "AI video"
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "soha": "AI"
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "soha": "AI"
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+   "soha": "AI"
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -652,65 +677,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795888868.5369606,
-   "title": "Malayali ijodkorlari IFFI kinofestivalida mukofotlarni qo'lga kiritdi",
-   "text": "Hindiston xalqaro kinofestivalida rejissyor Syam Manohar 'Kuli' nomli Tamil tilidagi AI qisqa metrajli filmi uchun ikkinchi o'rinni egalladi, shuningdek Aswathi Naduthodi finalchilar safidan joy oldi.",
-   "orig_title": "From Kerala to Goa: Malayali creators make their mark at IFFI’s first AI filmathon",
-   "link": "https://www.msn.com/en-in/news/other/from-kerala-to-goa-malayali-creators-make-their-mark-at-iffi-s-first-ai-filmathon/ar-AA2iqXiY",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu kabi filmatonlar va sun'iy intellekt vositalarining taqdim etilishi kino sanoatida ijodiy jarayonlarni tezlashtirishi hamda yangi qatlamdagi ijodkorlarga o'z g'oyalarini kamroq xarajat bilan amalga oshirish imkonini berishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com",
-    "ca.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/ai-horror-short-sikkal-wins-125227823.html",
-    "https://ca.news.yahoo.com/ai-horror-short-sikkal-wins-125227823.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795888868.5369606,
-   "title": "Terence Tao AI va \"Big Math\" konsepsiyasi haqida fikr bildirdi",
-   "text": "Matematik Terence Tao inson va sun'iy intellekt jamoalari minglab muammolarni tizimli hal qilishi mumkinligini ta'kidlab, yirik kompaniyalar taqdim etgan natijalarni tanqid qildi.",
-   "orig_title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-   "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Terence Tao",
-     "lavozim": "Matematik",
-     "fikr": "Sun'iy intellekt matematika sohasini tashkil etish uslubini tubdan o'zgartirishi va uni 'Big Math' modeliga olib kelishi mumkin.",
-     "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Sun'iy intellektning matematikaga faol kirib kelishi tadqiqotlarni tezlashtirishi va yirik hamkorliklarni keltirib chiqarishi mumkin, biroq sifatsiz va tushunarsiz isbotlar ilmiy jurnallar va tadqiqotlarga salbiy ta'sir ko'rsatishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "forbes.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/11/20/ai-for-math-proofs-organized-monkeys-or-superhuman-genius/",
-    "https://tech.yahoo.com/ai/claude/articles/levent-alp-ge-reclusive-genius-110000102.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=sVEcpLAVykg",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1795892685.7835941,
    "title": "Samsung fotosuratlar burchagini o‘zgartiruvchi AI funksiyasini sinovdan o‘tkazmoqda",
@@ -1723,6 +1689,137 @@
    "urls": [
     "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html",
     "https://www.businessinsider.com/anthropic-tops-openai-business-ai-adoption-ramp-index-2026-5"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Anthropic navbatdagi AI modelini taqdim etishni kechiktirdi",
+   "text": "Anthropic kompaniyasi yangi modelni oldindan o'qitish jarayonini olti haftaga kechiktirdi, tanqidchilar esa kompaniyaning lobbichiligini muhokama qilmoqda.",
+   "orig_title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarini o'qitish jarayonlarining vaqtincha sekinlashishi xavfsizlik standartlarini oshirishi va sohadagi nazoratni kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/CharlieBull0ck/status/2127408729750421828",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Anthropic rahbari sun'iy intellekt rivojlanishini sekinlashtirishga chaqirdi",
+   "text": "Anthropic bosh direktori Dario Amodei sun'iy intellektni tartibga solish bo'yicha cheklovlar va tezlik chegarasini joriy etishni talab qilmoqda.",
+   "orig_title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektni o'z-o'zidan rivojlantirish tezligiga cheklovlar qo'yilishi nazoratning yo'qolish xavfini kamaytirishi va xavfsizlikni ta'minlashi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+   ],
+   "videos": [
+    [
+     "https://x.com/Sam_McCandlish/status/2118422266669371519",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Nvidia eksport nazoratini kuchaytirishini e'lon qildi",
+   "text": "Nvidia bosh direktori Jensen Huang ilg'or AI chiplariga taqiqlangan davlatlarning kirishini to'xtatish uchun uchta yangi rahbarlik lavozimini joriy etdi.",
+   "orig_title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Tahlia Peterson",
+     "lavozim": "cyber and technology research fellow",
+     "fikr": "Agar razvedka baholari siyosiy yoki tijorat sabablarga ko'ra chetga surilsa, bu milliy xavfsizlik institutlari mustaqilligiga uzoq muddatli ishonchni pasaytirishi mumkin.",
+     "url": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Eksport nazorati va xavfsizlik qoidalariga rioya qilmaslik milliy xavfsizlikka putur yetkazishi va xalqaro bozorlarda AQSh texnologiyalariga ishonchni kamaytirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Amazon AI ofis vositalarini ishga tushirmoqda",
+   "text": "AWS hujjatlar, jadvallar va taqdimotlar uchun mo'ljallangan o'zining sun'iy intellekt ofis vositalarini bozorga chiqarmoqda.",
+   "orig_title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+   "link": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan yangi ofis ilovalarining bozorga chiqishi raqobatni kuchaytirib, kelgusida hujjatlar va kontent yaratish jarayonlarini tubdan o'zgartirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+    "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=-RXS0C9nrKU",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796061693.1229384,
+   "title": "Musiqa sohasi faxriylari yangi AI litsenziyalash modelini taklif qildi",
+   "text": "AI musiqa sanoatini qonuniylashtirish va ijodkorlarga daromad keltirish maqsadida yangi AI Music Rights Organization tashkil etildi.",
+   "orig_title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model",
+   "link": "https://www.msn.com/en-us/money/general/startup-founded-by-music-biz-veterans-proposes-new-ai-licensing-model/ar-AA2iyE8t",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Katta mablag' jalb qilgan yangi startapning ish boshlashi kompaniyalarni sun'iy intellekt yordamida transformatsiya qilish va boshqarish yondashuvlarini o'zgartirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/aivc-launches-112m-strategic-investment-120000638.html"
    ],
    "videos": []
   }
