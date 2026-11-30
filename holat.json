@@ -252,7 +252,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": 1796061693.1229384,
   "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": 1796061693.1229384,
   "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/": 1796061693.1229384,
-  "https://www.msn.com/en-us/money/general/startup-founded-by-music-biz-veterans-proposes-new-ai-licensing-model/ar-AA2iyE8t": 1796061693.1229384
+  "https://www.msn.com/en-us/money/general/startup-founded-by-music-biz-veterans-proposes-new-ai-licensing-model/ar-AA2iyE8t": 1796061693.1229384,
+  "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-discuss-digitalisation-of-consular-services/": 1796065387.5494828,
+  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/": 1796065387.5494828,
+  "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/": 1796065387.5494828,
+  "https://openai.com/business/customer-stories/netomi-2026": 1796065387.5494828
  },
  "fails": 0,
  "sent": [
@@ -670,6 +674,26 @@
    "t": 1796061693.1229384,
    "title": "Startup Founded by Music-Biz Veterans Proposes New AI Licensing Model",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "Uzbekistan and South Korea discuss digitalisation of consular services",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "soha": "AI"
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "soha": "AI"
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1820,6 +1844,110 @@
    ],
    "urls": [
     "https://finance.yahoo.com/technology/ai/articles/aivc-launches-112m-strategic-investment-120000638.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "O‘zbekiston va Janubiy Koreya raqamlashtirish va sun’iy intellektni muhokama qildi",
+   "text": "O‘zbekiston TIV va KOICA diplomatik xizmatlarni modernizatsiya qilish bo‘yicha qo‘shma grant loyihasi, raqamli transformatsiya va sun’iy intellekt masalalarini muhokama qildi.",
+   "orig_title": "Uzbekistan and South Korea discuss digitalisation of consular services",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-discuss-digitalisation-of-consular-services/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli texnologiyalar va sun'iy intellektni joriy etish ikki davlat o'rtasidagi konsullik xizmatlari samaradorligini oshirishi hamda shaxsiy ma'lumotlar xavfsizligini ta'minlashga xizmat qilishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/a7/7c/a77ca53f-d227-4788-8e9d-053675d6e1e4/uzbmidkoica3011_20261130160038.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-discuss-digitalisation-of-consular-services/",
+    "https://finance.yahoo.com/technology/ai/articles/market-chatter-amd-south-korea-090433827.html",
+    "https://sports.yahoo.com/articles/south-korea-vs-uzbekistan-starting-093103504.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "Google va Molecule.one sun’iy intellekt yordamida kimyoviy reaksiya kashf etdi",
+   "text": "Google va Molecule.one sun’iy intellekt yordamida tijoriy jihatdan muhim kimyoviy reaksiyani kashf etdi, bu esa laboratoriyalarni avtomatlashtirish imkoniyatlarini kengaytiradi.",
+   "orig_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+   "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Shana Kelley",
+     "lavozim": "Professor of chemistry and biomedical engineering",
+     "fikr": "Hujayralar ichida milliardlab molekulalar mavjud bo'lib, modelni o'rgatish uchun milliardlab yoki hatto trillionlab ma'lumotlar to'plami kerak bo'lishi mumkin.",
+     "url": "https://uk.news.yahoo.com/scientists-pursuing-dream-virtual-cell-164854450.html",
+     "domain": "uk.news.yahoo.com"
+    }
+   ],
+   "effect": "Sun'iy intellektga asoslangan avtonom laboratoriyalar va simulyatsiyalar yangi dori vositalarini yaratish va materiallarni topish jarayonini tezlashtirishi hamda farmatsevtika sanoatini tubdan o'zgartirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "uk.news.yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "https://uk.news.yahoo.com/scientists-pursuing-dream-virtual-cell-164854450.html",
+    "https://tech.yahoo.com/videos/dwarf-fortress-creator-ai-simulation-173000664.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "Gigabyte kompaniyasi Xitoydagiga o'xshash Nvidia serverlari Malayziyaga jo'natilganini bildirdi",
+   "text": "Gigabyte ma'lum qilishicha, Xitoyda topilgani aytilgan Nvidia AI serverlari aslida Malayziyadagi mijozga yuborilgan.",
+   "orig_title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AQShning eksport cheklovlari va yuzaga kelgan mojarolar Osiyo mintaqasidagi server yetkazib beruvchilarning aksiyalariga salbiy ta'sir ko'rsatib, texnologiya bozorida nazoratning yanada kuchayishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/06/tmsc-getty-ransomware-lockbit.jpg?resize=1200,863",
+   "domains": [
+    "techcrunch.com",
+    "uk.finance.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "https://uk.finance.yahoo.com/news/taiwan-gigabyte-slides-amid-row-050742216.html",
+    "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796065387.5494828,
+   "title": "Netomi OpenAI intellektiga asoslangan agentlik studiyasini taqdim etdi",
+   "text": "Netomi kompaniyasining Agentic Digital Experience Studio'si brendlarning raqamli dunyosini shakllantirish uchun OpenAI ilg'or intellektidan foydalanadi.",
+   "orig_title": "Netomi unlocks the agentic web for the enterprise",
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Korxonalar mijozlarga xizmat ko'rsatish jarayonida sun'iy intellekt agentlaridan foydalanishni kengaytirishi va raqobat muhitining yanada keskinlashuviga olib kelishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://finance.yahoo.com/sectors/technology/articles/accenture-invests-netomi-accelerate-enterprise-111400010.html",
+    "https://www.businessinsider.com/anthropic-tops-openai-business-ai-adoption-ramp-index-2026-5"
    ],
    "videos": []
   }
