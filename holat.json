@@ -241,15 +241,16 @@
   "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/": 1796050992.7078335,
   "https://www.uzdaily.uz/en/uzbekistan-and-russia-discuss-ai-regulation-and-human-rights/": 1796054473.0426228,
   "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc": 1796054473.0426228,
-  "https://www.usatoday.com/press-release/story/61146/videotempo-launches-ai-video-generator-built-to-rank-on-youtube-google-and-ai-answers/": 1796054473.0426228
+  "https://www.usatoday.com/press-release/story/61146/videotempo-launches-ai-video-generator-built-to-rank-on-youtube-google-and-ai-answers/": 1796054473.0426228,
+  "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/": 1796058172.715093,
+  "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/": 1796058172.715093,
+  "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/": 1796058172.715093,
+  "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/": 1796058172.715093,
+  "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/": 1796058172.715093,
+  "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html": 1796058172.715093
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795712545.9009743,
-   "title": "Most Realistic AI Video Generators in 2027",
-   "soha": "AI video"
-  },
   {
    "t": 1795716071.1635885,
    "title": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error",
@@ -613,6 +614,36 @@
   {
    "t": 1796054473.0426228,
    "title": "VideoTempo launches AI video generator built to rank on YouTube, Google and AI answers",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "AI is close to making real-world scientific discoveries on its own",
+   "soha": "AI"
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Google backtracks on controversial AI training policy",
+   "soha": "AI"
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "soha": "AI"
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "This startup uses AI to predict building and bridge collapses from space",
+   "soha": "AI"
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "soha": "AI"
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
    "soha": "AI video"
   }
  ],
@@ -1560,6 +1591,138 @@
    "urls": [
     "https://www.theverge.com/news/690055/midjourney-ai-video-generator-launch",
     "https://www.theverge.com/news/664812/google-honor-ai-image-to-video-gemini"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "AI ilmiy kashfiyotlar eshigida",
+   "text": "Google va Molecule.one dori-darmonlar yaratish va materialshunoslikni o'zgartirishi mumkin bo'lgan tijoriy ahamiyatga ega kimyoviy reaksiya kashf etdi.",
+   "orig_title": "AI is close to making real-world scientific discoveries on its own",
+   "link": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektning ilmiy kashfiyotlar jarayonini avtomatlashtirishi farmatsevtika sanoatida yangi dori vositalarini topish vaqtini keskin qisqartirishi hamda milliardlab dollarlik xarajatlarni kamaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/",
+    "https://www.wired.com/story/jeff-dean-google-discovery-loop-startup/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Google AI o'qitish siyosatini o'zgartirdi",
+   "text": "Iste'molchilar tanqidi va yuridik tekshiruvlardan so'ng Google o'zining sun'iy intellektni o'qitish amaliyotini qayta ko'rib chiqdi.",
+   "orig_title": "Google backtracks on controversial AI training policy",
+   "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Google kompaniyasining qidiruv tarixini sun'iy intellektni o'qitishdan ajratish haqidagi qarori foydalanuvchilarning shaxsiy maxfiyligini ta'minlashga xizmat qilishi va ehtimoliy yuridik da'volarning oldini olishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "https://www.cnbc.com/2025/11/21/nvidia-gpus-google-tpus-aws-trainium-comparing-the-top-ai-chips.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Nvidia chip eksportini qattiq nazorat qilmoqda",
+   "text": "Kompaniya kontrabanda va cheklovlarni chetlab o'tish holatlariga qarshi kurashish uchun yangi xodimlar va kuzatuv talablarini joriy etmoqda.",
+   "orig_title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Nvidia tomonidan joriy etilayotgan yangi xavfsizlik va kuzatuv choralari eksport cheklovlarini chetlab o'tish holatlarini kamaytirishi hamda AQSh rasmiy idoralari nazoratini kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "https://finance.yahoo.com/technology/ai/articles/nvidia-expands-chip-tracking-security-160717961.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Sun'iy intellekt binolar qulashini oldindan bashorat qiladi",
+   "text": "Caelus Space sun'iy intellekt va sun'iy yo'ldosh tasvirlari yordamida tuzilmalardagi kichik o'zgarishlarni aniqlamoqda.",
+   "orig_title": "This startup uses AI to predict building and bridge collapses from space",
+   "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida binolar va ko'priklardagi xavflarni kosmosdan turib bashorat qilish texnologiyasi sug'urta kompaniyalari va infratuzilma egalariga qimmatbaho muhandislik tekshiruvlarini qisqartirish imkonini berishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/amit-helman-tech-wide.png?resize=1200,670",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "https://www.businessinsider.com/nvidia-ai-growth-drives-leadership-shifts-sales-marketing-2026-10"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "Nuvacore startapi 2.2 milliard dollarga baholandi",
+   "text": "Atigi sakkiz oylik protsessor startapi Coatue boshchiligida 200 million dollar miqdorida investitsiya jalb qildi.",
+   "orig_title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+   "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining ommalashuvi natijasida kelgusida umumiy maqsadli protsessorlarga (CPU) bo'lgan talab oshib, bozorda yangi raqobat muhitini yuzaga keltirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/GettyImages-1370479417.jpg?resize=1200,806",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796058172.715093,
+   "title": "AI korxonalarga yangi imkoniyatlar ochmoqda",
+   "text": "Claude va Higgsfield kabi vositalar oddiy foydalanuvchilarga murakkab texnologiyalardan foydalanish imkoniyatini taqdim etmoqda.",
+   "orig_title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
+   "link": "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalarining oddiy foydalanuvchilar uchun ham ochiq bo'lishi korxona texnologiyalari bozorida an'anaviy dasturiy ta'minot sotish va narxlash modellarining o'zgarishiga olib kelishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/79081f798dee270b801aeb281a655680bed44320943f1e34acfc2ca2ffb71ecf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fadweek_334%2Ff7054742b496a8a223d22b69ad40eae6.jpg_up.jpg",
+   "domains": [
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html",
+    "https://www.businessinsider.com/anthropic-tops-openai-business-ai-adoption-ramp-index-2026-5"
    ],
    "videos": []
   }
