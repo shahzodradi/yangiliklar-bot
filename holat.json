@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.gazeta.uz/oz/2026/11/20/un-e-gov-survey/": 1795161745.3864126,
-  "https://www.techloy.com/how-to-make-an-ai-short-film-comparing-flova-runway-google-flow-and-luma-dream-machine/": 1795161745.3864126,
-  "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/": 1795161745.3864126,
-  "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": 1795161745.3864126,
-  "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings": 1795161745.3864126,
   "https://en.antaranews.com/news/444003/iqiyi-revives-90-year-old-lost-film-with-nadoupro-shortlisted-for-the-ai-unit-at-the-golden-rooster-awards": 1795165752.5138679,
   "https://www.greenbaypressgazette.com/press-release/story/209999/from-film-sets-to-animated-dramas-how-ai-is-reshaping-film-production/": 1795165752.5138679,
   "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/": 1795165752.5138679,
@@ -252,7 +247,8 @@
   "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html": 1795971956.489895,
   "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495,
   "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796011265.709504,
-  "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M": 1796025676.3125818
+  "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M": 1796025676.3125818,
+  "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": 1796029577.547046
  },
  "fails": 0,
  "sent": [
@@ -590,6 +586,11 @@
    "t": 1796025676.3125818,
    "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
    "soha": "AI video"
+  },
+  {
+   "t": 1796029577.547046,
+   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1231,6 +1232,34 @@
     "https://www.cnbc.com/news-videos/"
    ],
    "videos": []
+  },
+  {
+   "t": 1796029577.547046,
+   "title": "Shifrlangan AI chatbot taqdim etildi",
+   "text": "Bel-0 to'liq homomorfik shifrlashni taqdim etgan birinchi yirik til modeli bo'ldi, garchi u sekin ishlasa ham to'liq maxfiylikni ta'minlaydi.",
+   "orig_title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Toliq gomomorf shifrlash texnologiyasiga asoslangan sun'iy intellekt vositalari kelgusida korporativ mijozlar uchun maxfiylik kafolatlarini keskin oshirishi mumkin, biroq uning o'ta sekin ishlashi va qimmatligi amaliy joriy etishni sezilarli darajada sekinlashtirishi ehtimoli bor.",
+   "image": "https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "https://finance.yahoo.com/quote/BELFB/",
+    "https://finance.yahoo.com/quote/AIQ/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=_e2duGWYwxg",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
