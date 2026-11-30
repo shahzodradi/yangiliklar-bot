@@ -263,7 +263,8 @@
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": 1795968073.422896,
   "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html": 1795971956.489895,
   "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html": 1795971956.489895,
-  "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495
+  "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495,
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796011265.709504
  },
  "fails": 0,
  "sent": [
@@ -701,6 +702,11 @@
    "t": 1796008158.875495,
    "title": "The Chicks say an AI song generator is illegally using their likeness",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796011265.709504,
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1503,6 +1509,29 @@
    "urls": [
     "https://www.yahoo.com/entertainment/music/articles/chicks-ai-song-generator-illegally-023039296.html",
     "https://www.yahoo.com/news/politics/articles/elvis-music-owners-eminem-publisher-161526743.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796011265.709504,
+   "title": "Jensen Huang Kongressda guvohlik berishi rejalashtirilgan",
+   "text": "Nvidia bosh direktori Jensen Huang ushbu hafta Kongressning har ikki palatasi oldida guvohlik beradi, kompaniya bosh yurist ham yopiq yig'ilishda ishtirok etadi.",
+   "orig_title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AQSh Kongressida Nvidia rahbariyati va savdo vazirining so‘roq qilinishi eksport nazorati va yarimo‘tkazgichlar savdosiga oid yangi cheklovlarga olib kelishi mumkin. Bu jarayon sun'iy intellekt va chip ishlab chiqarish bozorida siyosiy bosimni kuchaytirib, kompaniya faoliyatiga investorlarning ishonchini pasaytirishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "https://www.yahoo.com/news/politics/articles/lutnick-huang-testifying-trump-nvidia-212306832.html",
+    "https://www.yahoo.com/news/videos/trump-says-pushed-jensen-huangs-230100550.html"
    ],
    "videos": []
   }
