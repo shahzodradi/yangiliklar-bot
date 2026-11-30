@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://en.antaranews.com/news/444003/iqiyi-revives-90-year-old-lost-film-with-nadoupro-shortlisted-for-the-ai-unit-at-the-golden-rooster-awards": 1795165752.5138679,
-  "https://www.greenbaypressgazette.com/press-release/story/209999/from-film-sets-to-animated-dramas-how-ai-is-reshaping-film-production/": 1795165752.5138679,
-  "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/": 1795165752.5138679,
-  "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/": 1795165752.5138679,
-  "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure": 1795165752.5138679,
-  "https://www.marketscreener.com/news/kuaishou-flags-short-term-impact-as-intensifying-competition-batters-third-quarter-results-ce785ed2d189f02c": 1795165752.5138679,
   "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/": 1795168869.5862103,
   "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/": 1795168869.5862103,
   "https://tbreak.com/ai-film-award-dubai-1-million-second-edition/": 1795172759.6239216,
@@ -248,7 +242,8 @@
   "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495,
   "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796011265.709504,
   "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M": 1796025676.3125818,
-  "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": 1796029577.547046
+  "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": 1796029577.547046,
+  "https://www.msn.com/en-in/news/other/anthropic-doesnt-like-hiring-chinese-half-of-openai-and-anthropic-employees-dating-each-other-researcher/ar-AA2iw3RU": 1796032863.9612157
  },
  "fails": 0,
  "sent": [
@@ -590,6 +585,11 @@
   {
    "t": 1796029577.547046,
    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "soha": "AI"
+  },
+  {
+   "t": 1796032863.9612157,
+   "title": "Anthropic doesn't like hiring Chinese, half of OpenAI and Anthropic employees dating each other: Researcher",
    "soha": "AI"
   }
  ],
@@ -1260,6 +1260,27 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1796032863.9612157,
+   "title": "OpenAI va Anthropic xodimlari va kadrlar siyosati muhokamada",
+   "text": "Sobiq OpenAI tadqiqotchisi Uill Depyu kompaniyalar o'rtasidagi raqobatga qaramay xodimlarning yarmi bir-biri bilan uchrashib yurishini, shuningdek Anthropic xitoylik mutaxassislarni yollamasligini ma'lum qildi.",
+   "orig_title": "Anthropic doesn't like hiring Chinese, half of OpenAI and Anthropic employees dating each other: Researcher",
+   "link": "https://www.msn.com/en-in/news/other/anthropic-doesnt-like-hiring-chinese-half-of-openai-and-anthropic-employees-dating-each-other-researcher/ar-AA2iw3RU",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyaning kutilayotgan aksiya bozori debyuti uning rahbarlarini milliardlab dollarlik boylik egasiga aylantirishi hamda sun'iy intellekt bozoridagi raqobatni yanada kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/five-things-know-anthropic-013352458.html",
+    "https://finance.yahoo.com/technology/ai/articles/meet-anthropic-oddball-co-founders-213553229.html"
+   ],
+   "videos": []
   }
  ]
 }
