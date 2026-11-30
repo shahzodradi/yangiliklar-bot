@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/news/other/chroma-awards-return-for-a-bigger-second-year/ar-AA2hNAsA": 1795144011.1856623,
-  "https://www.kucoin.com/news/flash/openai-s-gpt-6-2-astra-competes-with-bytedance-s-seedance-2-5-in-ai-video-test": 1795144011.1856623,
-  "https://curiousrefuge.com/blog/topview-t1-ai-video-generator-honest-review": 1795144011.1856623,
-  "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button": 1795144011.1856623,
-  "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/": 1795144011.1856623,
-  "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats": 1795144011.1856623,
-  "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/": 1795144011.1856623,
-  "https://the-decoder.com/chinese-tech-firms-face-a-double-hit-as-chip-shipments-stop-and-overseas-cloud-access-disappears/": 1795144011.1856623,
-  "https://the-decoder.com/an-openai-agent-assigned-a-simple-writing-task-decided-on-its-own-to-build-a-secret-email-surveillance-tool/": 1795144011.1856623,
   "https://www.uzdaily.uz/ru/uzbekistan-opublikoval-korpus-iz-6-mlrd-slov-dlia-ii/": 1795147266.350535,
   "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/": 1795147266.350535,
   "https://the-decoder.com/ai-industry-growth-remains-strong-but-the-pace-is-slowing/": 1795147266.350535,
@@ -271,25 +262,11 @@
   "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/": 1795968073.422896,
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": 1795968073.422896,
   "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html": 1795971956.489895,
-  "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html": 1795971956.489895
+  "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html": 1795971956.489895,
+  "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795662341.2942443,
-   "title": "EloElo Group Introduces AI Platform to Simplify Film Production",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1795662341.2942443,
-   "title": "Adobe’s Creative Agent transforms Creative Cloud tools and Firefly workflows",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1795662341.2942443,
-   "title": "Voice AI startup ElevenLabs reportedly seeking new funding at $33B valuation",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1795665681.9929657,
    "title": "Hong Kong Launches \"THE GLOBAL GREENLIGHT FAST-TRACK\" with $1 Million Creator Subsidy Pool, Uniting 37 Leading US, European, and Global AI & Film Institutions",
@@ -719,6 +696,11 @@
    "t": 1795971956.489895,
    "title": "The backlash against AI-generated music is picking up speed. Good.: Cross",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796008158.875495,
+   "title": "The Chicks say an AI song generator is illegally using their likeness",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -726,72 +708,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795834939.0534382,
-   "title": "1 Billion Followers Summit mukofoti hakamlar hay’atini e’lon qildi",
-   "text": "Kontent yaratuvchilar iqtisodiyotiga bag‘ishlangan 1 Billion Followers Summit o‘zining bir million dollarlik mukofoti uchun hakamlar hay’ati a’zolarini e’lon qildi.",
-   "orig_title": "1 Billion Followers Summit announces jury members for world’s largest prize of its kind worth $1 million",
-   "link": "https://www.msn.com/en-ae/money/general/1-billion-followers-summit-announces-jury-members-for-world-s-largest-prize-of-its-kind-worth-1-million/ar-AA2imuqE",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kompaniyaning an'anaviy reklamadan voz kechib, muxlislarni brend elchilariga aylantirish strategiyasi sodiq mijozlar bazasini kengaytirishga xizmat qilishi mumkin. Bu kabi turmush tarzi brendiga aylanish urinishlari kelgusida raqobat muhitiga va mijozlarning xarid qilish odatlariga jiddiy ta'sir ko'rsatishi kutilmoqda.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/bilts-marketing-strategy-to-become-generation-defining-brand-2026-10",
-    "https://www.forbes.com/connect/event/2025-forbes-3050-summit-abu-dhabi/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795834939.0534382,
-   "title": "Kuaishou Kling 8K rasm modelini taqdim etdi",
-   "text": "Kuaishou kompaniyasining AI bo‘linmasi Kling 8K rasm modelini chiqardi, biroq moliyaviy hisobotda daromad ko‘rsatkichlari keltirilmadi.",
-   "orig_title": "Kuaishou’s Kling launches 8K image model as revenue goes quiet",
-   "link": "https://www.msn.com/en-us/money/general/kuaishou-s-kling-launches-8k-image-model-as-revenue-goes-quiet/ar-AA2io9MD",
-   "source": "msn.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt bozorida raqobat kuchayib, tahlilchilar va investorlar moliyaviy ko'rsatkichlarga ko'proq e'tibor qaratishi ehtimoli bor. Yangi 8K rasm generatorining taqdim etilishi e-tijorat sotuvchilari hamda kontent yaratuvchilar uchun vizual ishlab chiqarish xarajatlarini qisqartirishi mumkin.",
-   "image": null,
-   "domains": [
-    "malaysia.news.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html",
-    "https://finance.yahoo.com/technology/ai/articles/kling-ai-launches-kling-image-163300875.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795834939.0534382,
-   "title": "Tidal platformasi to‘liq sun’iy intellekt yaratgan musiqalarni taqiqlaydi",
-   "text": "Tidal striming ilovasi platformaga sun’iy intellekt yordamida yaratilgan treklar oqimi ko‘payib ketgani sababli ularni rad etish va o‘chirishini bildirdi.",
-   "orig_title": "Tidal to Reject and Remove Music That Is 100% AI",
-   "link": "https://www.msn.com/en-us/news/other/tidal-to-reject-and-remove-music-that-is-100-ai/ar-AA2icM25",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Striming platformalarida sun'iy intellekt orqali yaratilgan past sifatli musiqalarning keskin kamayishi haqiqiy san'atkorlarning huquqlari va royalti to'lovlarini himoya qilishga yordam berishi mumkin. Boshqa yirik platformalar ham mualliflik huquqini qattiqlashtirish bo'yicha shunga o'xshash qadamlar qo'yish ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "https://www.yahoo.com/entertainment/music/articles/tidal-bans-wholly-ai-generated-163146944.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795838472.825607,
    "title": "Silicon Valley AI Film Festivali Shanxayda o'tkazildi",
@@ -1566,6 +1482,27 @@
     "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html",
     "https://finance.yahoo.com/video/anthropic-to-debut-amid-security-worries-and-spacex-to-finance-gpu-rentals-225801261.html",
     "https://www.businessinsider.com/ai-data-center-backlash-amazon-microsoft-google-midterms-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796008158.875495,
+   "title": "The Chicks guruhi Suno sun'iy intellekt platformasini sudga berdi",
+   "text": "The Chicks guruhi Suno sun'iy intellekt qo'shiq generatorini ularning o'xshashligidan noqonuniy foydalanganlikda ayblab sudga murojaat qildi.",
+   "orig_title": "The Chicks say an AI song generator is illegally using their likeness",
+   "link": "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sunidek sun'iy intellekt musiqa generatorlariga qarshi sud da'volarining ko'payishi musiqa sanoatida mualliflik huquqini tartibga solish kuchayishiga va kelgusida sun'iy intellekt modellarini o'qitish shartlarini qat'iylashtirishga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/music/articles/chicks-ai-song-generator-illegally-023039296.html",
+    "https://www.yahoo.com/news/politics/articles/elvis-music-owners-eminem-publisher-161526743.html"
    ],
    "videos": []
   }
