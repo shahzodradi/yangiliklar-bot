@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/us-technology-stocks-suffer-their-worst-weekly-loss-since-the-pandemic-as-ai-doubts-pile-up/": 1795262480.6524577,
   "https://www.msn.com/en-in/news/other/singapore-india-hackathon-2026-indian-students-build-ai-platform-to-help-farmers-plan-crops-based-on-buyer-demand-four-teams-win-s-88000-in-prizes/ar-AA2hGqu7": 1795280875.502619,
   "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/": 1795280875.502619,
   "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/": 1795280875.502619,
@@ -260,7 +259,10 @@
   "https://www.gazeta.uz/ru/2026/11/30/turanos/": 1796119278.7280912,
   "https://pctechmag.com/2026/12/higgsfield-ai-pricing-in-2026-what-a-video-clip-really-costs/": 1796119278.7280912,
   "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/": 1796126476.7381501,
-  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 1796126476.7381501
+  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 1796126476.7381501,
+  "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R": 1796130181.635356,
+  "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/": 1796130181.635356,
+  "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": 1796130181.635356
  },
  "fails": 0,
  "sent": [
@@ -757,6 +759,21 @@
   {
    "t": 1796126476.7381501,
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "soha": "AI"
+  },
+  {
+   "t": 1796130181.635356,
+   "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796130181.635356,
+   "title": "InsMelo Expands Its AI Creative Platform With New AI Video Generator",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796130181.635356,
+   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
    "soha": "AI"
   }
  ],
@@ -2458,6 +2475,77 @@
    "videos": [
     [
      "https://x.com/anthropicai/status/2127538548119339339",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796130181.635356,
+   "title": "ByteDance ning CapCut ilovasi ChatGPT ga qo'shildi",
+   "text": "ByteDance kompaniyasining sun'iy intellektga asoslangan video tahrirlash vositasi ChatGPT ekotizimiga integratsiya qilindi va foydalanuvchilarga muloqot davomida video yaratish imkonini beradi.",
+   "orig_title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
+   "link": "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "AQShda TikTok va CapCut kabi ilovalarning alohida hududiy versiyalariga ajratilishi kompaniyaning xizmat ko'rsatish shartlarini o'zgartirishi hamda bozor ishtirokchilari o'rtasidagi raqobat muhitiga ta'sir ko'rsatishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/best-ai-subtitle-generator-tools-100000502.html",
+    "https://www.businessinsider.com/tiktok-owner-bytedance-plans-create-a-us-version-of-capcut-2025-7"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796130181.635356,
+   "title": "InsMelo o'zining ijodiy platformasiga yangi AI video generatorini qo'shdi",
+   "text": "Musiqa va raqamli kontent yaratishga mo'ljallangan InsMelo platformasi o'z imkoniyatlarini kengaytirib, yangi sun'iy intellekt asosidagi video generatorini taqdim etdi.",
+   "orig_title": "InsMelo Expands Its AI Creative Platform With New AI Video Generator",
+   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/",
+   "source": "theglobeandmail.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video generatorlarining joriy etilishi kichik biznes va mustaqil ijodkorlar uchun vizual kontent yaratish jarayonini soddalashtirib, ishlab chiqarish xarajatlarini kamaytirishi mumkin.",
+   "image": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1002",
+   "domains": [
+    "theglobeandmail.com"
+   ],
+   "urls": [
+    "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796130181.635356,
+   "title": "OpenAI ning Codex agenti brauzer va ish stolini boshqarish imkoniyatiga ega bo'ldi",
+   "text": "OpenAI kod yozish agenti Codex endi Codex Cloud ichida brauzer va ish stolini to'g'ridan-to'g'ri boshqarib, veb-ilovalarni avtonom tarzda yaratishi va sinovdan o'tkazishi mumkin.",
+   "orig_title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining brauzer va kompyuter ustidan to'liq nazorat o'rnatishi foydalanuvchilar uchun avtomatlashtirilgan vazifalarni bajarishni osonlashtirishi, shu bilan birga ma'lumotlar xavfsizligi va maxfiyligini ta'minlash talablarini keskin oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+    "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+    "https://www.businessinsider.com/openai-safety-hire-people-die-lose-control-ai-paul-christiano-2026-9"
+   ],
+   "videos": [
+    [
+     "https://x.com/OpenAIDevs/status/2127535412822659537",
      "X"
     ]
    ]
