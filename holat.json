@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/news/other/singapore-india-hackathon-2026-indian-students-build-ai-platform-to-help-farmers-plan-crops-based-on-buyer-demand-four-teams-win-s-88000-in-prizes/ar-AA2hGqu7": 1795280875.502619,
-  "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/": 1795280875.502619,
-  "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/": 1795280875.502619,
   "https://www.dexerto.com/gaming/binding-of-isaac-fans-review-bomb-dlc-after-discovering-gta-6-mode-songs-are-ai-3430318/": 1795288058.93629,
   "https://www.marketscreener.com/news/perfect-corp-introduces-youcam-muse-ai-song-and-music-video-platform-ce785edcdd8af52c": 1795316615.5396836,
   "https://www.theverge.com/tech/1039554/un-regulations-killer-robots": 1795316615.5396836,
@@ -272,20 +269,13 @@
   "https://mashable.com/entertainment/ai-kpop-song-inkigayo-win-txt-illit": 1796140884.64332,
   "https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/": 1796140884.64332,
   "https://openai.com/index/openai-aws-reinvent-2026": 1796144548.7153637,
-  "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": 1796144548.7153637
+  "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": 1796144548.7153637,
+  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 1796148077.2801542,
+  "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/": 1796148077.2801542,
+  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/": 1796148077.2801542
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795799182.612519,
-   "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-   "soha": "AI"
-  },
-  {
-   "t": 1795799182.612519,
-   "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-   "soha": "AI"
-  },
   {
    "t": 1795806184.9444363,
    "title": "Eurasian Development Bank to support Uzbekistan AI cluster",
@@ -815,6 +805,21 @@
    "t": 1796144548.7153637,
    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
    "soha": "AI"
+  },
+  {
+   "t": 1796148077.2801542,
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "soha": "AI"
+  },
+  {
+   "t": 1796148077.2801542,
+   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+   "soha": "AI"
+  },
+  {
+   "t": 1796148077.2801542,
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -822,69 +827,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795971956.489895,
-   "title": "Alibaba kompaniyasining Qwen AI modellari oilasi",
-   "text": "Alibaba kompaniyasining Qwen oilasi kichik chat-botlardan tortib trillion parametrli AI agentlargacha bo'lgan tizimlarni ta'minlaydi va Meta Llama modellaridan o'zib ketdi.",
-   "orig_title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-   "link": "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html",
-   "source": "tech.yahoo.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Nick Patience",
-     "lavozim": "AI lead",
-     "fikr": "Meta's own re-embrace of open weights was itself a response to two years of Chinese labs taking a large share of the open-weight market.",
-     "url": "https://www.cnbc.com/2026/08/17/alibaba-meta-qwen-open-weight-ai-laptop-models.html",
-     "domain": "cnbc.com"
-    },
-    {
-     "kim": "Neil Shah",
-     "lavozim": "co-founder",
-     "fikr": "The company which can offer the most capable open weights models will move ahead in this race. Alibaba aims to become this undisputed leader.",
-     "url": "https://www.cnbc.com/2026/08/17/alibaba-meta-qwen-open-weight-ai-laptop-models.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "Bu yangilik ochiq vaznli sun'iy intellekt bozorida raqobatni yanada kuchaytirishi, Xitoy kompaniyalarining mavqei yanada oshishiga va qurilmalarda ishlaydigan sun'iy intellekt texnologiyalarining rivojlanishiga olib kelishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/6cf1a0ba7f79b9bf5c852127c169f2b8d9a2352d48b2efdbfdf5502f1997d910/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2F1d4ffcabf389b09dc0b1d0518e59ae44.png",
-   "domains": [
-    "tech.yahoo.com",
-    "cnbc.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html",
-    "https://www.cnbc.com/2026/08/17/alibaba-meta-qwen-open-weight-ai-laptop-models.html",
-    "https://techcrunch.com/2026/03/03/alibabas-qwen-tech-lead-steps-down-after-major-ai-push/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795971956.489895,
-   "title": "Sun'iy intellekt yordamida yaratilgan musiqalarga qarshi noroziliklar kuchaymoqda",
-   "text": "Sun'iy intellekt generatsiyasidagi musiqalarning jadal o'sishidan so'ng jamiyat va mualliflar tomonidan keskin qarshiliklar boshlandi.",
-   "orig_title": "The backlash against AI-generated music is picking up speed. Good.: Cross",
-   "link": "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html",
-   "source": "ca.news.yahoo.com",
-   "soha": "AI musiqa",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ma'lumotlar markazlari qurilishiga qarshiliklar kuchayishi kichik bulutli provayderlarning ishini qiyinlashtirib, bozorda allaqachon katta infratuzilmaga ega bo'lgan gigant kompaniyalarning mavqei yanada mustahkamlanishiga olib kelishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/632e116c32b5216f3184b3d838bc919ade7eaafb0d8c0ed177ebcb4e203c5ea4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobal_news_articles_566%2F3f54a8c48d5e5c2dadaaec4770c8c2ff.jpg",
-   "domains": [
-    "ca.news.yahoo.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html",
-    "https://finance.yahoo.com/video/anthropic-to-debut-amid-security-worries-and-spacex-to-finance-gpu-rentals-225801261.html",
-    "https://www.businessinsider.com/ai-data-center-backlash-amazon-microsoft-google-midterms-2026-11"
-   ],
-   "videos": []
-  },
   {
    "t": 1796008158.875495,
    "title": "The Chicks guruhi Suno sun'iy intellekt platformasini sudga berdi",
@@ -2726,6 +2668,77 @@
     "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
     "https://www.yahoo.com/news/politics/articles/nvidia-ceo-jensen-huang-admits-153830352.html",
     "https://www.yahoo.com/news/politics/articles/nvidia-ceo-statement-ahead-congressional-161412287.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796148077.2801542,
+   "title": "Amazon o'zining birinchi ochiq vaznli Ergo modelini chiqardi",
+   "text": "AWS kompaniyasi korxonalarni ma'lumotlarini himoya qilishga qaratilgan Ergo nomli birinchi ochiq vaznli sun'iy intellekt modelini taqdim etdi.",
+   "orig_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Mazkur ochiq vaznli model korxonalarga ma’lumotlar maxfiyligini saqlash va bulutli xarajatlarni qisqartirish imkonini berishi mumkin. Bu holat AQShda Xitoy modellariga nisbatan cheklovlar fonida mahalliy muqobillarga talabni oshirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+   "domains": [
+    "techcrunch.com",
+    "wired.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796148077.2801542,
+   "title": "Nvidia yangi avlod ochiq modellarini yaratish uchun laboratoriyalar bilan birlashdi",
+   "text": "Nvidia uzoq muddatli kod va bilim agentlari uchun mo'ljallangan Nemotron 4 model oilasini e'lon qildi, uning birinchi varianti tez orada chiqariladi.",
+   "orig_title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+   "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi ochiq modellar va xavfsizlik testlari korxonalarga sun’iy intellekt agentlarini o‘z infratuzilmasida xavfsizroq va samaraliroq boshqarish imkonini berishi mumkin. Bu esa bozorda ochiq arxitekturaga asoslangan yechimlar raqobatini kuchaytirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+    "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+    "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796148077.2801542,
+   "title": "Nvidia kosmik sun'iy intellekt tizimi Kyber Galaxy'ni namoyish etdi",
+   "text": "Nvidia kelasi yili SpaceX sun'iy yo'ldoshlari orbitasiga uchiriladigan va Vera Rubin arxitekturasiga asoslangan Kyber Galaxy tizimini taqdim etdi.",
+   "orig_title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt hisoblash quvvatlarining kosmosga olib chiqilishi tarmoq infratuzilmasini tubdan o‘zgartirishi va orbital ma’lumotlarni qayta ishlashni tezlashtirishi mumkin. Lider kompaniyalar o‘rtasidagi bunday yirik loyihalar esa yangi moliyaviy xavfsizlik va garov talablarini keltirib chiqarishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Nvidia-SpaceX-title-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-dumps-25-intel-stake-174458095.html",
+    "https://finance.yahoo.com/markets/stocks/article/nvidias-relationship-with-spacex-is-deepening-150341549.html"
    ],
    "videos": []
   }
