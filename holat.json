@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.jagonews24.com/en/biz-econ/news/98590": 1795248093.007624,
   "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/": 1795251955.8930604,
   "https://www.deccanchronicle.com/southern-states/telangana/ai-challenges-notions-of-film-education-2006450": 1795251955.8930604,
   "https://yourstory.com/2026/11/hack2skill-yourstory-launches-voice-ai-hackathon-with-rs-8-lakh-prize-pool-in-collaboration-with-google-cloud-india": 1795255325.7332647,
@@ -262,15 +261,11 @@
   "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/": 1796112081.2567015,
   "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 1796112081.2567015,
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": 1796112081.2567015,
-  "https://huggingface.co/blog/allenai/olmicro": 1796112081.2567015
+  "https://huggingface.co/blog/allenai/olmicro": 1796112081.2567015,
+  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": 1796115784.5970466
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795766481.5418148,
-   "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-   "soha": "AI"
-  },
   {
    "t": 1795770203.5510864,
    "title": "EloElo Group launches Dolphin AI Film Studio at IFFI 2026 with World Lock technology and micro-drama support",
@@ -759,6 +754,11 @@
   {
    "t": 1796112081.2567015,
    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "soha": "AI"
+  },
+  {
+   "t": 1796115784.5970466,
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
    "soha": "AI"
   }
  ],
@@ -2401,6 +2401,30 @@
     "https://huggingface.co/blog/allenai/olmicro",
     "https://finance.yahoo.com/quote/SPSM/",
     "https://finance.yahoo.com/quote/IAUM/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796115784.5970466,
+   "title": "Soket AI 27 million dollarlik investitsiya oldi",
+   "text": "Soket AI 2027 yilda trillion parametrli sun'iy intellekt modelini yaratishni rejalashtirib, 200 million dollardan ortiq mablag' jalb qilish bo'yicha muzokaralar olib bormoqda.",
+   "orig_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt bozorida ochiq vaznli modellar narxining pasayishi va raqobat kuchayishi mumkin. Davlat va xususiy investitsiyalar evaziga suveren sun'iy intellekt loyihalari rivojlanish ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "https://www.wired.com/story/mistral-new-model-le-chonk-open-source-china-us-frontier/",
+    "https://finance.yahoo.com/technology/ai/articles/mistral-large-4-doesn-t-155055704.html"
    ],
    "videos": []
   }
