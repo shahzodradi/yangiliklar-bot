@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/combatting-adversarial-distillation": 1795237813.932109,
-  "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/": 1795240884.5004683,
-  "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/": 1795240884.5004683,
   "https://dailytrojan.com/2026/11/18/students-compete-to-improve-campus-life-using-ai/": 1795244548.1798391,
   "https://the-decoder.com/signal-blocks-screenshots-on-ios-27-and-android-to-stop-ai-agents-from-reading-private-chats/": 1795244548.1798391,
   "https://www.jagonews24.com/en/biz-econ/news/98590": 1795248093.007624,
@@ -259,7 +256,10 @@
   "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/": 1796097680.7857366,
   "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": 1796097680.7857366,
   "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/": 1796101383.9413576,
-  "https://www.msn.com/en-in/news/other/cyber-monday-2026-ai-deals-on-grok-elevenlabs-runway-canva-and-more/ar-AA2iwKos": 1796101383.9413576
+  "https://www.msn.com/en-in/news/other/cyber-monday-2026-ai-deals-on-grok-elevenlabs-runway-canva-and-more/ar-AA2iwKos": 1796101383.9413576,
+  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 1796104885.5195558,
+  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": 1796104885.5195558,
+  "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/": 1796104885.5195558
  },
  "fails": 0,
  "sent": [
@@ -727,6 +727,21 @@
    "t": 1796101383.9413576,
    "title": "Cyber Monday 2026: AI deals on Grok, ElevenLabs, Runway, Canva and more",
    "soha": "AI video"
+  },
+  {
+   "t": 1796104885.5195558,
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "soha": "AI"
+  },
+  {
+   "t": 1796104885.5195558,
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1796104885.5195558,
+   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2183,6 +2198,102 @@
    "urls": [
     "https://www.wired.com/story/tesla-cybercab-is-the-subscription-hell-they-told-you-not-to-worry-about/",
     "https://www.yahoo.com/lifestyle/articles/victoria-secret-coupon-codes-discounts-210000372.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796104885.5195558,
+   "title": "Anthropic shifrlash standartlari buzilmaganini bildirdi",
+   "text": "Anthropic kompaniyasi muhandisi Steve Weis kriptografik xavfsizlik standartlari buzilmagani va shifrlash hali ham xavfsiz ekanini ma'lum qildi.",
+   "orig_title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kriptografiya va kiberxavfsizlik sohasida nazariy tadqiqotlar hamda post-kvant xavfsizligini ta'minlashga qaratilgan sa'y-harakatlar yanada jadallashishi mumkin. Kelgusida sun'iy intellekt imkoniyatlari va shifrlash standartlari atrofidagi asossiz xavotirlar ilmiy jamoatchilik tomonidan tezkor tahlil qilinib, raddiyalar e'lon qilinishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "https://tech.yahoo.com/ai/claude/articles/did-anthropic-just-way-break-022019029.html",
+    "https://uk.news.yahoo.com/cryptographers-launch-group-amid-rumours-161714579.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/sweis/status/2126956656768799014",
+     "X"
+    ],
+    [
+     "https://x.com/anthropicai/status/2127538548119339339",
+     "X"
+    ],
+    [
+     "https://x.com/AndrewCurran_/status/2127127873802911864",
+     "X"
+    ],
+    [
+     "https://x.com/Vinod_MIT/status/2127039884200468856",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796104885.5195558,
+   "title": "College Board ma'lumotlar bazasiga sun'iy intellekt yordamida hujum qilindi",
+   "text": "College Board tashkiloti talabalar va mutaxassislarning shaxsiy ma'lumotlari sun'iy intellekt vositalari yordamida o'g'irlanganini tasdiqladi.",
+   "orig_title": "The College Board says SAT test taker data was breached with help from AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ta'lim muassasalari va talabalarning shaxsiy ma'lumotlarini himoya qilish tizimlari kuchaytirilishi hamda kiberxavfsizlik xavflarini erta aniqlash choralari ko'rilishi mumkin. Ochiq manbali sun'iy intellekt vositalaridan foydalangan holda uyushtiriladigan kiberhujumlar ko'payishi sababli kompaniyalar va davlat idoralari xavfsizlik choralarini jiddiylashtirishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "https://www.yahoo.com/news/us/articles/college-board-cyberattack-exposes-user-020836087.html",
+    "https://www.yahoo.com/news/us/articles/college-board-cyberattack-exposes-user-031110506.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796104885.5195558,
+   "title": "Sun'iy intellekt detektori xatosi tufayli adib ayblovdan oqlandi",
+   "text": "Caine Prize qo'mitasi muallif Simbarashe Kundizezaning ishlari sun'iy intellekt yordamida yozilmaganini qo'lyozmalar va metama'lumotlar asosida isbotlab, uni oqladi.",
+   "orig_title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+   "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Ellah Wakatama",
+     "lavozim": "Caine Prize qo'mitasi raisi",
+     "fikr": "AQSh jurnali mukofotni va g'olibni bulg'ashdan oldin chuqurroq tekshiruv o'tkazmagani va haqiqiy insoniy tekshiruv dalillariga tayanmagani kishini hayratda qoldiradi.",
+     "url": "https://www.bbc.com/news/articles/cm4g1rekpgnjo",
+     "domain": "bbc.com"
+    }
+   ],
+   "effect": "Adabiy mukofotlar qo'mitalari va nashriyotlar sun'iy intellekt detektorlarining xatolariga tayanib shoshma-shoshar ayblovlar qo'yishdan qochib, ijodkorlarning asarlarini chuqurroq o'rganish amaliyotiga o'tishi mumkin. Kelgusida adabiyot muassasalari yozuvchilar uchun qabul qilinadigan yozish vositalari bo'yicha aniq qoidalar va mezonlarni belgilashiga olib kelishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/pangram_literature.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "bbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+    "https://www.yahoo.com/entertainment/celebrity/interviews/articles/impossible-argument-win-told-ai-090015456.html",
+    "https://www.bbc.com/news/articles/cm4g1rekpgnjo"
    ],
    "videos": []
   }
