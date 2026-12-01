@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop/": 1795259502.672911,
   "https://the-decoder.com/us-technology-stocks-suffer-their-worst-weekly-loss-since-the-pandemic-as-ai-doubts-pile-up/": 1795262480.6524577,
   "https://www.msn.com/en-in/news/other/singapore-india-hackathon-2026-indian-students-build-ai-platform-to-help-farmers-plan-crops-based-on-buyer-demand-four-teams-win-s-88000-in-prizes/ar-AA2hGqu7": 1795280875.502619,
   "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/": 1795280875.502619,
@@ -259,15 +258,12 @@
   "https://huggingface.co/blog/allenai/olmicro": 1796112081.2567015,
   "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": 1796115784.5970466,
   "https://www.gazeta.uz/ru/2026/11/30/turanos/": 1796119278.7280912,
-  "https://pctechmag.com/2026/12/higgsfield-ai-pricing-in-2026-what-a-video-clip-really-costs/": 1796119278.7280912
+  "https://pctechmag.com/2026/12/higgsfield-ai-pricing-in-2026-what-a-video-clip-really-costs/": 1796119278.7280912,
+  "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/": 1796126476.7381501,
+  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 1796126476.7381501
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795780865.6701424,
-   "title": "AI Horror Short ‘Sikkal’ Wins WIF India x Google Flow Filmathon as Director Promita Banerjee Aims to Make ‘Films With Humans’",
-   "soha": "AI tanlov"
-  },
   {
    "t": 1795784797.242966,
    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
@@ -752,6 +748,16 @@
    "t": 1796119278.7280912,
    "title": "Higgsfield AI Pricing in 2026: What a Video Clip Really Costs",
    "soha": "AI video"
+  },
+  {
+   "t": 1796126476.7381501,
+   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+   "soha": "AI"
+  },
+  {
+   "t": 1796126476.7381501,
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -759,67 +765,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795950545.676944,
-   "title": "GPT-6.2 tarixiy topishmoqni 22 daqiqada hal qildi",
-   "text": "GPT-6.2 Astra modeli kanadalik tarixchini yillar davomida qiynab kelgan 1808-yilgi anonim albom muallifini 22 daqiqada aniqladi va noma'lum kundalikni topdi.",
-   "orig_title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
-   "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining ilmiy tadqiqotlar va tarixiy arxiblarni o'rganishdagi imkoniyatlari kengayishi mumkin. Shuningdek, yirik texnologiya kompaniyalari o'rtasidagi raqobat kuchayib, yangi versiyalarni chiqarish muddatlari tezlashishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-    "https://techcrunch.com/2026/09/29/openai-launches-gpt-6-1-sol-says-it-nearly-matches-gpt-6-astra-and-costs-less/",
-    "https://www.theverge.com/report/838857/openai-gpt-5-2-release-date-code-red-google-response"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795953663.5423546,
-   "title": "Stripe ma'lumotlariga ko'ra AI agentlar Black Friday'da rekord darajada mablag' sarfladi",
-   "text": "Black Friday davrida AI xarid agentlari tranzaksiyalari o'tgan yilgiga nisbatan 36 foizga oshdi va iste'molchilarning uchdan bir qismi ulardan birinchi marta foydalandi.",
-   "orig_title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-   "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Emily Pfeiffer",
-     "lavozim": "Bosh tahlilchi",
-     "fikr": "Iste'molchi agent yordamida xarid qilganda barcha variantlarni ko'ra olmaydi, chunki ba'zi veb-saytlar mavjud emas.",
-     "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt xarid agentlari bozori tez kengayib, 2030 yilga borib AQShning o'zida 1 trillion dollargacha yetishi mumkin, biroq yirik platformalarning agentlarni cheklashi foydalanuvchilarda tushunmovchilik va qiyinchiliklar tug'dirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-    "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-    "https://finance.yahoo.com/media-advertising/articles/meta-disrupts-ai-driven-commerce-144918964.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/ernietedeschi/status/2126761033972727947",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1795968073.422896,
    "title": "O‘zbekiston Turkiyada raqamli sog‘liqni saqlash tizimini taqdim etdi",
@@ -2451,6 +2396,71 @@
     "https://finance.yahoo.com/quote/TCAI/"
    ],
    "videos": []
+  },
+  {
+   "t": 1796126476.7381501,
+   "title": "OpenAI va Anthropic shifrlash zaifligidan ogohlantirdi",
+   "text": "Anthropic kompaniyasining sinovdagi Claude modellari panjarali shifrlash asosidagi 14 yillik matematik muammoga hujum qildi. OpenAI tadqiqot rahbari Mark Chen xodimlarga shifrlash muammolari bo'yicha sun'iy intellektdan foydalanishni to'xtatishni buyurdi.",
+   "orig_title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Bilal Chughtai",
+     "lavozim": "sobiq xavfsizlik tadqiqotchisi",
+     "fikr": "Soha mutaxassislari sun'iy intellekt keltirib chiqarishi mumkin bo'lgan falokatlar bo'yicha yopiq mashg'ulotlar o'tkazmoqda.",
+     "url": "https://www.yahoo.com/news/politics/articles/openai-anthropic-rehearse-ai-disaster-142300195.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Kompaniyalarning xavfsizlik borasidagi xavotirlari kuchayishi va sun'iy intellekt sohasini tartibga solish bo'yicha siyosiy bosimlar ortishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_unintended_actions.png",
+   "domains": [
+    "the-decoder.com",
+    "tech.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+    "https://tech.yahoo.com/ai/claude/articles/anthropic-ai-finds-flaws-encryption-040325339.html",
+    "https://www.yahoo.com/news/politics/articles/openai-anthropic-rehearse-ai-disaster-142300195.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/AnthropicAI/status/2127538548119339339",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796126476.7381501,
+   "title": "Anthropic kompaniyasining shifrlash bo'yicha yangi yutug'i e'lon qilindi",
+   "text": "Anthropic kvant kompyuterlariga qarshi ma'lumotlarni himoya qilish uchun mo'ljallangan shifrlash algoritmlari bo'yicha yangi tadqiqot natijalarini e'lon qildi.",
+   "orig_title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mavjud shifrlash tizimlariga darhol xavf tug'ilmasa-da, kelgusida post-kvant xavfsizligini ta'minlash bo'yicha yondashuvlar o'zgarishi va yangi standartlarni ishlab chiqish ishlari tezlashishi mumkin.",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+   "domains": [
+    "technologyreview.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "https://tech.yahoo.com/ai/claude/articles/anthropic-ai-breakthrough-raises-fears-091550848.html",
+    "https://tech.yahoo.com/ai/claude/articles/did-anthropic-just-way-break-022019029.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/anthropicai/status/2127538548119339339",
+     "X"
+    ]
+   ]
   }
  ]
 }
