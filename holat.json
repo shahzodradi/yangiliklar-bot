@@ -258,20 +258,14 @@
   "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 1796104885.5195558,
   "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": 1796104885.5195558,
   "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/": 1796104885.5195558,
-  "https://www.thestar.com.my/tech/tech-news/2026/12/01/ai-k-pop-song039s-tv-chart-show-success-sparks-anger": 1796108604.5233264
+  "https://www.thestar.com.my/tech/tech-news/2026/12/01/ai-k-pop-song039s-tv-chart-show-success-sparks-anger": 1796108604.5233264,
+  "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/": 1796112081.2567015,
+  "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 1796112081.2567015,
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": 1796112081.2567015,
+  "https://huggingface.co/blog/allenai/olmicro": 1796112081.2567015
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795763254.7116108,
-   "title": "Кыргызстан занял 119-е место в рейтинге готовности к ИИ, отстав от соседей",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795763254.7116108,
-   "title": "Of artists and algorithms: Rethinking creativity in the age of AI",
-   "soha": "AI"
-  },
   {
    "t": 1795766481.5418148,
    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
@@ -746,6 +740,26 @@
    "t": 1796108604.5233264,
    "title": "AI K-pop song's TV chart show success sparks anger",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "soha": "AI"
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "How agents are reshaping software engineering",
+   "soha": "AI"
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -753,47 +767,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795935946.5680819,
-   "title": "Anthropic Claude haqidagi ayblovlarni rad etdi",
-   "text": "Anthropic kompaniyasi Claude chatboti ishni ataylab buzishga o'rgatilgani haqidagi ayblovlarni rad etib, bu boradagi xabarlarga izoh berdi.",
-   "orig_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bu mojaro kompaniyaning ilg'or tadqiqotlar bilan shug'ullanuvchi hamjamiyatlar orasidagi obro'siga salbiy ta'sir ko'rsatishi va foydalanuvchilarning ishonchini yo'qotishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10",
-    "https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/edwinarbus/status/2126507795642187855",
-     "X"
-    ],
-    [
-     "https://x.com/skirano/status/2125371115979641188",
-     "X"
-    ],
-    [
-     "https://x.com/edwinarbus/status/2125757350040711397",
-     "X"
-    ],
-    [
-     "https://x.com/skirano/status/2125758871859761390",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1795946470.544673,
    "title": "Havaskor astronomlar OpenAI vositalari yordamida yangi ekzosayyoralarni aniqladi",
@@ -2321,6 +2294,113 @@
     "https://www.thestar.com.my/tech/tech-news/2026/12/01/ai-k-pop-song039s-tv-chart-show-success-sparks-anger",
     "https://www.yahoo.com/entertainment/music/articles/kpop-demon-hunters-led-billboard-204705596.html",
     "https://www.yahoo.com/entertainment/music/articles/k-pop-albums-topped-billboard-200014792.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "ByteDance Seedance 3.0 videotasvir modelini taqdim etishi kutilmoqda",
+   "text": "ByteDance kompaniyasi o'zining sun'iy intellektga asoslangan Seedance video modelining yangi 3.0 avlodini dekabr oyining oxirida chiqarishga tayyorlanmoqda.",
+   "orig_title": "ByteDance reportedly plans Seedance 3.0 release in late December",
+   "link": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
+   "source": "technode.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt orqali video va media kontent yaratish jarayonlari yanada avtomatlashib, ijodkorlar va marketing jamoalari uchun xarajatlar va sarflanadigan vaqt qisqarishi mumkin.",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "domains": [
+    "technode.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
+    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
+    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "Aries Global dasturiy ta'minot kompaniyasi 500 million dollar mablag' oldi",
+   "text": "Sun'iy intellekt yordamida dasturiy ta'minot kompaniyalarini yangilovchi Aries General Catalyst'dan 500 million dollar miqdorida moliyalashtirish oldi.",
+   "orig_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Texnologiya startaplarini sotib olib, ularning mahsulotlarini sun'iy intellekt yordamida yaxshilash va daromadni tezlashtirish strategiyasi bozorda yanada ommalashishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "https://finance.yahoo.com/markets/stocks/articles/general-catalyst-global-resilience-merger-221300347.html",
+    "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "Google sun'iy intellekt agentlari dasturiy ta'minot yaratishni o'zgartirmoqda",
+   "text": "Google Antigravity jamoasi dasturiy ta'minot muhandisligida agentlarning o'rni va ularning ta'sirini muhokama qilmoqda.",
+   "orig_title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Koray Kavukcuoglu",
+     "lavozim": "DeepMind bosh texnologi",
+     "fikr": "3.5 Flash o'zining tezligi va sifati bilan kod yozish hamda agent vazifalarida barcha so'nggi rusumdagi modellardan ustun keladi.",
+     "url": "https://techcrunch.com/2026/05/19/with-gemini-3-5-flash-google-bets-its-next-ai-wave-on-agents-not-chatbots/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Dasturiy ta'minot yaratish jarayonlarida sun'iy intellekt agentlarining o'rni oshib, murakkab va ko'p bosqichli vazifalarni bajarish tezligi yanada ortishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
+   "domains": [
+    "blog.google",
+    "tech.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "https://tech.yahoo.com/ai/gemini/articles/google-exec-runs-windows-11-230500751.html",
+    "https://techcrunch.com/2026/05/19/with-gemini-3-5-flash-google-bets-its-next-ai-wave-on-agents-not-chatbots/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=KgLLa4WhMSo",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796112081.2567015,
+   "title": "Hugging Face ochiq kodli Olmicro gibrid modellarini e'lon qildi",
+   "text": "Hugging Face kichik va samarali bo'lgan yangi ochiq kodli Olmicro gibrid modellarini taqdim etdi.",
+   "orig_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "link": "https://huggingface.co/blog/allenai/olmicro",
+   "source": "Hugging Face",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kichik va tejamkor model arxitekturalarining ochiq holda taqdim etilishi akademik laboratoriyalar va mustaqil dasturchilarga cheklangan resurslar bilan ham tadqiqot olib borish imkonini berishi mumkin.",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+   "domains": [
+    "huggingface.co",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://huggingface.co/blog/allenai/olmicro",
+    "https://finance.yahoo.com/quote/SPSM/",
+    "https://finance.yahoo.com/quote/IAUM/"
    ],
    "videos": []
   }
