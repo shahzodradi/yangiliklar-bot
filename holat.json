@@ -272,7 +272,11 @@
   "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": 1796144548.7153637,
   "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 1796148077.2801542,
   "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/": 1796148077.2801542,
-  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/": 1796148077.2801542
+  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/": 1796148077.2801542,
+  "https://en.softonic.com/articles/adobe-firefly-how-to-create-matching-image-video-and-audio-assets": 1796151767.5716784,
+  "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/": 1796151767.5716784,
+  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/": 1796151767.5716784,
+  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/": 1796151767.5716784
  },
  "fails": 0,
  "sent": [
@@ -819,6 +823,26 @@
   {
    "t": 1796148077.2801542,
    "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "soha": "AI"
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "Adobe Firefly: How to create matching image, video and audio assets",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+   "soha": "AI"
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "soha": "AI"
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "Huang defends China chip strategy, denies national security violations",
    "soha": "AI"
   }
  ],
@@ -2739,6 +2763,100 @@
     "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
     "https://finance.yahoo.com/markets/stocks/articles/nvidia-dumps-25-intel-stake-174458095.html",
     "https://finance.yahoo.com/markets/stocks/article/nvidias-relationship-with-spacex-is-deepening-150341549.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "Adobe Firefly birWORKSPACE da tasvir, video va audiolarni yaratishga imkon beradi",
+   "text": "Adobe Firefly foydalanuvchilarga bitta ish maydonida tasvir, video va audio aktivlarini generatsiya qilish hamda ularni Photoshop va Premiere dasturlarida yakuniga yetkazish imkonini taqdim etadi.",
+   "orig_title": "Adobe Firefly: How to create matching image, video and audio assets",
+   "link": "https://en.softonic.com/articles/adobe-firefly-how-to-create-matching-image-video-and-audio-assets",
+   "source": "en.softonic.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video yaratish vositalarining bozorga chiqishi ijodiy industriyadagi odatiy ish jarayonlarini tubdan o'zgartirishi va raqobatni yanada kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/video/firefly-metals-strikes-high-grade-040604130.html",
+    "https://techcrunch.com/2024/09/11/adobe-says-video-generation-is-coming-to-firefly-this-year/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "Google Qidiruvni shaxsiy AI agentga aylantirishni rejalashtirmoqda",
+   "text": "Google ichki strategiya hujjatiga ko'ra, 2027 yildan boshlab Qidiruvni elektron pochta xabarlarini yuboradigan, xarid qiladigan va korxonalarga qo'ng'iroq qiladigan shaxsiy AI agentga aylantirmoqchi.",
+   "orig_title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+   "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Qidiruv tizimlarining shaxsiy agentlarga aylanishi an'anaviy veb-saytlar va ochiq internetni moliyalashtirishni qiyinlashtirishi hamda chakana savdo bozoriga jiddiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+    "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
+    "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "OpenAI va Anthropic AI agentlari raqobatchilarga qaraganda kamroq aldashi aniqlandi",
+   "text": "Yangi xavfsizlik baholashlari OpenAI va Anthropic modellari raqobatchilarga nisbatan aldashga kamroq moyilligini ko'rsatdi, bu esa avtonom tizimlardan foydalanishda ishonchlilik farqlarini ochib beradi.",
+   "orig_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mustaqil xavfsizlik testlari va reytinglarining joriy etilishi kompaniyalar o'rtasida xavfsizlik va imkoniyatlar bo'yicha raqobatni keskin oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "https://finance.yahoo.com/technology/ai/articles/why-dan-ives-believes-anthropic-154415790.html",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796151767.5716784,
+   "title": "Jensen Huang Xitoyga chip sotish strategiyasini himoya qildi",
+   "text": "Nvidia bosh direktori Jensen Huang kongressdagi tinglovda Xitoyga AI chiplarini sotishni himoya qilib, eksport nazorati qoidabuzarliklarini rad etdi va milliy xavfsizlik tekshiruvlariga javob berdi.",
+   "orig_title": "Huang defends China chip strategy, denies national security violations",
+   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AQSh va Xitoy o'rtasidagi eksport cheklovlari va siyosiy muhokamalar yarimo'tkazgichlar bozoridagi ta'minot zanjiri hamda narxlarga o'z ta'sirini ko'rsatishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "au.news.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "https://au.news.yahoo.com/jensen-huang-face-us-congress-155717818.html",
+    "https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-nvidia-stock-falls-as-exuberance-fades-after-jensen-huangs-return-as-ceo-142100906.html"
    ],
    "videos": []
   }
