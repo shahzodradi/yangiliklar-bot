@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/": 1795230355.866579,
-  "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/": 1795230355.866579,
-  "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/": 1795233672.1287954,
   "https://openai.com/index/combatting-adversarial-distillation": 1795237813.932109,
   "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/": 1795240884.5004683,
   "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/": 1795240884.5004683,
@@ -255,20 +252,15 @@
   "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/": 1796094284.5835202,
   "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/": 1796094284.5835202,
   "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/": 1796094284.5835202,
-  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/": 1796094284.5835202
+  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/": 1796094284.5835202,
+  "https://eagle.mn/r/Y9d2XsHxVY2": 1796097680.7857366,
+  "https://gritdaily.com/uzbekistan-ai-talent-us-companies/": 1796097680.7857366,
+  "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/": 1796097680.7857366,
+  "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/": 1796097680.7857366,
+  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": 1796097680.7857366
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795748749.9861858,
-   "title": "‘It’s Pushed My Imagination Further’ — Disrupt Film Festival Winner Jamin Tasker On AI’s Impact On Filmmaking",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1795752061.496464,
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "soha": "AI"
-  },
   {
    "t": 1795755678.4438994,
    "title": "“Hassa tutsam, odamlar yordam bermay qo‘yadi”. Sun’iy intellekt ko‘magida mustaqil yashayotgan ko‘zi ojiz er-xotin hikoyasi",
@@ -713,6 +705,31 @@
    "t": 1796094284.5835202,
    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
    "soha": "AI"
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "Нэг сая ам.долларын шагналын сантай олон улсын кино уралдаанд Монголын хоёр бүтээл шалгарлаа",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "Where U.S. Companies Will Find the Workforce Behind Their AI: IT PARK Uzbekistan Makes Its Case",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "Узбекистан и Россия обсудили правовые аспекты применения искусственного интеллекта и защиты ...",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+   "soha": "AI"
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -720,35 +737,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795921831.7108817,
-   "title": "The Chicks va boshqa taniqli san'atkorlar Suno sudiga qo'shildi",
-   "text": "Grammy mukofoti sovrindori bo'lgan The Chicks va boshqa mashhur artistlar Suno kompaniyasiga qarshi Boston federal sudida umumiy davo aksiyasiga qo'shildi.",
-   "orig_title": "The Chicks, Willie Colón and Carl Craig among the artists that have joined Suno class action",
-   "link": "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html",
-   "source": "yahoo.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt kompaniyalariga qarshi huquqiy da'volarning kuchayishi musiqa industriyasida mualliflik huquqlarini himoya qilish mexanizmlarini qat'iylashtirishi va sun'iy intellekt modellarini o'qitish jarayonlarini yanada qattiq tartibga solishga olib kelishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/3e21a03f0706c011ceef44776109d2f8f9f62918abd15798c57b51c10b0b5fbe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmusicradar_907%2F9e3c3dbdc1df353dbae44ffd1b66db31.jpg",
-   "domains": [
-    "yahoo.com",
-    "cnbc.com",
-    "billboard.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html",
-    "https://www.cnbc.com/select/bank-of-america-atm-fee-2-25m-settlement/",
-    "https://www.billboard.com/pro/the-chicks-willie-colon-join-ai-music-lawsuit-against-suno/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=pojL_35QlSI",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1795935946.5680819,
    "title": "Anthropic Claude haqidagi ayblovlarni rad etdi",
@@ -1999,6 +1987,138 @@
     "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
     "https://tech.yahoo.com/ai/apple-intelligence/articles/walmart-pulls-apple-pay-app-221900657.html",
     "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-calls-222536700.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "Xalqaro AI kino tanlovida ikkita mo‘g‘ulistonlik ijodkor g‘olib bo‘ldi",
+   "text": "Bir million AQSh dollari miqdoridagi mukofot jamg‘armasiga ega xalqaro kino tanlovida mo‘g‘ulistonlik ikki ijodkorning ishlari g‘olib deb topildi.",
+   "orig_title": "Нэг сая ам.долларын шагналын сантай олон улсын кино уралдаанд Монголын хоёр бүтээл шалгарлаа",
+   "link": "https://eagle.mn/r/Y9d2XsHxVY2",
+   "source": "eagle.mn",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Ramesh Chinnamula",
+     "lavozim": "xalqaro kino onlayn onons preview qo‘mitasi a’zosi",
+     "fikr": "Bu yilgi festival ayol kinoijodkorlarga berilgan muhim e’tibor bilan ajralib turdi.",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/india-iffi-waves-film-bazaar-112121779.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Bunday yirik xalqaro tanlovlar yosh ijodkorlarga o‘z imkoniyatlarini namoyish etish, xalqaro maydonda tanilish va yangi hamkorlik aloqalarini o‘rnatish imkoniyatini taqdim etishi mumkin.",
+   "image": "https://assets.yld.mn/organizations/12/media/x2lms80jhqk4dnszltm15p3wez/original/x2lms80jhqk4dnszltm15p3wez.jpg",
+   "domains": [
+    "eagle.mn",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://eagle.mn/r/Y9d2XsHxVY2",
+    "https://www.yahoo.com/entertainment/movies/articles/india-iffi-waves-film-bazaar-112121779.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "IT Park Uzbekistan AQSh kompaniyalari uchun sun’iy intellekt mutaxassislarini taklif qilmoqda",
+   "text": "O‘zbekiston o‘zining texnologik kadrlar salohiyatini namoyish etib, AQSh kompaniyalariga muhandislik va ma'lumotlar xizmatlari orqali sun’iy intellekt operatsiyalarini kengaytirishda yordam berishini ma'lum qildi.",
+   "orig_title": "Where U.S. Companies Will Find the Workforce Behind Their AI: IT PARK Uzbekistan Makes Its Case",
+   "link": "https://gritdaily.com/uzbekistan-ai-talent-us-companies/",
+   "source": "gritdaily.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Michael Crow",
+     "lavozim": "universitet prezidenti",
+     "fikr": "Kadrlar o‘z malakasini oshirib borgan sari kompaniyalar kelgusida yuqoriroq oylik maoshlar to‘lashiga to‘g‘ri keladi.",
+     "url": "https://www.cnbc.com/2026/09/17/us-chipmakers-face-deep-labor-shortage-samsung-micron-sound-alarm.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Global miqyosda IT va yarimo‘tkazgichlar mutaxassislariga bo‘lgan keskin taqchillik sharoitida o‘quv dasturlari va muqobil bozorlar rivojlanishi ish haqi va kadrlar uchun raqobatni kuchaytirishi mumkin.",
+   "image": "https://gritdaily.com/wp-content/uploads/2026/11/6ef1c584-31d1-48f7-85ef-d9d5d74fcb8b.png",
+   "domains": [
+    "gritdaily.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://gritdaily.com/uzbekistan-ai-talent-us-companies/",
+    "https://www.cnbc.com/2026/09/17/us-chipmakers-face-deep-labor-shortage-samsung-micron-sound-alarm.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "O‘zbekiston va Rossiya sun’iy intellektni huquqiy tartibga solish masalalarini muhokama qildi",
+   "text": "Toshkentda bo‘lib o‘tgan ekspertlar davra suhbatida sun’iy intellektni tatbiq etish jarayonida inson huquq va erkinliklarini himoya qilish masalalari ko‘rib chiqildi.",
+   "orig_title": "Узбекистан и Россия обсудили правовые аспекты применения искусственного интеллекта и защиты ...",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun’iy intellekt texnologiyalarini huquqiy jihatdan tartibga solish bo‘yicha muhokamalar kelgusida fuqarolarning raqamli huquqlarini himoya qilish mexanizmlarini kuchaytirish va xavfsizlik standartlarini ishlab chiqishga olib kelishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/d2/c0/d2c048a1-2a74-4e65-b2fb-8fcbfded2577/pravachelovekaluiza3011_20261130133711.webp",
+   "domains": [
+    "uzdaily.uz"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "OpenAI sun’iy intellektni nazorat qilish bo‘yicha umumiy standartlarni talab qilmoqda",
+   "text": "OpenAI rahbariyati superintellektni rivojlantirishda xavfsizlik kafolatlari va moslashuvchan cheklovlar o‘rnatish muhimligini ta'kidlab, nazoratni yo‘qotishdan ko‘ra loyihadan voz kechish afzalroqligini bildirdi.",
+   "orig_title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+   "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yetakchi laboratoriyalarning xavfsizlik standartlari va o‘qitish jarayonlarini vaqtincha to‘xtatib turishi sun’iy intellekt sohasidagi tezkor poygani biroz sekinlashtirib, xavflarni oldindan baholashga e’tibor qaratilishiga sabab bo‘lishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+    "https://www.businessinsider.com/openai-safety-hire-people-die-lose-control-ai-paul-christiano-2026-9"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796097680.7857366,
+   "title": "Sun’iy intellekt matematika sohasidagi murakkab masalani yechishga yordam berdi",
+   "text": "Buyuk Britaniya Parlamentida o‘tkazilgan anjumanda olimlar sun’iy intellektning matematikadagi eng murakkab muammolarni hal qilishdagi yutuqlarini muhokama qilishdi.",
+   "orig_title": "AI has helped crack the No. 1 problem in math. What now?",
+   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Timothy Gowers",
+     "lavozim": "matematika professori",
+     "fikr": "Riemann gipotezasi eng asosiy muammo sifatida qaragani sababli bu yo‘nalishdagi taraqqiyot o‘z yakuniga yetgan bo‘lishi mumkin.",
+     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+     "domain": "technologyreview.com"
+    }
+   ],
+   "effect": "Sun’iy intellektning matematika sohasidagi murakkab masalalarni yechishda qo‘llanilishi kelgusida tibbiyot va farmatsevtika sohalaridagi uzoq yillik muammolarni bartaraf etishga yo‘naltirilgan investitsiyalar va tadqiqotlarni keskin ko‘paytirishi mumkin.",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+   "domains": [
+    "technologyreview.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "https://www.businessinsider.com/dad-chatgpt-tutor-helps-my-kids-get-better-grades-2026-8"
    ],
    "videos": []
   }
