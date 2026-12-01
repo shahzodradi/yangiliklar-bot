@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://yourstory.com/2026/11/hack2skill-yourstory-launches-voice-ai-hackathon-with-rs-8-lakh-prize-pool-in-collaboration-with-google-cloud-india": 1795255325.7332647,
-  "https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/": 1795255325.7332647,
-  "https://finance.yahoo.com/markets/stocks/articles/china-kuaishou-slumps-record-low-061651762.html": 1795255325.7332647,
   "https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop/": 1795259502.672911,
   "https://the-decoder.com/us-technology-stocks-suffer-their-worst-weekly-loss-since-the-pandemic-as-ai-doubts-pile-up/": 1795262480.6524577,
   "https://www.msn.com/en-in/news/other/singapore-india-hackathon-2026-indian-students-build-ai-platform-to-help-farmers-plan-crops-based-on-buyer-demand-four-teams-win-s-88000-in-prizes/ar-AA2hGqu7": 1795280875.502619,
@@ -266,16 +263,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795777367.8796756,
-   "title": "Pranav Bhasin’s ‘We Were Here’ qualifies for 99th Oscars in Live Action Short category",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1795777367.8796756,
-   "title": "Alibaba Cloud Expands AI Ties with Three Indonesian Firms",
-   "soha": "AI video"
-  },
   {
    "t": 1795780865.6701424,
    "title": "AI Horror Short ‘Sikkal’ Wins WIF India x Google Flow Filmathon as Director Promita Banerjee Aims to Make ‘Films With Humans’",
