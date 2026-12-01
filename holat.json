@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": 1795201597.9731865,
-  "https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others/": 1795201597.9731865,
-  "https://the-decoder.com/googles-gemini-can-now-run-mac-apps-and-finish-desktop-chores-in-the-background-while-you-keep-working/": 1795201597.9731865,
-  "https://the-decoder.com/apple-joins-the-race-for-ai-agents-that-control-your-device-while-raising-new-barriers-for-competitors/": 1795201597.9731865,
-  "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax": 1795201597.9731865,
   "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/": 1795230355.866579,
   "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/": 1795230355.866579,
   "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/": 1795233672.1287954,
@@ -256,7 +251,11 @@
   "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-discuss-digitalisation-of-consular-services/": 1796065387.5494828,
   "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/": 1796065387.5494828,
   "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/": 1796065387.5494828,
-  "https://openai.com/business/customer-stories/netomi-2026": 1796065387.5494828
+  "https://openai.com/business/customer-stories/netomi-2026": 1796065387.5494828,
+  "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/": 1796094284.5835202,
+  "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/": 1796094284.5835202,
+  "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/": 1796094284.5835202,
+  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/": 1796094284.5835202
  },
  "fails": 0,
  "sent": [
@@ -694,6 +693,26 @@
    "t": 1796065387.5494828,
    "title": "Netomi unlocks the agentic web for the enterprise",
    "soha": "AI"
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "soha": "AI"
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "soha": "AI"
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "soha": "AI"
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -701,100 +720,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795892685.7835941,
-   "title": "Samsung fotosuratlar burchagini o‘zgartiruvchi AI funksiyasini sinovdan o‘tkazmoqda",
-   "text": "Samsung One UI 9.5 beta-versiyasida Recompose funksiyasi aniqlandi. U foydalanuvchilarga olingan fotosuratlarning burchagi va kompozitsiyasini qayta sozlash imkonini beradi.",
-   "orig_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-   "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-   "source": "The Verge AI",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mobil fotografiya sohasida generativ AI vositalariga talab oshishi va smartfon ishlab chiqaruvchilari o‘rtasida tasvirni qayta ishlash texnologiyalari bo‘yicha raqobat kuchayishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
-   "domains": [
-    "theverge.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "https://www.wired.com/story/samsung-galaxy-s26-series-galaxy-unpacked/",
-    "https://www.wired.com/story/all-the-new-ai-features-in-google-pixel-10-phones/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795892685.7835941,
-   "title": "Buyuk Britaniya parlamenti Anthropic'dan to‘liq xavfsizlik hisobotini talab qildi",
-   "text": "Britaniya parlamenti Anthropic kompaniyasidan 4-dekabrgacha qisqartirilmagan METR xavfsizlik hisobotini taqdim etishni talab qilmoqda. Kompaniya muhim dalillarni yashirganlikda ayblanmoqda.",
-   "orig_title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-   "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun’iy intellekt laboratoriyalari ustidan davlat nazorati kuchayishi hamda Anthropic kabi kompaniyalarning IPO arafasida xavfsizlik va ochiqlik bo‘yicha talablari qat’iylashishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-    "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10",
-    "https://finance.yahoo.com/technology/article/anthropic-ipo-stock-price-revealed-tomorrow-will-begin-trading-nov-19-195110850.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795892685.7835941,
-   "title": "AI agentlarini tekshirish tizimlari xavfsizlik testlarida samarasiz deb topildi",
-   "text": "Buyuk Britaniya AI xavfsizligi instituti tadqiqotiga ko‘ra, AI nazoratchilari optimallashtirilgan hujumlar paytida zararli harakatlarning qariyb 23 foizini o‘tkazib yuborgan.",
-   "orig_title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-   "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AI agentlarini nazorat qilishda an’anaviy test usullariga ishonch kamayishi hamda ishlab chiquvchilar ancha murakkab va dinamik xavfsizlik tizimlarini joriy etishga majbur bo‘lishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-    "https://finance.yahoo.com/technology/ai/articles/uk-ai-firm-ebm-appoints-070000288.html",
-    "https://www.businessinsider.com/openai-safety-hire-people-die-lose-control-ai-paul-christiano-2026-9"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795892685.7835941,
-   "title": "Sakana AI Yaponiyaning sanoat raqobatbardoshligini oshirishni maqsad qilgan",
-   "text": "Sakana AI bosh direktori kompaniyaning milliy modellari nafaqat milliy xavfsizlik, balki Yaponiyaning global sanoatdagi o‘rnini mustahkamlash uchun xizmat qilishini ma’lum qildi.",
-   "orig_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Yaponiya korxonalari va davlat tashkilotlarining AQSH AI texnologiyalariga qaramligi kamayib, mahalliy tilda ishlovchi xavfsiz sun’iy intellekt infratuzilmasi rivojlanishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "https://finance.yahoo.com/news/sakana-ai-raises-135m-series-115207368.html",
-    "https://finance.yahoo.com/news/datadog-sakana-ai-partner-deepen-201214586.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795921831.7108817,
    "title": "The Chicks va boshqa taniqli san'atkorlar Suno sudiga qo'shildi",
@@ -1948,6 +1873,132 @@
     "https://openai.com/business/customer-stories/netomi-2026",
     "https://finance.yahoo.com/sectors/technology/articles/accenture-invests-netomi-accelerate-enterprise-111400010.html",
     "https://www.businessinsider.com/anthropic-tops-openai-business-ai-adoption-ramp-index-2026-5"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "Anthropic Claude shifrlash zaifligini aniqladi",
+   "text": "Tadqiqotchi Nadim Kobeissining ma'lum qilishicha, Anthropic'ning Claude modeli post-kvant shifrlash tizimlarida potentsial zaiflikni topdi.",
+   "orig_title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Nadim Kobeissi",
+     "lavozim": "kriptografiya tadqiqotchisi",
+     "fikr": "Topilgan natija muhim, biroq u internetdagi eng qadimiy shifrlash usullaridan biri bo'lgan RSAga hamda Bitcoin va Ethereum kabi asosiy kriptovalyutalarga tahdid solmaydi.",
+     "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+     "domain": "the-decoder.com"
+    },
+    {
+     "kim": "Jack Cable",
+     "lavozim": "Cogniton xavfsizlik tadqiqotchisi",
+     "fikr": "Barcha keng qo'llaniladigan shifrlash usullari hozircha xavfsiz bo'lib qolmoqda, shuning uchun bu natija bugungi tarmoqlar xavfsizligi uchun emas, uzoq muddatli rejalashtirish uchun muhimdir.",
+     "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Kvant kompyuterlariga bardosh berishga mo'ljallangan shifrlashdagi zaiflikning sun'iy intellekt yordamida aniqlanishi kelajakdagi xavfsizlik standartlarini qayta ko'rib chiqish va uzoq muddatli kriptografik turg'unlikni rejalashtirish ishlarini tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+   ],
+   "videos": [
+    [
+     "https://x.com/kaepora/status/2127356379153211694",
+     "X"
+    ],
+    [
+     "https://x.com/kaepora/status/2127377768606232665",
+     "X"
+    ],
+    [
+     "https://x.com/jackhcable/status/2127400925505474972",
+     "X"
+    ],
+    [
+     "https://x.com/sweis/status/2126956656768799014",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "OpenAI sun'iy intellekt taraqqiyotini cheklashga chaqirdi",
+   "text": "OpenAI rahbarlari Sem Altman va Greg Brokman superintellektni rivojlantirishda umumiy standartlar va cheklovlar o'rnatish zarurligini ta'kidladilar.",
+   "orig_title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt taraqqiyotini sekinlashtirish va chegaralarni belgilash bo'yicha qo'shma chaqiruvlar kelgusida umumiy xavfsizlik standartlarini ishlab chiqish hamda sanoatdagi raqobat muhitini o'zgartirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "SpaceXSI Cursor'ni Grok Build brendi ostida birlashtirdi",
+   "text": "SpaceXSI Cursor va o'zining AI dasturlash vositalarini yangi Grok Build brendi ostida birlashtirib, yangilangan Agents Window oynasini taqdim etdi.",
+   "orig_title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Cursor va mavjud sun'iy intellekt mahsulotlarining Grok Build nomi ostida birlashtirilishi korporativ sun'iy intellekt bozorida raqobatning keskinlashishiga va obuna mahsulotlari orqali barqaror daromad oqimining shakllanishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+    "https://finance.yahoo.com/technology/ai/articles/spacex-created-subscription-bundles-combine-143324708.html",
+    "https://finance.yahoo.com/technology/ai/articles/spacex-releases-grok-4-5-165500174.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796094284.5835202,
+   "title": "OpenAI modeli tarixiy sirni ochdi",
+   "text": "OpenAI'ning eng yangi modeli 1808 yilgi anonim eskiz muallifi bo'lgan fransuz zodagonini topishga muvaffaq bo'ldi.",
+   "orig_title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Mark Humphries",
+     "lavozim": "tarix professori",
+     "fikr": "Bu natija sun'iy intellekt modellarining matematika va kodlash kabi aniq bo'lmagan sohalarda ham yutuqlarga erishish salohiyatini ko'rsatadi.",
+     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt modellarining tarixiy arxivlar va murakkab ma'lumotlar bazalarini tahlil qilishda inson imkoniyatlaridan tezroq natija ko'rsatishi ilmiy-tadqiqot ishlarini olib borish usullarini tubdan o'zgartirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "https://tech.yahoo.com/ai/apple-intelligence/articles/walmart-pulls-apple-pay-app-221900657.html",
+    "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-calls-222536700.html"
    ],
    "videos": []
   }
