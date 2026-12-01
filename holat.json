@@ -267,15 +267,13 @@
   "https://www.godubai.com/citylife/press_release_page.asp?pr=195338": 1796137362.5589159,
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 1796137362.5589159,
   "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/": 1796137362.5589159,
-  "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/": 1796137362.5589159
+  "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/": 1796137362.5589159,
+  "https://www.msn.com/en-ph/technology/artificial-intelligence/myclaw-highlights-ai-powered-creative-workflows-through-the-challenge-of-designing-rotational-ambigrams/ar-AA2iDpNX": 1796140884.64332,
+  "https://mashable.com/entertainment/ai-kpop-song-inkigayo-win-txt-illit": 1796140884.64332,
+  "https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/": 1796140884.64332
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795791817.6167395,
-   "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-   "soha": "AI"
-  },
   {
    "t": 1795795306.0116005,
    "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
@@ -800,6 +798,21 @@
    "t": 1796137362.5589159,
    "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
    "soha": "AI"
+  },
+  {
+   "t": 1796140884.64332,
+   "title": "MyClaw highlights AI-powered creative workflows through the challenge of designing rotational ambigrams",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796140884.64332,
+   "title": "An AI-generated song won a K-pop music show. Idols and fans are livid.",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796140884.64332,
+   "title": "Hip-Hop Producer Kenny Beats Challenges AI Music CEO to a Fight: ‘I Hate What You Stand For’",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -807,129 +820,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1795968073.422896,
-   "title": "O‘zbekiston Turkiyada raqamli sog‘liqni saqlash tizimini taqdim etdi",
-   "text": "O‘zbekiston Turkiyadagi HIMSS + Eurasia HealthTech 2026 konferensiyasida raqamli sog‘liqni saqlash tizimi va tibbiyotda sun’iy intellektdan foydalanish tajribasini namoyish etdi.",
-   "orig_title": "Uzbekistan Presents Digital Healthcare Experience in Türkiye",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-presents-digital-healthcare-experience-in-turkiye/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Raqamli tibbiyot sohasidagi xalqaro hamkorlik va tajriba almashinuvi kelgusida tibbiy xizmatlar sifatini oshirishi hamda qo‘shma tashabbuslarni amalga oshirishga olib kelishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/b3/0d/b30d447e-b388-465c-9314-a3a31d63bd66/himssuzb2911_20261129072741.webp",
-   "domains": [
-    "uzdaily.uz",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistan-presents-digital-healthcare-experience-in-turkiye/",
-    "https://www.cnbc.com/2026/09/30/obamacare-aca-refund-checks.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795968073.422896,
-   "title": "Kriptografiya bo‘yicha ekspertlar guruhi AI laboratoriyalari nazariy to‘siqni yengib o‘tganini ma’lum qilmoqda",
-   "text": "Antropik muhandisi Stiv Vays va kompyuter olimi Skott Aaronson sun’iy intellekt laboratoriyalari nazariy kriptoutahlilda yirik yutuqqa erishgani haqida xabar berdi.",
-   "orig_title": "A 21-member cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-   "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Ochiq vaznli sun’iy intellekt modellarining rivojlanishi bozorda raqobatni kuchaytirishi va yagona monopol provayder paydo bo‘lishining oldini olishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-    "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too/"
-   ],
-   "videos": [
-    [
-     "https://x.com/sweis/status/2126956656768799014",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1795968073.422896,
-   "title": "Hindistonning Rocket startapi moliyalashtirish to‘xtatilganidan so‘ng yopildi",
-   "text": "Accel va Salesforce Ventures tomonidan qo‘llab-quvvatlangan dasturlash startapi investorlar rejalashtirilgan investitsiya raundini bekor qilgach faoliyatini to‘xtatdi.",
-   "orig_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Moliyalashtirish jarayonining barbod bo‘lishi va startapning yopilishi dasturlash vositalari bozorida raqobat muhitiga ta’sir ko‘rsatishi va investorlarning ehtiyotkorligini oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "https://sports.yahoo.com/articles/no-love-lost-south-carolina-035501184.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795968073.422896,
-   "title": "Filosof Tomas Nagel sun’iy intellekt ongiga ega degan g‘oyani rad etdi",
-   "text": "Taniqli amerikalik filosof Tomas Nagel sun’iy intellekt tizimlariga ong nisbat berishni kulgili deb atab, ma’lumotlar markazlari biologik tizimlarga o‘xshamasligini ta’kidladi.",
-   "orig_title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-   "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Thomas Nagel",
-     "lavozim": "Professor emeritus",
-     "fikr": "Hozirgi sun’iy intellekt tizimlarining ongli ekanligi yoki tez orada ongli bo‘lib qolishi haqidagi fikrlarni mutlaqo kulgili deb atadi.",
-     "url": "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Mutaxassislarning ong va texnologiya bo‘yicha bunday yondashuvi sun’iy intellekt imkoniyatlarini noto‘g‘ri talqin qilishni kamaytirishi va ilmiy munozaralarni yangi bosqichga olib chiqishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/nagel_ai_consciousness-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-    "https://www.wired.com/story/just-ridiculous-a-famed-philosopher-takes-on-ai-consciousness/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1795968073.422896,
-   "title": "OpenAI Apple kompaniyasiga qarshi javob da’vosi kiritdi",
-   "text": "Yozda Apple OpenAI'ni sudga berganidan so‘ng, OpenAI ham unga qarshi ta’minotchilarga noqonuniy bosim o‘tkazganlik yuzasidan javob da’vosi kiritdi.",
-   "orig_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-   "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ikki yirik kompaniya o‘rtasidagi sud jarayonlari ularning kelgusidagi hamkorligiga putur yetkazishi hamda apparat va sun’iy intellekt bozoridagi raqobat sharoitlarini o‘zgartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "https://finance.yahoo.com/technology/ai/articles/openai-countersuit-accuses-apple-unlawfully-174647672.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1795971956.489895,
    "title": "Alibaba kompaniyasining Qwen AI modellari oilasi",
@@ -2691,6 +2581,104 @@
     "https://finance.yahoo.com/technology/ai/articles/openai-justify-1-25-trillion-103000218.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796140884.64332,
+   "title": "MyClaw AI platformasi ijodiy ish jarayonlari bo'yicha tanlov va vazifalarni e'lon qildi",
+   "text": "San-Frantsiskoda joylashgan MyClaw sun'iy intellekt ish maydoni rotatsion ambigrammalarni loyihalash tanlovi orqali AI imkoniyatlarini namoyish etmoqda.",
+   "orig_title": "MyClaw highlights AI-powered creative workflows through the challenge of designing rotational ambigrams",
+   "link": "https://www.msn.com/en-ph/technology/artificial-intelligence/myclaw-highlights-ai-powered-creative-workflows-through-the-challenge-of-designing-rotational-ambigrams/ar-AA2iDpNX",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Foydalanuvchilarning shaxsiy chatlari va ma'lumotlari noma'lum xaridorga sotilishi maxfiylik siyosatining buzilishiga olib kelishi mumkin. Shuningdek, bu holat qonunbuzarliklar va yangi sud jarayonlarini keltirib chiqarishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+    "https://tech.yahoo.com/ai/gemini/articles/google-turns-search-homepage-ai-171940671.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796140884.64332,
+   "title": "AI yordamida yaratilgan qo'shiq Janubiy Koreya musiqa loyihasida g'olib bo'ldi",
+   "text": "Sun'iy intellekt yordamida yaratilgan trek yakshanba kuni Janubiy Koreya musiqa shousida g'olib chiqib, taniqli K-pop guruhlarini ortda qoldirdi va muxlislarda norozilik uyg'otdi.",
+   "orig_title": "An AI-generated song won a K-pop music show. Idols and fans are livid.",
+   "link": "https://mashable.com/entertainment/ai-kpop-song-inkigayo-win-txt-illit",
+   "source": "mashable.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan qo'shiqning musiqiy shouda g'olib chiqishi kelgusida inson san'atkorlar va texnologiya o'rtasidagi raqobatda jiddiy muhokamalarga olib kelishi mumkin. Bu holat mukofotlash mezonlari va mualliflik huquqi masalalarini qayta ko'rib chiqishni talab qilishi ehtimoli bor.",
+   "image": "https://helios-i.mashable.com/imagery/articles/06FGtf7IRdgK7ObTpzfojTJ/hero-image.fill.size_1200x675.v1796108449.png",
+   "domains": [
+    "mashable.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://mashable.com/entertainment/ai-kpop-song-inkigayo-win-txt-illit",
+    "https://uk.news.yahoo.com/outcry-ai-generated-song-wins-115731731.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=V2V9-9VhYJo",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=M9G4guYg-i8",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=WdfGrwyNtCY",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=NWkS9S8QWm8",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796140884.64332,
+   "title": "Xip-hop produseri Suno bosh direktorini jangga chaqirdi",
+   "text": "Kenneth Blume (Kenny Beats) Suno sun'iy intellekt musiqa kompaniyasi rahbariyatini tanqid qilib, ularning faoliyatiga qarshi ekanligini bildirdi.",
+   "orig_title": "Hip-Hop Producer Kenny Beats Challenges AI Music CEO to a Fight: ‘I Hate What You Stand For’",
+   "link": "https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/",
+   "source": "vice.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Kenneth Blume",
+     "lavozim": "Xip-xop produseri",
+     "fikr": "Suno kompaniyasidan nafratlanaman va uning nima uchun turganini yomon ko'raman. Kompaniya xodimlari musiqachilardan o'g'rilik qilishmoqda va san'atkorlarning orzularini yo'q qilmoqda.",
+     "url": "https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/",
+     "domain": "vice.com"
+    }
+   ],
+   "effect": "Rhbar almashinuvi va Xitoy bozoridagi cheklovlarga qaramay, Nvidia kompaniyasining yuqori moliyaviy natijalari ko'rsatishiicha, chiplar va ma'lumotlar markazlariga bo'lgan talab yuqoriligicha qoladi. Sun'iy intellekt sohasidagi texnologik raqobat va qonuniy cheklovlar bozor ishtirokchilarining strategiyasiga ta'sir ko'rsatishi mumkin.",
+   "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Star-Producer-Wants-Smoke-With-AI-Music-Creators-I-Hate-What-You-Stand-For.jpg?w=1200",
+   "domains": [
+    "vice.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/",
+    "https://finance.yahoo.com/technology/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html",
+    "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=lFpRR37MFgE",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
