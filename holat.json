@@ -262,15 +262,11 @@
   "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 1796126476.7381501,
   "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R": 1796130181.635356,
   "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/": 1796130181.635356,
-  "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": 1796130181.635356
+  "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": 1796130181.635356,
+  "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/": 1796133712.3403814
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795784797.242966,
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "soha": "AI video"
-  },
   {
    "t": 1795791817.6167395,
    "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
@@ -775,6 +771,11 @@
    "t": 1796130181.635356,
    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
    "soha": "AI"
+  },
+  {
+   "t": 1796133712.3403814,
+   "title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -2549,6 +2550,29 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796133712.3403814,
+   "title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
+   "text": "“Obsera” platformasi Telegram’dagi 70 mingta kanal va 36 mingta guruhni monitoring qilish, audio va videomateriallardan kerakli axborotni qidirish imkonini beradi.",
+   "orig_title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
+   "link": "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu platforma davlat organlari va biznes tuzilmalariga jamoatchilik kayfiyatini tezkor o'rganish va axborot xatarlarini oldindan aniqlash imkonini berishi mumkin. Shuningdek, matnli, audio va video ma'lumotlarni tahlil qilish jarayonlari avtomatlashib, marketing va PR sohasidagi xarajatlar qisqarishi ehtimoli bor.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/01/1e0c4f152cf62c13a925f5040f5a1e51fa197cf257c0f0c8406cd3157e26a68b.webp",
+   "domains": [
+    "daryo.uz",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/",
+    "https://www.cnbc.com/select/best-credit-monitoring-services/",
+    "https://www.cnbc.com/social-media/"
+   ],
+   "videos": []
   }
  ]
 }
