@@ -263,7 +263,11 @@
   "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R": 1796130181.635356,
   "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/": 1796130181.635356,
   "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": 1796130181.635356,
-  "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/": 1796133712.3403814
+  "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/": 1796133712.3403814,
+  "https://www.godubai.com/citylife/press_release_page.asp?pr=195338": 1796137362.5589159,
+  "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 1796137362.5589159,
+  "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/": 1796137362.5589159,
+  "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/": 1796137362.5589159
  },
  "fails": 0,
  "sent": [
@@ -776,6 +780,26 @@
    "t": 1796133712.3403814,
    "title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "Dubai-based filmmaker Syam Manohar wins Silver Award for AI-made short film at WIF India × Google Flow Filmathon 2026",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "soha": "AI"
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "soha": "AI"
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2571,6 +2595,100 @@
     "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/",
     "https://www.cnbc.com/select/best-credit-monitoring-services/",
     "https://www.cnbc.com/social-media/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "Syam Manohar AI film uchun kumush mukofotni qo‘lga kiritdi",
+   "text": "Dubayda yashovchi rejissyor Syam Manohar sun'iy intellekt yordamida yaratilgan to‘rt daqiqalik \"KULI\" nomli qisqa metrajli filmi uchun WIF India va Google Flow Filmathon tanlovida ikkinchi o‘rinni egalladi.",
+   "orig_title": "Dubai-based filmmaker Syam Manohar wins Silver Award for AI-made short film at WIF India × Google Flow Filmathon 2026",
+   "link": "https://www.godubai.com/citylife/press_release_page.asp?pr=195338",
+   "source": "godubai.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida qisqa metrajli filmlar yaratish imkoniyatlarining kengayishi kino bozorida yangi mualliflarning paydo bo'lishiga va raqobatning kuchayishiga olib kelishi mumkin.",
+   "image": "https://www.godubai.com/citylife/press_images/195338-1.jpg",
+   "domains": [
+    "godubai.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.godubai.com/citylife/press_release_page.asp?pr=195338",
+    "https://www.yahoo.com/entertainment/movies/articles/ai-horror-short-sikkal-wins-125227823.html",
+    "https://www.yahoo.com/entertainment/movies/articles/ai-films-kerala-andaman-islands-081412610.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "Nvidia va SpaceX kosmik sun'iy intellekt serverlarini ishlab chiqmoqda",
+   "text": "Nvidia va SpaceX kelgusi yilda orbitaga chiqariladigan sun'iy intellekt sun'iy yo‘ldoshlari uchun 72 ta Rubin GPU va 36 ta Vera CPU ni o‘z ichiga olgan yangi Kyber Galaxy serverlarini yaratdi.",
+   "orig_title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kosmosda sun'iy intellekt ma'lumotlar markazlarining tashkil etilishi energiya ta'minoti va hisoblash quvvatlarini oshirishi mumkin, biroq orbitalarning to'lib ketishi astronomiya tadqiqotlariga salbiy ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
+    "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-could-nearly-double-031138891.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "AWS kompaniyasi Anthropic Claude modelini o‘z ma'lumotlar markazlariga joylashtirdi",
+   "text": "AWS o‘zining boshqariladigan AI Factories infratuzilmasi orqali Anthropic Claude modelini birinchi marta mijozlarning o‘z ma'lumotlar markazlarida foydalanish imkoniyatini taqdim etdi.",
+   "orig_title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining korxonalarning o'z ma'lumotlar markazlarida ishlay boshlashi xavfsizlik va maxfiylik talablarini kuchaytirib, yirik tashkilotlarning texnologiyani qabul qilish jarayonini tezlashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html",
+    "https://www.businessinsider.com/sc/how-lifelike-ai-became-amarillos-face-and-gateway-to-city-services"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796137362.5589159,
+   "title": "OpenAI 20 milliard dollarlik investitsiya raundini yopishda qiyinchiliklarga duch kelmoqda",
+   "text": "OpenAI kompaniyasi yuqori baholash va choraklik 13.5 milliard dollarlik yo‘qotishlar fonida 20 milliard dollarlik moliyalashtirish raundini yakunlashda qiyinchiliklarga duch kelmoqda.",
+   "orig_title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+   "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Investorlarning talabi pasayishi va mablag' jalb qilishdagi qiyinchiliklar kompaniyaning kelgusidagi baholanishiga hamda rejalashtirilgan aksiyalarni birlamchi ommaviy joylashtirish narxiga salbiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_anthropic.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+    "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-reduces-funding-target-110658413.html",
+    "https://finance.yahoo.com/technology/ai/articles/openai-justify-1-25-trillion-103000218.html"
    ],
    "videos": []
   }
