@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/news/other/gta-6-style-ai-photos-flood-instagram-gemini-and-chatgpt-prompts-to-turn-your-selfie-into-vice-city-poster/ar-AA2hXie9": 1795356357.7129755,
-  "https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/": 1795356357.7129755,
   "https://www.indystar.com/press-release/story/154760/seedeo-mcp-adds-suno-kling-and-veo-to-chatgpt-and-claude-connectors/": 1795359984.6370823,
   "https://roboticsandautomationnews.com/2026/11/22/runway-releases-praxis-1-open-weight-world-action-model-for-robotics/107430/": 1795359984.6370823,
   "https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/": 1795359984.6370823,
@@ -299,7 +297,9 @@
   "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/": 1796216614.713305,
   "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/": 1796216614.713305,
   "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492": 1796220122.6615891,
-  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/": 1796220122.6615891
+  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/": 1796220122.6615891,
+  "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html": 1796223752.5170088,
+  "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign": 1796223752.5170088
  },
  "fails": 0,
  "sent": [
@@ -956,6 +956,16 @@
   {
    "t": 1796220122.6615891,
    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "soha": "AI"
+  },
+  {
+   "t": 1796223752.5170088,
+   "title": "Higgsfield Genjutsu Changes Characters, Products and Outfits and Transfers Motion in Finished Videos Without a Reshoot",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796223752.5170088,
+   "title": "OpenAI just dropped the cost of Dots by $80 a month",
    "soha": "AI"
   }
  ],
@@ -3466,6 +3476,52 @@
     "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
     "https://finance.yahoo.com/technology/ai/articles/ora-raises-75m-adapt-internet-130500461.html",
     "https://finance.yahoo.com/news/collab-capital-co-founded-jewel-201718004.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796223752.5170088,
+   "title": "Higgsfield Genjutsu yangi video transformatsiya vositasini chiqardi",
+   "text": "Higgsfield sun'iy intellekt platformasi Genjutsu Lite versiyasini taqdim etdi. U mavjud videolardagi personaj va kiyimlarni tez o'zgartirish hamda harakatni uzatish imkonini beradi.",
+   "orig_title": "Higgsfield Genjutsu Changes Characters, Products and Outfits and Transfers Motion in Finished Videos Without a Reshoot",
+   "link": "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt asosida video yaratish va tahrirlash jarayoni sezilarli darajada tezlashishi va arzonlashishi mumkin. Bu kontent yaratuvchilar va brendlarga turli xil marketing kampaniyalari hamda qisqa hajmli videolar uchun ommaviy ravishda muqobil variantlar tayyorlash imkonini beradi.",
+   "image": "https://s.yimg.com/lo/mysterio/api/b0ffc82ab9adcecd535ec7d7cdf0572ee22d005b6eb0db26ad0a8cf8a1426690/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F817b6dfcdc404da1c268f6a287cad889.png",
+   "domains": [
+    "finance.yahoo.com",
+    "pulse2.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html",
+    "https://pulse2.com/higgsfield-50-million-series-a-raised-to-transform-ai-video-creation/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796223752.5170088,
+   "title": "OpenAI Dots agentlari narxini pasaytirdi",
+   "text": "OpenAI o'zining Dots sun'iy intellekt agentlarini oyiga 20 dollarlik ChatGPT Plus tarif rejasiga kiritdi. Avval ular faqat qimmatroq Pro va biznes foydalanuvchilar uchun mavjud edi.",
+   "orig_title": "OpenAI just dropped the cost of Dots by $80 a month",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamchilaridan foydalanish narxining arzonlashishi shaxsiy agentlar bozorida raqobatni kuchaytirishi mumkin. Kengroq foydalanuvchilar qatlami kundalik vazifalar, jadvalni boshqarish va xaridlarni avtomatlashtirish imkoniyatiga ega bo'lish ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "domains": [
+    "theverge.com",
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "https://tech.yahoo.com/ai/chatgpt/articles/openai-opens-dots-access-plus-123212074.html"
    ],
    "videos": []
   }
