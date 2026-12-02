@@ -285,20 +285,11 @@
   "https://www.expats.cz/czech-news/article/indian-short-manipulators-wins-top-prize-at-prague-s-new-ai-film-festival": 1796187799.4990814,
   "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/": 1796187799.4990814,
   "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/": 1796187799.4990814,
-  "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/": 1796187799.4990814
+  "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/": 1796187799.4990814,
+  "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/": 1796191273.556909
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795842219.405864,
-   "title": "One Industry, One Standard? The Double-Standard Fight Over AI Music and Labeling",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1795842219.405864,
-   "title": "В Казахстане впервые разработали законопроект с помощью ИИ-платформы AI-Quryltai",
-   "soha": "AI"
-  },
   {
    "t": 1795849501.6107714,
    "title": "“Har kuni taxminan 1 trln so‘mlik qarorlar qabul qilamiz”: InfinBANK boshqaruvi raisi o‘rinbosari — bank g‘aznachiligi qanday ishlashi haqida",
@@ -878,6 +869,11 @@
    "t": 1796187799.4990814,
    "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
    "soha": "AI"
+  },
+  {
+   "t": 1796191273.556909,
+   "title": "From Lyrics to the Big Screen: How AI Is Redefining Music Video Creation for Independent Artists",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -3198,6 +3194,29 @@
     "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
     "https://www.forbes.com/connect/event/2024-forbes-under-30-summit-africa/",
     "https://finance.yahoo.com/technology/ai/articles/mediterranean-ai-momentum-surges-gitex-073000607.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796191273.556909,
+   "title": "AI vositalari mustaqil artistlarga musiqiy videolar yaratishga yordam bermoqda",
+   "text": "YouCam Muse kabi sun'iy intellekt vositalari mustaqil artistlarga katta studiya va jamoasiz qo'shiq matnidan musiqa videolari yaratish imkonini bermoqda.",
+   "orig_title": "From Lyrics to the Big Screen: How AI Is Redefining Music Video Creation for Independent Artists",
+   "link": "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/",
+   "source": "thehypemagazine.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan platformalar musiqa klipini yaratish jarayonini tezlashtirib, mustaqil artistlarning xarajatlarini sezilarli darajada kamaytirishi mumkin.",
+   "image": "https://www.thehypemagazine.com/wp-content/uploads/2026/12/featured-ai-music-video.jpg",
+   "domains": [
+    "thehypemagazine.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/",
+    "https://finance.yahoo.com/technology/ai/articles/perfect-corp-introduces-brand-ai-130000756.html",
+    "https://finance.yahoo.com/technology/ai/articles/perfect-corp-launches-ai-mv-110000993.html"
    ],
    "videos": []
   }
