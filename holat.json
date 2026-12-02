@@ -295,15 +295,11 @@
   "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": 1796205668.3382761,
   "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm": 1796209584.5206847,
   "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/": 1796209584.5206847,
-  "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 1796209584.5206847
+  "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 1796209584.5206847,
+  "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/": 1796212865.6257184
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795864037.4923882,
-   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-   "soha": "AI"
-  },
   {
    "t": 1795867268.789745,
    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
@@ -932,6 +928,11 @@
   {
    "t": 1796209584.5206847,
    "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "soha": "AI"
+  },
+  {
+   "t": 1796212865.6257184,
+   "title": "AI Has So Many Problems. Local AI Might Solve Them All",
    "soha": "AI"
   }
  ],
@@ -3471,6 +3472,35 @@
     "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/"
    ],
    "videos": []
+  },
+  {
+   "t": 1796212865.6257184,
+   "title": "Local AI Models and Privacy Solutions",
+   "text": "Running local AI models helps users avoid corporate control, data privacy breaches, and modern security risks.",
+   "orig_title": "AI Has So Many Problems. Local AI Might Solve Them All",
+   "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mahalliy sun'iy intellekt modellarining ommalashishi korporativ bulut xizmatlariga bog'liqlikni kamaytirishi, maxfiylikni oshirishi va kiberxavfsizlik xavflarini kamaytirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/191:100/w_1280,c_limit/Local-AI-still.jpg",
+   "domains": [
+    "wired.com",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "https://tech.yahoo.com/computing/articles/much-ram-run-local-ai-044500483.html",
+    "https://finance.yahoo.com/technology/ai/articles/concentric-ai-extends-ai-data-130000231.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=zLj76SZZmpc",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
