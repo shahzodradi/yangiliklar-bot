@@ -291,7 +291,8 @@
   "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/": 1796198498.3476744,
   "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/": 1796198498.3476744,
   "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/": 1796198498.3476744,
-  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 1796198498.3476744
+  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 1796198498.3476744,
+  "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut": 1796202390.5323362
  },
  "fails": 0,
  "sent": [
@@ -899,6 +900,11 @@
    "t": 1796198498.3476744,
    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
    "soha": "AI"
+  },
+  {
+   "t": 1796202390.5323362,
+   "title": "New AI animation contest launching in January offers $10,000 prize and Viu streaming debut",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -906,34 +912,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796029577.547046,
-   "title": "Shifrlangan AI chatbot taqdim etildi",
-   "text": "Bel-0 to'liq homomorfik shifrlashni taqdim etgan birinchi yirik til modeli bo'ldi, garchi u sekin ishlasa ham to'liq maxfiylikni ta'minlaydi.",
-   "orig_title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-   "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Toliq gomomorf shifrlash texnologiyasiga asoslangan sun'iy intellekt vositalari kelgusida korporativ mijozlar uchun maxfiylik kafolatlarini keskin oshirishi mumkin, biroq uning o'ta sekin ishlashi va qimmatligi amaliy joriy etishni sezilarli darajada sekinlashtirishi ehtimoli bor.",
-   "image": "https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-    "https://finance.yahoo.com/quote/BELFB/",
-    "https://finance.yahoo.com/quote/AIQ/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=_e2duGWYwxg",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1796032863.9612157,
    "title": "OpenAI va Anthropic xodimlari va kadrlar siyosati muhokamada",
@@ -3372,6 +3350,29 @@
    "urls": [
     "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
     "https://www.yahoo.com/news/us/articles/rhode-island-joins-growing-u-153000259.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796202390.5323362,
+   "title": "Yangi AI animatsiya tanlovi 10 000 dollar mukofot taqdim etadi",
+   "text": "Yanvar oyida ishga tushadigan yangi AI animatsiya tanlovi g'olib filmlar uchun 10 000 dollar mukofot va Viu striming platformasida debyut qilish imkoniyatini taqdim etadi.",
+   "orig_title": "New AI animation contest launching in January offers $10,000 prize and Viu streaming debut",
+   "link": "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut",
+   "source": "straitstimes.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu tanlov yangi sun'iy intellekt yaratuvchilarini qo'llab-quvvatlash va xalqaro miqyosda tanitish imkonini berishi mumkin. Shuningdek, brendlar uchun sun'iy intellektga asoslangan hikoya qilish usullarini o'rganish va o'z qamrovini kengaytirish ehtimoli bor.",
+   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/3e586b9fcc12ce84fb0f2b6748e7d99828f812a12c0810a1f133511886ee79d3?t=og",
+   "domains": [
+    "straitstimes.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut",
+    "https://www.cnbc.com/select/investing-10000-in-a-cd-earn-in-one-year/",
+    "https://www.cnbc.com/select/best-brokerage-account-bonuses/"
    ],
    "videos": []
   }
