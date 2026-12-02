@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/world-bank-discusses-tax-administration-reform-with-uzbekistan/": 1795348868.7465935,
   "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/": 1795352777.0793417,
   "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/": 1795352777.0793417,
   "https://www.msn.com/en-in/news/other/gta-6-style-ai-photos-flood-instagram-gemini-and-chatgpt-prompts-to-turn-your-selfie-into-vice-city-poster/ar-AA2hXie9": 1795356357.7129755,
@@ -296,15 +295,14 @@
   "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm": 1796209584.5206847,
   "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/": 1796209584.5206847,
   "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 1796209584.5206847,
-  "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/": 1796212865.6257184
+  "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/": 1796212865.6257184,
+  "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/": 1796216614.713305,
+  "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/": 1796216614.713305,
+  "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/": 1796216614.713305,
+  "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/": 1796216614.713305
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795867268.789745,
-   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-   "soha": "AI"
-  },
   {
    "t": 1795874470.4300895,
    "title": "Developers build open source tools around Google’s closed Flow app",
@@ -934,6 +932,26 @@
    "t": 1796212865.6257184,
    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
    "soha": "AI"
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+   "soha": "AI"
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+   "soha": "AI"
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+   "soha": "AI"
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -941,52 +959,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796040077.7217362,
-   "title": "O‘zbekistonda biznes uchun yangi sun'iy intellekt platformasi ishga tushirildi",
-   "text": "Toshkentdagi \"Finobud-2026\" iqtisodiy forumida Xitoy bilan savdo aloqalari fonida sun'iy intellektga asoslangan \"Global biznes integratsiyasi platformasi\"ning birinchi bosqichi ishga tushirildi.",
-   "orig_title": "Узбекистан запустил ИИ-платформу для бизнеса на фоне роста торговли с Китаем",
-   "link": "https://eadaily.com/ru/news/2026/11/30/uzbekistan-zapustil-ii-platformu-dlya-biznesa-na-fone-rosta-torgovli-s-kitaem",
-   "source": "eadaily.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Raqamli platformaning joriy etilishi mintaqadagi shartnomalarni yanada shaffof qilish va mahalliy biznes uchun xarajatlarni qisqartirish ehtimoli bor.",
-   "image": "https://img7.eadaily.com/og/539694",
-   "domains": [
-    "eadaily.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://eadaily.com/ru/news/2026/11/30/uzbekistan-zapustil-ii-platformu-dlya-biznesa-na-fone-rosta-torgovli-s-kitaem",
-    "https://www.businessinsider.com/inflation-and-cost-of-living-shaped-2026-midterm-voter-priorities-2026-11",
-    "https://www.businessinsider.com/microsoft-starts-a-new-round-of-job-cuts-2026-9"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796040077.7217362,
-   "title": "ChatGPT Ispaniya va O‘zbekiston o‘yinining hisobini bashorat qildi",
-   "text": "Qatarda o'tayotgan U-17 futbol bo'yicha jahon chempionatining pley-off bosqichida Ispaniya va O'zbekiston terma jamoalari o'rtasidagi uchrashuv natijasini ChatGPT sun'iy intellekti taxmin qildi.",
-   "orig_title": "ИИ назвал точный счет матча Испания — Узбекистан в плей-офф ЮЧМ-2026 по футболу",
-   "link": "https://www.sports.kz/news/ii-nazval-tochnyiy-schet-matcha-uzbekistan-ispaniya-v-pley-off-yuchm-2026-po-futbolu",
-   "source": "sports.kz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ispaniya va O'zbekiston o'rtasidagi uchrashuvda Ispaniyaning tezkor kombinatsiyalar va presing bo'lmagan ustunligi tufayli g'alaba qozonish ehtimoli yuqori.",
-   "image": "https://www.sports.kz/upload/2026-11/1200_6b0d2954967bd.jpg",
-   "domains": [
-    "sports.kz",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://www.sports.kz/news/ii-nazval-tochnyiy-schet-matcha-uzbekistan-ispaniya-v-pley-off-yuchm-2026-po-futbolu",
-    "https://sports.yahoo.com/articles/world-cup-2026-spain-vs-104414906.html",
-    "https://sports.yahoo.com/articles/france-vs-england-prediction-world-130001318.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796047275.1920884,
    "title": "AI Challenge 2026 tanlovi butun dunyodan yosh sun'iy intellekt iqtidorlarini jamladi",
@@ -3498,6 +3470,80 @@
    "videos": [
     [
      "https://www.youtube.com/watch?v=zLj76SZZmpc",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Google Deepmind Cellgemma modeli hujayra reaksiyasini bashorat qiladi",
+   "text": "Google Deepmind 564 milliondan ortiq hujayra holatlari asosida o'qitilgan, dori vositalarining ta'sirini oldindan ko'rsatuvchi ochiq Cellgemma modelini taqdim etdi.",
+   "orig_title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+   "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Meta o'zining Muse AI agentiga ega gadjetini sotuvga chiqardi",
+   "text": "Meta AQShdagi xaridorlar uchun Muse AI agenti bilan ishlaydigan va 299 dollar turuvchi cho'ntak gadjeti Muse Charm savdosini boshladi.",
+   "orig_title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+   "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=iOjrbgTfgaY",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Janubiy Koreyada Claude foydalanuvchisining hazili politsiyani ishga soldi",
+   "text": "Foydalanuvchining Claude chatida qoldirgan portlash tahdidli hazili AQSh va Janubiy Koreya maxsus xizmatlari hamda politsiya kuchlarini harakatga keltirdi.",
+   "orig_title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+   "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat-1200x670.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796216614.713305,
+   "title": "Amazon yangi Trainium3SR chiplari va Ergo modelini e'lon qildi",
+   "text": "AWS re:Invent 2026 konferensiyasida o'zining tezkor Trainium3SR chiplari hamda sekundiga 2,200 tokengacha ishlaydigan Ergo modelini taqdim etdi.",
+   "orig_title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+   "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=Q4zmoZfJdEs",
      "YouTube"
     ]
    ]
