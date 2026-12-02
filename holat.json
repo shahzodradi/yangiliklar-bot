@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gonintendo.com/contents/67471-the-binding-of-isaac-repentance-online-mode-appears-to-contain-ai-generated-music": 1795330976.5242789,
   "https://daryo.uz/2026/11/22/ozbekistonda-chatgpt-gemini-va-claude-ham-yangi-alifboga-moslashtiriladi/": 1795341686.54873,
   "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/": 1795341686.54873,
   "https://www.uzdaily.uz/en/world-bank-discusses-tax-administration-reform-with-uzbekistan/": 1795348868.7465935,
@@ -287,20 +286,15 @@
   "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/": 1796187799.4990814,
   "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/": 1796187799.4990814,
   "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/": 1796191273.556909,
-  "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901": 1796194948.4992576
+  "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901": 1796194948.4992576,
+  "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/": 1796198498.3476744,
+  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/": 1796198498.3476744,
+  "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/": 1796198498.3476744,
+  "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/": 1796198498.3476744,
+  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 1796198498.3476744
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795849501.6107714,
-   "title": "“Har kuni taxminan 1 trln so‘mlik qarorlar qabul qilamiz”: InfinBANK boshqaruvi raisi o‘rinbosari — bank g‘aznachiligi qanday ishlashi haqida",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795852865.5676074,
-   "title": "magi-2.co Announces Online Availability of Its 1080p AI Video Generator",
-   "soha": "AI video"
-  },
   {
    "t": 1795864037.4923882,
    "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
@@ -880,6 +874,31 @@
    "t": 1796194948.4992576,
    "title": "1BFS announces jury members for the world’s largest prize of its kind, worth $1 million",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "soha": "AI"
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "soha": "AI"
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+   "soha": "AI"
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "soha": "AI"
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -887,28 +906,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796025676.3125818,
-   "title": "Viddo AI 76 ta modelni ChatGPT va Claudega qo'shdi",
-   "text": "Viddo AI platformasi o'zining video, rasm va audio modellarini Model Context Protocol orqali ChatGPT, Claude, Cursor va Geminiga integratsiya qildi.",
-   "orig_title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
-   "link": "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamchilari va kod muharrirlari to'g'ridan-to'g'ri ko'plab video, rasm hamda audio modellardan foydalanish imkoniyatiga ega bo'lishi mumkin. Bu foydalanuvchilarning turli kontentlarni yaratish jarayonini sezilarli darajada soddalashtirishi va sun'iy intellekt vositalari o'rtasidagi integratsiyani yanada kuchaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "markets.businessinsider.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
-    "https://www.cnbc.com/news-videos/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796029577.547046,
    "title": "Shifrlangan AI chatbot taqdim etildi",
@@ -3247,6 +3244,134 @@
     "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901",
     "https://www.yahoo.com/entertainment/movies/articles/china-first-ai-generated-film-184405359.html",
     "https://finance.yahoo.com/technology/ai/articles/emerald-ai-raises-150-million-131500249.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "SpaceX kosmosga sun'iy intellekt chiplarini yuborishni rejalashtirmoqda",
+   "text": "SpaceX va Nvidia kompaniyalari kelgusi Starmind orbital turkumi uchun maxsus chip konfiguratsiyasini taqdim etishdi.",
+   "orig_title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kosmosda sun'iy intellekt va ma'lumotlar markazlarini kengaytirish chip bozorida talab va xarajatlarning keskin oshishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "https://tech.yahoo.com/computing/articles/heart-starmind-nvidia-announces-computing-210000102.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "Bankrotga uchragan Character.AI foydalanuvchi ma'lumotlarini sotishi mumkin",
+   "text": "Qiymati 1 milliard dollardan oshgan Character.AI foydalanuvchi ma'lumotlarini noma'lum xaridorga 10 million dollarga sotishga tayyorlanmoqda.",
+   "orig_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Bankrotga uchragan kompaniya ma'lumotlarining sotilishi foydalanuvchilarning shaxsiy maxfiyligi xavf ostida qolishiga va sun'iy intellekt bozorida qattiqroq cheklovlarga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "https://www.yahoo.com/news/us/articles/nc-attorney-general-jeff-jackson-174116656.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "Neuralink miya implantlari poygasida yetakchilikni kengaytirmoqda",
+   "text": "Kompaniya AQShda miya-kompyuter interfeysi bo'yicha birinchi muhim sinovni boshlash uchun FDA tasdiqini oldi.",
+   "orig_title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+   "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Miya implantlari uchun sinovlarning kengayishi ushbu sohada yetakchilikni mustahkamlashi va tibbiy texnologiyalar bozoriga tezroq kirib kelishiga olib kelishi mumkin.",
+   "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/191:100/w_1280,c_limit/Science_Elonneuralink_v3.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "https://www.yahoo.com/news/science/articles/neuralink-receives-fda-approval-pivotal-072821672.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/neuralink/status/2125694580544680185",
+     "X"
+    ],
+    [
+     "https://x.com/djseo/status/2125747376782532906",
+     "X"
+    ],
+    [
+     "https://x.com/elonmusk/status/2116019939056513218",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "SpaceX Starmind ma'lumotlar markazini quvvatlantirish uchun yoqilg'i elementlarini sotib oladi",
+   "text": "SpaceX Starmind loyihasini ta'minlash uchun 13 mingdan ortiq Bloom yoqilg'i elementlarini sotib olishni rejalashtirmoqda.",
+   "orig_title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ma'lumotlar markazlarini energiya bilan ta'minlash uchun yoqilg'i xujayralaridan foydalanish ekologik talablar va ekologik ifloslanish chegaralari atrofida qonuniy bahslarni keltirib chiqarishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=qs1_20aRGkc",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796198498.3476744,
+   "title": "Sudda real vaqt rejimida sun'iy intellektni ishlatgan yurist tanbeh oldi",
+   "text": "Sudya tanbeh berganiga qaramay, yurist sud majlisining qolgan qismida ham sun'iy intellektdan foydalanishda davom etdi.",
+   "orig_title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sud jarayonlarida sun'iy intellektdan nazoratsiz foydalanish huquqshunoslar uchun qattiq tanqidlarga va sudlarda qo'shimcha cheklovlar joriy etilishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "https://www.yahoo.com/news/us/articles/rhode-island-joins-growing-u-153000259.html"
    ],
    "videos": []
   }
