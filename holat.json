@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/11/22/ozbekistonda-chatgpt-gemini-va-claude-ham-yangi-alifboga-moslashtiriladi/": 1795341686.54873,
-  "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/": 1795341686.54873,
   "https://www.uzdaily.uz/en/world-bank-discusses-tax-administration-reform-with-uzbekistan/": 1795348868.7465935,
   "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/": 1795352777.0793417,
   "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/": 1795352777.0793417,
@@ -294,7 +292,10 @@
   "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 1796198498.3476744,
   "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut": 1796202390.5323362,
   "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/": 1796205668.3382761,
-  "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": 1796205668.3382761
+  "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": 1796205668.3382761,
+  "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm": 1796209584.5206847,
+  "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/": 1796209584.5206847,
+  "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 1796209584.5206847
  },
  "fails": 0,
  "sent": [
@@ -917,6 +918,21 @@
    "t": 1796205668.3382761,
    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
    "soha": "AI"
+  },
+  {
+   "t": 1796209584.5206847,
+   "title": "Berlin Film Festival to open with AI-themed courtroom thriller 'Zoma'",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796209584.5206847,
+   "title": "O‘zbekistonda har yili 5 mingta milliy atama yaratish taklif etildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796209584.5206847,
+   "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -924,30 +940,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796036544.580236,
-   "title": "O‘zbekiston startaplari Dubai shahrida o‘tkaziladigan Expand North Star 2026 ko‘rgazmasida qatnashadi",
-   "text": "O‘zbekistonlik startaplar Dubayda bo‘lib o‘tadigan Expand North Star 2026 xalqaro tadbirida ishtirok etib, o‘z ishlanmalarini namoyish etadi.",
-   "orig_title": "Uzbekistan startups to join international peers at Expand North Star 2026 in Dubai",
-   "link": "https://daryo.uz/en/2026/11/30/uzbekistan-startups-to-join-international-peers-at-expand-north-star-2026-in-dubai/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu tadbir O‘zbekiston va boshqa davlatlar startaplari uchun xalqaro investorlar bilan aloqa o‘rnatish, sun'iy intellekt va raqamli infratuzilma yo‘nalishidagi yirik shartnomalarni tuzish imkoniyatini oshirishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/11/30/3ab8f393e36ac7d27cf849dc11962ad020e4e10af61c576ef1eaa0d9475cc2a0.webp",
-   "domains": [
-    "daryo.uz",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/11/30/uzbekistan-startups-to-join-international-peers-at-expand-north-star-2026-in-dubai/",
-    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
-    "https://www.wired.com/story/project-maven-katrina-manson-book-excerpt/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796040077.7217362,
    "title": "O‘zbekistonda biznes uchun yangi sun'iy intellekt platformasi ishga tushirildi",
@@ -3419,6 +3411,64 @@
     "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
     "https://tech.yahoo.com/gaming/articles/valve-cancels-steams-february-2027-125911600.html",
     "https://tech.yahoo.com/gaming/articles/shove-ai-slop-onto-epic-172517212.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796209584.5206847,
+   "title": "Berlin kinofestivali sun’iy intellekt mavzusidagi film bilan ochiladi",
+   "text": "Rejissyor Alireza Golafshanning sun’iy intellekt mavzusiga bag‘ishlangan 'Zoma' nomli sud drama filmi 77-Berlin kinofestivalining ochilish filmi sifatida namoyish etiladi.",
+   "orig_title": "Berlin Film Festival to open with AI-themed courtroom thriller 'Zoma'",
+   "link": "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Suniy intellekt mavzusidagi sud-detektiv filmining festivalni ochib berishi kinorejissyorlar va tomoshabinlar e'tiborini raqamli texnologiyalar va huquqiy muammolarga qaratishi mumkin.",
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796209584.5206847,
+   "title": "O‘zbekistonda sun’iy intellekt sohasida milliy atamalar yaratiladi",
+   "text": "Atamalar axborot texnologiyalari, sun’iy intellekt, tibbiyot va boshqa ustuvor sohalar bo‘yicha har yili 5 mingta miqdorida tayyorlanishi taklif etildi.",
+   "orig_title": "O‘zbekistonda har yili 5 mingta milliy atama yaratish taklif etildi",
+   "link": "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Atamalar bazasining boyishi va sug'urta bozorining raqamlashtirilishi xizmatlar sifatini oshirib, shaffoflikni ta'minlashi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/02/bb188fa613af6412cec04947fe119a974e4311708a727f9acc5dc647447c4090.webp",
+   "domains": [
+    "daryo.uz",
+    "uzdaily.uz"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/",
+    "https://www.uzdaily.uz/en/insur-asia-2026-discusses-insurance-digitalisation-in-central-asia/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796209584.5206847,
+   "title": "YouTube yakuniy sharhlar uchun sun’iy intellektdan foydalandi",
+   "text": "YouTube dasturchilari tomoshabinlarning ko‘rish tarixidagi naqshlarni aniqlash va shaxsiy hikoyalarni yaratish uchun sun’iy intellekt vositalariga tayanishdi.",
+   "orig_title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Suniy intellekt yordamida shaxsiylashtirilgan hisobotlarning yaratilishi foydalanuvchilarning platformadagi faolligini yanada oshirishi va raqobatni kuchaytirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/191:100/w_1280,c_limit/Cover%20-%20YouTube%20Recap.png",
+   "domains": [
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/"
    ],
    "videos": []
   }
