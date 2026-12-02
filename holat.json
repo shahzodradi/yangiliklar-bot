@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.dexerto.com/gaming/binding-of-isaac-fans-review-bomb-dlc-after-discovering-gta-6-mode-songs-are-ai-3430318/": 1795288058.93629,
-  "https://www.marketscreener.com/news/perfect-corp-introduces-youcam-muse-ai-song-and-music-video-platform-ce785edcdd8af52c": 1795316615.5396836,
-  "https://www.theverge.com/tech/1039554/un-regulations-killer-robots": 1795316615.5396836,
-  "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/": 1795316615.5396836,
-  "https://the-decoder.com/silicon-valleys-growing-obsession-with-ai-doomsday-is-turning-parts-of-the-tech-industry-toward-cult-like-devotion/": 1795316615.5396836,
   "https://gonintendo.com/contents/67471-the-binding-of-isaac-repentance-online-mode-appears-to-contain-ai-generated-music": 1795330976.5242789,
   "https://daryo.uz/2026/11/22/ozbekistonda-chatgpt-gemini-va-claude-ham-yangi-alifboga-moslashtiriladi/": 1795341686.54873,
   "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/": 1795341686.54873,
@@ -276,35 +271,16 @@
   "https://en.softonic.com/articles/adobe-firefly-how-to-create-matching-image-video-and-audio-assets": 1796151767.5716784,
   "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/": 1796151767.5716784,
   "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/": 1796151767.5716784,
-  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/": 1796151767.5716784
+  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/": 1796151767.5716784,
+  "https://www.kmib.co.kr/en/article/20261202500102": 1796180762.688555,
+  "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok": 1796180762.688555,
+  "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/": 1796180762.688555,
+  "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/": 1796180762.688555,
+  "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/": 1796180762.688555,
+  "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": 1796180762.688555
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795806184.9444363,
-   "title": "Eurasian Development Bank to support Uzbekistan AI cluster",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1795806184.9444363,
-   "title": "Adobe Firefly Black Friday 2026: Which Paid Plan Fits Your Workflow? Up to 60% Off Through Dec. 6",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1795834939.0534382,
-   "title": "1 Billion Followers Summit announces jury members for world’s largest prize of its kind worth $1 million",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1795834939.0534382,
-   "title": "Kuaishou’s Kling launches 8K image model as revenue goes quiet",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1795834939.0534382,
-   "title": "Tidal to Reject and Remove Music That Is 100% AI",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1795838472.825607,
    "title": "Silicon Valley AI Film Festival Connects Eastern Creativity and AI Innovation in Shanghai",
@@ -843,6 +819,36 @@
   {
    "t": 1796151767.5716784,
    "title": "Huang defends China chip strategy, denies national security violations",
+   "soha": "AI"
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Third Busan International AI Film Festival Opens Dec. 3",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Thai AI teams win Sea and OpenAI Codex hackathon in Bangkok",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+   "soha": "AI"
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Anthropic seemed poised to end privacy — then its research dropped",
    "soha": "AI"
   }
  ],
@@ -2859,6 +2865,158 @@
     "https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-nvidia-stock-falls-as-exuberance-fades-after-jensen-huangs-return-as-ceo-142100906.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Pusan xalqaro sun'iy intellekt kino festivali o'z ishini boshladi",
+   "text": "Pusanda uchinchi bor o'tkazilayotgan xalqaro sun'iy intellekt kino festivali (BIAIF) 3-dekabrdan 5-dekabrgacha Cinema Center sahnasida bo'lib o'tmoqda.",
+   "orig_title": "Third Busan International AI Film Festival Opens Dec. 3",
+   "link": "https://www.kmib.co.kr/en/article/20261202500102",
+   "source": "kmib.co.kr",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Festival sun'iy intellekt texnologiyalari va kino sanoatini birlashtirib, ijodkorlar uchun yangi imkoniyatlar ochishi hamda kelgusida mazkur yo'nalishdagi ekotizimni yanada kengaytirishi mumkin.",
+   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/02/.cache/512/20261202500096.jpg",
+   "domains": [
+    "kmib.co.kr",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.kmib.co.kr/en/article/20261202500102",
+    "https://www.theguardian.com/film/2026/nov/21/taxi-driver-scriptwriter-paul-schrader-ai-film-making-martin-scorsese"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Tailandlik jamoalar Bangkokdagi Sea va OpenAI xakatonida g'olib chiqdi",
+   "text": "Bangkokda o'tgan Sea va OpenAI Codex xakatonida 40 dan ortiq jamoa orasidan uchta tailandlik jamoa saralanib, OpenAI API kreditlarini qo'lga kiritdi.",
+   "orig_title": "Thai AI teams win Sea and OpenAI Codex hackathon in Bangkok",
+   "link": "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok",
+   "source": "thethaiger.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ma'lumotlar markazlari qurilishining vaqtincha to'xtatilishi hududdagi investitsiya loyihalarining kechikishiga olib kelishi, biroq kelgusida qoidalar va ekologik talablarning tartibga solinishini ta'minlashi mumkin.",
+   "image": "https://thethaiger.com/wp-content/uploads/2026/12/image-1-web-2.jpg",
+   "domains": [
+    "thethaiger.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok",
+    "https://www.theguardian.com/technology/2026/nov/07/datacentres-southeast-asia"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=qbMfsCntJBM",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Sud Udio kompaniyasidan Sony Music ishi bo'yicha prompt va chiqish loglarini talab qildi",
+   "text": "Federal sud Udio sun'iy intellekt platformasidan Sony Music tomonidan ochilgan sud ishi doirasida 18-dekabrgacha barcha prompt va chiqish loglarini taqdim etishni buyurdi.",
+   "orig_title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
+   "link": "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
+   "source": "digitalmusicnews.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sudning ma'lumotlarni taqdim etish bo'yicha talabi sun'iy intellekt asosida musiqa yaratuvchi platformalarning mualliflik huquqiga rioya etishini tekshirish jarayonini jadallashtirishi mumkin.",
+   "image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/federal-judge-orders-udio-to-produce-prompt-output-logs-by-december-18.png",
+   "domains": [
+    "digitalmusicnews.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/",
+    "https://finance.yahoo.com/media-advertising/articles/sony-music-entertainment-files-lawsuit-190310481.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Germaniya Yevropa Ittifoqini Suno kabi AI kompaniyalarini mualliflarga haq to'lashga majburlashga chaqirdi",
+   "text": "Germaniya hukumati Yevropa Ittifoqi miqyosida sun'iy intellekt kompaniyalari yaratgan musiqa uchun huquq egalariga to'lov to'lashni nazarda tutuvchi yangi qoidani joriy etishni taklif qildi.",
+   "orig_title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
+   "link": "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/",
+   "source": "musicbusinessworldwide.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sud qarori sun'iy intellekt kompaniyalarining mualliflik huquqini buzgani uchun tovon to'lashiga va kelgusida raqamli musiqa bozorida mualliflar huquqini qattiqroq himoya qiluvchi yangi qoidalar joriy etilishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/news/world/articles/german-court-rules-ai-music-072454555.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Mistral o'zining ilk ochiq multimodal embed modelini taqdim etdi",
+   "text": "Fransiyaning Mistral kompaniyasi tasvir, video va matnlarni yagona vektor fazosiga birlashtiruvchi Mistral Multimodal Embed nomli yangi ochiq modelini chiqardi.",
+   "orig_title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+   "link": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi ochiq multimodal modelning chiqarilishi korxonalarga o'z ma'lumotlari xavfsizligini ta'minlagan holda sun'iy intellekt texnologiyalarini o'z infratuzilmasida mustaqil ravishda joriy etish imkonini kengaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+    "https://finance.yahoo.com/technology/ai/articles/cloudera-launches-digital-sovereignty-solution-140000635.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796180762.688555,
+   "title": "Anthropic tadqiqoti internet shifrlash tizimlari xavfsizligi bo'yicha xavotirlarni yumshatdi",
+   "text": "Texnologiya olamida Anthropic sun'iy intellekti 2048-bitli RSA shifrlash standartini buzgani haqidagi mish-mishlardan so'ng, kompaniya tadqiqoti haqiqiy vaziyatni oydinlashtirdi.",
+   "orig_title": "Anthropic seemed poised to end privacy — then its research dropped",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Nashr etilgan nazariy tadqiqotlar hozirgi kundagi shifrlash tizimlari va moliyaviy infratuzilma xavfsizligiga amalda tahdid solmasligi, biroq kelgusidagi post-kvant xavfsizligini ta'minlashga qaratilgan ishlanmalarga turtki bo'lishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "https://tech.yahoo.com/ai/claude/articles/did-anthropic-just-way-break-022019029.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/anthropicai/status/2127538548119339339",
+     "X"
+    ],
+    [
+     "https://x.com/elonmusk/status/2127095392907248028",
+     "X"
+    ],
+    [
+     "https://x.com/JLunglhofer/status/2127406235460739577",
+     "X"
+    ],
+    [
+     "https://x.com/JLunglhofer/status/2127792635696103569",
+     "X"
+    ]
+   ]
   }
  ]
 }
