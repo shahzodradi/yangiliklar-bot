@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/": 1795352777.0793417,
-  "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/": 1795352777.0793417,
   "https://www.msn.com/en-in/news/other/gta-6-style-ai-photos-flood-instagram-gemini-and-chatgpt-prompts-to-turn-your-selfie-into-vice-city-poster/ar-AA2hXie9": 1795356357.7129755,
   "https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/": 1795356357.7129755,
   "https://www.indystar.com/press-release/story/154760/seedeo-mcp-adds-suno-kling-and-veo-to-chatgpt-and-claude-connectors/": 1795359984.6370823,
@@ -299,15 +297,12 @@
   "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/": 1796216614.713305,
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/": 1796216614.713305,
   "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/": 1796216614.713305,
-  "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/": 1796216614.713305
+  "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/": 1796216614.713305,
+  "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492": 1796220122.6615891,
+  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/": 1796220122.6615891
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795874470.4300895,
-   "title": "Developers build open source tools around Google’s closed Flow app",
-   "soha": "AI video"
-  },
   {
    "t": 1795888868.5369606,
    "title": "From Kerala to Goa: Malayali creators make their mark at IFFI’s first AI filmathon",
@@ -952,6 +947,16 @@
    "t": 1796216614.713305,
    "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
    "soha": "AI"
+  },
+  {
+   "t": 1796220122.6615891,
+   "title": "Fashion production enters its next generation: Black Forest Labs and Graswald AI announce TEXTUR 1",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796220122.6615891,
+   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -959,137 +964,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796047275.1920884,
-   "title": "AI Challenge 2026 tanlovi butun dunyodan yosh sun'iy intellekt iqtidorlarini jamladi",
-   "text": "AI Challenge tanlovi turli yosh va tayyorgarlik darajasidagi ishtirokchilarni birlashtirdi. Bu yilgi eng yosh g'olib 10 yoshda bo'lib, boshlang'ich yo'nalishda qizlar ishtiroki yuqori bo'ldi.",
-   "orig_title": "Конкурс AI Challenge 2026 объединил ещё больше молодых ИИ-талантов со всего мира",
-   "link": "https://www.metronews.ru/partners/press/reviews/konkurs-ai-challenge-2026-obedinil-esche-bolshe-molodyh-ii-talantov-so-vsego-mira-2194222/",
-   "source": "metronews.ru",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bunday tanlovlar biotexnologiya va tibbiyot sohasida ilg‘or ishlanmalarni jadallashtirishi hamda yangi startaplarning yuzaga kelishini rag‘batlantirishi mumkin.",
-   "image": "https://ss.metronews.ru/img/metrobg.png",
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/healthcare/articles/mouser-congratulates-winners-2026-create-160800613.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796047275.1920884,
-   "title": "Kim Jaejoong AI musiqasining Janubiy Koreya musiqa shouidagi g'alabasini tanqid qildi",
-   "text": "Janubiy Koreyada sun'iy intellekt yordamida yaratilgan qo'shiq ilk bor asosiy musiqa shousida birinchi o'rinni egallagach, xonanda Kim Jaejoong bu holat yuzasidan o'z munosabatini bildirdi.",
-   "orig_title": "Kim Jaejoong questions AI songs winning South Korean music shows",
-   "link": "https://www.msn.com/en-ph/news/other/kim-jaejoong-questions-ai-songs-winning-south-korean-music-shows/ar-AA2ivl4R",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan qo‘shiqlarning mukofotlarni qo‘lga kiritishi an'anaviy san'atkorlar va muhlislar orasida jiddiy noroziliklar hamda qoidalar bo‘yicha bahs-munozaralarga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://uk.news.yahoo.com/outcry-ai-generated-song-wins-115731731.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796047275.1920884,
-   "title": "Amazon o'zining Trainium AI чипларини 2027 йил oxiridan boshlab tashqi datatsentrlarga sotadi",
-   "text": "Amazon kompaniyasi Nvidia, AMD va Google bilan raqobat qilish maqsadida o'zining sun'iy intellekt chiplarini to'g'ridan-to'g'ri boshqa kompaniyalarga sotishni rejalashtirmoqda.",
-   "orig_title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
-   "link": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Amazonning o‘z chiplarini tashqi bozorga chiqarishi sun'iy intellekt apparat ta'minoti bozorida Nvidia hukmronligiga jiddiy raqobat tug‘dirishi va narxlarga ta'sir qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2024/11/annapurna_labs_aws_chip_screenshot-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
-    "https://uk.finance.yahoo.com/news/amazon-wants-nvidia-ai-chip-072848366.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796047275.1920884,
-   "title": "Amazon Microsoft va Google bilan raqobat qilish uchun AI hujjat va jadvallar ilovalarini taqdim etdi",
-   "text": "AWS o'zining agentik AI ish maydonini yangilab, Quick Docs, Quick Sheets va Quick Slides mahsulotlarini o'z ichiga olgan mahsuldorlik ilovalarini ishga tushirdi.",
-   "orig_title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
-   "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ofis dasturlari bozorida raqobatning keskinlashuvi foydalanuvchilar uchun sun'iy intellektga asoslangan yangi va qulayroq muqobil vositalar paydo bo‘lishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=p872D0NA-jE",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796047275.1920884,
-   "title": "Emakashga tayangan Enact Intelligence 30 million dollar investitsiya jalb qildi",
-   "text": "Tsyurixda joylashgan robototexnika startapi robotlarga tushunish qobiliyatini berish uchun 30 million dollarlik pre-seed mablag'ini yig'di.",
-   "orig_title": "Greater Zurich: A frontier lab for physical AI",
-   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "source": "MIT Tech Review",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Katta investitsiyalar va ilmiy markazlarning yaqinligi mintaqada robototexnika hamda yuridik texnologiyalar sohasidagi startaplarning tezkor o‘sishiga va yangi ishlanmalar yaratilishiga olib kelishi mumkin.",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600",
-   "domains": [
-    "technologyreview.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796047275.1920884,
-   "title": "Rival Security agentlar klasteri startapi 10 million dollar mablag' oldi",
-   "text": "Korxonalarga davlat miqyosidagi hujumlardan mudofaa qilishga yordam beruvchi AI agent startapi yashirin rejimdan chiqib, 10 million dollar investitsiya jalb qildi.",
-   "orig_title": "AI Agent Swarm Startup Rival Exits Stealth With $10 Million In Funding",
-   "link": "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/",
-   "source": "forbes.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Korxonalarda sun'iy intellekt agentlarining ommalashuvi kiberxavfsizlik va agentlarni nazorat qilish bo‘yicha xizmatlarga bo‘lgan talabni keskin oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/whitematter-startup-ai-agent-cybersecurity-funding-pitch-deck-2026-11"
-   ],
-   "videos": []
-  },
   {
    "t": 1796050992.7078335,
    "title": "Sankt-peterburglik talaba xalqaro AI tanlovida g'olib bo'ldi",
@@ -3547,6 +3421,53 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1796220122.6615891,
+   "title": "Black Forest Labs va Graswald AI TEXTUR 1 modelini taqdim etdi",
+   "text": "Moda sanoati uchun mo‘ljallangan yangi TEXTUR 1 modeli Graswald AI platformasida ishga tushirildi va brendlarga sun’iy intellekt yordamida yangi imkoniyatlar ochadi.",
+   "orig_title": "Fashion production enters its next generation: Black Forest Labs and Graswald AI announce TEXTUR 1",
+   "link": "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492",
+   "source": "markets.businessinsider.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Moda sanoatida sun'iy intellekt yordamida katalog suratlarini tayyorlash tezlashishi, xarajatlar qisqarishi va qaytarib berish holatlari kamayishi mumkin.",
+   "image": "https://ml.globenewswire.com/Resource/Download/9638fbbb-d782-41fb-9b9d-aaa30d7a22f2/black-forest-labs-4630298.jpg",
+   "domains": [
+    "markets.businessinsider.com",
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492",
+    "https://www.wired.com/tag/ai-lab/",
+    "https://finance.yahoo.com/quote/PL/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796220122.6615891,
+   "title": "Ora 75 million dollar investitsiya jalb qildi",
+   "text": "Sun’iy intellekt agentlari uchun infratuzilma yaratuvchi Ora kompaniyasi Sequoia, Index va Bessemer’dan 75 million dollar mablag‘ oldi va uning qiymati 435 million dollarga yetdi.",
+   "orig_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Agentlar trafigining o'sishi internet xizmatlarini sun'iy intellekt uchun moslashtirishni talab qilishi va korxonalar uchun yangi infratuzilma yechimlarini ommalashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "https://finance.yahoo.com/technology/ai/articles/ora-raises-75m-adapt-internet-130500461.html",
+    "https://finance.yahoo.com/news/collab-capital-co-founded-jewel-201718004.html"
+   ],
+   "videos": []
   }
  ]
 }
