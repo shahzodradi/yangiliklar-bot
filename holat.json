@@ -286,7 +286,8 @@
   "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/": 1796187799.4990814,
   "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/": 1796187799.4990814,
   "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/": 1796187799.4990814,
-  "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/": 1796191273.556909
+  "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/": 1796191273.556909,
+  "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901": 1796194948.4992576
  },
  "fails": 0,
  "sent": [
@@ -874,6 +875,11 @@
    "t": 1796191273.556909,
    "title": "From Lyrics to the Big Screen: How AI Is Redefining Music Video Creation for Independent Artists",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796194948.4992576,
+   "title": "1BFS announces jury members for the world’s largest prize of its kind, worth $1 million",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -3217,6 +3223,30 @@
     "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/",
     "https://finance.yahoo.com/technology/ai/articles/perfect-corp-introduces-brand-ai-130000756.html",
     "https://finance.yahoo.com/technology/ai/articles/perfect-corp-launches-ai-mv-110000993.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796194948.4992576,
+   "title": "1BFS eng yirik sun'iy intellekt kino mukofoti hakamlar hay'atini e'lon qildi",
+   "text": "1BFS dunyodagi eng yirik sun'iy intellekt kino mukofoti uchun hakamlar hay'ati a'zolarini rasman e'lon qildi. Mukofot jamg'armasi 1 million dollarni tashkil etadi.",
+   "orig_title": "1BFS announces jury members for the world’s largest prize of its kind, worth $1 million",
+   "link": "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901",
+   "source": "zawya.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan filmlar va kontent industriyasida raqobat kuchayishi hamda ijodkorlar uchun yangi imkoniyatlar ochilishi mumkin. Bunday loyihalar kinoteatrlar va prokat bozorida moliyaviy xatarlarga duch kelishi hamda investitsiyalar oqimini o'zgartirishi ehtimoli bor.",
+   "image": "https://media.zawya.com/prod/images/gm_preview/e3da68cf7b4b-he-saeed-aleter-2.jpg",
+   "domains": [
+    "zawya.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901",
+    "https://www.yahoo.com/entertainment/movies/articles/china-first-ai-generated-film-184405359.html",
+    "https://finance.yahoo.com/technology/ai/articles/emerald-ai-raises-150-million-131500249.html"
    ],
    "videos": []
   }
