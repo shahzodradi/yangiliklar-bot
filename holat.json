@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://biz.heraldcorp.com/article/10945468": 1795402969.9109964,
-  "https://www.cbc.ca/news/canada/toronto/brampton-venture-zone-matching-students-with-businesses-for-ai-adoption-9.7432057": 1795402969.9109964,
-  "https://thedroidguy.com/gemini-generate-edit-images-1295475": 1795402969.9109964,
   "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/": 1795413691.5492532,
   "https://brandequity.economictimes.indiatimes.com/news/digital/elo-elo-group-launches-dolphin-ai-film-studio-at-iffi-2026/136093103": 1795420870.630156,
   "https://www.msn.com/en-us/entertainment/movies/ai-films-from-kerala-to-andaman-islands-win-google-flow-filmathon/ar-AA2i1nd4": 1795425005.360213,
@@ -312,15 +309,13 @@
   "https://menafn.com/1112053870/Hailuo-AI-Pricing-Explained-Which-Plan-Gives-The-Most-Video-Per-Dollar-Going-Into-2027": 1796266961.1690319,
   "https://www.techrepublic.com/article/adobe-firefly-vs-runway/": 1796266961.1690319,
   "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/": 1796266961.1690319,
-  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch": 1796266961.1690319
+  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch": 1796266961.1690319,
+  "https://www.msn.com/en-us/entertainment/music/ai-generated-track-wins-south-korean-tv-music-competition-beating-new-singles-from-illit-and-txt/ar-AA2iJRNS": 1796270473.3192384,
+  "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/": 1796270473.3192384,
+  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": 1796270473.3192384
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795921831.7108817,
-   "title": "The Chicks, Willie Colón and Carl Craig among the artists that have joined Suno class action",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1795935946.5680819,
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -1055,6 +1050,21 @@
    "t": 1796266961.1690319,
    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
    "soha": "AI"
+  },
+  {
+   "t": 1796270473.3192384,
+   "title": "AI-generated track wins South Korean TV music competition, beating new singles from ILLIT and TXT",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796270473.3192384,
+   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+   "soha": "AI"
+  },
+  {
+   "t": 1796270473.3192384,
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1062,132 +1072,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796094284.5835202,
-   "title": "Anthropic Claude shifrlash zaifligini aniqladi",
-   "text": "Tadqiqotchi Nadim Kobeissining ma'lum qilishicha, Anthropic'ning Claude modeli post-kvant shifrlash tizimlarida potentsial zaiflikni topdi.",
-   "orig_title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-   "link": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Nadim Kobeissi",
-     "lavozim": "kriptografiya tadqiqotchisi",
-     "fikr": "Topilgan natija muhim, biroq u internetdagi eng qadimiy shifrlash usullaridan biri bo'lgan RSAga hamda Bitcoin va Ethereum kabi asosiy kriptovalyutalarga tahdid solmaydi.",
-     "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-     "domain": "the-decoder.com"
-    },
-    {
-     "kim": "Jack Cable",
-     "lavozim": "Cogniton xavfsizlik tadqiqotchisi",
-     "fikr": "Barcha keng qo'llaniladigan shifrlash usullari hozircha xavfsiz bo'lib qolmoqda, shuning uchun bu natija bugungi tarmoqlar xavfsizligi uchun emas, uzoq muddatli rejalashtirish uchun muhimdir.",
-     "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Kvant kompyuterlariga bardosh berishga mo'ljallangan shifrlashdagi zaiflikning sun'iy intellekt yordamida aniqlanishi kelajakdagi xavfsizlik standartlarini qayta ko'rib chiqish va uzoq muddatli kriptografik turg'unlikni rejalashtirish ishlarini tezlashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-   "domains": [
-    "the-decoder.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
-   ],
-   "videos": [
-    [
-     "https://x.com/kaepora/status/2127356379153211694",
-     "X"
-    ],
-    [
-     "https://x.com/kaepora/status/2127377768606232665",
-     "X"
-    ],
-    [
-     "https://x.com/jackhcable/status/2127400925505474972",
-     "X"
-    ],
-    [
-     "https://x.com/sweis/status/2126956656768799014",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796094284.5835202,
-   "title": "OpenAI sun'iy intellekt taraqqiyotini cheklashga chaqirdi",
-   "text": "OpenAI rahbarlari Sem Altman va Greg Brokman superintellektni rivojlantirishda umumiy standartlar va cheklovlar o'rnatish zarurligini ta'kidladilar.",
-   "orig_title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt taraqqiyotini sekinlashtirish va chegaralarni belgilash bo'yicha qo'shma chaqiruvlar kelgusida umumiy xavfsizlik standartlarini ishlab chiqish hamda sanoatdagi raqobat muhitini o'zgartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
-   "domains": [
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796094284.5835202,
-   "title": "SpaceXSI Cursor'ni Grok Build brendi ostida birlashtirdi",
-   "text": "SpaceXSI Cursor va o'zining AI dasturlash vositalarini yangi Grok Build brendi ostida birlashtirib, yangilangan Agents Window oynasini taqdim etdi.",
-   "orig_title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-   "link": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Cursor va mavjud sun'iy intellekt mahsulotlarining Grok Build nomi ostida birlashtirilishi korporativ sun'iy intellekt bozorida raqobatning keskinlashishiga va obuna mahsulotlari orqali barqaror daromad oqimining shakllanishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-    "https://finance.yahoo.com/technology/ai/articles/spacex-created-subscription-bundles-combine-143324708.html",
-    "https://finance.yahoo.com/technology/ai/articles/spacex-releases-grok-4-5-165500174.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796094284.5835202,
-   "title": "OpenAI modeli tarixiy sirni ochdi",
-   "text": "OpenAI'ning eng yangi modeli 1808 yilgi anonim eskiz muallifi bo'lgan fransuz zodagonini topishga muvaffaq bo'ldi.",
-   "orig_title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Mark Humphries",
-     "lavozim": "tarix professori",
-     "fikr": "Bu natija sun'iy intellekt modellarining matematika va kodlash kabi aniq bo'lmagan sohalarda ham yutuqlarga erishish salohiyatini ko'rsatadi.",
-     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-     "domain": "techcrunch.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt modellarining tarixiy arxivlar va murakkab ma'lumotlar bazalarini tahlil qilishda inson imkoniyatlaridan tezroq natija ko'rsatishi ilmiy-tadqiqot ishlarini olib borish usullarini tubdan o'zgartirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "https://tech.yahoo.com/ai/apple-intelligence/articles/walmart-pulls-apple-pay-app-221900657.html",
-    "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-calls-222536700.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796097680.7857366,
    "title": "Xalqaro AI kino tanlovida ikkita mo‘g‘ulistonlik ijodkor g‘olib bo‘ldi",
@@ -3642,6 +3526,74 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796270473.3192384,
+   "title": "AI treki Janubiy Koreya televideniye musiqiy tanlovida g'olib chiqdi",
+   "text": "Sun'iy intellekt yordamida yaratilgan trek Janubiy Koreyadagi mashhur TV musiqiy musobaqasida g'olib bo'lib, yangi singllarni ortda qoldirdi va san'at olamida muhokamalarga sabab bo'ldi.",
+   "orig_title": "AI-generated track wins South Korean TV music competition, beating new singles from ILLIT and TXT",
+   "link": "https://www.msn.com/en-us/entertainment/music/ai-generated-track-wins-south-korean-tv-music-competition-beating-new-singles-from-illit-and-txt/ar-AA2iJRNS",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Musiqa bozorida sun'iy intellekt yordamida yaratilgan treklar jonli ijrochilar va mashhur guruhlar bilan raqobatda ustun kelishi va kelgusida chartlarda sun'iy intellekt mahsulotlarining ulushi ortishi mumkin.",
+   "image": null,
+   "domains": [
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://sports.yahoo.com/articles/bishop-carroll-girls-track-wins-110000794.html",
+    "https://sports.yahoo.com/articles/live-stream-south-africa-vs-234500233.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796270473.3192384,
+   "title": "Haker Jorj Hotz sun'iy intellekt undan aqlliroq ekanini tan oldi",
+   "text": "Taniqli haker Jorj Hotz Astra 6.2 va Gemini Neon kabi zamonaviy AI modellari kod yozishda undan o'zib ketganini va vazifalarni tezda bajarishini e'tirof etdi.",
+   "orig_title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt imkoniyatlari inson imkoniyatlaridan o'zib borishi dasturiy ta'minotni ishlab chiqish tezligini oshirishi va kelgusida texnologik xavfsizlik hamda foydalanish erkinligi bo'yicha muhokamalarni kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave-1200x692.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "https://techcrunch.com/2026/07/13/should-ai-help-you-get-away-with-killing-your-spouse/",
+    "https://www.wired.com/story/ai-isnt-smarter-than-a-baby-yet/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796270473.3192384,
+   "title": "Perplexity avtonom AI haker hujumini aniqladi",
+   "text": "Perplexity xavfsizlik tizimi Cairn ochiq manbali vositasidan foydalangan holda tokenlarni o'g'irlashga urinish bilan bog'liq avtonom kiberhujumni fosh qildi.",
+   "orig_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyalar va sun'iy intellekt infratuzilmalariga qaratilgan avtomatlashtirilgan kiberhujumlar ko'payishi xavfsizlik xizmatlari uchun yangi qiyinchiliklarni keltirib chiqarishi va himoya choralarini kuchaytirishni talab qilishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "https://tech.yahoo.com/ai/claude/articles/claude-coming-wrist-near-214555137.html",
+    "https://tech.yahoo.com/ai/apple-intelligence/articles/apples-next-attempt-improve-siri-120000345.html"
+   ],
+   "videos": []
   }
  ]
 }
