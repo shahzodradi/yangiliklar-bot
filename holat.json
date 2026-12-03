@@ -314,7 +314,13 @@
   "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/": 1796270473.3192384,
   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": 1796270473.3192384,
   "https://openai.com/index/the-demand-for-frontier-intelligence": 1796274347.9323263,
-  "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796274347.9323263
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796274347.9323263,
+  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": 1796277673.7103047,
+  "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/": 1796277673.7103047,
+  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": 1796277673.7103047,
+  "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/": 1796277673.7103047,
+  "https://www.jsonline.com/press-release/story/276226/svgmaker-enables-seamless-ai-editing-and-image-conversion-into-editable-svgs-without-leaving-figma-or-chatgpt/": 1796277673.7103047,
+  "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": 1796277673.7103047
  },
  "fails": 0,
  "sent": [
@@ -1076,6 +1082,36 @@
   {
    "t": 1796274347.9323263,
    "title": "Joint statement on transition to post-quantum cryptography",
+   "soha": "AI"
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "soha": "AI"
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "soha": "AI"
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "soha": "AI"
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+   "soha": "AI"
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "SVGMaker Enables Seamless AI Editing and Image Conversion into Editable SVGs Without Leaving Figma or ChatGPT",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
    "soha": "AI"
   }
  ],
@@ -3452,6 +3488,159 @@
     "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "https://sg.news.yahoo.com/anthropic-others-support-us-post-040539591.html",
     "https://tech.yahoo.com/ai/gemini/articles/amazon-dropped-record-discounts-entire-182416895.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "OpenAI va SpaceX yangi kelishuvi",
+   "text": "OpenAI va SpaceX o'rtasidagi kelishuvdan so'ng kompaniya Cursor bo'yicha cheklovlarni bekor qildi.",
+   "orig_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mazkur bitim bozor raqobatini kuchaytirib, yetakchi kompaniyalarning o'zaro hamkorligini kengaytirishi mumkin. Shuningdek, kelgusida kutilayotgan IPO jarayonlarida moliyaviy institutlar bilan muzokaralarda shartlar o'zgarishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+   "domains": [
+    "techcrunch.com",
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "https://uk.finance.yahoo.com/news/anthropics-ipo-came-demands-caught-153910562.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/sama/status/2075982617976230043",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "OpenAI chiqindilari bo'yicha shikoyat",
+   "text": "Birlashgan Millatlar Tashkilotiga kiritilgan shikoyatda OpenAI emissiyalari 2030 yilga borib o'rta hajmli davlat darajasiga yetishi mumkinligi taxmin qilingan.",
+   "orig_title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Ana Valdivia",
+     "lavozim": "AI, hukumat va siyosat bo'yicha o'qituvchi",
+     "fikr": "Sun'iy intellektning atrof-muhitga ta'siri uning infratuzilmasi bilan bog'liq.",
+     "url": "https://uk.news.yahoo.com/remarkable-responsibility-lawyers-demand-openai-050212454.html",
+     "domain": "uk.news.yahoo.com"
+    }
+   ],
+   "effect": "Mazkur shikoyat yirik texnologiya kompaniyalarining ekologik shaffofligini oshirishga va ma'lumotlar markazlarini qurish jarayonlarida qat'iyroq cheklovlar joriy etilishiga olib kelishi mumkin.",
+   "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/191:100/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
+   "domains": [
+    "wired.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "https://uk.news.yahoo.com/remarkable-responsibility-lawyers-demand-openai-050212454.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "Berni Sanders AI'ni milliy favqulodda holat deb e'lon qildi",
+   "text": "Senator sun'iy intellekt bo'yicha insoniyat uchun fojianing oldini olishga chaqirib, uni milliy favqulodda holat deb atadi.",
+   "orig_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu tashabbus kelgusida sun'iy intellekt sohasidagi davlat nazoratini kuchaytirishi va yirik kompaniyalarning yangi ishlanmalarni joriy etish sur'atlarini vaqtincha sekinlashtirishiga sabab bo'lishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "https://www.yahoo.com/news/politics/articles/bernie-sanders-declares-national-emergency-223656481.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/SenSanders/status/2128197483276726560",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "Yangi benchmark ilg'or modellar zaifligini ko'rsatdi",
+   "text": "O'tkazilgan yangi testlar bugungi kundagi eng ilg'or sun'iy intellekt modellarining o'z-o'zini yaxshilash borasidagi ba'zi kutilmagan zaif tomonlarini fosh qildi.",
+   "orig_title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+   "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Hozirgi modellarning o'z-o'zini yaxshilash qobiliyati cheklangani xavfsizlik borasidagi xavotirlarni vaqtincha pasaytirishi, shuningdek, kelgusida xavfsizlik standartlarini umumiy ochiq platformalarga o'tkazishga turtki berishi mumkin.",
+   "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/191:100/w_1280,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
+   "domains": [
+    "wired.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "https://markets.businessinsider.com/news/stocks/inflection-ai-post-training-of-nvidia-nemotron-3-super-matches-and-exceeds-safety-scores-of-industry-leading-closed-models-1036812072"
+   ],
+   "videos": [
+    [
+     "https://x.com/EvanHub/status/2097497037956891126",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "SVGMaker Figma va ChatGPT uchun taqdim etildi",
+   "text": "SVGMaker vositasi Figma va ChatGPT ichida sun'iy intellekt yordamida SVG yaratish hamda tahrirlash imkonini beradi.",
+   "orig_title": "SVGMaker Enables Seamless AI Editing and Image Conversion into Editable SVGs Without Leaving Figma or ChatGPT",
+   "link": "https://www.jsonline.com/press-release/story/276226/svgmaker-enables-seamless-ai-editing-and-image-conversion-into-editable-svgs-without-leaving-figma-or-chatgpt/",
+   "source": "jsonline.com",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ushbu integratsiya dizaynerlar va foydalanuvchilarning ish jarayonini sezilarli darajada tezlashtirib, platformalar o'rtasidagi raqobat muhitini o'zgartirishi va foydalanuvchilar sonining ortishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/quote/FIG/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796277673.7103047,
+   "title": "Google qidiruv va AI rejimida veb-saytlarni topishni osonlashtirdi",
+   "text": "Google foydalanuvchilarga o'zlarining sevimli veb-saytlarini qidiruv va AI rejimida tezroq topish imkonini beruvchi yangilanishlarni taqdim etdi.",
+   "orig_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Mazkur yangilanish foydalanuvchilarga o'zlari yoqtirgan veb-saytlar kontentini tezroq topish imkonini berib, mediakompaniyalar va nashriyotlarning qidiruv tizimidan keladigan trafigini barqaror saqlashiga yordam berishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "https://tech.yahoo.com/ai/gemini/articles/google-launches-data-tools-amid-230945178.html"
    ],
    "videos": []
   }
