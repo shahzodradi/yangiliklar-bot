@@ -306,30 +306,16 @@
   "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/": 1796234478.3306642,
   "https://daryo.uz/2026/12/02/ozbekistonda-18-5-mingga-yaqin-informatika-oqituvchisining-suniy-intellekt-boyicha-malakasi-oshiriladi/": 1796238225.5898213,
   "https://daryo.uz/2026/12/02/nasa-saratonni-organuvchi-suniy-intellekt-yaratdi/": 1796238225.5898213,
-  "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/": 1796238225.5898213
+  "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/": 1796238225.5898213,
+  "https://www.techrepublic.com/article/news-pika-enact-vs-google-veo/": 1796266961.1690319,
+  "https://www.techloy.com/pollo-ai-vs-higgsfield-which-is-better-for-cinematic-marketing-videos/": 1796266961.1690319,
+  "https://menafn.com/1112053870/Hailuo-AI-Pricing-Explained-Which-Plan-Gives-The-Most-Video-Per-Dollar-Going-Into-2027": 1796266961.1690319,
+  "https://www.techrepublic.com/article/adobe-firefly-vs-runway/": 1796266961.1690319,
+  "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/": 1796266961.1690319,
+  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch": 1796266961.1690319
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795892685.7835941,
-   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1795892685.7835941,
-   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-   "soha": "AI"
-  },
-  {
-   "t": 1795892685.7835941,
-   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-   "soha": "AI"
-  },
-  {
-   "t": 1795892685.7835941,
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "soha": "AI"
-  },
   {
    "t": 1795921831.7108817,
    "title": "The Chicks, Willie Colón and Carl Craig among the artists that have joined Suno class action",
@@ -1038,6 +1024,36 @@
   {
    "t": 1796238225.5898213,
    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+   "soha": "AI"
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Pika Enact and Google Veo: Two Different Visions for AI Video Creation",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Pollo AI vs Higgsfield: Which Is Better for Cinematic Marketing Videos?",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Hailuo AI Pricing Explained: Which Plan Gives The Most Video Per Dollar Going Into 2027",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Adobe Firefly vs Runway: Which Is Better in 2026?",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+   "soha": "AI"
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
    "soha": "AI"
   }
  ],
@@ -3492,6 +3508,140 @@
     "https://www.yahoo.com/news/science/articles/anthropic-mathematician-claims-solved-167-163008883.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Pika Enact va Google Veo: AI video yaratish bo'yicha ikki xil yondashuv",
+   "text": "Pika Enact jonli AI video yo'nalishini oldindan ko'rsatib bersa, Google Veo Flow dasturida qisqa kliplarni generatsiya qiladi.",
+   "orig_title": "Pika Enact and Google Veo: Two Different Visions for AI Video Creation",
+   "link": "https://www.techrepublic.com/article/news-pika-enact-vs-google-veo/",
+   "source": "techrepublic.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video yaratish imkoniyatlarining kengayishi kontent ishlab chiqaruvchilar uchun raqobatni kuchaytirishi va yuqori sifatli vizual mahsulotlar tayyorlashni osonlashtirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/youtube-incorporates-google-veo-ai-131108003.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Pollo AI va Higgsfield: Kinematik marketing videolari uchun qaysi biri yaxshiroq?",
+   "text": "Kamera va linza boshqaruvidan tortib mahsulot mos yozuvlari va kampaniya aktivlarigacha bo'lgan imkoniyatlar taqqoslandi.",
+   "orig_title": "Pollo AI vs Higgsfield: Which Is Better for Cinematic Marketing Videos?",
+   "link": "https://www.techloy.com/pollo-ai-vs-higgsfield-which-is-better-for-cinematic-marketing-videos/",
+   "source": "techloy.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kichik biznes va marketing jamoalari uchun sun'iy intellekt vositalarining takomillashuvi reklama kampaniyalarini boshqarishni optimallashtirishi hamda vaqt va xarajatlarni qisqartirishi ehtimoli bor.",
+   "image": "https://images.unsplash.com/photo-1633311905139-7b6088a69e33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fGFpJTIwbWFrZXRpbmd8ZW58MHx8fHwxNzk2MjA0MjY0fDA&ixlib=rb-4.1.0&q=80&w=2000",
+   "domains": [
+    "techloy.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.techloy.com/pollo-ai-vs-higgsfield-which-is-better-for-cinematic-marketing-videos/",
+    "https://www.businessinsider.com/small-business-marketing-benefits-downsides-ai-tools-2026-10"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Hailuo AI narxlari: Qaysi reja eng ko'p video beradi",
+   "text": "Hailuo AI video generatorining yangi rejalari va foydalanuvchilarga taqdim etadigan imkoniyatlari ko'rib chiqildi.",
+   "orig_title": "Hailuo AI Pricing Explained: Which Plan Gives The Most Video Per Dollar Going Into 2027",
+   "link": "https://menafn.com/1112053870/Hailuo-AI-Pricing-Explained-Which-Plan-Gives-The-Most-Video-Per-Dollar-Going-Into-2027",
+   "source": "menafn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Video yaratish platformalarida narxlar va tarif rejalarining raqobatbardosh bo'lishi ijodkorlar uchun xarajatlarni kamaytirib, ilg'or texnologiyalardan foydalanish imkoniyatini oshirishi mumkin.",
+   "image": "https://menafn.com/includes/img/logo.jpg",
+   "domains": [
+    "menafn.com"
+   ],
+   "urls": [
+    "https://menafn.com/1112053870/Hailuo-AI-Pricing-Explained-Which-Plan-Gives-The-Most-Video-Per-Dollar-Going-Into-2027"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Adobe Firefly va Runway: Qaysi biri yaxshiroq",
+   "text": "Kichik biznes uchun eng yaxshi variantni topish maqsadida AI video generatsiyasi, narxlar va tahrirlash vositalari taqqoslandi.",
+   "orig_title": "Adobe Firefly vs Runway: Which Is Better in 2026?",
+   "link": "https://www.techrepublic.com/article/adobe-firefly-vs-runway/",
+   "source": "techrepublic.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Dasturiy ta'minot va sun'iy intellekt gigantlarining strategik hamkorligi professional video ishlab chiqarish bozorida yangi standartlarni belgilab, ijodkorlar uchun imkoniyatlarni kengaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/adobe-adbe-partners-runway-expand-150942723.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Google Gemini 4 Live real vaqt rezidensiyali ovozli modellarini taqdim etdi",
+   "text": "Google Gemini 4 Live va Gemini 4 Live Translate modellarini ishga tushirdi, u o'zidan oldingisidan uch barobar tezroq ishlaydi.",
+   "orig_title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+   "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Real vaqt rejimida ishlovchi ovozli modellar va tarjima vositalarining takomillashuvi foydalanuvchilar uchun muloqot va axborot olish jarayonlarini sezilarli darajada tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=9Y-bOQkXh-I",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796266961.1690319,
+   "title": "Google yangi Gemini 4 ovozli modeli yanada tezroq ishlaydi",
+   "text": "Google kompaniyasi o'zining yangi Gemini 4 Live ovozli modelini taqdim etdi va u real vaqt rejimida tezroq javob qaytaradi.",
+   "orig_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Aqlli ko'zoynaklar va proaktiv video texnologiyalarining joriy etilishi imkoniyati cheklangan shaxslar uchun kundalik hayotda qo'shimcha qulayliklar yaratishi va texnologiya bozorida yangi yo'nalishni ochishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "domains": [
+    "theverge.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "https://www.forbes.com/connect/event/2026-forbes-healthcare-summit/"
+   ],
+   "videos": [
+    [
+     "https://x.com/NewsFromGoogle/status/2128178105520894376",
+     "X"
+    ]
+   ]
   }
  ]
 }
