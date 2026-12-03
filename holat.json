@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/": 1795413691.5492532,
   "https://brandequity.economictimes.indiatimes.com/news/digital/elo-elo-group-launches-dolphin-ai-film-studio-at-iffi-2026/136093103": 1795420870.630156,
   "https://www.msn.com/en-us/entertainment/movies/ai-films-from-kerala-to-andaman-islands-win-google-flow-filmathon/ar-AA2i1nd4": 1795425005.360213,
   "https://www.tweaktown.com/news/114783/epics-ai-megajam-contest-is-being-dominated-by-a-game-made-entirely-without-ai/index.html": 1795432009.5032444,
@@ -320,7 +319,9 @@
   "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": 1796277673.7103047,
   "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/": 1796277673.7103047,
   "https://www.jsonline.com/press-release/story/276226/svgmaker-enables-seamless-ai-editing-and-image-conversion-into-editable-svgs-without-leaving-figma-or-chatgpt/": 1796277673.7103047,
-  "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": 1796277673.7103047
+  "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": 1796277673.7103047,
+  "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648": 1796281340.7784374,
+  "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": 1796281340.7784374
  },
  "fails": 0,
  "sent": [
@@ -1113,6 +1114,16 @@
    "t": 1796277673.7103047,
    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
    "soha": "AI"
+  },
+  {
+   "t": 1796281340.7784374,
+   "title": "PRS For Music joins Koda in Danish legal action against Suno",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796281340.7784374,
+   "title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1120,102 +1131,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796104885.5195558,
-   "title": "Anthropic shifrlash standartlari buzilmaganini bildirdi",
-   "text": "Anthropic kompaniyasi muhandisi Steve Weis kriptografik xavfsizlik standartlari buzilmagani va shifrlash hali ham xavfsiz ekanini ma'lum qildi.",
-   "orig_title": "Anthropic says its AI hasn’t broken current encryption standards",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kriptografiya va kiberxavfsizlik sohasida nazariy tadqiqotlar hamda post-kvant xavfsizligini ta'minlashga qaratilgan sa'y-harakatlar yanada jadallashishi mumkin. Kelgusida sun'iy intellekt imkoniyatlari va shifrlash standartlari atrofidagi asossiz xavotirlar ilmiy jamoatchilik tomonidan tezkor tahlil qilinib, raddiyalar e'lon qilinishi ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "domains": [
-    "theverge.com",
-    "tech.yahoo.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-    "https://tech.yahoo.com/ai/claude/articles/did-anthropic-just-way-break-022019029.html",
-    "https://uk.news.yahoo.com/cryptographers-launch-group-amid-rumours-161714579.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/sweis/status/2126956656768799014",
-     "X"
-    ],
-    [
-     "https://x.com/anthropicai/status/2127538548119339339",
-     "X"
-    ],
-    [
-     "https://x.com/AndrewCurran_/status/2127127873802911864",
-     "X"
-    ],
-    [
-     "https://x.com/Vinod_MIT/status/2127039884200468856",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796104885.5195558,
-   "title": "College Board ma'lumotlar bazasiga sun'iy intellekt yordamida hujum qilindi",
-   "text": "College Board tashkiloti talabalar va mutaxassislarning shaxsiy ma'lumotlari sun'iy intellekt vositalari yordamida o'g'irlanganini tasdiqladi.",
-   "orig_title": "The College Board says SAT test taker data was breached with help from AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ta'lim muassasalari va talabalarning shaxsiy ma'lumotlarini himoya qilish tizimlari kuchaytirilishi hamda kiberxavfsizlik xavflarini erta aniqlash choralari ko'rilishi mumkin. Ochiq manbali sun'iy intellekt vositalaridan foydalangan holda uyushtiriladigan kiberhujumlar ko'payishi sababli kompaniyalar va davlat idoralari xavfsizlik choralarini jiddiylashtirishi ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-    "https://www.yahoo.com/news/us/articles/college-board-cyberattack-exposes-user-020836087.html",
-    "https://www.yahoo.com/news/us/articles/college-board-cyberattack-exposes-user-031110506.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796104885.5195558,
-   "title": "Sun'iy intellekt detektori xatosi tufayli adib ayblovdan oqlandi",
-   "text": "Caine Prize qo'mitasi muallif Simbarashe Kundizezaning ishlari sun'iy intellekt yordamida yozilmaganini qo'lyozmalar va metama'lumotlar asosida isbotlab, uni oqladi.",
-   "orig_title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-   "link": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Ellah Wakatama",
-     "lavozim": "Caine Prize qo'mitasi raisi",
-     "fikr": "AQSh jurnali mukofotni va g'olibni bulg'ashdan oldin chuqurroq tekshiruv o'tkazmagani va haqiqiy insoniy tekshiruv dalillariga tayanmagani kishini hayratda qoldiradi.",
-     "url": "https://www.bbc.com/news/articles/cm4g1rekpgnjo",
-     "domain": "bbc.com"
-    }
-   ],
-   "effect": "Adabiy mukofotlar qo'mitalari va nashriyotlar sun'iy intellekt detektorlarining xatolariga tayanib shoshma-shoshar ayblovlar qo'yishdan qochib, ijodkorlarning asarlarini chuqurroq o'rganish amaliyotiga o'tishi mumkin. Kelgusida adabiyot muassasalari yozuvchilar uchun qabul qilinadigan yozish vositalari bo'yicha aniq qoidalar va mezonlarni belgilashiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/pangram_literature.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "bbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
-    "https://www.yahoo.com/entertainment/celebrity/interviews/articles/impossible-argument-win-told-ai-090015456.html",
-    "https://www.bbc.com/news/articles/cm4g1rekpgnjo"
-   ],
-   "videos": []
-  },
   {
    "t": 1796108604.5233264,
    "title": "AI asosidagi qo'shiqning teleko'rsatuvda g'alaba qozonishi norozilik keltirib chiqardi",
@@ -3641,6 +3556,53 @@
    "urls": [
     "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
     "https://tech.yahoo.com/ai/gemini/articles/google-launches-data-tools-amid-230945178.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796281340.7784374,
+   "title": "PRS For Music Suno kompaniyasiga qarshi sudga qo'shildi",
+   "text": "PRS For Music sun'iy intellekt orqali musiqa yaratuvchi Suno kompaniyasiga qarshi Daniyaning Koda tashkiloti tomonidan boshlangan sud ishiga rasman qo'shildi.",
+   "orig_title": "PRS For Music joins Koda in Danish legal action against Suno",
+   "link": "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648",
+   "source": "musicweek.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa industriyasining sun'iy intellekt platformalariga qarshi huquqiy va sud jarayonlari kuchayishi, kompaniyalarning litsenziyalash bitimlarini tuzishga majbur bo‘lishi hamda foydalanuvchilar uchun pullik hisob raqamlari joriy etilishi kabi o‘zgarishlarga olib kelishi mumkin.",
+   "image": "https://www.musicweek.com/cimages/f8fe78d3a37ab73f24faab7c4c8ddb15.jpg",
+   "domains": [
+    "musicweek.com",
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648",
+    "https://techcrunch.com/2025/11/25/warner-music-signs-deal-with-ai-music-startup-suno-settles-lawsuit/",
+    "https://www.yahoo.com/entertainment/music/articles/umg-sony-music-file-second-171435929.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796281340.7784374,
+   "title": "Teylor Svift sun'iy intellekt musiqasiga qarshi kurashishini bildirdi",
+   "text": "Teylor Svift sun'iy intellekt yordamida yaratilgan musiqalarga nisbatan xavotir bildirib, o'z ijodini himoya qilish uchun zarur choralarni ko'rishini aytdi.",
+   "orig_title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
+   "link": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+   "source": "billboard.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "San'atkorlarning sun'iy intellekt texnologiyalariga qarshi huquqlarini himoya qilish borasidagi faolligi oshishi va raqamli platformalarda kontentni tarqatish hamda premyera qilish shartlarining o‘zgarishiga olib kelishi mumkin.",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024",
+   "domains": [
+    "billboard.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
+    "https://www.yahoo.com/entertainment/celebrity/interviews/articles/taylor-swift-talks-women-power-205152866.html",
+    "https://www.yahoo.com/entertainment/music/article/taylor-swift-releases-opalite-music-video-packed-with-cameos-from-domhnall-gleeson-graham-norton-lewis-capaldi-and-more-160936205.html"
    ],
    "videos": []
   }
