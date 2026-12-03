@@ -327,7 +327,8 @@
   "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/": 1796295819.555989,
   "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/": 1796303099.8404968,
   "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 1796303099.8404968,
-  "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/": 1796303099.8404968
+  "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/": 1796303099.8404968,
+  "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda": 1796306477.773582
  },
  "fails": 0,
  "sent": [
@@ -1180,6 +1181,11 @@
    "t": 1796303099.8404968,
    "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
    "soha": "AI"
+  },
+  {
+   "t": 1796306477.773582,
+   "title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazmoqda",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -3662,6 +3668,29 @@
     "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html",
     "https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-surging-today-115848935.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796306477.773582,
+   "title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar investorlari bilan uchrashdi",
+   "text": "Davlat rahbari sohada sun’iy intellekt imkoniyatlaridan foydalanish masalalari bo‘yicha investor va tadbirkorlar bilan muloqot o‘tkazdi.",
+   "orig_title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazmoqda",
+   "link": "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda",
+   "source": "yuz.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli texnologiyalar sohasiga yirik investitsiyalar jalb qilinishi mamlakatda AT va suniy intellekt infratuzilmasini jadal rivojlantirish, shuningdek, xizmatlar eksport hajmini sezilarli darajada oshirish imkonini berishi mumkin.",
+   "image": "https://yuz.uz/file/news/a0da2537862da3cd12bf6e779336318e.jpg",
+   "domains": [
+    "yuz.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda",
+    "https://finance.yahoo.com/media-advertising/articles/tashkent-content-market-launch-february-143400868.html",
+    "https://finance.yahoo.com/economy/policy/articles/trans-caspian-enterprise-fund-hails-183000570.html"
    ],
    "videos": []
   }
