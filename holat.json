@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/": 1795435272.246094,
-  "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/": 1795435272.246094,
   "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/": 1795456990.5738983,
   "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/": 1795456990.5738983,
   "https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/": 1795456990.5738983,
@@ -326,7 +324,10 @@
   "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/": 1796292100.264662,
   "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/": 1796292100.264662,
   "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd": 1796292100.264662,
-  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/": 1796295819.555989
+  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/": 1796295819.555989,
+  "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/": 1796303099.8404968,
+  "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 1796303099.8404968,
+  "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/": 1796303099.8404968
  },
  "fails": 0,
  "sent": [
@@ -1164,6 +1165,21 @@
    "t": 1796295819.555989,
    "title": "Motional goes driverless in Las Vegas",
    "soha": "AI"
+  },
+  {
+   "t": 1796303099.8404968,
+   "title": "Uzbekistan to train nearly 18,500 computer science teachers in artificial intelligence",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796303099.8404968,
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "soha": "AI"
+  },
+  {
+   "t": 1796303099.8404968,
+   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1171,142 +1187,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796126476.7381501,
-   "title": "OpenAI va Anthropic shifrlash zaifligidan ogohlantirdi",
-   "text": "Anthropic kompaniyasining sinovdagi Claude modellari panjarali shifrlash asosidagi 14 yillik matematik muammoga hujum qildi. OpenAI tadqiqot rahbari Mark Chen xodimlarga shifrlash muammolari bo'yicha sun'iy intellektdan foydalanishni to'xtatishni buyurdi.",
-   "orig_title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-   "link": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Bilal Chughtai",
-     "lavozim": "sobiq xavfsizlik tadqiqotchisi",
-     "fikr": "Soha mutaxassislari sun'iy intellekt keltirib chiqarishi mumkin bo'lgan falokatlar bo'yicha yopiq mashg'ulotlar o'tkazmoqda.",
-     "url": "https://www.yahoo.com/news/politics/articles/openai-anthropic-rehearse-ai-disaster-142300195.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Kompaniyalarning xavfsizlik borasidagi xavotirlari kuchayishi va sun'iy intellekt sohasini tartibga solish bo'yicha siyosiy bosimlar ortishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_unintended_actions.png",
-   "domains": [
-    "the-decoder.com",
-    "tech.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
-    "https://tech.yahoo.com/ai/claude/articles/anthropic-ai-finds-flaws-encryption-040325339.html",
-    "https://www.yahoo.com/news/politics/articles/openai-anthropic-rehearse-ai-disaster-142300195.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/AnthropicAI/status/2127538548119339339",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796126476.7381501,
-   "title": "Anthropic kompaniyasining shifrlash bo'yicha yangi yutug'i e'lon qilindi",
-   "text": "Anthropic kvant kompyuterlariga qarshi ma'lumotlarni himoya qilish uchun mo'ljallangan shifrlash algoritmlari bo'yicha yangi tadqiqot natijalarini e'lon qildi.",
-   "orig_title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Tech Review",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mavjud shifrlash tizimlariga darhol xavf tug'ilmasa-da, kelgusida post-kvant xavfsizligini ta'minlash bo'yicha yondashuvlar o'zgarishi va yangi standartlarni ishlab chiqish ishlari tezlashishi mumkin.",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
-   "domains": [
-    "technologyreview.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "https://tech.yahoo.com/ai/claude/articles/anthropic-ai-breakthrough-raises-fears-091550848.html",
-    "https://tech.yahoo.com/ai/claude/articles/did-anthropic-just-way-break-022019029.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/anthropicai/status/2127538548119339339",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796130181.635356,
-   "title": "ByteDance ning CapCut ilovasi ChatGPT ga qo'shildi",
-   "text": "ByteDance kompaniyasining sun'iy intellektga asoslangan video tahrirlash vositasi ChatGPT ekotizimiga integratsiya qilindi va foydalanuvchilarga muloqot davomida video yaratish imkonini beradi.",
-   "orig_title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
-   "link": "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "AQShda TikTok va CapCut kabi ilovalarning alohida hududiy versiyalariga ajratilishi kompaniyaning xizmat ko'rsatish shartlarini o'zgartirishi hamda bozor ishtirokchilari o'rtasidagi raqobat muhitiga ta'sir ko'rsatishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/best-ai-subtitle-generator-tools-100000502.html",
-    "https://www.businessinsider.com/tiktok-owner-bytedance-plans-create-a-us-version-of-capcut-2025-7"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796130181.635356,
-   "title": "InsMelo o'zining ijodiy platformasiga yangi AI video generatorini qo'shdi",
-   "text": "Musiqa va raqamli kontent yaratishga mo'ljallangan InsMelo platformasi o'z imkoniyatlarini kengaytirib, yangi sun'iy intellekt asosidagi video generatorini taqdim etdi.",
-   "orig_title": "InsMelo Expands Its AI Creative Platform With New AI Video Generator",
-   "link": "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/",
-   "source": "theglobeandmail.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan video generatorlarining joriy etilishi kichik biznes va mustaqil ijodkorlar uchun vizual kontent yaratish jarayonini soddalashtirib, ishlab chiqarish xarajatlarini kamaytirishi mumkin.",
-   "image": "https://www.theglobeandmail.com/pf/resources/assets/meta/twitter-summary-240x240.png?d=1002",
-   "domains": [
-    "theglobeandmail.com"
-   ],
-   "urls": [
-    "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796130181.635356,
-   "title": "OpenAI ning Codex agenti brauzer va ish stolini boshqarish imkoniyatiga ega bo'ldi",
-   "text": "OpenAI kod yozish agenti Codex endi Codex Cloud ichida brauzer va ish stolini to'g'ridan-to'g'ri boshqarib, veb-ilovalarni avtonom tarzda yaratishi va sinovdan o'tkazishi mumkin.",
-   "orig_title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-   "link": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining brauzer va kompyuter ustidan to'liq nazorat o'rnatishi foydalanuvchilar uchun avtomatlashtirilgan vazifalarni bajarishni osonlashtirishi, shu bilan birga ma'lumotlar xavfsizligi va maxfiyligini ta'minlash talablarini keskin oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_3x.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-    "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-    "https://www.businessinsider.com/openai-safety-hire-people-die-lose-control-ai-paul-christiano-2026-9"
-   ],
-   "videos": [
-    [
-     "https://x.com/OpenAIDevs/status/2127535412822659537",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796133712.3403814,
    "title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
@@ -3684,6 +3564,104 @@
     "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
     "https://www.theverge.com/transportation/1048232/uber-customers-have-a-new-robotaxi-in-las-vegas",
     "https://finance.yahoo.com/technology/articles/uber-backed-motional-goes-fully-160417873.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796303099.8404968,
+   "title": "O‘zbekistonda 18,5 mingga yaqin informatika o‘qituvchisi sun’iy intellekt bo‘yicha o‘qitiladi",
+   "text": "O‘zbekistonda 2026-yil oxirigacha keng qamrovli dastur doirasida 18,5 mingga yaqin informatika o‘qituvchisining sun’iy intellekt yo‘nalishida malakasi oshiriladi.",
+   "orig_title": "Uzbekistan to train nearly 18,500 computer science teachers in artificial intelligence",
+   "link": "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "O'zbekistonda maktab o'qituvchilari va moliya mutaxassislarini sun'iy intellekt hamda xalqaro standartlar bo'yicha o'qitish dasturlari ta'lim sifatini oshirishi hamda kadrlar salohiyatini kuchaytirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/02/53fbde0b7fb43ef0f3ab849367c38bf99f7bf3cf8a7f2058afb8596596409da4.webp",
+   "domains": [
+    "daryo.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/",
+    "https://finance.yahoo.com/news/acca-enterprise-uzbekistan-partner-advance-140419646.html",
+    "https://finance.yahoo.com/news/code-org-scaling-computer-science-132000022.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796303099.8404968,
+   "title": "Yetakchi texnologiya kompaniyalari shifrlash standartlarini yangilashga chaqirmoqda",
+   "text": "Amazon, Anthropic, Apple va boshqa yirik kompaniyalar sun'iy intellekt xavflari ortib borayotgan bir paytda tizimlarda ilg'or shifrlash standartlarini tezkor joriy etishga chaqirdi.",
+   "orig_title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "George Kurtz",
+     "lavozim": "CrowdStrike bosh direktori",
+     "fikr": "Hujumlar qanchalik tez rivojlanib borayotganini hisobga olsak, kiberxavfsizlik muhiti o'zi ko'rgan eng yomon holatda.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt xavflari tufayli shifrlash standartlarini zudlik bilan yangilash zarurati kiberxavfsizlik aksiyalarining keskin o'sishiga va kompaniyalarni himoya tizimlarini tezkor kuchaytirishga majbur qilishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "https://finance.yahoo.com/technology/ai/articles/anthropic-apple-join-call-encryption-082024658.html",
+    "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/Cloudflare/status/2128331729010115041",
+     "X"
+    ],
+    [
+     "https://x.com/eastdakota/status/2128381823898337691",
+     "X"
+    ],
+    [
+     "https://x.com/eastdakota/status/2128329678633287903",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796303099.8404968,
+   "title": "AQSh agentliklari sun'iy intellektning shifrlash tizimlariga xavfi haqida ogohlantirdi",
+   "text": "NSA, CISA va ONCD sun'iy intellekt modellari zamonaviy shifrlashga yangi xavf tug'dirayotganini va post-kvant kriptografiyasiga tezkor o'tish zarurligini ma'lum qildi.",
+   "orig_title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+   "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Chris Perkins",
+     "lavozim": "Franklin Crypto rahbari",
+     "fikr": "Butun dunyo uchun post-kvant kriptografiyasi va tezkor shifrlashni o'zgartira oladigan tizimlar suvday zarur.",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Davlat idoralari va texnologiya gigantlarining ogohlantirishi raqamli xavfsizlik va kvant hisoblash bozoridagi aksiyalar narxining o'zgarishiga hamda milliy xavfsizlik tizimlarini yangi shifrlash standartlariga o'tkazishni tezlashtirishga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html",
+    "https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-surging-today-115848935.html"
    ],
    "videos": []
   }
