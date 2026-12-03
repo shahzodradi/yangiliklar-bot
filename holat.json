@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://brandequity.economictimes.indiatimes.com/news/digital/elo-elo-group-launches-dolphin-ai-film-studio-at-iffi-2026/136093103": 1795420870.630156,
   "https://www.msn.com/en-us/entertainment/movies/ai-films-from-kerala-to-andaman-islands-win-google-flow-filmathon/ar-AA2i1nd4": 1795425005.360213,
   "https://www.tweaktown.com/news/114783/epics-ai-megajam-contest-is-being-dominated-by-a-game-made-entirely-without-ai/index.html": 1795432009.5032444,
   "https://www.musicbusinessworldwide.com/eminem-co-publisher-eight-mile-style-adds-108-allegedly-infringing-ai-tracks-to-47-7m-suno-lawsuit-calling-sunos-denials-false/": 1795432009.5032444,
@@ -322,7 +321,10 @@
   "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": 1796277673.7103047,
   "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648": 1796281340.7784374,
   "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": 1796281340.7784374,
-  "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225
+  "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225,
+  "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796288562.6072674,
+  "https://openai.com/business/customer-stories/leave-a-nest": 1796288562.6072674,
+  "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/": 1796288562.6072674
  },
  "fails": 0,
  "sent": [
@@ -1125,6 +1127,21 @@
    "t": 1796284867.0868225,
    "title": "Seoul's 5060 generation jumps into AI drama and music production",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796288562.6072674,
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796288562.6072674,
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "soha": "AI"
+  },
+  {
+   "t": 1796288562.6072674,
+   "title": "Build Your Facebook Dating Profile With Instagram",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1132,113 +1149,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796112081.2567015,
-   "title": "ByteDance Seedance 3.0 videotasvir modelini taqdim etishi kutilmoqda",
-   "text": "ByteDance kompaniyasi o'zining sun'iy intellektga asoslangan Seedance video modelining yangi 3.0 avlodini dekabr oyining oxirida chiqarishga tayyorlanmoqda.",
-   "orig_title": "ByteDance reportedly plans Seedance 3.0 release in late December",
-   "link": "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
-   "source": "technode.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt orqali video va media kontent yaratish jarayonlari yanada avtomatlashib, ijodkorlar va marketing jamoalari uchun xarajatlar va sarflanadigan vaqt qisqarishi mumkin.",
-   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-   "domains": [
-    "technode.com",
-    "markets.businessinsider.com"
-   ],
-   "urls": [
-    "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/",
-    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
-    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796112081.2567015,
-   "title": "Aries Global dasturiy ta'minot kompaniyasi 500 million dollar mablag' oldi",
-   "text": "Sun'iy intellekt yordamida dasturiy ta'minot kompaniyalarini yangilovchi Aries General Catalyst'dan 500 million dollar miqdorida moliyalashtirish oldi.",
-   "orig_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Texnologiya startaplarini sotib olib, ularning mahsulotlarini sun'iy intellekt yordamida yaxshilash va daromadni tezlashtirish strategiyasi bozorda yanada ommalashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/Thibaut-and-Michael-Aries.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "https://finance.yahoo.com/markets/stocks/articles/general-catalyst-global-resilience-merger-221300347.html",
-    "https://www.businessinsider.com/federal-government-sold-anthropic-shares-sam-bankman-fried-friends-2026-10"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796112081.2567015,
-   "title": "Google sun'iy intellekt agentlari dasturiy ta'minot yaratishni o'zgartirmoqda",
-   "text": "Google Antigravity jamoasi dasturiy ta'minot muhandisligida agentlarning o'rni va ularning ta'sirini muhokama qilmoqda.",
-   "orig_title": "How agents are reshaping software engineering",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "source": "Google AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Koray Kavukcuoglu",
-     "lavozim": "DeepMind bosh texnologi",
-     "fikr": "3.5 Flash o'zining tezligi va sifati bilan kod yozish hamda agent vazifalarida barcha so'nggi rusumdagi modellardan ustun keladi.",
-     "url": "https://techcrunch.com/2026/05/19/with-gemini-3-5-flash-google-bets-its-next-ai-wave-on-agents-not-chatbots/",
-     "domain": "techcrunch.com"
-    }
-   ],
-   "effect": "Dasturiy ta'minot yaratish jarayonlarida sun'iy intellekt agentlarining o'rni oshib, murakkab va ko'p bosqichli vazifalarni bajarish tezligi yanada ortishi mumkin.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x1566.width-1300.png",
-   "domains": [
-    "blog.google",
-    "tech.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "https://tech.yahoo.com/ai/gemini/articles/google-exec-runs-windows-11-230500751.html",
-    "https://techcrunch.com/2026/05/19/with-gemini-3-5-flash-google-bets-its-next-ai-wave-on-agents-not-chatbots/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=KgLLa4WhMSo",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796112081.2567015,
-   "title": "Hugging Face ochiq kodli Olmicro gibrid modellarini e'lon qildi",
-   "text": "Hugging Face kichik va samarali bo'lgan yangi ochiq kodli Olmicro gibrid modellarini taqdim etdi.",
-   "orig_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "link": "https://huggingface.co/blog/allenai/olmicro",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kichik va tejamkor model arxitekturalarining ochiq holda taqdim etilishi akademik laboratoriyalar va mustaqil dasturchilarga cheklangan resurslar bilan ham tadqiqot olib borish imkonini berishi mumkin.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
-   "domains": [
-    "huggingface.co",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/allenai/olmicro",
-    "https://finance.yahoo.com/quote/SPSM/",
-    "https://finance.yahoo.com/quote/IAUM/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796115784.5970466,
    "title": "Soket AI 27 million dollarlik investitsiya oldi",
@@ -3603,6 +3513,77 @@
    "urls": [
     "https://www.businessinsider.com/actors-sexualized-fake-ads-promote-micro-dramas-tiktok-meta-2026-5",
     "https://finance.yahoo.com/quote/IGPT/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796288562.6072674,
+   "title": "O‘zbekistonda informatika o‘qituvchilari sun’iy intellekt bo‘yicha o‘qitiladi",
+   "text": "O‘zbekistonda 2026-yil oxirigacha qariyb 18,5 ming nafar informatika o‘qituvchisining sun’iy intellekt bo‘yicha malakasi oshiriladi.",
+   "orig_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "source": "Hugging Face",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kichik hajmli VLM modellari mobil qurilmalarda tezkor va kam energiya sarflaydigan sun’iy intellekt funksiyalarini bulutsiz, to‘g‘ridan-to‘g‘ri smartfonlarda ommalashtirishi mumkin.",
+   "image": null,
+   "domains": [
+    "huggingface.co",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "https://finance.yahoo.com/quote/AIQ/",
+    "https://finance.yahoo.com/quote/WTAI/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796288562.6072674,
+   "title": "VisionPsy2: On-device VLM modellari",
+   "text": "Hugging Face platformasida qurilmalarda ishlaydigan kichik hajmli VisionPsy2 multimodal vizual tili modeli taqdim etildi.",
+   "orig_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "link": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Avtonom AI agentlarining ishchi dasturlar bilan chuqur integratsiyalashuvi korporativ jarayonlarni tezlashtirishi va xodimlarning mayda operatsion vazifalarga sarflaydigan vaqtini qisqartirishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/business/customer-stories/leave-a-nest",
+    "https://www.theverge.com/2024/2/26/24083586/qualcomms-on-device-ai-models-will-be-hosted-on-hugging-face-and-github",
+    "https://finance.yahoo.com/technology/ai/articles/qualcomm-hugging-face-expand-relationship-203000265.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796288562.6072674,
+   "title": "Instagram va Facebook Dating integratsiyasi",
+   "text": "Meta foydalanuvchilarga yaxshiroq juftliklar topish uchun Instagram profilini Facebook Dating bilan bog‘lash imkoniyatini yaratdi.",
+   "orig_title": "Build Your Facebook Dating Profile With Instagram",
+   "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+   "source": "Meta Newsroom",
+   "soha": "AI",
+   "baho": 4,
+   "experts": [],
+   "effect": "Instagram ma’lumotlari va AI yordamchisining qo‘shilishi Facebook Dating foydalanuvchilari faolligini oshirib, Tinder va Bumble kabi onlayn tanishuv xizmatlariga nisbatan raqobatbardoshligini kuchaytirishi mumkin.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Build-Your-Facebook-Dating-Profile-with-Instagram_Header.jpg?w=1200",
+   "domains": [
+    "about.fb.com",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+    "https://tech.yahoo.com/social-media/articles/meta-announces-ai-upgrades-facebook-235220046.html",
+    "https://finance.yahoo.com/quote/META/earnings-calls/"
    ],
    "videos": []
   }
