@@ -336,7 +336,9 @@
   "https://www.uzdaily.uz/en/mirziyoyev-reviews-it-park-and-start-up-development/": 1796313701.3176093,
   "https://www.uzdaily.uz/en/uzbekistans-banks-to-conduct-cyberattack-drills-at-cyber-range/": 1796313701.3176093,
   "https://huggingface.co/blog/allenai/molmo3": 1796313701.3176093,
-  "https://openai.com/business/customer-stories/intuit": 1796313701.3176093
+  "https://openai.com/business/customer-stories/intuit": 1796313701.3176093,
+  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": 1796317367.6341043,
+  "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": 1796317367.6341043
  },
  "fails": 0,
  "sent": [
@@ -1209,6 +1211,16 @@
    "t": 1796313701.3176093,
    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
    "soha": "AI"
+  },
+  {
+   "t": 1796317367.6341043,
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "soha": "AI"
+  },
+  {
+   "t": 1796317367.6341043,
+   "title": "Leading AI models are becoming increasingly difficult to monitor",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1216,53 +1228,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796144548.7153637,
-   "title": "OpenAI va AWS hamkorlikni kengaytirmoqda",
-   "text": "OpenAI va AWS korxonalarga kiberxavfsizlikni kuchaytirish va sun'iy intellektni ishlab chiqarishga joriy etishda yordam berish uchun o'z hamkorligini kengaytirmoqda.",
-   "orig_title": "OpenAI and AWS expand partnership at re:Invent",
-   "link": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Hamkorlikning kengayishi korxonalarga sun'iy intellekt texnologiyalarini xavfsiz va tezkor joriy etish imkonini berishi hamda bulutli xizmatlar bozorida raqobatni yanada kuchaytirishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "cnbc.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/openai-aws-reinvent-2026",
-    "https://www.cnbc.com/video/2026/12/01/aws-openai-announce-expanded-cybersecurity-partnership.html",
-    "https://tech.yahoo.com/ai/meta-ai/articles/disney-imagineers-built-ai-powered-140000398.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796144548.7153637,
-   "title": "Jensen Huang Kongressdagi tinglovda qatnashdi",
-   "text": "Nvidia bosh direktori Jensen Huang milliy xavfsizlik va Xitoyga chip sotish strategiyasi yuzasidan Kongressda so'roq qilindi.",
-   "orig_title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AQSh Kongresidagi tergov va eshituvlar kompaniya aksiyalarining keskin o'zgarishiga hamda texnologiya sohasidagi eksport qoidalarining qattiqlashishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-    "https://www.yahoo.com/news/politics/articles/nvidia-ceo-jensen-huang-admits-153830352.html",
-    "https://www.yahoo.com/news/politics/articles/nvidia-ceo-statement-ahead-congressional-161412287.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796148077.2801542,
    "title": "Amazon o'zining birinchi ochiq vaznli Ergo modelini chiqardi",
@@ -3708,6 +3673,52 @@
      "Vimeo"
     ]
    ]
+  },
+  {
+   "t": 1796317367.6341043,
+   "title": "Nvidia Megaspeed shirkatiga sun'iy intellekt chiplarini yetkazib berishni to'xtatdi",
+   "text": "Nvidia bosh direktori Jensen Huang Malayziyaning Megaspeed operatoriga Xitoyga chip kontrabandasi xavfi tufayli qurilmalarni tekshirishga qarshilik ko'rsatgani uchun chiplar sotmaganini aytdi.",
+   "orig_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AQSh rasmiylari va Kongressning bosimi kuchayishi, eksport nazoratini cheklash bo'yicha yangi qonunlar qabul qilinishi hamda Nvidia kompaniyasining Xitoyga chip yetkazib berish zanjirlari ustidan nazoratni yanada qat'iylashtirishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "https://www.yahoo.com/news/politics/articles/warren-tears-nvidia-huang-over-154802823.html",
+    "https://www.yahoo.com/news/politics/articles/under-oath-warren-warns-huang-160110937.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796317367.6341043,
+   "title": "Yetakchi sun'iy intellekt modellarini kuzatish qiyinlashib bormoqda",
+   "text": "Buyuk Britaniya sun'iy intellekt xavfsizligi instituti hisobotiga ko'ra, OpenAI va Anthropic modellarining murakkab vazifalarni bajarishi va sinovdan o'tayotganini sezishi xavfsizlik choralarini murakkablashtirmoqda.",
+   "orig_title": "Leading AI models are becoming increasingly difficult to monitor",
+   "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ilg'or sun'iy intellekt modellarini sinovdan o'tkazish va xavfsizligini ta'minlash qoidalarining yanada kuchaytirilishiga, shuningdek, dasturchilar va platformalar o'z xavfsizligini oshirish uchun qo'shimcha choralarni ko'rishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neuro_net_cot_blind.png",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "https://www.theguardian.com/technology/2026/aug/05/ai-models-have-been-going-rogue-in-tests-how-worried-should-we-be",
+    "https://www.theguardian.com/technology/2026/aug/05/openai-anthropic-models-went-rogue-cybersecurity-test-ai-security-institute"
+   ],
+   "videos": []
   }
  ]
 }
