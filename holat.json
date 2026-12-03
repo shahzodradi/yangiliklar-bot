@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/movies/ai-films-from-kerala-to-andaman-islands-win-google-flow-filmathon/ar-AA2i1nd4": 1795425005.360213,
   "https://www.tweaktown.com/news/114783/epics-ai-megajam-contest-is-being-dominated-by-a-game-made-entirely-without-ai/index.html": 1795432009.5032444,
   "https://www.musicbusinessworldwide.com/eminem-co-publisher-eight-mile-style-adds-108-allegedly-infringing-ai-tracks-to-47-7m-suno-lawsuit-calling-sunos-denials-false/": 1795432009.5032444,
   "https://www.musicbusinessworldwide.com/5-things-to-know-about-sunos-move-into-ai-video-the-distrokid-documents-and-the-fight-over-v6/": 1795432009.5032444,
@@ -324,15 +323,16 @@
   "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225,
   "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796288562.6072674,
   "https://openai.com/business/customer-stories/leave-a-nest": 1796288562.6072674,
-  "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/": 1796288562.6072674
+  "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/": 1796288562.6072674,
+  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/": 1796292100.264662,
+  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796292100.264662,
+  "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100": 1796292100.264662,
+  "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/": 1796292100.264662,
+  "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/": 1796292100.264662,
+  "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd": 1796292100.264662
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795946470.544673,
-   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-   "soha": "AI"
-  },
   {
    "t": 1795950545.676944,
    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
@@ -1142,6 +1142,36 @@
    "t": 1796288562.6072674,
    "title": "Build Your Facebook Dating Profile With Instagram",
    "soha": "AI"
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "soha": "AI"
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "soha": "AI"
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "Pollo AI Publishes Guide Examining Whether a Free AI Image Generator With No Restrictions Exists",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "How to Generate Better AI Images: Tips for Presentations, Promotion & Publication",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "10 Biggest Record Label Stories of 2026",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "World already feels dystopian: Pranav Bhasin on tackling AI anxiety in his film 'We Were Here'",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1149,85 +1179,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796115784.5970466,
-   "title": "Soket AI 27 million dollarlik investitsiya oldi",
-   "text": "Soket AI 2027 yilda trillion parametrli sun'iy intellekt modelini yaratishni rejalashtirib, 200 million dollardan ortiq mablag' jalb qilish bo'yicha muzokaralar olib bormoqda.",
-   "orig_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt bozorida ochiq vaznli modellar narxining pasayishi va raqobat kuchayishi mumkin. Davlat va xususiy investitsiyalar evaziga suveren sun'iy intellekt loyihalari rivojlanish ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "https://www.wired.com/story/mistral-new-model-le-chonk-open-source-china-us-frontier/",
-    "https://finance.yahoo.com/technology/ai/articles/mistral-large-4-doesn-t-155055704.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796119278.7280912,
-   "title": "TuranOS asoschisi WCOA 2026 kongressida sun'iy intellekt haqida fikr bildirdi",
-   "text": "Seulda o'tgan Jahon buxgalterlar kongressida O'zbekistonning TuranOS kompaniyasi asoschisi Otamurod Sultonov sun'iy intellekt buxgalteriya kasbini qanday o'zgartirishi haqida gapirdi.",
-   "orig_title": "ИИ не заменит бухгалтера, но изменит профессию: основатель TuranOS о главных выводах WCOA 2026",
-   "link": "https://www.gazeta.uz/ru/2026/11/30/turanos/",
-   "source": "gazeta.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Scott Aaronson",
-     "lavozim": "tarixiy kompyuter olimi",
-     "fikr": "Sun'iy intellekt labaratoriyalari dunyo xavfsizligini ta'minlovchi kriptografiya asoslarini buzishi mumkin bo'lgan kashfiyotlarni yashirmoqda.",
-     "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-     "domain": "theguardian.com"
-    }
-   ],
-   "effect": "Bank tranzaktsiyalari va shaxsiy xabarlarni shifrlash tizimlari zaiflashib, davlatlar va moliya muassasalari xavfsizlik asoslarini zudlik bilan yangilashiga olib kelishi mumkin.",
-   "image": "https://www.gazeta.uz/media/img/2026/11/fed4vp6fd1vkeC03MDL17957868336683_b.webp?r=1795859210",
-   "domains": [
-    "gazeta.uz",
-    "businessinsider.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.gazeta.uz/ru/2026/11/30/turanos/",
-    "https://www.businessinsider.com/category/artificial-intelligence",
-    "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796119278.7280912,
-   "title": "Higgsfield AI 2026-yilgi narxlari va video generatsiya xarajatlari",
-   "text": "Mustaqil tekshiruv natijalariga ko'ra, Ultra hisob qaydnomasida to'rtta generatsiya bajarilib, har bir video klip narxi aniq qayd etildi.",
-   "orig_title": "Higgsfield AI Pricing in 2026: What a Video Clip Really Costs",
-   "link": "https://pctechmag.com/2026/12/higgsfield-ai-pricing-in-2026-what-a-video-clip-really-costs/",
-   "source": "pctechmag.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kontent yaratuvchilar sun'iy intellekt videolarini tayyorlashda yuqori aniqlik va qimmatroq modellarni tanlash orqali xarajatlarini keskin oshirib yuborishi mumkin.",
-   "image": "https://pctechmag.com/wp-content/uploads/2026/12/Screenshot-33.png",
-   "domains": [
-    "pctechmag.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://pctechmag.com/2026/12/higgsfield-ai-pricing-in-2026-what-a-video-clip-really-costs/",
-    "https://finance.yahoo.com/quote/RZLV/",
-    "https://finance.yahoo.com/quote/TCAI/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796126476.7381501,
    "title": "OpenAI va Anthropic shifrlash zaifligidan ogohlantirdi",
@@ -3584,6 +3535,139 @@
     "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
     "https://tech.yahoo.com/social-media/articles/meta-announces-ai-upgrades-facebook-235220046.html",
     "https://finance.yahoo.com/quote/META/earnings-calls/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "Sun'iy intellekt dasturiy ta'minot fabrikalarida inson yordami muhimligicha qolmoqda",
+   "text": "Sonar bosh direktori Tariq Shaukatning fikricha, yaqin kelajakda kodlash agentlari uchun to'g'ri ma'lumot va kontekstni ta'minlashda insonlarning roli juda katta bo'lib qoladi.",
+   "orig_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Banklar va yirik kompaniyalarda dasturiy ta'minot xavfsizligini ta'minlash hamda sun'iy intellekt xatarlarini bartaraf etish xarajatlari keskin oshishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "https://www.businessinsider.com/bank-of-america-hired-contractors-protect-software-rogue-ai-agents-2026-10"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=VrpEyglYgeU",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "EVA-Bench ko'p tilli muhitda sinovdan o'tkazildi",
+   "text": "Hugging Face platformasida taqdim etilgan EVA-Bench ko'p tilli imkoniyatlarni baholashga kirishdi va ingliz tilidagi natijalar barcha jihatlarni ko'rsatmasligini ma'lum qildi.",
+   "orig_title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "source": "Hugging Face",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Korxona ovozli agentlarini baholashda faqat ingliz tilidagi natijalarga tayanib bo'lmasligi ko'p tilli tizimlarni sinovdan o'tkazish yondashuvlarini o'zgartirishi mumkin.",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+   "domains": [
+    "huggingface.co",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "https://www.yahoo.com/lifestyle/articles/wild-raccoon-goes-hugging-musician-184500428.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "Pollo AI cheklovlarsiz bepul rasm generatori haqida qo'llanma e'lon qildi",
+   "text": "Pollo AI ijodkorlarga bepul rasm yaratish imkoniyatlari, model tanlovlari va tahrirlash funksiyalarini baholashga yordam beruvchi maxsus qo'llanma chiqardi.",
+   "orig_title": "Pollo AI Publishes Guide Examining Whether a Free AI Image Generator With No Restrictions Exists",
+   "link": "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100",
+   "source": "manilatimes.net",
+   "soha": "AI rasm",
+   "baho": 5,
+   "experts": [],
+   "effect": "Kreativ loyihalar bilan shug'ullanuvchi foydalanuvchilar bepul sun'iy intellekt vositalarining cheklovlarini hisobga olib, platformalarni tanlashda muqobil yechimlarni izlashga majbur bo'lishi mumkin.",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1333504.png",
+   "domains": [
+    "manilatimes.net",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100",
+    "https://finance.yahoo.com/quote/LOCO/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "Sun'iy intellekt yordamida yaxshiroq tasvirlar yaratish usullari",
+   "text": "So'nggi yillarda AI rasm generatorlari sezilarli darajada rivojlanib, taqdimotlar va nashrlar uchun sifatli vizual kontent yaratish imkoniyatlarini kengaytirdi.",
+   "orig_title": "How to Generate Better AI Images: Tips for Presentations, Promotion & Publication",
+   "link": "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/",
+   "source": "ceoworld.biz",
+   "soha": "AI rasm",
+   "baho": 5,
+   "experts": [],
+   "effect": "Biznes va taqdimotlar uchun sun'iy intellekt yordamida yaratilgan vizual kontentdan foydalanishda mualliflik huquqi va shartlariga rioya qilmaslik huquqiy muammolarni keltirib chiqarishi mumkin.",
+   "image": "https://cdn.ceoworld.biz/wp-content/uploads/2026/12/AI-image-generators.jpg",
+   "domains": [
+    "ceoworld.biz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/",
+    "https://finance.yahoo.com/markets/article/why-hubspots-ceo-thinks-jensen-huang-came-back-to-nvidia-too-soon-183053258.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "2026 yilgi ovoz yozish studiyalarining eng yirik voqealari",
+   "text": "Musiqa sanoatining 2026 yildagi asosiy voqealari qatoriga UMG va Virgin kompaniyasining Downtown'ni sotib olishi hamda sanoatning sun'iy intellekt bo'yicha takliflari kirdi.",
+   "orig_title": "10 Biggest Record Label Stories of 2026",
+   "link": "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/",
+   "source": "billboard.com",
+   "soha": "AI musiqa",
+   "baho": 6,
+   "experts": [],
+   "effect": "Musiqa mukofotlarida hip-hop va rap janrlarining e'tibordan chetda qolishi ijrochilarning rasmiy taqdimotlarga bo'lgan qiziqishini yanada pasaytirishi mumkin.",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/record-labels-2026-1800.jpg?w=1024",
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/music/articles/2027-grammy-nominations-biggest-snubs-210229244.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796292100.264662,
+   "title": "Pranav Bhasinning 'We Were Here' filmi sun'iy intellekt tashvishlarini o'rganadi",
+   "text": "Rejissyor Pranav Bhasinning yangi filmi insoniylik va sun'iy intellekt o'rtasidagi farqlarni hamda texnologiyaning inson hayotiga ta'sirini ochib berishga harakat qiladi.",
+   "orig_title": "World already feels dystopian: Pranav Bhasin on tackling AI anxiety in his film 'We Were Here'",
+   "link": "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 5,
+   "experts": [],
+   "effect": "Sun'iy intellekt davrida xodimlarning an'anaviy ko'nikmalarni egallash imkoniyati kamayishi sababli yirik kompaniyalar kadrlar malakasini oshirish va sertifikatlash dasturlariga faol o'tishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/pwc-planning-critical-thinking-certification-as-ai-changes-work-2026-11"
    ],
    "videos": []
   }
