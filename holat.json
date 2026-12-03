@@ -329,7 +329,8 @@
   "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100": 1796292100.264662,
   "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/": 1796292100.264662,
   "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/": 1796292100.264662,
-  "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd": 1796292100.264662
+  "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd": 1796292100.264662,
+  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/": 1796295819.555989
  },
  "fails": 0,
  "sent": [
@@ -1172,6 +1173,11 @@
    "t": 1796292100.264662,
    "title": "World already feels dystopian: Pranav Bhasin on tackling AI anxiety in his film 'We Were Here'",
    "soha": "AI video"
+  },
+  {
+   "t": 1796295819.555989,
+   "title": "Motional goes driverless in Las Vegas",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3668,6 +3674,30 @@
    ],
    "urls": [
     "https://www.businessinsider.com/pwc-planning-critical-thinking-certification-as-ai-changes-work-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796295819.555989,
+   "title": "Motional Las-Vegasda to‘liq haydovchisiz robotaksi xizmatini ishga tushirdi",
+   "text": "Hyundai nazoratidagi Motional kompaniyasi Uber orqali Las-Vegasda to‘liq avtonom robotaksi xizmatini boshladi.",
+   "orig_title": "Motional goes driverless in Las Vegas",
+   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Las-Vegasda robotaksi xizmatlari o‘rtasidagi raqobat kuchayishi va Uber platformasining avtonom transport bozoridagi yetakchiligi mustahkamlanishi, kelgusida esa yo‘lkira narxlarining pasayishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "https://www.theverge.com/transportation/1048232/uber-customers-have-a-new-robotaxi-in-las-vegas",
+    "https://finance.yahoo.com/technology/articles/uber-backed-motional-goes-fully-160417873.html"
    ],
    "videos": []
   }
