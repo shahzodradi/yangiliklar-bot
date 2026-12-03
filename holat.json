@@ -312,7 +312,9 @@
   "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch": 1796266961.1690319,
   "https://www.msn.com/en-us/entertainment/music/ai-generated-track-wins-south-korean-tv-music-competition-beating-new-singles-from-illit-and-txt/ar-AA2iJRNS": 1796270473.3192384,
   "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/": 1796270473.3192384,
-  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": 1796270473.3192384
+  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": 1796270473.3192384,
+  "https://openai.com/index/the-demand-for-frontier-intelligence": 1796274347.9323263,
+  "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796274347.9323263
  },
  "fails": 0,
  "sent": [
@@ -1065,6 +1067,16 @@
    "t": 1796270473.3192384,
    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
    "soha": "AI"
+  },
+  {
+   "t": 1796274347.9323263,
+   "title": "The demand for frontier intelligence",
+   "soha": "AI"
+  },
+  {
+   "t": 1796274347.9323263,
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1072,205 +1084,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796097680.7857366,
-   "title": "Xalqaro AI kino tanlovida ikkita mo‘g‘ulistonlik ijodkor g‘olib bo‘ldi",
-   "text": "Bir million AQSh dollari miqdoridagi mukofot jamg‘armasiga ega xalqaro kino tanlovida mo‘g‘ulistonlik ikki ijodkorning ishlari g‘olib deb topildi.",
-   "orig_title": "Нэг сая ам.долларын шагналын сантай олон улсын кино уралдаанд Монголын хоёр бүтээл шалгарлаа",
-   "link": "https://eagle.mn/r/Y9d2XsHxVY2",
-   "source": "eagle.mn",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Ramesh Chinnamula",
-     "lavozim": "xalqaro kino onlayn onons preview qo‘mitasi a’zosi",
-     "fikr": "Bu yilgi festival ayol kinoijodkorlarga berilgan muhim e’tibor bilan ajralib turdi.",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/india-iffi-waves-film-bazaar-112121779.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Bunday yirik xalqaro tanlovlar yosh ijodkorlarga o‘z imkoniyatlarini namoyish etish, xalqaro maydonda tanilish va yangi hamkorlik aloqalarini o‘rnatish imkoniyatini taqdim etishi mumkin.",
-   "image": "https://assets.yld.mn/organizations/12/media/x2lms80jhqk4dnszltm15p3wez/original/x2lms80jhqk4dnszltm15p3wez.jpg",
-   "domains": [
-    "eagle.mn",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://eagle.mn/r/Y9d2XsHxVY2",
-    "https://www.yahoo.com/entertainment/movies/articles/india-iffi-waves-film-bazaar-112121779.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "IT Park Uzbekistan AQSh kompaniyalari uchun sun’iy intellekt mutaxassislarini taklif qilmoqda",
-   "text": "O‘zbekiston o‘zining texnologik kadrlar salohiyatini namoyish etib, AQSh kompaniyalariga muhandislik va ma'lumotlar xizmatlari orqali sun’iy intellekt operatsiyalarini kengaytirishda yordam berishini ma'lum qildi.",
-   "orig_title": "Where U.S. Companies Will Find the Workforce Behind Their AI: IT PARK Uzbekistan Makes Its Case",
-   "link": "https://gritdaily.com/uzbekistan-ai-talent-us-companies/",
-   "source": "gritdaily.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Michael Crow",
-     "lavozim": "universitet prezidenti",
-     "fikr": "Kadrlar o‘z malakasini oshirib borgan sari kompaniyalar kelgusida yuqoriroq oylik maoshlar to‘lashiga to‘g‘ri keladi.",
-     "url": "https://www.cnbc.com/2026/09/17/us-chipmakers-face-deep-labor-shortage-samsung-micron-sound-alarm.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "Global miqyosda IT va yarimo‘tkazgichlar mutaxassislariga bo‘lgan keskin taqchillik sharoitida o‘quv dasturlari va muqobil bozorlar rivojlanishi ish haqi va kadrlar uchun raqobatni kuchaytirishi mumkin.",
-   "image": "https://gritdaily.com/wp-content/uploads/2026/11/6ef1c584-31d1-48f7-85ef-d9d5d74fcb8b.png",
-   "domains": [
-    "gritdaily.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://gritdaily.com/uzbekistan-ai-talent-us-companies/",
-    "https://www.cnbc.com/2026/09/17/us-chipmakers-face-deep-labor-shortage-samsung-micron-sound-alarm.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "O‘zbekiston va Rossiya sun’iy intellektni huquqiy tartibga solish masalalarini muhokama qildi",
-   "text": "Toshkentda bo‘lib o‘tgan ekspertlar davra suhbatida sun’iy intellektni tatbiq etish jarayonida inson huquq va erkinliklarini himoya qilish masalalari ko‘rib chiqildi.",
-   "orig_title": "Узбекистан и Россия обсудили правовые аспекты применения искусственного интеллекта и защиты ...",
-   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun’iy intellekt texnologiyalarini huquqiy jihatdan tartibga solish bo‘yicha muhokamalar kelgusida fuqarolarning raqamli huquqlarini himoya qilish mexanizmlarini kuchaytirish va xavfsizlik standartlarini ishlab chiqishga olib kelishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/d2/c0/d2c048a1-2a74-4e65-b2fb-8fcbfded2577/pravachelovekaluiza3011_20261130133711.webp",
-   "domains": [
-    "uzdaily.uz"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "OpenAI sun’iy intellektni nazorat qilish bo‘yicha umumiy standartlarni talab qilmoqda",
-   "text": "OpenAI rahbariyati superintellektni rivojlantirishda xavfsizlik kafolatlari va moslashuvchan cheklovlar o‘rnatish muhimligini ta'kidlab, nazoratni yo‘qotishdan ko‘ra loyihadan voz kechish afzalroqligini bildirdi.",
-   "orig_title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-   "link": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yetakchi laboratoriyalarning xavfsizlik standartlari va o‘qitish jarayonlarini vaqtincha to‘xtatib turishi sun’iy intellekt sohasidagi tezkor poygani biroz sekinlashtirib, xavflarni oldindan baholashga e’tibor qaratilishiga sabab bo‘lishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
-    "https://www.businessinsider.com/openai-safety-hire-people-die-lose-control-ai-paul-christiano-2026-9"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "Sun’iy intellekt matematika sohasidagi murakkab masalani yechishga yordam berdi",
-   "text": "Buyuk Britaniya Parlamentida o‘tkazilgan anjumanda olimlar sun’iy intellektning matematikadagi eng murakkab muammolarni hal qilishdagi yutuqlarini muhokama qilishdi.",
-   "orig_title": "AI has helped crack the No. 1 problem in math. What now?",
-   "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-   "source": "MIT Tech Review",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Timothy Gowers",
-     "lavozim": "matematika professori",
-     "fikr": "Riemann gipotezasi eng asosiy muammo sifatida qaragani sababli bu yo‘nalishdagi taraqqiyot o‘z yakuniga yetgan bo‘lishi mumkin.",
-     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-     "domain": "technologyreview.com"
-    }
-   ],
-   "effect": "Sun’iy intellektning matematika sohasidagi murakkab masalalarni yechishda qo‘llanilishi kelgusida tibbiyot va farmatsevtika sohalaridagi uzoq yillik muammolarni bartaraf etishga yo‘naltirilgan investitsiyalar va tadqiqotlarni keskin ko‘paytirishi mumkin.",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
-   "domains": [
-    "technologyreview.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "https://www.businessinsider.com/dad-chatgpt-tutor-helps-my-kids-get-better-grades-2026-8"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796101383.9413576,
-   "title": "Anthropic research addresses post-quantum cryptography challenges",
-   "text": "Anthropic's upcoming research focuses on systems that could power post-quantum cryptography rather than breaking currently used encryption standards.",
-   "orig_title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-   "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Jameson Lopp",
-     "lavozim": "bosh xavfsizlik direktori",
-     "fikr": "Kvant kompyuterlari kriptovalyutaga nazariy xavf tug‘diradi va bunday texnologiyaga moslashish uchun kamida yana bir o‘n yillik kerak bo‘lishi mumkin.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Kelgusida post-kvant shifrlash standartlarini yangilash zaruriyatini oshirishi va kriptovalyuta tarmoqlarini kvantga chidamli qilish jarayonini murakkablashtirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/191:100/w_1280,c_limit/113026-Abtrophic.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html",
-    "https://tech.yahoo.com/ai/claude/articles/bitcoin-quantum-safe-upgrade-faces-031545364.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/anthropicai/status/2127538548119339339",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796101383.9413576,
-   "title": "Cyber Monday 2026 brings subscription discounts for AI platforms",
-   "text": "Cyber Monday 2026 offers subscription discounts across popular AI platforms including Runway, ElevenLabs, and Adobe Firefly.",
-   "orig_title": "Cyber Monday 2026: AI deals on Grok, ElevenLabs, Runway, Canva and more",
-   "link": "https://www.msn.com/en-in/news/other/cyber-monday-2026-ai-deals-on-grok-elevenlabs-runway-canva-and-more/ar-AA2iwKos",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Ivan Drury",
-     "lavozim": "tahlillar direktori",
-     "fikr": "Mashinani hech qachon to‘liq o‘ziniki qilib bo‘lmaydi, bu aslida 30 000 dollar evaziga franshizaga qo‘shilishga o‘xshaydi.",
-     "url": "https://www.wired.com/story/tesla-cybercab-is-the-subscription-hell-they-told-you-not-to-worry-about/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Avtomobil egaligi tushunchasini o‘zgartirib, doimiy oylik to‘lovlarga asoslangan obuna modellarining avtomobil bozorida yanada ommalashishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/tesla-cybercab-is-the-subscription-hell-they-told-you-not-to-worry-about/",
-    "https://www.yahoo.com/lifestyle/articles/victoria-secret-coupon-codes-discounts-210000372.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796104885.5195558,
    "title": "Anthropic shifrlash standartlari buzilmaganini bildirdi",
@@ -3592,6 +3405,53 @@
     "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
     "https://tech.yahoo.com/ai/claude/articles/claude-coming-wrist-near-214555137.html",
     "https://tech.yahoo.com/ai/apple-intelligence/articles/apples-next-attempt-improve-siri-120000345.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796274347.9323263,
+   "title": "OpenAI iqtisodiy tadqiqotlari asosiy fikrlash modellarining o'sishini o'rganmoqda",
+   "text": "OpenAI Economic Research bizneslarda asosiy fikrlash modellaridan foydalanish qanday o'sib borayotgani va turli rollar bo'yicha qanday farqlanishini tahlil qildi.",
+   "orig_title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Katta sun'iy intellekt modellariga bo'lgan talabning keskin oshishi kelgusida tarmoq infratuzilmasiga bosimni kuchaytirishi va texnologik sohada xavfsizlik choralarini muvofiqlashtirish bo'yicha yangi muhokamalarga sabab bo'lishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://tech.yahoo.com/ai/articles/openai-published-ai-progress-meter-110000434.html",
+    "https://tech.yahoo.com/ai/claude/articles/rival-ai-leaders-push-back-100109116.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796274347.9323263,
+   "title": "Yetakchi AI kompaniyalari post-kvant kriptografiyasiga o'tishni qo'llab-quvvatlamoqda",
+   "text": "Amazon, Anthropic, Apple, Google, Microsoft va OpenAI NIST ning post-kvant kriptografiya standartlarini tezroq joriy etishga chaqiriqni qo'llab-quvvatladi.",
+   "orig_title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Post-kvant shifrlash standartlariga o'tish jarayonining tezlashishi tashkilotlar va davlat idoralarining ma'lumotlar xavfsizligini kelajakdagi kvant tahdidlaridan himoya qilish darajasini sezilarli darajada oshirishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "sg.news.yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "https://sg.news.yahoo.com/anthropic-others-support-us-post-040539591.html",
+    "https://tech.yahoo.com/ai/gemini/articles/amazon-dropped-record-discounts-entire-182416895.html"
    ],
    "videos": []
   }
