@@ -321,15 +321,11 @@
   "https://www.jsonline.com/press-release/story/276226/svgmaker-enables-seamless-ai-editing-and-image-conversion-into-editable-svgs-without-leaving-figma-or-chatgpt/": 1796277673.7103047,
   "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": 1796277673.7103047,
   "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648": 1796281340.7784374,
-  "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": 1796281340.7784374
+  "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": 1796281340.7784374,
+  "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795935946.5680819,
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "soha": "AI"
-  },
   {
    "t": 1795946470.544673,
    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
@@ -1124,6 +1120,11 @@
    "t": 1796281340.7784374,
    "title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796284867.0868225,
+   "title": "Seoul's 5060 generation jumps into AI drama and music production",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1131,29 +1132,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796108604.5233264,
-   "title": "AI asosidagi qo'shiqning teleko'rsatuvda g'alaba qozonishi norozilik keltirib chiqardi",
-   "text": "Janubiy Koreyadagi teleko'rsatuvda sun'iy intellekt yordamida yaratilgan qo'shiqning g'olib chiqishi muxlislar va sanoat vakillari o'rtasida qizg'in bahslarni keltirib chiqardi.",
-   "orig_title": "AI K-pop song's TV chart show success sparks anger",
-   "link": "https://www.thestar.com.my/tech/tech-news/2026/12/01/ai-k-pop-song039s-tv-chart-show-success-sparks-anger",
-   "source": "thestar.com.my",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan qo'shiqlarning musiqa chartlarida muvaffaqiyat qozonishi va mukofotlar uchun raqobatlashishi musiqa sanoatida mualliflik huquqi, royalti standartlari va ijrochilarning kelajagi bo'yicha qonunchilik hamda etik me'yorlarni tezlashtirishni talab qilishi mumkin.",
-   "image": "https://apicms.thestar.com.my/uploads/images/2026/12/01/4240014.jpg",
-   "domains": [
-    "thestar.com.my",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.thestar.com.my/tech/tech-news/2026/12/01/ai-k-pop-song039s-tv-chart-show-success-sparks-anger",
-    "https://www.yahoo.com/entertainment/music/articles/kpop-demon-hunters-led-billboard-204705596.html",
-    "https://www.yahoo.com/entertainment/music/articles/k-pop-albums-topped-billboard-200014792.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796112081.2567015,
    "title": "ByteDance Seedance 3.0 videotasvir modelini taqdim etishi kutilmoqda",
@@ -3603,6 +3581,28 @@
     "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
     "https://www.yahoo.com/entertainment/celebrity/interviews/articles/taylor-swift-talks-women-power-205152866.html",
     "https://www.yahoo.com/entertainment/music/article/taylor-swift-releases-opalite-music-video-packed-with-cameos-from-domhnall-gleeson-graham-norton-lewis-capaldi-and-more-160936205.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796284867.0868225,
+   "title": "Seoul vakillari AI yordamida drama va musiqa yaratishmoqda",
+   "text": "Seul shahridagi raqamli bandlik markazida 50-60 yoshli 14 kishi sunʼiy intellekt yordamida personajlar va animatsiya yaratishni oʻrganmoqda.",
+   "orig_title": "Seoul's 5060 generation jumps into AI drama and music production",
+   "link": "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yuqori marketing xarajatlari va sun'iy intellekt yordamida yaratilgan chalg'ituvchi reklamalar tufayli aktyorlar va ilovalar o'rtasida huquqiy hamda axloqiy nizolar yanada ko'payishi mumkin. Bu holat shou-biznes vakillarining obro'siga salbiy ta'sir ko'rsatib, tomoshabinlarning ishonchini pasaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/actors-sexualized-fake-ads-promote-micro-dramas-tiktok-meta-2026-5",
+    "https://finance.yahoo.com/quote/IGPT/"
    ],
    "videos": []
   }
