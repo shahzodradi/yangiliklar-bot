@@ -338,20 +338,12 @@
   "https://huggingface.co/blog/allenai/molmo3": 1796313701.3176093,
   "https://openai.com/business/customer-stories/intuit": 1796313701.3176093,
   "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": 1796317367.6341043,
-  "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": 1796317367.6341043
+  "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": 1796317367.6341043,
+  "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": 1796320879.1235495,
+  "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 1796320879.1235495
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1795971956.489895,
-   "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-   "soha": "AI"
-  },
-  {
-   "t": 1795971956.489895,
-   "title": "The backlash against AI-generated music is picking up speed. Good.: Cross",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796008158.875495,
    "title": "The Chicks say an AI song generator is illegally using their likeness",
@@ -1221,6 +1213,16 @@
    "t": 1796317367.6341043,
    "title": "Leading AI models are becoming increasingly difficult to monitor",
    "soha": "AI"
+  },
+  {
+   "t": 1796320879.1235495,
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "soha": "AI"
+  },
+  {
+   "t": 1796320879.1235495,
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1228,77 +1230,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796148077.2801542,
-   "title": "Amazon o'zining birinchi ochiq vaznli Ergo modelini chiqardi",
-   "text": "AWS kompaniyasi korxonalarni ma'lumotlarini himoya qilishga qaratilgan Ergo nomli birinchi ochiq vaznli sun'iy intellekt modelini taqdim etdi.",
-   "orig_title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Mazkur ochiq vaznli model korxonalarga ma’lumotlar maxfiyligini saqlash va bulutli xarajatlarni qisqartirish imkonini berishi mumkin. Bu holat AQShda Xitoy modellariga nisbatan cheklovlar fonida mahalliy muqobillarga talabni oshirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
-   "domains": [
-    "techcrunch.com",
-    "wired.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-    "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796148077.2801542,
-   "title": "Nvidia yangi avlod ochiq modellarini yaratish uchun laboratoriyalar bilan birlashdi",
-   "text": "Nvidia uzoq muddatli kod va bilim agentlari uchun mo'ljallangan Nemotron 4 model oilasini e'lon qildi, uning birinchi varianti tez orada chiqariladi.",
-   "orig_title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-   "link": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yangi ochiq modellar va xavfsizlik testlari korxonalarga sun’iy intellekt agentlarini o‘z infratuzilmasida xavfsizroq va samaraliroq boshqarish imkonini berishi mumkin. Bu esa bozorda ochiq arxitekturaga asoslangan yechimlar raqobatini kuchaytirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
-    "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-    "https://finance.yahoo.com/technology/article/nvidia-debuts-nemotron-4-family-of-open-ai-models-at-first-gtc-since-ceo-saga-115427724.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796148077.2801542,
-   "title": "Nvidia kosmik sun'iy intellekt tizimi Kyber Galaxy'ni namoyish etdi",
-   "text": "Nvidia kelasi yili SpaceX sun'iy yo'ldoshlari orbitasiga uchiriladigan va Vera Rubin arxitekturasiga asoslangan Kyber Galaxy tizimini taqdim etdi.",
-   "orig_title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "link": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt hisoblash quvvatlarining kosmosga olib chiqilishi tarmoq infratuzilmasini tubdan o‘zgartirishi va orbital ma’lumotlarni qayta ishlashni tezlashtirishi mumkin. Lider kompaniyalar o‘rtasidagi bunday yirik loyihalar esa yangi moliyaviy xavfsizlik va garov talablarini keltirib chiqarishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Nvidia-SpaceX-title-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-    "https://finance.yahoo.com/markets/stocks/articles/nvidia-dumps-25-intel-stake-174458095.html",
-    "https://finance.yahoo.com/markets/stocks/article/nvidias-relationship-with-spacex-is-deepening-150341549.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796151767.5716784,
    "title": "Adobe Firefly birWORKSPACE da tasvir, video va audiolarni yaratishga imkon beradi",
@@ -3719,6 +3650,56 @@
     "https://www.theguardian.com/technology/2026/aug/05/openai-anthropic-models-went-rogue-cybersecurity-test-ai-security-institute"
    ],
    "videos": []
+  },
+  {
+   "t": 1796320879.1235495,
+   "title": "Senator Elizabeth Warren Nvidia rahbariyatini tanqid qildi",
+   "text": "Senator Elizabeth Warren Nvidia bosh direktori Jensen Huangni Xitoyga chip sotish, yolg'on va siyosiy aloqalar bo'yicha qattiq tanqid qildi.",
+   "orig_title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu mojaro Nvidia kompaniyasining Xitoyga chip sotish siyosati va eksport nazorati qoidalarini yanada kuchaytirishga olib kelishi mumkin. AQSh parlamenti va hukumati sun'iy intellekt texnologiyalarining Xitoy harbiylari qo'liga o'tib ketishining oldini olish uchun qattiqroq cheklovlar joriy etishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "https://www.yahoo.com/news/politics/articles/under-oath-warren-warns-huang-160110937.html",
+    "https://www.yahoo.com/news/videos/watch-elizabeth-warrens-opening-remarks-152417632.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796320879.1235495,
+   "title": "Dew brauzeri AI agentlari bilan taqdim etildi",
+   "text": "Arc brauzeriga muqobil bo'lgan Dew yangi sun'iy intellekt agentlari bilan birga hozircha faqat Mac foydalanuvchilari uchun chiqarildi.",
+   "orig_title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Arc brauzerining yopilishi va Dew kabi yangi muqobil mahsulotlarning sun'iy intellekt agentlari bilan bozorga chiqishi raqobatni yanada kuchaytirishi mumkin. Foydalanuvchilar ish jarayonini avtomatlashtiruvchi va o'z sun'iy intellekt modellarini ulash imkonini beruvchi brauzerlarga qiziqish bildirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+   "domains": [
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "https://www.wired.com/story/alternative-browsers-built-in-ai-arc-sigmaos-brave-opera/"
+   ],
+   "videos": [
+    [
+     "https://x.com/MahyadGhassemi/status/2127888372664615421",
+     "X"
+    ]
+   ]
   }
  ]
 }
