@@ -328,7 +328,10 @@
   "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/": 1796303099.8404968,
   "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 1796303099.8404968,
   "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/": 1796303099.8404968,
-  "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda": 1796306477.773582
+  "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda": 1796306477.773582,
+  "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi/": 1796310219.617923,
+  "https://www.uzdaily.uz/uz/mirziyoyev-raqamli-sohaga-20-milliard-dollar-jalb-qili%C5%9F-maqsadini-q%C3%B6ydi/": 1796310219.617923,
+  "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/": 1796310219.617923
  },
  "fails": 0,
  "sent": [
@@ -1186,6 +1189,21 @@
    "t": 1796306477.773582,
    "title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazmoqda",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796310219.617923,
+   "title": "O‘zbekistonda sun’iy intellekt 1-sinfdan boshlab o‘rgatiladi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796310219.617923,
+   "title": "Mirziyoyev raqamli sohaga 20 milliard dollar jalb qiliş maqsadini qöydi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796310219.617923,
+   "title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1193,123 +1211,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796133712.3403814,
-   "title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
-   "text": "“Obsera” platformasi Telegram’dagi 70 mingta kanal va 36 mingta guruhni monitoring qilish, audio va videomateriallardan kerakli axborotni qidirish imkonini beradi.",
-   "orig_title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
-   "link": "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu platforma davlat organlari va biznes tuzilmalariga jamoatchilik kayfiyatini tezkor o'rganish va axborot xatarlarini oldindan aniqlash imkonini berishi mumkin. Shuningdek, matnli, audio va video ma'lumotlarni tahlil qilish jarayonlari avtomatlashib, marketing va PR sohasidagi xarajatlar qisqarishi ehtimoli bor.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/01/1e0c4f152cf62c13a925f5040f5a1e51fa197cf257c0f0c8406cd3157e26a68b.webp",
-   "domains": [
-    "daryo.uz",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/",
-    "https://www.cnbc.com/select/best-credit-monitoring-services/",
-    "https://www.cnbc.com/social-media/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796137362.5589159,
-   "title": "Syam Manohar AI film uchun kumush mukofotni qo‘lga kiritdi",
-   "text": "Dubayda yashovchi rejissyor Syam Manohar sun'iy intellekt yordamida yaratilgan to‘rt daqiqalik \"KULI\" nomli qisqa metrajli filmi uchun WIF India va Google Flow Filmathon tanlovida ikkinchi o‘rinni egalladi.",
-   "orig_title": "Dubai-based filmmaker Syam Manohar wins Silver Award for AI-made short film at WIF India × Google Flow Filmathon 2026",
-   "link": "https://www.godubai.com/citylife/press_release_page.asp?pr=195338",
-   "source": "godubai.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida qisqa metrajli filmlar yaratish imkoniyatlarining kengayishi kino bozorida yangi mualliflarning paydo bo'lishiga va raqobatning kuchayishiga olib kelishi mumkin.",
-   "image": "https://www.godubai.com/citylife/press_images/195338-1.jpg",
-   "domains": [
-    "godubai.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.godubai.com/citylife/press_release_page.asp?pr=195338",
-    "https://www.yahoo.com/entertainment/movies/articles/ai-horror-short-sikkal-wins-125227823.html",
-    "https://www.yahoo.com/entertainment/movies/articles/ai-films-kerala-andaman-islands-081412610.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796137362.5589159,
-   "title": "Nvidia va SpaceX kosmik sun'iy intellekt serverlarini ishlab chiqmoqda",
-   "text": "Nvidia va SpaceX kelgusi yilda orbitaga chiqariladigan sun'iy intellekt sun'iy yo‘ldoshlari uchun 72 ta Rubin GPU va 36 ta Vera CPU ni o‘z ichiga olgan yangi Kyber Galaxy serverlarini yaratdi.",
-   "orig_title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-   "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kosmosda sun'iy intellekt ma'lumotlar markazlarining tashkil etilishi energiya ta'minoti va hisoblash quvvatlarini oshirishi mumkin, biroq orbitalarning to'lib ketishi astronomiya tadqiqotlariga salbiy ta'sir ko'rsatishi ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-    "https://www.cnbc.com/2026/11/17/stocks-moving-the-most-today-live-updates.html",
-    "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-could-nearly-double-031138891.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796137362.5589159,
-   "title": "AWS kompaniyasi Anthropic Claude modelini o‘z ma'lumotlar markazlariga joylashtirdi",
-   "text": "AWS o‘zining boshqariladigan AI Factories infratuzilmasi orqali Anthropic Claude modelini birinchi marta mijozlarning o‘z ma'lumotlar markazlarida foydalanish imkoniyatini taqdim etdi.",
-   "orig_title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining korxonalarning o'z ma'lumotlar markazlarida ishlay boshlashi xavfsizlik va maxfiylik talablarini kuchaytirib, yirik tashkilotlarning texnologiyani qabul qilish jarayonini tezlashtirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "https://finance.yahoo.com/technology/ai/article/anthropic-ipo-what-we-know-143321078.html",
-    "https://www.businessinsider.com/sc/how-lifelike-ai-became-amarillos-face-and-gateway-to-city-services"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796137362.5589159,
-   "title": "OpenAI 20 milliard dollarlik investitsiya raundini yopishda qiyinchiliklarga duch kelmoqda",
-   "text": "OpenAI kompaniyasi yuqori baholash va choraklik 13.5 milliard dollarlik yo‘qotishlar fonida 20 milliard dollarlik moliyalashtirish raundini yakunlashda qiyinchiliklarga duch kelmoqda.",
-   "orig_title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-   "link": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Investorlarning talabi pasayishi va mablag' jalb qilishdagi qiyinchiliklar kompaniyaning kelgusidagi baholanishiga hamda rejalashtirilgan aksiyalarni birlamchi ommaviy joylashtirish narxiga salbiy ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_anthropic.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-    "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-reduces-funding-target-110658413.html",
-    "https://finance.yahoo.com/technology/ai/articles/openai-justify-1-25-trillion-103000218.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796140884.64332,
    "title": "MyClaw AI platformasi ijodiy ish jarayonlari bo'yicha tanlov va vazifalarni e'lon qildi",
@@ -3693,6 +3594,90 @@
     "https://finance.yahoo.com/economy/policy/articles/trans-caspian-enterprise-fund-hails-183000570.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796310219.617923,
+   "title": "O‘zbekistonda sun’iy intellekt 1-sinfdan boshlab o‘rgatiladi",
+   "text": "Kelgusi o‘quv yilidan maktab va texnikumlardagi barcha sinflarda sun’iy intellekt bo‘yicha 4–8 soatlik darslar kiritiladi.",
+   "orig_title": "O‘zbekistonda sun’iy intellekt 1-sinfdan boshlab o‘rgatiladi",
+   "link": "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Berthold Schoene",
+     "lavozim": "Faxriy professor",
+     "fikr": "Suniy intellekt ish, muloqot va o‘rganishni o‘zgartirdi, unga qarshi cheklovlar qo‘yish pedagogik yondashuv emas.",
+     "url": "https://www.theguardian.com/education/2026/nov/19/academic-integrity-matters-but-students-shouldnt-be-penalised-for-using-ai",
+     "domain": "theguardian.com"
+    }
+   ],
+   "effect": "Ta'lim tizimida sun'iy intellektni erta yoshdan joriy etish o'quvchilarning raqamli savodxonligini oshirishi va kelgusida sohaga malakali kadrlar yetishib chiqishini ta'minlashi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/03/ffada0dd7bf994912ba7297342bb4ba0cba833b5db06f6d387f1de0eb3494979.webp",
+   "domains": [
+    "daryo.uz",
+    "finance.yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi/",
+    "https://finance.yahoo.com/quote/AIQ/",
+    "https://www.theguardian.com/education/2026/nov/19/academic-integrity-matters-but-students-shouldnt-be-penalised-for-using-ai"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796310219.617923,
+   "title": "O‘zbekistonda raqamli sohaga 20 milliard dollar jalb qilinadi",
+   "text": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazib, yangi marralarni belgiladi.",
+   "orig_title": "Mirziyoyev raqamli sohaga 20 milliard dollar jalb qiliş maqsadini qöydi",
+   "link": "https://www.uzdaily.uz/uz/mirziyoyev-raqamli-sohaga-20-milliard-dollar-jalb-qili%C5%9F-maqsadini-q%C3%B6ydi/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli sohaga jalb qilinadigan yirik investitsiyalar mamlakatda minglab yuqori daromadli ish o‘rinlari yaratilishiga va IT xizmatlari eksporti hajmi keskin oshishiga olib kelishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/dc/13/dc136efd-0b6f-44a5-8cb9-aeee955e8c84/mirziyoyevalmazar_20261203134055.webp",
+   "domains": [
+    "uzdaily.uz",
+    "cnbc.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/uz/mirziyoyev-raqamli-sohaga-20-milliard-dollar-jalb-qili%C5%9F-maqsadini-q%C3%B6ydi/",
+    "https://www.cnbc.com/2022/03/03/halftime-report-investment-committee-disclosures.html",
+    "https://sports.yahoo.com/mma/article/shavkat-rakhmonov-open-to-kamaru-usman-prove-it-fight-but-i-dont-believe-hes-going-to-accept-222853570.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796310219.617923,
+   "title": "Mistral AI avtomobil halokati fizikasiga transformer arxitekturasini tatbiq etdi",
+   "text": "Mistral AI kompaniyasining Crashtral modeli to‘qnashuv deformatsiyalarini bir necha soniyada hisoblab chiqadi.",
+   "orig_title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan yangi fizika modellarining tatbiq etilishi avtomobilsozlikda sinov vaqtini va xarajatlarini keskin qisqartirib, dizayn variantlarini tezroq sinab ko'rish imkonini berishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/mistral_ai-3.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "https://finance.yahoo.com/technology/ai/articles/deutsche-telekom-invests-100-million-141833941.html",
+    "https://finance.yahoo.com/sectors/technology/articles/luminary-launches-shift-crash-first-160000878.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=mx3PYbXOKj8",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
