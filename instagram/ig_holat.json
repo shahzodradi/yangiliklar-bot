@@ -352,9 +352,12 @@
   ],
   "Kismet (robot)": [
    "Whenever Kismet moves its head, it momentarily disables its motion detection system to avoid detecting self-motion."
+  ],
+  "Garry Kasparov": [
+   "The World Chess Championship 1984–1985 match between Kasparov and Karpov had many ups and downs and a controversial finish."
   ]
  },
- "fakt_navbat": 46,
+ "fakt_navbat": 49,
  "videos": [
   "https://www.youtube.com/watch?v=5KyifKNlY7A",
   "https://www.youtube.com/watch?v=sXiLq_3TaAI",
