@@ -338,7 +338,8 @@
   "https://timesca.com/uzbekistan-ai-industry-digital-investment/": 1796385684.571794,
   "https://www.ad-hoc-news.de/boerse/news/corporate-news/universal-music-group-stock-faces-new-suno-subpoena-fight/70632409": 1796385684.571794,
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": 1796385684.571794,
-  "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/": 1796385684.571794
+  "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/": 1796385684.571794,
+  "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/": 1796389763.570417
  },
  "fails": 0,
  "sent": [
@@ -1326,6 +1327,11 @@
    "t": 1796385684.571794,
    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
    "soha": "AI"
+  },
+  {
+   "t": 1796389763.570417,
+   "title": "iPhone’ning noodatiy sun’iy intellekt funksiyalaridan biri Samsung Galaxy smartfonlarida ham paydo bo‘lishi mumkin",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1333,80 +1339,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796216614.713305,
-   "title": "Google Deepmind Cellgemma modeli hujayra reaksiyasini bashorat qiladi",
-   "text": "Google Deepmind 564 milliondan ortiq hujayra holatlari asosida o'qitilgan, dori vositalarining ta'sirini oldindan ko'rsatuvchi ochiq Cellgemma modelini taqdim etdi.",
-   "orig_title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-   "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepmind_cellgemma.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796216614.713305,
-   "title": "Meta o'zining Muse AI agentiga ega gadjetini sotuvga chiqardi",
-   "text": "Meta AQShdagi xaridorlar uchun Muse AI agenti bilan ishlaydigan va 299 dollar turuvchi cho'ntak gadjeti Muse Charm savdosini boshladi.",
-   "orig_title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-   "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/met_muse_gadget_logo.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=iOjrbgTfgaY",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796216614.713305,
-   "title": "Janubiy Koreyada Claude foydalanuvchisining hazili politsiyani ishga soldi",
-   "text": "Foydalanuvchining Claude chatida qoldirgan portlash tahdidli hazili AQSh va Janubiy Koreya maxsus xizmatlari hamda politsiya kuchlarini harakatga keltirdi.",
-   "orig_title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-   "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/alarm_chat-1200x670.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796216614.713305,
-   "title": "Amazon yangi Trainium3SR chiplari va Ergo modelini e'lon qildi",
-   "text": "AWS re:Invent 2026 konferensiyasida o'zining tezkor Trainium3SR chiplari hamda sekundiga 2,200 tokengacha ishlaydigan Ergo modelini taqdim etdi.",
-   "orig_title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-   "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/trainium-hero-amazon-news.jpeg",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=Q4zmoZfJdEs",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1796220122.6615891,
    "title": "Black Forest Labs va Graswald AI TEXTUR 1 modelini taqdim etdi",
@@ -3736,6 +3668,29 @@
     "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
     "https://finance.yahoo.com/technology/ai/articles/bad-news-anthropic-openai-nearly-120526563.html",
     "https://finance.yahoo.com/technology/ai/articles/openai-beats-anthropic-claude-fable-065435021.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796389763.570417,
+   "title": "Samsung Galaxy smartfonlarida yangi sun’iy intellekt funksiyasi paydo bo‘lishi mumkin",
+   "text": "Samsung suratga olingan tasvirning rakursini keyinchalik o‘zgartirish imkonini beruvchi yangi sun’iy intellekt funksiyasi ustida ishlamoqda.",
+   "orig_title": "iPhone’ning noodatiy sun’iy intellekt funksiyalaridan biri Samsung Galaxy smartfonlarida ham paydo bo‘lishi mumkin",
+   "link": "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/",
+   "source": "daryo.uz",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu yangi sun’iy intellekt funksiyasi kelgusida mobil fotografiya va suratni qayta ishlash imkoniyatlarini kengaytirishi mumkin. Shuningdek, yetakchi smartfon ishlab chiqaruvchilar o‘rtasidagi raqobat yanada kuchayishi ehtimoli bor.",
+   "image": "https://gocdn.daryo.uz/og/2026/12/04/a6c9be3191565e17bacc3bfa54843c388f94748bb9f03b0da726781390f662c2.webp",
+   "domains": [
+    "daryo.uz",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/",
+    "https://tech.yahoo.com/ai/apple-intelligence/articles/blade-runner-tech-nearly-samsungs-160000468.html",
+    "https://tech.yahoo.com/apps/articles/14-popular-android-apps-shouldnt-163000391.html"
    ],
    "videos": []
   }
