@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/introducing-shirudo": 1795496904.665912,
-  "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording": 1795496904.665912,
-  "https://uk.news.yahoo.com/creators-stolen-videos-being-altered-055900393.html": 1795496904.665912,
-  "https://the-decoder.com/chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles/": 1795496904.665912,
-  "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/": 1795496904.665912,
-  "https://www.telegraphindia.com/science-tech/visualising-music-suno-turns-ai-generated-songs-into-music-videos-with-new-visuals-feature-prnt/cid/2190983": 1795500061.1673725,
   "https://www.neowin.net/news/openai-upgrades-chatgpt-to-gpt-62-but-free-users-will-have-to-wait/": 1795503849.7693202,
   "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/": 1795507278.2729535,
   "https://vc.ru/ai/3271985-luma-character-swap-insert-dream-machine": 1795514463.885317,
@@ -1293,101 +1287,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796187799.4990814,
-   "title": "Hindistonning 'Manipulators' qisqa metrajli filmi Prague sun'iy intellekt film festivalida bosh sovrinni qo'lga kiritdi",
-   "text": "Prague shahrida o'tkazilgan birinchi Cine Prague festivalida 34 mamlakatdan 80 ta qisqa metrajli film ishtirok etib, hindistonlik ijodkorlarning ishi eng yuqori mukofotga loyiq topildi.",
-   "orig_title": "Indian short Manipulators wins top prize at Prague’s new AI film festival",
-   "link": "https://www.expats.cz/czech-news/article/indian-short-manipulators-wins-top-prize-at-prague-s-new-ai-film-festival",
-   "source": "expats.cz",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Suniy intellekt yordamida yaratilgan filmlarning nufuzli mukofotlarga sazovor bo'lishi kelgusida ushbu texnologiyaning kinematografiya sohasidagi o'rnini yanada mustahkamlashi va ijodiy jarayonlarga ta'sirini oshirishi mumkin.",
-   "image": "https://www.expats.cz/images/publishing/articles/2025/04/1280_650/edison-filmhub-042025-img6039-dsc3188-ennny.webp",
-   "domains": [
-    "expats.cz",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.expats.cz/czech-news/article/indian-short-manipulators-wins-top-prize-at-prague-s-new-ai-film-festival",
-    "https://finance.yahoo.com/quote/SH/",
-    "https://www.cnbc.com/select/best-short-term-loans-for-bad-credit/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796187799.4990814,
-   "title": "Google Search Console sun'iy intellekt qidiruvi trafigini kuzatish uchun yangi funksiyalarni taqdim etdi",
-   "text": "Google Search Console'ga qo'shilgan to'rtta yangi funksiya nashrlar va brendlarga o'z kontentining AI Overviews hamda AI Mode'dagi natijalarini batafsil kuzatish imkonini beradi.",
-   "orig_title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-   "link": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Veb-sayt egalariga AI qidiruv trafigi bo'yicha aniq ma'lumotlar va yangi tahlillarning taqdim etilishi noshirlarga yo'qotilgan trafikni baholashga yordam berishi, Google uchun esa reklamalarni kengaytirish imkoniyatini yaratishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/google_synthid.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-    "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "https://www.businessinsider.com/google-ads-ai-search-overviews-mode-marketing-live-announcements-2025-5"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796187799.4990814,
-   "title": "Buyuk Britaniya sun'iy intellekt xavfsizligi instituti AI tizimlarini yaratish xavfidan ogohlantirdi",
-   "text": "Mutaxassislar sun'iy intellektning yangi tizimlarni loyihalashda o'z-o'zidan qo'llanilishi xavfsizlik choralaridan tezroq rivojlanib ketayotganini ta'kidlab, xalqaro nazoratni kuchaytirishga chaqirmoqda.",
-   "orig_title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-   "link": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Suniy intellekt imkoniyatlarining xavfsizlik choralaridan tezroq rivojlanishi kibertahdidlar va xizmatlarning izdan chiqish xavfini oshirib, xalqaro miqyosda yangi qat'iy cheklovlar va qoidalarning qabul qilinishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-    "https://www.yahoo.com/news/politics/articles/burnham-warns-ai-reaching-tipping-175520581.html",
-    "https://www.yahoo.com/news/world/articles/burnham-wants-lead-ai-security-181604730.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796187799.4990814,
-   "title": "Dubaydagi GITEX GLOBAL ko'rgazmasida AQSh va Xitoy texnologiya gigantlari bir maydonda jamlandi",
-   "text": "Dubayda boshlangan yirik texnologik tadbirda Microsoft va Nvidia kompaniyalari Xitoyning Huawei va robototexnika ishlab chiqaruvchilari bilan bir xil ko'rgazma maydonini bo'lishdi.",
-   "orig_title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
-   "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Dubayda AQSh, Yevropa va Xitoy texnologiya gigantlarining bir joyda uchrashishi global ma'lumotlar markazlari va davlat tomonidan qo'llab-quvvatlanadigan sun'iy intellekt infratuzilmasi bo'yicha raqobat hamda hamkorlik aloqalarini jonlantirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-GLOBAL-show-floor.jpg",
-   "domains": [
-    "the-decoder.com",
-    "forbes.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-    "https://www.forbes.com/connect/event/2024-forbes-under-30-summit-africa/",
-    "https://finance.yahoo.com/technology/ai/articles/mediterranean-ai-momentum-surges-gitex-073000607.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796191273.556909,
    "title": "AI vositalari mustaqil artistlarga musiqiy videolar yaratishga yordam bermoqda",
