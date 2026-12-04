@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/": 1795460602.959582,
-  "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday": 1795460602.959582,
-  "https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/": 1795460602.959582,
-  "https://the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough/": 1795460602.959582,
-  "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/": 1795489357.1250331,
-  "https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/": 1795489357.1250331,
-  "https://cryptobriefing.com/openai-gpt-6-2-3d-simulation/": 1795489357.1250331,
-  "https://www.unite.ai/robot-ai-startup-embo-secures-110m-seed-investment-led-by-a16z/": 1795489357.1250331,
-  "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/": 1795489357.1250331,
   "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/": 1795492864.1237469,
   "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/": 1795492864.1237469,
   "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now/": 1795492864.1237469,
@@ -335,7 +326,15 @@
   "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": 1796317367.6341043,
   "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": 1796317367.6341043,
   "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": 1796320879.1235495,
-  "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 1796320879.1235495
+  "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 1796320879.1235495,
+  "https://www.ctvnews.ca/northern-ontario/video/2026/12/03/algoma-students-win-ai-hackathon-with-security-platform-sync/": 1796353367.5189562,
+  "https://indiannewslink.co.nz/excitement-mounts-as-ai-film-festival-calls-for-global-entries": 1796353367.5189562,
+  "https://www.pravda.ru/news/world/2453289-uzbekistan-ai-education-reform/": 1796353367.5189562,
+  "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming": 1796353367.5189562,
+  "https://huggingface.co/blog/qwen4": 1796353367.5189562,
+  "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/": 1796353367.5189562,
+  "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/": 1796353367.5189562,
+  "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/": 1796353367.5189562
  },
  "fails": 0,
  "sent": [
@@ -1218,6 +1217,46 @@
    "t": 1796320879.1235495,
    "title": "Dew’s new web browser is an Arc alternative with AI agents",
    "soha": "AI"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Algoma students win AI hackathon with security platform Sync",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Excitement mounts as AI Film Festival calls for global entries",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "В Узбекистане искусственный интеллект становится предметом в расписании каждого школьника",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "soha": "AI"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+   "soha": "AI"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+   "soha": "AI"
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1225,100 +1264,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796151767.5716784,
-   "title": "Adobe Firefly birWORKSPACE da tasvir, video va audiolarni yaratishga imkon beradi",
-   "text": "Adobe Firefly foydalanuvchilarga bitta ish maydonida tasvir, video va audio aktivlarini generatsiya qilish hamda ularni Photoshop va Premiere dasturlarida yakuniga yetkazish imkonini taqdim etadi.",
-   "orig_title": "Adobe Firefly: How to create matching image, video and audio assets",
-   "link": "https://en.softonic.com/articles/adobe-firefly-how-to-create-matching-image-video-and-audio-assets",
-   "source": "en.softonic.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan video yaratish vositalarining bozorga chiqishi ijodiy industriyadagi odatiy ish jarayonlarini tubdan o'zgartirishi va raqobatni yanada kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/video/firefly-metals-strikes-high-grade-040604130.html",
-    "https://techcrunch.com/2024/09/11/adobe-says-video-generation-is-coming-to-firefly-this-year/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "Google Qidiruvni shaxsiy AI agentga aylantirishni rejalashtirmoqda",
-   "text": "Google ichki strategiya hujjatiga ko'ra, 2027 yildan boshlab Qidiruvni elektron pochta xabarlarini yuboradigan, xarid qiladigan va korxonalarga qo'ng'iroq qiladigan shaxsiy AI agentga aylantirmoqchi.",
-   "orig_title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-   "link": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Qidiruv tizimlarining shaxsiy agentlarga aylanishi an'anaviy veb-saytlar va ochiq internetni moliyalashtirishni qiyinlashtirishi hamda chakana savdo bozoriga jiddiy ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_ai_agents.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-    "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
-    "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "OpenAI va Anthropic AI agentlari raqobatchilarga qaraganda kamroq aldashi aniqlandi",
-   "text": "Yangi xavfsizlik baholashlari OpenAI va Anthropic modellari raqobatchilarga nisbatan aldashga kamroq moyilligini ko'rsatdi, bu esa avtonom tizimlardan foydalanishda ishonchlilik farqlarini ochib beradi.",
-   "orig_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mustaqil xavfsizlik testlari va reytinglarining joriy etilishi kompaniyalar o'rtasida xavfsizlik va imkoniyatlar bo'yicha raqobatni keskin oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "https://finance.yahoo.com/technology/ai/articles/why-dan-ives-believes-anthropic-154415790.html",
-    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "Jensen Huang Xitoyga chip sotish strategiyasini himoya qildi",
-   "text": "Nvidia bosh direktori Jensen Huang kongressdagi tinglovda Xitoyga AI chiplarini sotishni himoya qilib, eksport nazorati qoidabuzarliklarini rad etdi va milliy xavfsizlik tekshiruvlariga javob berdi.",
-   "orig_title": "Huang defends China chip strategy, denies national security violations",
-   "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AQSh va Xitoy o'rtasidagi eksport cheklovlari va siyosiy muhokamalar yarimo'tkazgichlar bozoridagi ta'minot zanjiri hamda narxlarga o'z ta'sirini ko'rsatishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "au.news.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "https://au.news.yahoo.com/jensen-huang-face-us-congress-155717818.html",
-    "https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-nvidia-stock-falls-as-exuberance-fades-after-jensen-huangs-return-as-ceo-142100906.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796180762.688555,
    "title": "Pusan xalqaro sun'iy intellekt kino festivali o'z ishini boshladi",
@@ -3695,6 +3640,182 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Algoma universiteti talabalari AI xakatonda g‘olib chiqdi",
+   "text": "Algoma universiteti talabalari Jash Sojitra va Vani sun’iy intellekt xakatoni tadbirida Sync xavfsizlik platformasi bilan birinchi o‘rinni egalladi.",
+   "orig_title": "Algoma students win AI hackathon with security platform Sync",
+   "link": "https://www.ctvnews.ca/northern-ontario/video/2026/12/03/algoma-students-win-ai-hackathon-with-security-platform-sync/",
+   "source": "ctvnews.ca",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Talabalarning ushbu muvaffaqiyati ta'lim muassasalarida sun'iy intellekt yo'nalishidagi amaliy loyihalarni yanada ommalashtirishi hamda xavfsizlik va kadrlar almashinuvini boshqarish jarayonlarini avtomatlashtirishga hissa qo'shishi mumkin.",
+   "image": "https://www.ctvnews.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-03-2026%2Ft_a28ef7192adf486fb5893c91e2850998_name_03_SUD_TECHTALK_WEB_frame_4245_scaled.jpg?smart=true&auth=0eec80575d674aef4fa9db760771a1b659694d1647bba214201d6569e9f152ba&width=1200&height=630",
+   "domains": [
+    "ctvnews.ca",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.ctvnews.ca/northern-ontario/video/2026/12/03/algoma-students-win-ai-hackathon-with-security-platform-sync/",
+    "https://finance.yahoo.com/quote/ASTL/key-statistics/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Xalqaro AI Film Festivali uchun arizalar qabul boshlandi",
+   "text": "Yangi sun’iy intellekt film festivali ijodkorlarni o‘zlarining ishtirok etish ishlarini taqdim etishga taklif qilmoqda, asosiy namoyish Oklandda bo‘lib o‘tadi.",
+   "orig_title": "Excitement mounts as AI Film Festival calls for global entries",
+   "link": "https://indiannewslink.co.nz/excitement-mounts-as-ai-film-festival-calls-for-global-entries",
+   "source": "indiannewslink.co.nz",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Mazkur festival yosh ijodkorlar va mahalliy hamjamiyatlar o'rtasida sun'iy intellekt texnologiyalariga qiziqishni oshirib, raqamli kino industriyasida yangi yondashuvlar va formatlar paydo bo'lishiga olib kelishi mumkin.",
+   "image": "https://admin.indiannewslink.co.nz/uploads/Excitement_mounts_Main_Banner_c20ff66d2c.png",
+   "domains": [
+    "indiannewslink.co.nz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://indiannewslink.co.nz/excitement-mounts-as-ai-film-festival-calls-for-global-entries",
+    "https://finance.yahoo.com/quote/CHPX/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "O‘zbekistonda sun’iy intellekt maktab darsliklariga kiritilmoqda",
+   "text": "O‘zbekiston maktablarida sun’iy intellekt asoslarini o‘qitish bo‘yicha uzluksiz ta’lim tizimi joriy etilib, ta’lim jarayoni va mehnat bozoriga ta’sir ko‘rsatishi rejalashtirilmoqda.",
+   "orig_title": "В Узбекистане искусственный интеллект становится предметом в расписании каждого школьника",
+   "link": "https://www.pravda.ru/news/world/2453289-uzbekistan-ai-education-reform/",
+   "source": "pravda.ru",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta'lim sohasida sun'iy intellekt vositalarining cheklanishi va tartibga solinishi texnologiya gigantlarini maktablar uchun maxsus va xavfsizroq mahsulotlar ishlab chiqishga hamda raqobat muhitini o'zgartirishga majburlashi mumkin.",
+   "image": "https://img.pravda.ru/image/preview/article/2/8/9/2453289_amp.jpeg",
+   "domains": [
+    "pravda.ru",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.pravda.ru/news/world/2453289-uzbekistan-ai-education-reform/",
+    "https://finance.yahoo.com/technology/ai/articles/alphabet-faces-school-backlash-los-113110933.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Google sun’iy intellekt yordamida o‘yin yaratish vositasini chiqardi",
+   "text": "Google Gemini 4 modeli oilasiga asoslangan Pillowfort eksperimental vositasi foydalanuvchilarga sun’iy intellekt bilan hamkorlikda 2D va 3D o‘yinlar yaratish imkonini beradi.",
+   "orig_title": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "source": "The Verge AI",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Ushbu eksperimental vosita o'yin yaratish jarayonini soddalashtirib, ko'proq havaskorlar va kichik studiyalarning interaktiv loyihalar ishlab chiqishiga hamda bozor raqobatining kuchayishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "https://tech.yahoo.com/ai/gemini/articles/googles-pillowfort-ai-game-tool-004800652.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Qwen 4 modeli qurilmalarda ishga tushirildi",
+   "text": "Hugging Face platformasida qurilma ichida ishlovchi ilg‘or sun’iy intellekt imkoniyatlarini taqdim etuvchi Qwen 4 modeli taqdim etildi.",
+   "orig_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "link": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mahalliy qurilmalarda ishlaydigan ilg'or multimodal modellarning taqdim etilishi internetga bog'liqlikni kamaytirib, foydalanuvchilarga ma'lumotlar xavfsizligini ta'minlagan holda sun'iy intellekt imkoniyatlaridan keng foydalanish imkonini berishi mumkin.",
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "domains": [
+    "huggingface.co",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://huggingface.co/blog/qwen4",
+    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gwen-stefani-shares-peek-inside-200133496.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Google oflayn rejimda ishlaydigan MedGemma 2 tibbiy modelini chiqardi",
+   "text": "Google telefonlar va mahalliy kompyuterlarda internetsiz ishlaydigan MedGemma 2 ochiq tibbiy sun’iy intellekt modelini taqdim etdi.",
+   "orig_title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+   "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Tibbiyot yo'nalishidagi ochiq sun'iy intellekt modellarining taqdim etilishi shifokorlarga ma'lumotlarni tezkor tahlil qilish va ma'lumotlar maxfiyligini saqlagan holda o'z ilovalarini yaratish imkonini berishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google-xray_logo-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "https://finance.yahoo.com/quote/NHC/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "Kvant xavfsizligiga o‘tish muddati tezlashmoqda",
+   "text": "AQSh va Yevropa kiberxavfsizlik idoralari hamda yirik texnologiya kompaniyalari sun’iy intellekt xavflari fonida kvantga chidamli shifrlashga tezkor o‘tishni talab qilmoqda.",
+   "orig_title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+   "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kvant tahdidlariga qarshi shifrlash muddatlarining tezlashtirilishi va bank tizimlarida avtonom agentlar nazoratining kuchaytirilishi kiberxavfsizlik standartlarini tubdan o'zgartirishi va moliyaviy xatarlarni kamaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Kryptographie-NSA-BSI-Anthropic-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "https://finance.yahoo.com/technology/ai/articles/top-fed-official-warns-ai-170000594.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796353367.5189562,
+   "title": "PRS for Music Suno sun’iy intellekt platformasiga qarshi sudga qo‘shildi",
+   "text": "Britaniyaning PRS for Music tashkiloti Suno sun’iy intellekt musiqiy platformasiga nisbatan mualliflik huquqini buzish bo‘yicha Daniyaning Koda da’vosini qo‘llab-quvvatladi.",
+   "orig_title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
+   "link": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
+   "source": "digitalmusicnews.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mualliflik huquqi bo'yicha da'volar va sud jarayonlarining kuchayishi sun'iy intellekt musiqiy platformalarining investorlar jalb qilishini qiyinlashtirishi hamda kelgusida litsenziyalash bo'yicha yirik kelishuvlarga olib kelishi mumkin.",
+   "image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/PRS-Koda.png",
+   "domains": [
+    "digitalmusicnews.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/",
+    "https://www.yahoo.com/news/us/articles/real-tough-emotionally-black-man-024308394.html"
+   ],
+   "videos": []
   }
  ]
 }
