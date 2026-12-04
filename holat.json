@@ -336,15 +336,11 @@
   "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": 1796371280.4369075,
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": 1796371280.4369075,
   "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": 1796371280.4369075,
-  "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": 1796371280.4369075
+  "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": 1796371280.4369075,
+  "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/": 1796375180.491619
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796029577.547046,
-   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-   "soha": "AI"
-  },
   {
    "t": 1796032863.9612157,
    "title": "Anthropic doesn't like hiring Chinese, half of OpenAI and Anthropic employees dating each other: Researcher",
@@ -1309,6 +1305,11 @@
    "t": 1796371280.4369075,
    "title": "My AI shopping agent failed me on Black Friday",
    "soha": "AI"
+  },
+  {
+   "t": 1796375180.491619,
+   "title": "Узбекистан продлит IT-визы для иностранцев до пяти лет",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1316,134 +1317,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796198498.3476744,
-   "title": "SpaceX kosmosga sun'iy intellekt chiplarini yuborishni rejalashtirmoqda",
-   "text": "SpaceX va Nvidia kompaniyalari kelgusi Starmind orbital turkumi uchun maxsus chip konfiguratsiyasini taqdim etishdi.",
-   "orig_title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kosmosda sun'iy intellekt va ma'lumotlar markazlarini kengaytirish chip bozorida talab va xarajatlarning keskin oshishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "https://tech.yahoo.com/computing/articles/heart-starmind-nvidia-announces-computing-210000102.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "Bankrotga uchragan Character.AI foydalanuvchi ma'lumotlarini sotishi mumkin",
-   "text": "Qiymati 1 milliard dollardan oshgan Character.AI foydalanuvchi ma'lumotlarini noma'lum xaridorga 10 million dollarga sotishga tayyorlanmoqda.",
-   "orig_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Bankrotga uchragan kompaniya ma'lumotlarining sotilishi foydalanuvchilarning shaxsiy maxfiyligi xavf ostida qolishiga va sun'iy intellekt bozorida qattiqroq cheklovlarga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "https://www.yahoo.com/news/us/articles/nc-attorney-general-jeff-jackson-174116656.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "Neuralink miya implantlari poygasida yetakchilikni kengaytirmoqda",
-   "text": "Kompaniya AQShda miya-kompyuter interfeysi bo'yicha birinchi muhim sinovni boshlash uchun FDA tasdiqini oldi.",
-   "orig_title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-   "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Miya implantlari uchun sinovlarning kengayishi ushbu sohada yetakchilikni mustahkamlashi va tibbiy texnologiyalar bozoriga tezroq kirib kelishiga olib kelishi mumkin.",
-   "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/191:100/w_1280,c_limit/Science_Elonneuralink_v3.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "https://www.yahoo.com/news/science/articles/neuralink-receives-fda-approval-pivotal-072821672.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/neuralink/status/2125694580544680185",
-     "X"
-    ],
-    [
-     "https://x.com/djseo/status/2125747376782532906",
-     "X"
-    ],
-    [
-     "https://x.com/elonmusk/status/2116019939056513218",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "SpaceX Starmind ma'lumotlar markazini quvvatlantirish uchun yoqilg'i elementlarini sotib oladi",
-   "text": "SpaceX Starmind loyihasini ta'minlash uchun 13 mingdan ortiq Bloom yoqilg'i elementlarini sotib olishni rejalashtirmoqda.",
-   "orig_title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ma'lumotlar markazlarini energiya bilan ta'minlash uchun yoqilg'i xujayralaridan foydalanish ekologik talablar va ekologik ifloslanish chegaralari atrofida qonuniy bahslarni keltirib chiqarishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "https://finance.yahoo.com/markets/stocks/article/bloom-energy-stock-jumps-on-report-that-spacex-plans-fuel-cells-for-texas-ai-data-center-154726987.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=qs1_20aRGkc",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "Sudda real vaqt rejimida sun'iy intellektni ishlatgan yurist tanbeh oldi",
-   "text": "Sudya tanbeh berganiga qaramay, yurist sud majlisining qolgan qismida ham sun'iy intellektdan foydalanishda davom etdi.",
-   "orig_title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sud jarayonlarida sun'iy intellektdan nazoratsiz foydalanish huquqshunoslar uchun qattiq tanqidlarga va sudlarda qo'shimcha cheklovlar joriy etilishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "https://www.yahoo.com/news/us/articles/rhode-island-joins-growing-u-153000259.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796202390.5323362,
    "title": "Yangi AI animatsiya tanlovi 10 000 dollar mukofot taqdim etadi",
@@ -3795,6 +3668,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796375180.491619,
+   "title": "O‘zbekiston IT-vizalar muddatini besh yilgacha uzaytiradi",
+   "text": "O‘zbekiston xorijiy mutaxassislar uchun beriladigan IT-vizalar amal qilish muddatini uch yildan besh yilgacha uzaytirishi ma'lum qilindi.",
+   "orig_title": "Узбекистан продлит IT-визы для иностранцев до пяти лет",
+   "link": "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/",
+   "source": "avesta.tj",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kiritilayotgan imtiyozlar va soliqlardan ozod qilish choralari IT sohasidagi xorijiy kompaniyalar uchun hududda faoliyat boshlashni rag‘batlantirishi va mamlakatga investitsiyalar oqimini oshirishi mumkin.",
+   "image": "https://avesta.tj/wp-content/uploads/2026/12/1899635d-7486-41e2-81f1-97d4e3eeeec4.jpeg",
+   "domains": [
+    "avesta.tj",
+    "finance.yahoo.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/",
+    "https://finance.yahoo.com/quote/V/analysis/",
+    "https://www.forbes.com/councils/forbestechcouncil/2025/10/27/how-foreign-companies-can-become-part-of-uzbekistans-growing-it-sector/"
+   ],
+   "videos": []
   }
  ]
 }
