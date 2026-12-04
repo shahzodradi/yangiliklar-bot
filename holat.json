@@ -344,40 +344,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": 1796396873.7881649,
   "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": 1796396873.7881649,
   "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": 1796396873.7881649,
-  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": 1796396873.7881649
+  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": 1796396873.7881649,
+  "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/": 1796404002.0373867
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796058172.715093,
-   "title": "AI is close to making real-world scientific discoveries on its own",
-   "soha": "AI"
-  },
-  {
-   "t": 1796058172.715093,
-   "title": "Google backtracks on controversial AI training policy",
-   "soha": "AI"
-  },
-  {
-   "t": 1796058172.715093,
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-   "soha": "AI"
-  },
-  {
-   "t": 1796058172.715093,
-   "title": "This startup uses AI to predict building and bridge collapses from space",
-   "soha": "AI"
-  },
-  {
-   "t": 1796058172.715093,
-   "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-   "soha": "AI"
-  },
-  {
-   "t": 1796058172.715093,
-   "title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
-   "soha": "AI video"
-  },
   {
    "t": 1796061693.1229384,
    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
@@ -1307,6 +1278,11 @@
    "t": 1796396873.7881649,
    "title": "The most important indicator in AI hasn’t turned red yet",
    "soha": "AI"
+  },
+  {
+   "t": 1796404002.0373867,
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1314,234 +1290,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796227302.1770759,
-   "title": "Suno sun'iy intellekt yordamida bayramona remikslarni taqdim etdi",
-   "text": "Sun'iy intellekt musiqa generatori Suno foydalanuvchilarga jamoat mulkidagi qo'shiqlar asosida Rojdestvo klassiklarini generativ AI orqali qayta tasavvur qilish imkonini beruvchi bayramona remikslarni e'lon qildi.",
-   "orig_title": "Suno tries to tie Christmas to AI with holiday remixes",
-   "link": "https://www.msn.com/en-us/news/other/suno-tries-to-tie-christmas-to-ai-with-holiday-remixes/ar-AA2iIaMX",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sunoning sun'iy intellekt orqali bayramona musiqalarni taqdim etishi musiqa bozorida litsenziyalash va mualliflik huquqi bo'lib o'tayotgan muhokamalarni yanada kuchaytirishi, shuningdek, ijodkorlar va platformalar o'rtasidagi raqobatni keskinlashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/new-albums/articles/suno-tries-tie-christmas-ai-150000141.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "Suno bayram musiqasi uchun AI remiks yaratish funksiyasini ishga tushirdi",
-   "text": "Suno platformasi foydalanuvchilarga mashhur bayram qo'shiqlarini sun'iy intellekt yordamida yangicha usulda qayta ishlash va yaratish imkonini beruvchi yangi funksiyani taqdim etdi.",
-   "orig_title": "Suno Launches AI Remixing for Holiday Music",
-   "link": "https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool",
-   "source": "billboard.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Bayramona qo'shiqlarni sun'iy intellekt yordamida remiks qilish imkoniyati foydalanuvchilar va musiqa ixlosmandlari uchun yangi ijodiy imkoniyatlar ochishi hamda raqamli kontent bozorida avtomatlashtirilgan mahsulotlar ulushini oshirishi mumkin.",
-   "image": "https://www.billboard.com/wp-content/uploads/2025/08/Suno-logo-new-2025-billboard-1800.jpg?w=1024",
-   "domains": [
-    "billboard.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool",
-    "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "Britaniyalik deputat Suno va AI musiqasi sohasini tekshirishni talab qildi",
-   "text": "Liberal-demokrat deputat Tom Morrison Raqobat va bozorlar boshqarmasini Suno platformasining Buyuk Britaniya musiqa sektoriga ta'sirini o'rganishga chaqirdi.",
-   "orig_title": "Liberal Democrat MP Tom Morrison: 'AI-generated music threatens one of the UK's crown jewels'",
-   "link": "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
-   "source": "musicweek.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yaratayotgan musiqiy kontent oqimi striming platformalari algoritmlarini o'zgartirib yuborishi, mualliflik huquqi va royaltilar uchun kurashni kuchaytirishi hamda yosh artistlarning auditoriya yig'ishini qiyinlashtirishi mumkin.",
-   "image": "https://www.musicweek.com/cimages/915808afcdb6ca44a65ef576b7311444.jpg",
-   "domains": [
-    "musicweek.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642",
-    "https://www.yahoo.com/entertainment/music/articles/country-music-star-pulls-cma-100114981.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "OpenAI Yevropada Dots AI agentlarini ishga tushirdi",
-   "text": "OpenAI o'zining Dots AI agentlarini Yevropa iqtisodiy hududidagi iste'molchilarga taqdim etishni boshladi, ular ulangan xizmatlarni kuzatib boradi va zarur bo'lganda yordam beradi.",
-   "orig_title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-   "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "OpenAI o'zining doimiy faol yordamchilarini Yevropa iqtisodiy zonasiga chiqarishi raqobatchilar orasida mavqeni mustahkamlashi hamda mintaqadagi foydalanuvchilar va biznes xizmatlari bozorida sun'iy intellekt vositalarining o'rnini oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Dots-landscape-scaled.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
-    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "OpenAI ChatGPT Plus uchun Dots agentini taqdim etdi",
-   "text": "OpenAI ChatGPT mobil ilovasi dizaynini yangilab, unga dots funksiyasi uchun alohida yorliq qo'shdi va imkoniyatlarini kengaytirdi.",
-   "orig_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "ChatGPT Plus obunachilari uchun yangi agentlar va interfeysning joriy etilishi foydalanuvchilarning kundalik vazifalarini avtomatlashtirish darajasini keskin oshirib, mobil ilovalar bozorida raqobatni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-getting-look-phone-dot-044322153.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/thsottiaux/status/2123557171321561133",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "OpenAI Dots funksiyasini butun dunyo bo'ylab ChatGPT Plus foydalanuvchilariga yetkazmoqda",
-   "text": "OpenAI kundalik vazifalarni bajaruvchi va ilovalar bo'ylab ishlaydigan Dots yordamchisini butun dunyo bo'ylab ChatGPT Plus foydalanuvchilari uchun ochiq qildi.",
-   "orig_title": "Bringing dots to more people in ChatGPT",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt vositalarining keng qamrovli joriy etilishi yuridik va korporativ sohalarda ish unumdorligini oshirishi hamda texnologiyalarni tatbiq etishga ixtisoslashgan konsalting xizmatlariga bo'lgan talabni kuchaytirishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "https://www.businessinsider.com/telon-openai-select-partner-legal-tech-lewis-bretts-2026-9"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1251786339",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1251786476",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1251786520",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1251786345",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "Dasturchi Jorj Hotz sun'iy intellekt undan aqlliroq bo'lib qolganini aytdi",
-   "text": "Taniqli xaker Jorj Hotz o'z blogida hozirgi sun'iy intellekt modellari kod yozishda undan o'zib ketgani va yanada aqlliroq ekanini tan oldi.",
-   "orig_title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-   "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "George Hotz",
-     "lavozim": "US security hacker",
-     "fikr": "Famed US hacker George Hotz writes that AI is now smarter than he is. Current models beat him at specific coding tasks, Hotz says.",
-     "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt imkoniyatlarining inson imkoniyatlaridan oshib ketishi dasturlash va texnologiya bozorida mutaxassislarning vazifalari o'zgarishiga, shuningdek xavfsizlik va ma'lumotlarni oshkor qilish qoidalarini qayta ko'rib chiqish zaruriyatiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave-1200x692.png",
-   "domains": [
-    "the-decoder.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-    "https://www.wired.com/story/clearview-ai-is-testing-an-ai-tool-that-lets-cops-instantly-unearth-your-online-activity/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796227302.1770759,
-   "title": "Jio va Accenture AQSh korporativ AI bozori uchun 480 million dollarlik qo'shma korxona tuzdi",
-   "text": "Reliance tarmog'i va Accenture kompaniyasi AI mahsulotlarini ishlab chiqish, sinovdan o'tkazish hamda global mijozlarga sotish uchun yirik korxona tashkil etdi.",
-   "orig_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-   "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "AQSh va Yevropa bozoriga yo'naltirilgan ushbu qo'shma korxona yirik korxonalarning operatsion jarayonlarini avtomatlashtirishni tezlashtirishi hamda korporativ dasturiy ta'minot bozorida raqobat muhitini o'zgartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "https://finance.yahoo.com/technology/ai/articles/accenture-jio-announce-480-million-114529661.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796230950.5287251,
-   "title": "Meta Instagram tavsiyalarida belgisiz AI kontentini taqiqlaydi",
-   "text": "Meta kompaniyasi Instagram va Facebook foydalanuvchilariga aniq belgilanmagan fotorealistik sun'iy intellekt feyklarini ko'rsatmaslik uchun yangi qoidalarni joriy etmoqda.",
-   "orig_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "source": "The Verge AI",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan kontentni aniqlash qoidalarining kuchaytirilishi platformada soxta va chalg'ituvchi ma'lumotlar kamayishiga hamda foydalanuvchilarning ishonchli axborot olishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "https://techcrunch.com/2026/07/10/meta-removes-controversial-ai-feature-on-instagram-after-backlash/",
-    "https://finance.yahoo.com/technology/ai/articles/meta-launches-meta-one-subscription-172631654.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796234478.3306642,
    "title": "Nvidia bosh direktori Jensen Huang iste'foga chiqishi va qayta tiklanishi",
@@ -3717,6 +3465,35 @@
     [
      "https://x.com/garrytan/status/2125239920545366347",
      "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796404002.0373867,
+   "title": "Bill Gates kiberxavfsizlik haqida ogohlantirdi",
+   "text": "Bill Gates'ning ta'kidlashicha, sun'iy intellekt yozgan kodlar xavfsizlikni kuchaytirgunga qadar banklar va shifoxonalarga kiberhujumlar to'lqini xavfi mavjud.",
+   "orig_title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan kiberhujumlar banklar, shifoxonalar va muhim infratuzilmalarga jiddiy xavf solishi, moliyaviy yo'qotishlar va ma'lumotlar sizib chiqishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/bill_gates_synthwave-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "ca.news.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+    "https://ca.news.yahoo.com/kinsella-ai-driven-attacks-norm-170342076.html",
+    "https://www.yahoo.com/news/us/articles/flurry-tech-outages-ct-officials-101700037.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=6Qyp2vygWo4",
+     "YouTube"
     ]
    ]
   }
