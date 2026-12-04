@@ -345,7 +345,9 @@
   "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": 1796396873.7881649,
   "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": 1796396873.7881649,
   "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": 1796396873.7881649,
-  "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/": 1796404002.0373867
+  "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/": 1796404002.0373867,
+  "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/": 1796407272.2704058,
+  "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/": 1796407272.2704058
  },
  "fails": 0,
  "sent": [
@@ -1283,6 +1285,16 @@
    "t": 1796404002.0373867,
    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
    "soha": "AI"
+  },
+  {
+   "t": 1796407272.2704058,
+   "title": "2026 AI Song Contest showcases creativity of human musicians",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796407272.2704058,
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -3496,6 +3508,66 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1796407272.2704058,
+   "title": "2026 AI Song Contest tanlovi g'oliblari e'lon qilindi",
+   "text": "2026 AI Song Contest finalida inson musiqachilari va GenAI jamoalari o'zlarining ijodiy ishlarini namoyish etib, jonli chiqishlar qilishdi.",
+   "orig_title": "2026 AI Song Contest showcases creativity of human musicians",
+   "link": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+   "source": "musically.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kino va televideniye bozorida striming xizmatlari o'rtasidagi raqobat yanada kuchayishi va foydalanuvchilar uchun yangi serial hamda shoular soni ortishi mumkin. Tomoshabinlar uchun turli platformalarda kontent tanlovi kengayishi ehtimoli bor.",
+   "image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-04T114524.998.png?fit=2000%2C1500&ssl=1",
+   "domains": [
+    "musically.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
+    "https://www.yahoo.com/entertainment/tv/articles/2026-premiere-dates-returning-series-170000967.html",
+    "https://www.yahoo.com/news/articles/eurovision-song-contest-final-kicks-190830463.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=V61bChNyQAM",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796407272.2704058,
+   "title": "Black Forest Labs FLUX 3.1 rasm modelini chiqardi",
+   "text": "Black Forest Labs kompaniyasi FLUX 3.1 Image modelini taqdim etdi. U uch soniyada 1 megapiksellik tasvir yaratishi yoki tahrirlashi mumkin.",
+   "orig_title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+   "source": "The Decoder",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Percy Liang",
+     "lavozim": "Stanford University dotsenti",
+     "fikr": "Agar dasturchilar yangi modelni yetakchi tijorat mahsulotlari darajasida samarali deb topsa, ko'pchilik Meta taklifiga o'tishi mumkin.",
+     "url": "https://www.wired.com/story/meta-ai-llama-3/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt va tasvir yaratish bozorida narxlar pasayishi hamda tezkor tahrirlash imkoniyatlari tufayli reklama va kontent yaratuvchilar uchun xarajatlar qisqarishi mumkin. Kompaniyalar o'rtasidagi raqobat kuchayib, ochiq kodli va arzon modellar ommalashish ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/",
+    "https://www.wired.com/story/meta-ai-llama-3/"
+   ],
+   "videos": []
   }
  ]
 }
