@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.heise.de/en/news/OpenAI-releases-GPT-6-2-for-ChatGPT-11535543.html": 1795518473.3801608,
-  "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/": 1795518473.3801608,
-  "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/": 1795518473.3801608,
-  "https://www.wired.com/story/ai-solved-maths-most-famous-problem/": 1795521661.3913379,
-  "https://www.analyticsinsight.net/news/openai-brings-chat-tuned-gpt-62-sol-to-chatgpt-with-smarter-web-search-and-image-reading": 1795521661.3913379,
   "https://www.detroitnews.com/press-release/story/203359/from-film-sets-to-animated-dramas-how-ai-is-reshaping-film-production/": 1795529019.6448472,
   "https://campaignbrief.com/jamin-taskers-everything-soft-film-wins-grand-prix-at-tbwaaustralias-disrupt-ai-film-festival/": 1795576003.1548922,
   "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellekt-u%C3%A7un-hisobla%C5%9F-quvvatlarini-o%C5%9Firadi/": 1795576003.1548922,
@@ -339,20 +334,14 @@
   "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/": 1796375180.491619,
   "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/": 1796378468.6510432,
   "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/": 1796382269.2149851,
-  "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z": 1796382269.2149851
+  "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z": 1796382269.2149851,
+  "https://timesca.com/uzbekistan-ai-industry-digital-investment/": 1796385684.571794,
+  "https://www.ad-hoc-news.de/boerse/news/corporate-news/universal-music-group-stock-faces-new-suno-subpoena-fight/70632409": 1796385684.571794,
+  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": 1796385684.571794,
+  "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/": 1796385684.571794
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796040077.7217362,
-   "title": "Узбекистан запустил ИИ-платформу для бизнеса на фоне роста торговли с Китаем",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796040077.7217362,
-   "title": "ИИ назвал точный счет матча Испания — Узбекистан в плей-офф ЮЧМ-2026 по футболу",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796047275.1920884,
    "title": "Конкурс AI Challenge 2026 объединил ещё больше молодых ИИ-талантов со всего мира",
@@ -1317,6 +1306,26 @@
    "t": 1796382269.2149851,
    "title": "AI detection start-up Pangram raises $50m in round led by A16z",
    "soha": "AI"
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "Mirziyoyev Seeks $20 Billion for Uzbekistan’s Tech Sector",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "Universal Music Group stock faces new Suno subpoena fight",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "Reframing reality",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1324,93 +1333,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796209584.5206847,
-   "title": "Berlin kinofestivali sun’iy intellekt mavzusidagi film bilan ochiladi",
-   "text": "Rejissyor Alireza Golafshanning sun’iy intellekt mavzusiga bag‘ishlangan 'Zoma' nomli sud drama filmi 77-Berlin kinofestivalining ochilish filmi sifatida namoyish etiladi.",
-   "orig_title": "Berlin Film Festival to open with AI-themed courtroom thriller 'Zoma'",
-   "link": "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Suniy intellekt mavzusidagi sud-detektiv filmining festivalni ochib berishi kinorejissyorlar va tomoshabinlar e'tiborini raqamli texnologiyalar va huquqiy muammolarga qaratishi mumkin.",
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796209584.5206847,
-   "title": "O‘zbekistonda sun’iy intellekt sohasida milliy atamalar yaratiladi",
-   "text": "Atamalar axborot texnologiyalari, sun’iy intellekt, tibbiyot va boshqa ustuvor sohalar bo‘yicha har yili 5 mingta miqdorida tayyorlanishi taklif etildi.",
-   "orig_title": "O‘zbekistonda har yili 5 mingta milliy atama yaratish taklif etildi",
-   "link": "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Atamalar bazasining boyishi va sug'urta bozorining raqamlashtirilishi xizmatlar sifatini oshirib, shaffoflikni ta'minlashi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/02/bb188fa613af6412cec04947fe119a974e4311708a727f9acc5dc647447c4090.webp",
-   "domains": [
-    "daryo.uz",
-    "uzdaily.uz"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/",
-    "https://www.uzdaily.uz/en/insur-asia-2026-discusses-insurance-digitalisation-in-central-asia/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796209584.5206847,
-   "title": "YouTube yakuniy sharhlar uchun sun’iy intellektdan foydalandi",
-   "text": "YouTube dasturchilari tomoshabinlarning ko‘rish tarixidagi naqshlarni aniqlash va shaxsiy hikoyalarni yaratish uchun sun’iy intellekt vositalariga tayanishdi.",
-   "orig_title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-   "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Suniy intellekt yordamida shaxsiylashtirilgan hisobotlarning yaratilishi foydalanuvchilarning platformadagi faolligini yanada oshirishi va raqobatni kuchaytirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/191:100/w_1280,c_limit/Cover%20-%20YouTube%20Recap.png",
-   "domains": [
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796212865.6257184,
-   "title": "Local AI Models and Privacy Solutions",
-   "text": "Running local AI models helps users avoid corporate control, data privacy breaches, and modern security risks.",
-   "orig_title": "AI Has So Many Problems. Local AI Might Solve Them All",
-   "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mahalliy sun'iy intellekt modellarining ommalashishi korporativ bulut xizmatlariga bog'liqlikni kamaytirishi, maxfiylikni oshirishi va kiberxavfsizlik xavflarini kamaytirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/191:100/w_1280,c_limit/Local-AI-still.jpg",
-   "domains": [
-    "wired.com",
-    "tech.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-    "https://tech.yahoo.com/computing/articles/much-ram-run-local-ai-044500483.html",
-    "https://finance.yahoo.com/technology/ai/articles/concentric-ai-extends-ai-data-130000231.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=zLj76SZZmpc",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1796216614.713305,
    "title": "Google Deepmind Cellgemma modeli hujayra reaksiyasini bashorat qiladi",
@@ -3702,6 +3624,118 @@
     "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
     "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
     "https://techcrunch.com/2026/07/29/as-ai-content-floods-the-internet-pangram-raises-9m-to-detect-it/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "Mirziyoyev O‘zbekiston texnologiya sektori uchun 20 milliard dollar jalb qilmoqda",
+   "text": "O‘zbekiston sun’iy intellekt sanoati yangi soliq imtiyozlaridan foyda ko‘radi, chunki mamlakat raqamli investitsiyalar hajmini 20 milliard dollarga yetkazishni va ma’lumotlar markazlarini kengaytirishni maqsad qilgan.",
+   "orig_title": "Mirziyoyev Seeks $20 Billion for Uzbekistan’s Tech Sector",
+   "link": "https://timesca.com/uzbekistan-ai-industry-digital-investment/",
+   "source": "timesca.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli texnologiyalar va sun'iy intellekt yo'nalishidagi soliq imtiyozlari hamda yirik investitsiyalar mamlakatda yuqori maoshli ish o'rinlari sonini keskin oshirishi va IT eksport hajmini kengaytirishi mumkin.",
+   "image": "https://timesca.com/wp-content/uploads/2026/12/1-19.png",
+   "domains": [
+    "timesca.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://timesca.com/uzbekistan-ai-industry-digital-investment/",
+    "https://www.cnbc.com/select/best-brokerage-account-bonuses/",
+    "https://finance.yahoo.com/news/uzbekistan-economy-grows-2025-driven-115219188.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "Universal Music Group va Suno o'rtasidagi sud jarayoni",
+   "text": "Universal Music Group va Sony kompaniyalari Suno da’vosi bo‘yicha Nvidia NVentures tomonidan taqdim etilgan chaqiruv qog‘oziga qarshi kurashmoqda.",
+   "orig_title": "Universal Music Group stock faces new Suno subpoena fight",
+   "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/universal-music-group-stock-faces-new-suno-subpoena-fight/70632409",
+   "source": "ad-hoc-news.de",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa treyderlari va texnologiya gigantlari o'rtasidagi sud jarayonlari hamda eksport cheklovlari bo'yicha tekshiruvlar kompaniya aksiyalarining keskin tushib ketishiga va sun'iy intellekt musiqasi bozorida qat'iy huquqiy cheklovlar o'rnatilishiga olib kelishi mumkin.",
+   "image": "https://mdb.ad-hoc-news.de/bild/bild-2700373_1200_675.webp",
+   "domains": [
+    "ad-hoc-news.de",
+    "cnbc.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/universal-music-group-stock-faces-new-suno-subpoena-fight/70632409",
+    "https://www.cnbc.com/2026/11/19/nvidia-california-bonta-subpoena-china-chips.html",
+    "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "Sun'iy intellekt yordamida yaratilgan videolar va yangi burchaklar",
+   "text": "So‘nggi video vositalari haqiqiy kadrlar va sun'iy rakurslarni birlashtirib, yangi turdagi vizual kontent yaratish imkonini bermoqda.",
+   "orig_title": "Reframing reality",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge AI",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Generativ video va sun'iy intellekt asosida uchinchi shaxs ko'rinishini simulyatsiya qiluvchi texnologiyalarning ommalashuvi kino ishlab chiqarish jarayonlarini tubdan o'zgartirib, kontent yaratish xarajatlarini kamaytirishi va vizual mahsulotlar sifatini oshirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C10.336347770903%2C100%2C79.327304458195&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com",
+    "autos.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "https://www.yahoo.com/entertainment/movies/articles/generative-ai-indian-feature-maharaja-121716808.html",
+    "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-wants-watch-reality-view-042500137.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=j7MBNCk4DZY",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=B6kP8eqBf3k",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=jYk0WHcmrYo",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=6hZQzVJW8So",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796385684.571794,
+   "title": "OpenAI daromad prognozidan ortda qolmoqda",
+   "text": "OpenAI o‘zining ichki daromad prognozidan qariyb 20 foizga ortda qolmoqda va yillik daromad GPT-6.2 ning kutilganidek chiqmagani sababli 50 milliard dollarda to‘xtab qoldi.",
+   "orig_title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+   "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt laboratoriyalari o'rtasidagi raqobatning kuchayishi va arzonroq alternativ modellar paydo bo'lishi yetakchi kompaniyalarning narx siyosatiga va kelgusidagi IPO ko'rsatkichlariga jiddiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "https://finance.yahoo.com/technology/ai/articles/bad-news-anthropic-openai-nearly-120526563.html",
+    "https://finance.yahoo.com/technology/ai/articles/openai-beats-anthropic-claude-fable-065435021.html"
    ],
    "videos": []
   }
