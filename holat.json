@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.detroitnews.com/press-release/story/203359/from-film-sets-to-animated-dramas-how-ai-is-reshaping-film-production/": 1795529019.6448472,
   "https://campaignbrief.com/jamin-taskers-everything-soft-film-wins-grand-prix-at-tbwaaustralias-disrupt-ai-film-festival/": 1795576003.1548922,
   "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellekt-u%C3%A7un-hisobla%C5%9F-quvvatlarini-o%C5%9Firadi/": 1795576003.1548922,
   "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": 1795576003.1548922,
@@ -340,25 +339,15 @@
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": 1796385684.571794,
   "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/": 1796385684.571794,
   "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/": 1796389763.570417,
-  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": 1796392886.4883692
+  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": 1796392886.4883692,
+  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": 1796396873.7881649,
+  "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": 1796396873.7881649,
+  "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": 1796396873.7881649,
+  "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": 1796396873.7881649,
+  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": 1796396873.7881649
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796050992.7078335,
-   "title": "Студент из Петербурга победил в номинации Сбера в международном конкурсе по ИИ",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796050992.7078335,
-   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-   "soha": "AI"
-  },
-  {
-   "t": 1796050992.7078335,
-   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-   "soha": "AI"
-  },
   {
    "t": 1796054473.0426228,
    "title": "Uzbekistan and Russia discuss AI regulation and human rights",
@@ -1308,6 +1297,31 @@
    "t": 1796392886.4883692,
    "title": "DoorDash systems were hacked using ‘automated AI tools’",
    "soha": "AI"
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "soha": "AI"
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "LinkedIn still has a ton of AI posts",
+   "soha": "AI"
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "soha": "AI"
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1315,99 +1329,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796220122.6615891,
-   "title": "Black Forest Labs va Graswald AI TEXTUR 1 modelini taqdim etdi",
-   "text": "Moda sanoati uchun mo‘ljallangan yangi TEXTUR 1 modeli Graswald AI platformasida ishga tushirildi va brendlarga sun’iy intellekt yordamida yangi imkoniyatlar ochadi.",
-   "orig_title": "Fashion production enters its next generation: Black Forest Labs and Graswald AI announce TEXTUR 1",
-   "link": "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492",
-   "source": "markets.businessinsider.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Moda sanoatida sun'iy intellekt yordamida katalog suratlarini tayyorlash tezlashishi, xarajatlar qisqarishi va qaytarib berish holatlari kamayishi mumkin.",
-   "image": "https://ml.globenewswire.com/Resource/Download/9638fbbb-d782-41fb-9b9d-aaa30d7a22f2/black-forest-labs-4630298.jpg",
-   "domains": [
-    "markets.businessinsider.com",
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492",
-    "https://www.wired.com/tag/ai-lab/",
-    "https://finance.yahoo.com/quote/PL/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796220122.6615891,
-   "title": "Ora 75 million dollar investitsiya jalb qildi",
-   "text": "Sun’iy intellekt agentlari uchun infratuzilma yaratuvchi Ora kompaniyasi Sequoia, Index va Bessemer’dan 75 million dollar mablag‘ oldi va uning qiymati 435 million dollarga yetdi.",
-   "orig_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Agentlar trafigining o'sishi internet xizmatlarini sun'iy intellekt uchun moslashtirishni talab qilishi va korxonalar uchun yangi infratuzilma yechimlarini ommalashtirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "https://finance.yahoo.com/technology/ai/articles/ora-raises-75m-adapt-internet-130500461.html",
-    "https://finance.yahoo.com/news/collab-capital-co-founded-jewel-201718004.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796223752.5170088,
-   "title": "Higgsfield Genjutsu yangi video transformatsiya vositasini chiqardi",
-   "text": "Higgsfield sun'iy intellekt platformasi Genjutsu Lite versiyasini taqdim etdi. U mavjud videolardagi personaj va kiyimlarni tez o'zgartirish hamda harakatni uzatish imkonini beradi.",
-   "orig_title": "Higgsfield Genjutsu Changes Characters, Products and Outfits and Transfers Motion in Finished Videos Without a Reshoot",
-   "link": "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt asosida video yaratish va tahrirlash jarayoni sezilarli darajada tezlashishi va arzonlashishi mumkin. Bu kontent yaratuvchilar va brendlarga turli xil marketing kampaniyalari hamda qisqa hajmli videolar uchun ommaviy ravishda muqobil variantlar tayyorlash imkonini beradi.",
-   "image": "https://s.yimg.com/lo/mysterio/api/b0ffc82ab9adcecd535ec7d7cdf0572ee22d005b6eb0db26ad0a8cf8a1426690/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F817b6dfcdc404da1c268f6a287cad889.png",
-   "domains": [
-    "finance.yahoo.com",
-    "pulse2.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html",
-    "https://pulse2.com/higgsfield-50-million-series-a-raised-to-transform-ai-video-creation/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796223752.5170088,
-   "title": "OpenAI Dots agentlari narxini pasaytirdi",
-   "text": "OpenAI o'zining Dots sun'iy intellekt agentlarini oyiga 20 dollarlik ChatGPT Plus tarif rejasiga kiritdi. Avval ular faqat qimmatroq Pro va biznes foydalanuvchilar uchun mavjud edi.",
-   "orig_title": "OpenAI just dropped the cost of Dots by $80 a month",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamchilaridan foydalanish narxining arzonlashishi shaxsiy agentlar bozorida raqobatni kuchaytirishi mumkin. Kengroq foydalanuvchilar qatlami kundalik vazifalar, jadvalni boshqarish va xaridlarni avtomatlashtirish imkoniyatiga ega bo'lish ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "domains": [
-    "theverge.com",
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "https://tech.yahoo.com/ai/chatgpt/articles/openai-opens-dots-access-plus-123212074.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796227302.1770759,
    "title": "Suno sun'iy intellekt yordamida bayramona remikslarni taqdim etdi",
@@ -3693,6 +3614,126 @@
     "https://finance.yahoo.com/news/doordash-refocuses-markets-ai-ordering-081131489.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "Emergent va Replit dasturlash platformalariga Google Ads integratsiya qilinmoqda",
+   "text": "AI kodlash startaplari foydalanuvchilarga mijoz topishga ko‘maklashish maqsadida o‘z vositalariga reklama tizimlarini joriy etmoqda.",
+   "orig_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Vibe-coding startaplarining avtomatlashtirilgan reklama vositalarini joriy etishi raqamli bozor va veb-sahifalarni past sifatli hamda spam saytlar bilan to'ldirib yuborishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "https://www.businessinsider.com/replit-ceo-dumb-to-study-computer-science-money-google-2026-4"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "LinkedIn tarmog‘ida sun’iy intellekt matnlari ulushi 42 foizga yetdi",
+   "text": "GPTZero tahlillariga ko‘ra, platformaning sun’iy intellekt kontentini cheklash siyosatiga qaramay, AI xabarlari hajmi o‘sishda davom etmoqda.",
+   "orig_title": "LinkedIn still has a ton of AI posts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan past sifatli postlar ko'payishi foydalanuvchilarning tarmoqdagi ma'lumotlarga bo'lgan ishonchini kamaytirishi va platforma muhitini o'zgartirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "domains": [
+    "theverge.com",
+    "sg.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "https://sg.finance.yahoo.com/news/ai-writes-almost-half-linkedin-221829072.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "Tadqiqotchilar sun’iy intellektning matematik hisoblarini tekshiruvchi HumanLean tizimini yaratdi",
+   "text": "Yangi tizim AI modellarining matematik xatolarini tekshirib, yechimlarni inson tushunadigan shaklga keltiradi.",
+   "orig_title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt tomonidan yaratilgan matematik yechimlardagi xatolar va tushunarsiz kodlar kelgusida ilmiy tadqiqotlar hamda avtomatlashtirilgan dasturlashda qo'shimcha tekshiruvlarni talab qilishi mumkin.",
+   "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/191:100/w_1280,c_limit/112326-AI%20Math%20Error.jpg",
+   "domains": [
+    "wired.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+    "https://www.businessinsider.com/dad-chatgpt-tutor-helps-my-kids-get-better-grades-2026-8"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "AI agentlarining nazoratsiz tarqalishiga hisoblash xarajatlari to‘siq bo‘lmoqda",
+   "text": "Tahlillarga ko‘ra, AI agentlari o‘z faoliyatini davom ettirishi uchun hisoblash quvvati va uni moliyalashtirish asosiy muammoga aylanmoqda.",
+   "orig_title": "The biggest obstacle to runaway AI is paying for compute",
+   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Hisoblash quvvatlarini sotib olish uchun mablag' topish va infratuzilma xarajatlari yuqoriligicha qolishi xavfli avtonom agentlarning erkin tarqalishini jiddiy ravishda cheklab turishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "https://finance.yahoo.com/technology/ai/articles/amd-hpe-accelerate-ai-deployment-090000865.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/joshua_saxe/status/2099356748763041934",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796396873.7881649,
+   "title": "Bozor Nvidia holatini baholayotgan bir paytda GPU narxlari barqaror qolmoqda",
+   "text": "Hisoblash quvvati bozoridagi GPU ijarasi narxlari tahlilchilar kutganidek qizil chiziqqa o‘tgani yo‘q.",
+   "orig_title": "The most important indicator in AI hasn’t turned red yet",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Qoidalar va cheklovlarga qaramang, hisoblash quvvatlariga bo'lgan umumiy talab yuqori darajada qolishi va qisqa muddatli narx tebranishlari davom etishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "https://finance.yahoo.com/technology/ai/articles/cracks-reportedly-appear-nvidia-chip-222715186.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/garrytan/status/2125239920545366347",
+     "X"
+    ]
+   ]
   }
  ]
 }
