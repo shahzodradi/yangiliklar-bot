@@ -337,15 +337,12 @@
   "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": 1796371280.4369075,
   "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": 1796371280.4369075,
   "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/": 1796375180.491619,
-  "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/": 1796378468.6510432
+  "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/": 1796378468.6510432,
+  "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/": 1796382269.2149851,
+  "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z": 1796382269.2149851
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796036544.580236,
-   "title": "Uzbekistan startups to join international peers at Expand North Star 2026 in Dubai",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796040077.7217362,
    "title": "Узбекистан запустил ИИ-платформу для бизнеса на фоне роста торговли с Китаем",
@@ -1310,6 +1307,16 @@
    "t": 1796378468.6510432,
    "title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1796382269.2149851,
+   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "soha": "AI"
+  },
+  {
+   "t": 1796382269.2149851,
+   "title": "AI detection start-up Pangram raises $50m in round led by A16z",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3635,6 +3642,66 @@
     "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/",
     "https://tech.yahoo.com/ai/gemini/articles/even-though-nas-still-keep-000010614.html",
     "https://tech.yahoo.com/general/articles/power-down-tech-died-2026-140000629.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796382269.2149851,
+   "title": "Alibaba yangi Qwen4-35B-A3B ochiq modelini taqdim etdi",
+   "text": "Qwen flagman Qwen4-Max arxitekturasiga asoslangan, 35 milliard parametrdan 3 milliardi faol ishlaydigan yangi ochiq til modelini chiqardi. Narxi har bir vazifa uchun 0.55 dollarni tashkil qiladi.",
+   "orig_title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Dmitri Alperovitch",
+     "lavozim": "Silverado Policy Accelerator hammuassis va raisi",
+     "fikr": "Qwen4-Max ochiq vaznli bo'lmaydi. Yaqin orada Xitoydan chegara oldi modellarning ochiq vaznli relizlari chiqmaydi.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen4-max-won-t-000611623.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Arzonroq va samarali modellar sun'iy intellekt xizmatlari narxining pasayishiga olib kelishi mumkin. Bulutli infratuzilma va API xizmatlari orqali kompaniyalar daromadi oshishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/qwenlogo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen4-max-won-t-000611623.html",
+    "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-unveils-qwen4-max-101329268.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ArtificialAnlys/status/2128682939198374000",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796382269.2149851,
+   "title": "Pangram AI kontentni aniqlash startapi 50 million dollar mablag‘ jalb qildi",
+   "text": "AQShning Pangram startapi matn, rasm va videolarni o‘z ichiga olgan sun'iy intellekt tomonidan yaratilgan kontentni aniqlash dasturini yaratib, A16z boshchiligidagi raundda 50 million dollar yig‘di.",
+   "orig_title": "AI detection start-up Pangram raises $50m in round led by A16z",
+   "link": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+   "source": "siliconrepublic.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt kontentini aniqlash vositalariga talab oshishi va ta'lim hamda nashriyot sohalarida matnlar haqqoniyligini tekshirish qoidalari yanada kuchayishi mumkin.",
+   "image": "https://www.siliconrepublic.com/wp-content/uploads/2026/12/AI_detection_software_concept.jpeg",
+   "domains": [
+    "siliconrepublic.com",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
+    "https://techcrunch.com/2026/07/29/as-ai-content-floods-the-internet-pangram-raises-9m-to-detect-it/"
    ],
    "videos": []
   }
