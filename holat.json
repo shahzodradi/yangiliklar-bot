@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/": 1795507278.2729535,
   "https://vc.ru/ai/3271985-luma-character-swap-insert-dream-machine": 1795514463.885317,
   "https://www.heise.de/en/news/OpenAI-releases-GPT-6-2-for-ChatGPT-11535543.html": 1795518473.3801608,
   "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/": 1795518473.3801608,
@@ -331,15 +330,16 @@
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": 1796356889.6519144,
   "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/": 1796356889.6519144,
   "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": 1796360549.253503,
-  "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": 1796360549.253503
+  "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": 1796360549.253503,
+  "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/": 1796371280.4369075,
+  "https://www.wired.com/story/jensen-huangs-story-keeps-changing/": 1796371280.4369075,
+  "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": 1796371280.4369075,
+  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": 1796371280.4369075,
+  "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": 1796371280.4369075,
+  "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": 1796371280.4369075
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796025676.3125818,
-   "title": "Viddo AI Launches Remote MCP Server, Putting 76 Video, Image and Audio Models Inside ChatGPT, Claude, Cursor and Gemini",
-   "soha": "AI video"
-  },
   {
    "t": 1796029577.547046,
    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
@@ -1278,6 +1278,36 @@
   {
    "t": 1796360549.253503,
    "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "soha": "AI"
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Uzbekistan to introduce new tax incentives for IT Park residents and expand AI education",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Jensen Huang’s Story Keeps Changing",
+   "soha": "AI"
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "soha": "AI"
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "soha": "AI"
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "soha": "AI"
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "My AI shopping agent failed me on Black Friday",
    "soha": "AI"
   }
  ],
@@ -3616,6 +3646,152 @@
     ],
     [
      "https://x.com/elonmusk/status/2128358091607642482",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "O‘zbekistonda IT Park rezidentlari uchun soliq imtiyozlari kengaytiriladi",
+   "text": "Prezident Shavkat Mirziyoyev IT Park rezidentlari uchun yangi soliq imtiyozlari, jumladan tumanlardagi kompaniyalar uchun to‘liq soliq ozod qilishlarini e'lon qildi.",
+   "orig_title": "Uzbekistan to introduce new tax incentives for IT Park residents and expand AI education",
+   "link": "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Chekka tumanlardagi kompaniyalar uchun soliq imtiyozlari va moliyaviy yordamlar hududlarda IT xizmatlari va infratuzilmaning jadal rivojlanishiga olib kelishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/10/10/c9022a1240beb6dc0e59026c2b4bbdc5e05d103fb66ac6cb437ec8fb877d66e5.webp",
+   "domains": [
+    "daryo.uz",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/",
+    "https://www.theguardian.com/music/2026/nov/20/peter-gabriel-interview-ai-music-bonobo-ape-duets-jurassic-park-plants"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Nvidia rahbari Jensen Huang AQSh Senatida ko‘rsatma berdi",
+   "text": "Nvidia bosh direktori Jensen Huang AQSh senatorlari savollariga javob berib, so‘nggi tanqidlar va siyosiy munozaralar yuzasidan o‘z pozitsiyasini tushuntirdi.",
+   "orig_title": "Jensen Huang’s Story Keeps Changing",
+   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AQSh senatidagi tergov va qoidabuzarliklar Nvidia kompaniyasining eksport siyosati hamda global ta'minot zanjiri shaffofligini qayta ko'rib chiqishga majbur qilishi mumkin.",
+   "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/191:100/w_1280,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg",
+   "domains": [
+    "wired.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "https://www.businessinsider.com/jensen-huang-senate-hearing-china-social-media-reactions-weibo-2026-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Jensen Huang Nvidia'dan ketgani haqida izoh berdi",
+   "text": "Nvidia bosh direktori Jensen Huang kompaniya qoidalarini buzgani sababli lavozimidan iste'foga chiqqanini va kengash uni ketishga majbur qilmaganini ma'lum qildi.",
+   "orig_title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Rahbariyatdagi mojarolar va qoidabuzarliklar investorlar ishonchiga salbiy ta'sir ko'rsatib, kompaniya aksiyalari narxining tushishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-says-feels-terribly-191931938.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Amazon xavfsizlik qoidalariga zid keluvchi AI o‘yinchoqlarni taqiqladi",
+   "text": "Tadqiqotchilar bolalar xavfsizligiga tahdid soluvchi kamchiliklarni aniqlagach, Amazon sun'iy intellektga ega o‘yinchoqlar savdosini chekladi.",
+   "orig_title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Bolalar xavfsizligini ta'minlash maqsadida AI o'yinchoqlar savdosining cheklanishi ushbu bozordagi qoidalar va talablarning keskin qat'iylashishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=uGPKv5-Aqug",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Automattic WordPress uchun mo‘ljallangan AI dizayn vositasini sotib oldi",
+   "text": "Automattic kompaniyasi Andy Peatling tomonidan yaratilgan Miles nomli AI dizayn vositasini o‘z tarkibiga qo‘shib oldi.",
+   "orig_title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt dizayn vositalarining integratsiyasi foydalanuvchilarga veb-sayt yaratish jarayonini tezlashtirish va yanada qulaylashtirish imkonini berishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "https://finance.yahoo.com/technology/ai/articles/best-ai-design-tools-2026-100000469.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796371280.4369075,
+   "title": "Xaridorlar uchun yaratilgan AI xarid agentlari sinovdan o‘tdi",
+   "text": "Qora juma oldidan texnologiya kompaniyalari foydalanuvchilar nomidan xaridni amalga oshiruvchi sun'iy intellekt agentlarini taqdim etdi.",
+   "orig_title": "My AI shopping agent failed me on Black Friday",
+   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Xaridlarni amalga oshirishda sun'iy intellekt agentlarining yetarli darajada ishonchli ishlamasligi kelgusida iste'molchilarning bu texnologiyaga bo'lgan talabini vaqtinchalik pasaytirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "https://finance.yahoo.com/technology/ai/articles/black-friday-put-ai-shopping-080000379.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=We8BTITLvb4",
+     "YouTube"
+    ],
+    [
+     "https://x.com/GeminiApp/status/2122737596971503885",
      "X"
     ]
    ]
