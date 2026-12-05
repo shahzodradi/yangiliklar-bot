@@ -347,7 +347,8 @@
   "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": 1796439736.1141949,
   "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii": 1796443289.3840697,
   "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": 1796443289.3840697,
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697,
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": 1796446937.5033944
  },
  "fails": 0,
  "sent": [
@@ -1269,6 +1270,11 @@
   {
    "t": 1796443289.3840697,
    "title": "Ash: a leading Physical AI model built for the edge",
+   "soha": "AI"
+  },
+  {
+   "t": 1796446937.5033944,
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "soha": "AI"
   }
  ],
@@ -3535,6 +3541,42 @@
     "https://www.yahoo.com/entertainment/taylor-swift-squeezes-close-pal-221741247.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796446937.5033944,
+   "title": "Jensen Huangning ko‘rsatuvi Nvidia muammolarini yanada kattalashtirdi",
+   "text": "Jensen Huang chip savdosi bilan bog‘liq ayblovlarga barham berish uchun Kongressga bordi, biroq uning guvohligi kutilmagan qarama-qarshi ta'sir ko‘rsatdi.",
+   "orig_title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu mojaro Nvidia kompaniyasi aksiyalari va moliyaviy hisobotlariga qattiq bosim o'tkazishi hamda AQSh rasmiylarining sun'iy intellekt chiplari ta'minot zanjiri ustidan nazoratni keskin kuchaytirishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-testify-third-time-223851892.html",
+    "https://www.yahoo.com/news/politics/articles/trump-leaves-jensen-huang-fate-135900265.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/aaronback/status/2128562936688132535",
+     "X"
+    ],
+    [
+     "https://x.com/cspan/status/2128532743105503649",
+     "X"
+    ],
+    [
+     "https://x.com/sentoddyoung/status/2125672599598374914",
+     "X"
+    ]
+   ]
   }
  ]
 }
