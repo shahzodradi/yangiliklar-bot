@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/uz/enterprise-uzbekistan-londonda-huquqiy-modelini-taqdim-etdi/": 1795604770.4042807,
-  "https://www.uzdaily.uz/en/enterprise-uzbekistan-presents-legal-framework-in-london/": 1795604770.4042807,
   "https://www.gazeta.uz/ru/2026/11/25/uzbek-language-corpus/": 1795619103.841279,
   "https://www.inform.kz/ru/uzbekistan-budet-sozdavat-filmi-sispolzovaniem-ii-2e36ebfa": 1795619103.841279,
   "https://daryo.uz/en/2026/11/25/uzbekistan-may-introduce-ethical-guidelines-for-artificial-intelligence-into-law/": 1795619103.841279,
@@ -1253,30 +1251,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796295819.555989,
-   "title": "Motional Las-Vegasda to‘liq haydovchisiz robotaksi xizmatini ishga tushirdi",
-   "text": "Hyundai nazoratidagi Motional kompaniyasi Uber orqali Las-Vegasda to‘liq avtonom robotaksi xizmatini boshladi.",
-   "orig_title": "Motional goes driverless in Las Vegas",
-   "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Las-Vegasda robotaksi xizmatlari o‘rtasidagi raqobat kuchayishi va Uber platformasining avtonom transport bozoridagi yetakchiligi mustahkamlanishi, kelgusida esa yo‘lkira narxlarining pasayishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "https://www.theverge.com/transportation/1048232/uber-customers-have-a-new-robotaxi-in-las-vegas",
-    "https://finance.yahoo.com/technology/articles/uber-backed-motional-goes-fully-160417873.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796303099.8404968,
    "title": "O‘zbekistonda 18,5 mingga yaqin informatika o‘qituvchisi sun’iy intellekt bo‘yicha o‘qitiladi",
