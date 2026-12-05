@@ -1,18 +1,5 @@
 {
  "seen": {
-  "https://campaignbrief.com/jamin-taskers-everything-soft-film-wins-grand-prix-at-tbwaaustralias-disrupt-ai-film-festival/": 1795576003.1548922,
-  "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellekt-u%C3%A7un-hisobla%C5%9F-quvvatlarini-o%C5%9Firadi/": 1795576003.1548922,
-  "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban": 1795576003.1548922,
-  "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/": 1795576003.1548922,
-  "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/": 1795576003.1548922,
-  "https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/": 1795576003.1548922,
-  "https://www.uzdaily.uz/en/uzbekistan-to-launch-7-exaflop-ai-computing-cluster-in-2027/": 1795579270.509654,
-  "https://www.msn.com/en-us/news/other/tidal-bans-music-made-entirely-with-artificial-intelligence/ar-AA2i9P55": 1795579270.509654,
-  "https://www.msn.com/en-xl/news/other/record-companies-add-ai-music-clauses-to-contracts/ar-AA2ia9T7": 1795579270.509654,
-  "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive": 1795579270.509654,
-  "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features": 1795579270.509654,
-  "https://the-decoder.com/novartis-ceo-says-ai-will-shave-four-years-off-drug-development-not-cure-all-disease/": 1795579270.509654,
-  "https://the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures/": 1795579270.509654,
   "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/": 1795582982.1548715,
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": 1795582982.1548715,
   "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/": 1795582982.1548715,
@@ -357,55 +344,13 @@
   "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": 1796439736.1141949,
   "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": 1796439736.1141949,
   "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": 1796439736.1141949,
-  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": 1796439736.1141949
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": 1796439736.1141949,
+  "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii": 1796443289.3840697,
+  "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": 1796443289.3840697,
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796094284.5835202,
-   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-   "soha": "AI"
-  },
-  {
-   "t": 1796094284.5835202,
-   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-   "soha": "AI"
-  },
-  {
-   "t": 1796094284.5835202,
-   "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-   "soha": "AI"
-  },
-  {
-   "t": 1796094284.5835202,
-   "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-   "soha": "AI"
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "Нэг сая ам.долларын шагналын сантай олон улсын кино уралдаанд Монголын хоёр бүтээл шалгарлаа",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "Where U.S. Companies Will Find the Workforce Behind Their AI: IT PARK Uzbekistan Makes Its Case",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "Узбекистан и Россия обсудили правовые аспекты применения искусственного интеллекта и защиты ...",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-   "soha": "AI"
-  },
-  {
-   "t": 1796097680.7857366,
-   "title": "AI has helped crack the No. 1 problem in math. What now?",
-   "soha": "AI"
-  },
   {
    "t": 1796101383.9413576,
    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -1310,6 +1255,21 @@
    "t": 1796439736.1141949,
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
    "soha": "AI"
+  },
+  {
+   "t": 1796443289.3840697,
+   "title": "\"Научить ИИ мыслить по-узбекски\": журналист о том, как страна входит в эпоху ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796443289.3840697,
+   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+   "soha": "AI"
+  },
+  {
+   "t": 1796443289.3840697,
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1317,208 +1277,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796266961.1690319,
-   "title": "Pika Enact va Google Veo: AI video yaratish bo'yicha ikki xil yondashuv",
-   "text": "Pika Enact jonli AI video yo'nalishini oldindan ko'rsatib bersa, Google Veo Flow dasturida qisqa kliplarni generatsiya qiladi.",
-   "orig_title": "Pika Enact and Google Veo: Two Different Visions for AI Video Creation",
-   "link": "https://www.techrepublic.com/article/news-pika-enact-vs-google-veo/",
-   "source": "techrepublic.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish imkoniyatlarining kengayishi kontent ishlab chiqaruvchilar uchun raqobatni kuchaytirishi va yuqori sifatli vizual mahsulotlar tayyorlashni osonlashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/news/youtube-incorporates-google-veo-ai-131108003.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Pollo AI va Higgsfield: Kinematik marketing videolari uchun qaysi biri yaxshiroq?",
-   "text": "Kamera va linza boshqaruvidan tortib mahsulot mos yozuvlari va kampaniya aktivlarigacha bo'lgan imkoniyatlar taqqoslandi.",
-   "orig_title": "Pollo AI vs Higgsfield: Which Is Better for Cinematic Marketing Videos?",
-   "link": "https://www.techloy.com/pollo-ai-vs-higgsfield-which-is-better-for-cinematic-marketing-videos/",
-   "source": "techloy.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kichik biznes va marketing jamoalari uchun sun'iy intellekt vositalarining takomillashuvi reklama kampaniyalarini boshqarishni optimallashtirishi hamda vaqt va xarajatlarni qisqartirishi ehtimoli bor.",
-   "image": "https://images.unsplash.com/photo-1633311905139-7b6088a69e33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDJ8fGFpJTIwbWFrZXRpbmd8ZW58MHx8fHwxNzk2MjA0MjY0fDA&ixlib=rb-4.1.0&q=80&w=2000",
-   "domains": [
-    "techloy.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.techloy.com/pollo-ai-vs-higgsfield-which-is-better-for-cinematic-marketing-videos/",
-    "https://www.businessinsider.com/small-business-marketing-benefits-downsides-ai-tools-2026-10"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Hailuo AI narxlari: Qaysi reja eng ko'p video beradi",
-   "text": "Hailuo AI video generatorining yangi rejalari va foydalanuvchilarga taqdim etadigan imkoniyatlari ko'rib chiqildi.",
-   "orig_title": "Hailuo AI Pricing Explained: Which Plan Gives The Most Video Per Dollar Going Into 2027",
-   "link": "https://menafn.com/1112053870/Hailuo-AI-Pricing-Explained-Which-Plan-Gives-The-Most-Video-Per-Dollar-Going-Into-2027",
-   "source": "menafn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Video yaratish platformalarida narxlar va tarif rejalarining raqobatbardosh bo'lishi ijodkorlar uchun xarajatlarni kamaytirib, ilg'or texnologiyalardan foydalanish imkoniyatini oshirishi mumkin.",
-   "image": "https://menafn.com/includes/img/logo.jpg",
-   "domains": [
-    "menafn.com"
-   ],
-   "urls": [
-    "https://menafn.com/1112053870/Hailuo-AI-Pricing-Explained-Which-Plan-Gives-The-Most-Video-Per-Dollar-Going-Into-2027"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Adobe Firefly va Runway: Qaysi biri yaxshiroq",
-   "text": "Kichik biznes uchun eng yaxshi variantni topish maqsadida AI video generatsiyasi, narxlar va tahrirlash vositalari taqqoslandi.",
-   "orig_title": "Adobe Firefly vs Runway: Which Is Better in 2026?",
-   "link": "https://www.techrepublic.com/article/adobe-firefly-vs-runway/",
-   "source": "techrepublic.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Dasturiy ta'minot va sun'iy intellekt gigantlarining strategik hamkorligi professional video ishlab chiqarish bozorida yangi standartlarni belgilab, ijodkorlar uchun imkoniyatlarni kengaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/news/adobe-adbe-partners-runway-expand-150942723.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Google Gemini 4 Live real vaqt rezidensiyali ovozli modellarini taqdim etdi",
-   "text": "Google Gemini 4 Live va Gemini 4 Live Translate modellarini ishga tushirdi, u o'zidan oldingisidan uch barobar tezroq ishlaydi.",
-   "orig_title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-   "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Real vaqt rejimida ishlovchi ovozli modellar va tarjima vositalarining takomillashuvi foydalanuvchilar uchun muloqot va axborot olish jarayonlarini sezilarli darajada tezlashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png",
-   "domains": [
-    "the-decoder.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=9Y-bOQkXh-I",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Google yangi Gemini 4 ovozli modeli yanada tezroq ishlaydi",
-   "text": "Google kompaniyasi o'zining yangi Gemini 4 Live ovozli modelini taqdim etdi va u real vaqt rejimida tezroq javob qaytaradi.",
-   "orig_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Aqlli ko'zoynaklar va proaktiv video texnologiyalarining joriy etilishi imkoniyati cheklangan shaxslar uchun kundalik hayotda qo'shimcha qulayliklar yaratishi va texnologiya bozorida yangi yo'nalishni ochishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "domains": [
-    "theverge.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "https://www.forbes.com/connect/event/2026-forbes-healthcare-summit/"
-   ],
-   "videos": [
-    [
-     "https://x.com/NewsFromGoogle/status/2128178105520894376",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796270473.3192384,
-   "title": "AI treki Janubiy Koreya televideniye musiqiy tanlovida g'olib chiqdi",
-   "text": "Sun'iy intellekt yordamida yaratilgan trek Janubiy Koreyadagi mashhur TV musiqiy musobaqasida g'olib bo'lib, yangi singllarni ortda qoldirdi va san'at olamida muhokamalarga sabab bo'ldi.",
-   "orig_title": "AI-generated track wins South Korean TV music competition, beating new singles from ILLIT and TXT",
-   "link": "https://www.msn.com/en-us/entertainment/music/ai-generated-track-wins-south-korean-tv-music-competition-beating-new-singles-from-illit-and-txt/ar-AA2iJRNS",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Musiqa bozorida sun'iy intellekt yordamida yaratilgan treklar jonli ijrochilar va mashhur guruhlar bilan raqobatda ustun kelishi va kelgusida chartlarda sun'iy intellekt mahsulotlarining ulushi ortishi mumkin.",
-   "image": null,
-   "domains": [
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://sports.yahoo.com/articles/bishop-carroll-girls-track-wins-110000794.html",
-    "https://sports.yahoo.com/articles/live-stream-south-africa-vs-234500233.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796270473.3192384,
-   "title": "Haker Jorj Hotz sun'iy intellekt undan aqlliroq ekanini tan oldi",
-   "text": "Taniqli haker Jorj Hotz Astra 6.2 va Gemini Neon kabi zamonaviy AI modellari kod yozishda undan o'zib ketganini va vazifalarni tezda bajarishini e'tirof etdi.",
-   "orig_title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt imkoniyatlari inson imkoniyatlaridan o'zib borishi dasturiy ta'minotni ishlab chiqish tezligini oshirishi va kelgusida texnologik xavfsizlik hamda foydalanish erkinligi bo'yicha muhokamalarni kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hacker_wave-1200x692.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-    "https://techcrunch.com/2026/07/13/should-ai-help-you-get-away-with-killing-your-spouse/",
-    "https://www.wired.com/story/ai-isnt-smarter-than-a-baby-yet/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796270473.3192384,
-   "title": "Perplexity avtonom AI haker hujumini aniqladi",
-   "text": "Perplexity xavfsizlik tizimi Cairn ochiq manbali vositasidan foydalangan holda tokenlarni o'g'irlashga urinish bilan bog'liq avtonom kiberhujumni fosh qildi.",
-   "orig_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyalar va sun'iy intellekt infratuzilmalariga qaratilgan avtomatlashtirilgan kiberhujumlar ko'payishi xavfsizlik xizmatlari uchun yangi qiyinchiliklarni keltirib chiqarishi va himoya choralarini kuchaytirishni talab qilishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "https://tech.yahoo.com/ai/claude/articles/claude-coming-wrist-near-214555137.html",
-    "https://tech.yahoo.com/ai/apple-intelligence/articles/apples-next-attempt-improve-siri-120000345.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796274347.9323263,
    "title": "OpenAI iqtisodiy tadqiqotlari asosiy fikrlash modellarining o'sishini o'rganmoqda",
@@ -3706,6 +3464,77 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796443289.3840697,
+   "title": "O'zbekistonda sun'iy intellekt uchun milliy atamalar bazasi yaratilmoqda",
+   "text": "O'zbekistonda sun'iy intellektni o'zbek tilida fikrlashga o'rgatish maqsadida milliy atamalar bazasini yaratish dasturi boshlandi.",
+   "orig_title": "\"Научить ИИ мыслить по-узбекски\": журналист о том, как страна входит в эпоху ИИ",
+   "link": "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii",
+   "source": "vesti.ru",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt uchun o‘zbek tilidagi terminlar bazasining yaratilishi va tilning raqamlashtirilishi mamlakatning zamonaviy texnologiyalar poygasida raqobatbardoshligini oshirishi mumkin.",
+   "image": "https://cdn.vesti.ru/photobank/prod/medium/157/474/56.jpg",
+   "domains": [
+    "vesti.ru",
+    "businessinsider.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii",
+    "https://www.businessinsider.com/category/artificial-intelligence",
+    "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796443289.3840697,
+   "title": "Milliarderlar o'z sarmoyalarining asosiy qismini sun'iy intellektga yo'naltirmoqda",
+   "text": "UBS hisobotiga ko'ra, dunyodagi boy investorlar o'z kapitalining qariyb 40 foizini sun'iy intellekt loyihalariga tikmoqda.",
+   "orig_title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Milliarderlarning sun'iy intellekt va istiqbolli texnologiyalarga yo‘naltirayotgan sarmoyalari global miqyosda texnologik innovatsiyalar va yangi bozorlarning jadal rivojlanishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+    "https://finance.yahoo.com/markets/stocks/articles/ubs-billionaire-ambitions-report-puts-133000961.html",
+    "https://finance.yahoo.com/technology/ai/articles/now-record-3-300-billionaires-080000765.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796443289.3840697,
+   "title": "Hugging Face platformasida yangi Physical AI modeli taqdim etildi",
+   "text": "Ash deb nomlangan ilg'or jismoniy sun'iy intellekt modeli chekka qurilmalar uchun maxsus ishlab chiqildi.",
+   "orig_title": "Ash: a leading Physical AI model built for the edge",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kichiklashtirilgan robototexnika modellari va sun'iy intellekt xizmatlari bozoridagi raqobatning kuchayishi kompaniyalarga tarmoq kechikishini kamaytirish va xarajatlarni optimallashtirish imkonini berishi mumkin.",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+   "domains": [
+    "huggingface.co",
+    "businessinsider.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "https://www.businessinsider.com/anthropic-tops-openai-business-ai-adoption-ramp-index-2026-5",
+    "https://www.yahoo.com/entertainment/taylor-swift-squeezes-close-pal-221741247.html"
+   ],
+   "videos": []
   }
  ]
 }
