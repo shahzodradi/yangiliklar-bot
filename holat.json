@@ -336,35 +336,11 @@
   "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875,
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": 1796468480.1262877,
   "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": 1796468480.1262877,
-  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": 1796468480.1262877
+  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": 1796468480.1262877,
+  "https://www.hindustantimes.com/trending/iitians-journey-from-small-indian-town-to-building-ai-startup-in-us-that-raised-66-million-in-funding-101796441867355.html": 1796475914.4746916
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796126476.7381501,
-   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
-   "soha": "AI"
-  },
-  {
-   "t": 1796126476.7381501,
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "soha": "AI"
-  },
-  {
-   "t": 1796130181.635356,
-   "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796130181.635356,
-   "title": "InsMelo Expands Its AI Creative Platform With New AI Video Generator",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796130181.635356,
-   "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-   "soha": "AI"
-  },
   {
    "t": 1796133712.3403814,
    "title": "O‘zbekistonda sun’iy intellekt yordamida axborot makonini kuzatuvchi platforma ishlab chiqildi",
@@ -1244,6 +1220,11 @@
    "t": 1796468480.1262877,
    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
    "soha": "AI"
+  },
+  {
+   "t": 1796475914.4746916,
+   "title": "IITian's journey from ‘small Indian town’ to building AI startup in US that raised $66 million in funding",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1251,104 +1232,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796303099.8404968,
-   "title": "O‘zbekistonda 18,5 mingga yaqin informatika o‘qituvchisi sun’iy intellekt bo‘yicha o‘qitiladi",
-   "text": "O‘zbekistonda 2026-yil oxirigacha keng qamrovli dastur doirasida 18,5 mingga yaqin informatika o‘qituvchisining sun’iy intellekt yo‘nalishida malakasi oshiriladi.",
-   "orig_title": "Uzbekistan to train nearly 18,500 computer science teachers in artificial intelligence",
-   "link": "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "O'zbekistonda maktab o'qituvchilari va moliya mutaxassislarini sun'iy intellekt hamda xalqaro standartlar bo'yicha o'qitish dasturlari ta'lim sifatini oshirishi hamda kadrlar salohiyatini kuchaytirishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/02/53fbde0b7fb43ef0f3ab849367c38bf99f7bf3cf8a7f2058afb8596596409da4.webp",
-   "domains": [
-    "daryo.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/",
-    "https://finance.yahoo.com/news/acca-enterprise-uzbekistan-partner-advance-140419646.html",
-    "https://finance.yahoo.com/news/code-org-scaling-computer-science-132000022.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796303099.8404968,
-   "title": "Yetakchi texnologiya kompaniyalari shifrlash standartlarini yangilashga chaqirmoqda",
-   "text": "Amazon, Anthropic, Apple va boshqa yirik kompaniyalar sun'iy intellekt xavflari ortib borayotgan bir paytda tizimlarda ilg'or shifrlash standartlarini tezkor joriy etishga chaqirdi.",
-   "orig_title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "George Kurtz",
-     "lavozim": "CrowdStrike bosh direktori",
-     "fikr": "Hujumlar qanchalik tez rivojlanib borayotganini hisobga olsak, kiberxavfsizlik muhiti o'zi ko'rgan eng yomon holatda.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt xavflari tufayli shifrlash standartlarini zudlik bilan yangilash zarurati kiberxavfsizlik aksiyalarining keskin o'sishiga va kompaniyalarni himoya tizimlarini tezkor kuchaytirishga majbur qilishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-apple-join-call-encryption-082024658.html",
-    "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/Cloudflare/status/2128331729010115041",
-     "X"
-    ],
-    [
-     "https://x.com/eastdakota/status/2128381823898337691",
-     "X"
-    ],
-    [
-     "https://x.com/eastdakota/status/2128329678633287903",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796303099.8404968,
-   "title": "AQSh agentliklari sun'iy intellektning shifrlash tizimlariga xavfi haqida ogohlantirdi",
-   "text": "NSA, CISA va ONCD sun'iy intellekt modellari zamonaviy shifrlashga yangi xavf tug'dirayotganini va post-kvant kriptografiyasiga tezkor o'tish zarurligini ma'lum qildi.",
-   "orig_title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-   "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Chris Perkins",
-     "lavozim": "Franklin Crypto rahbari",
-     "fikr": "Butun dunyo uchun post-kvant kriptografiyasi va tezkor shifrlashni o'zgartira oladigan tizimlar suvday zarur.",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Davlat idoralari va texnologiya gigantlarining ogohlantirishi raqamli xavfsizlik va kvant hisoblash bozoridagi aksiyalar narxining o'zgarishiga hamda milliy xavfsizlik tizimlarini yangi shifrlash standartlariga o'tkazishni tezlashtirishga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html",
-    "https://finance.yahoo.com/markets/stocks/articles/why-ionq-stock-surging-today-115848935.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796306477.773582,
    "title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar investorlari bilan uchrashdi",
@@ -3288,6 +3171,39 @@
    "videos": [
     [
      "https://x.com/liambyrnemp/status/2128888091456790714",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796475914.4746916,
+   "title": "Hindistonlik muhandis asos solgan AI startap 66 million dollar investitsiya jalb qildi",
+   "text": "Ashesh Jain tomonidan AQShda tashkil etilgan sun'iy intellekt startapi investorlardan 66 million dollar moliyalashtirish jalb qildi.",
+   "orig_title": "IITian's journey from ‘small Indian town’ to building AI startup in US that raised $66 million in funding",
+   "link": "https://www.hindustantimes.com/trending/iitians-journey-from-small-indian-town-to-building-ai-startup-in-us-that-raised-66-million-in-funding-101796441867355.html",
+   "source": "hindustantimes.com",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt sektoridagi aksiyalar narxining tushishi va bozor ishtirokchilarining ehtiyotkorligi davom etishi mumkin. Bu holat texnologik kompaniyalarning umumiy qiymatini qayta baholashga va investorlar ishonchining qisqa muddatli pasayishiga olib kelishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "hindustantimes.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.hindustantimes.com/trending/iitians-journey-from-small-indian-town-to-building-ai-startup-in-us-that-raised-66-million-in-funding-101796441867355.html",
+    "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-anthropic-investors-230000036.html",
+    "https://www.businessinsider.com/tech-sell-off-ai-bubble-ending-stock-market-outlook-2026-11"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=T50u-Ka1XAs",
+     "YouTube"
+    ],
+    [
+     "https://x.com/asheshjain399/status/2128936752320540992",
      "X"
     ]
    ]
