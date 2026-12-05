@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/": 1795582982.1548715,
-  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": 1795582982.1548715,
-  "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/": 1795582982.1548715,
-  "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes": 1795582982.1548715,
-  "https://the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout/": 1795582982.1548715,
-  "https://www.uzdaily.uz/ru/uzbekistan-rasshirit-vychislitelnye-moshchnosti-dlia-razvitiia-ii/": 1795586473.6054168,
-  "https://www.billboard.com/pro/tidal-bans-ai-music-from-platform/": 1795586473.6054168,
-  "https://the-decoder.com/german-researchers-call-for-computer-science-to-reinvent-itself-as-computer-and-ai-science/": 1795586473.6054168,
-  "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/": 1795586473.6054168,
   "https://www.msn.com/en-us/entertainment/music/the-binding-of-isaac-rebirth-removes-ai-music-after-players-expose-suno-generated-tracks/ar-AA2i7Moq": 1795590149.5808012,
   "https://www.msn.com/en-us/technology/artificial-intelligence/chatgpt-5-6-fans-mourn-model-s-demise-as-openai-confirms-retirement-date/ar-AA2i8KIQ": 1795590149.5808012,
   "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/": 1795590149.5808012,
@@ -348,20 +339,11 @@
   "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii": 1796443289.3840697,
   "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": 1796443289.3840697,
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697,
-  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": 1796446937.5033944
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": 1796446937.5033944,
+  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": 1796450481.4891412
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796101383.9413576,
-   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-   "soha": "AI"
-  },
-  {
-   "t": 1796101383.9413576,
-   "title": "Cyber Monday 2026: AI deals on Grok, ElevenLabs, Runway, Canva and more",
-   "soha": "AI video"
-  },
   {
    "t": 1796104885.5195558,
    "title": "Anthropic says its AI hasn’t broken current encryption standards",
@@ -1276,6 +1258,11 @@
    "t": 1796446937.5033944,
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "soha": "AI"
+  },
+  {
+   "t": 1796450481.4891412,
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1283,206 +1270,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796274347.9323263,
-   "title": "OpenAI iqtisodiy tadqiqotlari asosiy fikrlash modellarining o'sishini o'rganmoqda",
-   "text": "OpenAI Economic Research bizneslarda asosiy fikrlash modellaridan foydalanish qanday o'sib borayotgani va turli rollar bo'yicha qanday farqlanishini tahlil qildi.",
-   "orig_title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Katta sun'iy intellekt modellariga bo'lgan talabning keskin oshishi kelgusida tarmoq infratuzilmasiga bosimni kuchaytirishi va texnologik sohada xavfsizlik choralarini muvofiqlashtirish bo'yicha yangi muhokamalarga sabab bo'lishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "https://tech.yahoo.com/ai/articles/openai-published-ai-progress-meter-110000434.html",
-    "https://tech.yahoo.com/ai/claude/articles/rival-ai-leaders-push-back-100109116.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796274347.9323263,
-   "title": "Yetakchi AI kompaniyalari post-kvant kriptografiyasiga o'tishni qo'llab-quvvatlamoqda",
-   "text": "Amazon, Anthropic, Apple, Google, Microsoft va OpenAI NIST ning post-kvant kriptografiya standartlarini tezroq joriy etishga chaqiriqni qo'llab-quvvatladi.",
-   "orig_title": "Joint statement on transition to post-quantum cryptography",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Post-kvant shifrlash standartlariga o'tish jarayonining tezlashishi tashkilotlar va davlat idoralarining ma'lumotlar xavfsizligini kelajakdagi kvant tahdidlaridan himoya qilish darajasini sezilarli darajada oshirishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "sg.news.yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "https://sg.news.yahoo.com/anthropic-others-support-us-post-040539591.html",
-    "https://tech.yahoo.com/ai/gemini/articles/amazon-dropped-record-discounts-entire-182416895.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796277673.7103047,
-   "title": "OpenAI va SpaceX yangi kelishuvi",
-   "text": "OpenAI va SpaceX o'rtasidagi kelishuvdan so'ng kompaniya Cursor bo'yicha cheklovlarni bekor qildi.",
-   "orig_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mazkur bitim bozor raqobatini kuchaytirib, yetakchi kompaniyalarning o'zaro hamkorligini kengaytirishi mumkin. Shuningdek, kelgusida kutilayotgan IPO jarayonlarida moliyaviy institutlar bilan muzokaralarda shartlar o'zgarishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
-   "domains": [
-    "techcrunch.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "https://uk.finance.yahoo.com/news/anthropics-ipo-came-demands-caught-153910562.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/sama/status/2075982617976230043",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796277673.7103047,
-   "title": "OpenAI chiqindilari bo'yicha shikoyat",
-   "text": "Birlashgan Millatlar Tashkilotiga kiritilgan shikoyatda OpenAI emissiyalari 2030 yilga borib o'rta hajmli davlat darajasiga yetishi mumkinligi taxmin qilingan.",
-   "orig_title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Ana Valdivia",
-     "lavozim": "AI, hukumat va siyosat bo'yicha o'qituvchi",
-     "fikr": "Sun'iy intellektning atrof-muhitga ta'siri uning infratuzilmasi bilan bog'liq.",
-     "url": "https://uk.news.yahoo.com/remarkable-responsibility-lawyers-demand-openai-050212454.html",
-     "domain": "uk.news.yahoo.com"
-    }
-   ],
-   "effect": "Mazkur shikoyat yirik texnologiya kompaniyalarining ekologik shaffofligini oshirishga va ma'lumotlar markazlarini qurish jarayonlarida qat'iyroq cheklovlar joriy etilishiga olib kelishi mumkin.",
-   "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/191:100/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
-   "domains": [
-    "wired.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-    "https://uk.news.yahoo.com/remarkable-responsibility-lawyers-demand-openai-050212454.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796277673.7103047,
-   "title": "Berni Sanders AI'ni milliy favqulodda holat deb e'lon qildi",
-   "text": "Senator sun'iy intellekt bo'yicha insoniyat uchun fojianing oldini olishga chaqirib, uni milliy favqulodda holat deb atadi.",
-   "orig_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bu tashabbus kelgusida sun'iy intellekt sohasidagi davlat nazoratini kuchaytirishi va yirik kompaniyalarning yangi ishlanmalarni joriy etish sur'atlarini vaqtincha sekinlashtirishiga sabab bo'lishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "https://www.yahoo.com/news/politics/articles/bernie-sanders-declares-national-emergency-223656481.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/SenSanders/status/2128197483276726560",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796277673.7103047,
-   "title": "Yangi benchmark ilg'or modellar zaifligini ko'rsatdi",
-   "text": "O'tkazilgan yangi testlar bugungi kundagi eng ilg'or sun'iy intellekt modellarining o'z-o'zini yaxshilash borasidagi ba'zi kutilmagan zaif tomonlarini fosh qildi.",
-   "orig_title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
-   "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Hozirgi modellarning o'z-o'zini yaxshilash qobiliyati cheklangani xavfsizlik borasidagi xavotirlarni vaqtincha pasaytirishi, shuningdek, kelgusida xavfsizlik standartlarini umumiy ochiq platformalarga o'tkazishga turtki berishi mumkin.",
-   "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/191:100/w_1280,c_limit/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg",
-   "domains": [
-    "wired.com",
-    "markets.businessinsider.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-    "https://markets.businessinsider.com/news/stocks/inflection-ai-post-training-of-nvidia-nemotron-3-super-matches-and-exceeds-safety-scores-of-industry-leading-closed-models-1036812072"
-   ],
-   "videos": [
-    [
-     "https://x.com/EvanHub/status/2097497037956891126",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796277673.7103047,
-   "title": "SVGMaker Figma va ChatGPT uchun taqdim etildi",
-   "text": "SVGMaker vositasi Figma va ChatGPT ichida sun'iy intellekt yordamida SVG yaratish hamda tahrirlash imkonini beradi.",
-   "orig_title": "SVGMaker Enables Seamless AI Editing and Image Conversion into Editable SVGs Without Leaving Figma or ChatGPT",
-   "link": "https://www.jsonline.com/press-release/story/276226/svgmaker-enables-seamless-ai-editing-and-image-conversion-into-editable-svgs-without-leaving-figma-or-chatgpt/",
-   "source": "jsonline.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ushbu integratsiya dizaynerlar va foydalanuvchilarning ish jarayonini sezilarli darajada tezlashtirib, platformalar o'rtasidagi raqobat muhitini o'zgartirishi va foydalanuvchilar sonining ortishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/quote/FIG/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796277673.7103047,
-   "title": "Google qidiruv va AI rejimida veb-saytlarni topishni osonlashtirdi",
-   "text": "Google foydalanuvchilarga o'zlarining sevimli veb-saytlarini qidiruv va AI rejimida tezroq topish imkonini beruvchi yangilanishlarni taqdim etdi.",
-   "orig_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-   "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Mazkur yangilanish foydalanuvchilarga o'zlari yoqtirgan veb-saytlar kontentini tezroq topish imkonini berib, mediakompaniyalar va nashriyotlarning qidiruv tizimidan keladigan trafigini barqaror saqlashiga yordam berishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-    "https://tech.yahoo.com/ai/gemini/articles/google-launches-data-tools-amid-230945178.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796281340.7784374,
    "title": "PRS For Music Suno kompaniyasiga qarshi sudga qo'shildi",
@@ -3574,6 +3361,34 @@
     ],
     [
      "https://x.com/sentoddyoung/status/2125672599598374914",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796450481.4891412,
+   "title": "Donald Trump Nvidia rahbari Jensen Huangni qo‘llab-quvvatladi",
+   "text": "AQSh Prezidenti Donald Trump Senatdagi tinglovlardan so‘ng Nvidia rahbari Jensen Huangning harakatlarida жиноiy alomatlar yo‘qligini bildirdi.",
+   "orig_title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu siyosiy va jamoatchilik e'tibori Nvidia aksiyalari narxlarining o'zgaruvchanligiga va chip eksporti nazoratining yanada kuchayishiga olib kelishi mumkin. AQSh ma'muriyati va texnologiya giganti o'rtasidagi munosabatlar kelgusida qonunchilik va tekshiruvlar ostida qolish ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-reveals-details-trump-005506482.html",
+    "https://www.yahoo.com/news/politics/articles/nvidia-ceo-jensen-huang-makes-085147866.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/TheStalwart/status/2124871227202588710",
      "X"
     ]
    ]
