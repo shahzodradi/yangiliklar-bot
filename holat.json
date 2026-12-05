@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/news/other/chatgpt-just-got-a-major-gpt-62-upgrade-5-things-to-try-right-now/ar-AA2iaJzs": 1795593666.195283,
-  "https://www.digitaltrends.com/computing/chatgpt-is-getting-a-chat-tuned-gpt-6-2-sol-and-it-can-offer-to-watch-for-a-price-drop/": 1795593666.195283,
-  "https://menafn.com/1112018946/Uzbekistan-China-Discuss-AI-And-Digital-Technology-In-Agriculture": 1795597352.7167559,
   "https://www.uzdaily.uz/en/uzbekistan-expands-digitalisation-of-healthcare-system/": 1795600884.5654054,
   "https://wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b/": 1795600884.5654054,
   "https://www.uzdaily.uz/uz/enterprise-uzbekistan-londonda-huquqiy-modelini-taqdim-etdi/": 1795604770.4042807,
@@ -338,30 +335,11 @@
   "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": 1796450481.4891412,
   "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH": 1796454200.557236,
   "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
-  "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236
+  "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236,
+  "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/": 1796461368.5750353
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796112081.2567015,
-   "title": "ByteDance reportedly plans Seedance 3.0 release in late December",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796112081.2567015,
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "soha": "AI"
-  },
-  {
-   "t": 1796112081.2567015,
-   "title": "How agents are reshaping software engineering",
-   "soha": "AI"
-  },
-  {
-   "t": 1796112081.2567015,
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "soha": "AI"
-  },
   {
    "t": 1796115784.5970466,
    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -1256,6 +1234,11 @@
    "t": 1796454200.557236,
    "title": "Expanding AI access for California’s public servants",
    "soha": "AI"
+  },
+  {
+   "t": 1796461368.5750353,
+   "title": "ИИ стал главным инспектором: как алгоритмы Узбекистана учатся ловить скрытые условия в ...",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1263,99 +1246,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796284867.0868225,
-   "title": "Seoul vakillari AI yordamida drama va musiqa yaratishmoqda",
-   "text": "Seul shahridagi raqamli bandlik markazida 50-60 yoshli 14 kishi sunʼiy intellekt yordamida personajlar va animatsiya yaratishni oʻrganmoqda.",
-   "orig_title": "Seoul's 5060 generation jumps into AI drama and music production",
-   "link": "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Yuqori marketing xarajatlari va sun'iy intellekt yordamida yaratilgan chalg'ituvchi reklamalar tufayli aktyorlar va ilovalar o'rtasida huquqiy hamda axloqiy nizolar yanada ko'payishi mumkin. Bu holat shou-biznes vakillarining obro'siga salbiy ta'sir ko'rsatib, tomoshabinlarning ishonchini pasaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/actors-sexualized-fake-ads-promote-micro-dramas-tiktok-meta-2026-5",
-    "https://finance.yahoo.com/quote/IGPT/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796288562.6072674,
-   "title": "O‘zbekistonda informatika o‘qituvchilari sun’iy intellekt bo‘yicha o‘qitiladi",
-   "text": "O‘zbekistonda 2026-yil oxirigacha qariyb 18,5 ming nafar informatika o‘qituvchisining sun’iy intellekt bo‘yicha malakasi oshiriladi.",
-   "orig_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "source": "Hugging Face",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kichik hajmli VLM modellari mobil qurilmalarda tezkor va kam energiya sarflaydigan sun’iy intellekt funksiyalarini bulutsiz, to‘g‘ridan-to‘g‘ri smartfonlarda ommalashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "huggingface.co",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "https://finance.yahoo.com/quote/AIQ/",
-    "https://finance.yahoo.com/quote/WTAI/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796288562.6072674,
-   "title": "VisionPsy2: On-device VLM modellari",
-   "text": "Hugging Face platformasida qurilmalarda ishlaydigan kichik hajmli VisionPsy2 multimodal vizual tili modeli taqdim etildi.",
-   "orig_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Avtonom AI agentlarining ishchi dasturlar bilan chuqur integratsiyalashuvi korporativ jarayonlarni tezlashtirishi va xodimlarning mayda operatsion vazifalarga sarflaydigan vaqtini qisqartirishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/business/customer-stories/leave-a-nest",
-    "https://www.theverge.com/2024/2/26/24083586/qualcomms-on-device-ai-models-will-be-hosted-on-hugging-face-and-github",
-    "https://finance.yahoo.com/technology/ai/articles/qualcomm-hugging-face-expand-relationship-203000265.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796288562.6072674,
-   "title": "Instagram va Facebook Dating integratsiyasi",
-   "text": "Meta foydalanuvchilarga yaxshiroq juftliklar topish uchun Instagram profilini Facebook Dating bilan bog‘lash imkoniyatini yaratdi.",
-   "orig_title": "Build Your Facebook Dating Profile With Instagram",
-   "link": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
-   "source": "Meta Newsroom",
-   "soha": "AI",
-   "baho": 4,
-   "experts": [],
-   "effect": "Instagram ma’lumotlari va AI yordamchisining qo‘shilishi Facebook Dating foydalanuvchilari faolligini oshirib, Tinder va Bumble kabi onlayn tanishuv xizmatlariga nisbatan raqobatbardoshligini kuchaytirishi mumkin.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Build-Your-Facebook-Dating-Profile-with-Instagram_Header.jpg?w=1200",
-   "domains": [
-    "about.fb.com",
-    "tech.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
-    "https://tech.yahoo.com/social-media/articles/meta-announces-ai-upgrades-facebook-235220046.html",
-    "https://finance.yahoo.com/quote/META/earnings-calls/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796292100.264662,
    "title": "Sun'iy intellekt dasturiy ta'minot fabrikalarida inson yordami muhimligicha qolmoqda",
@@ -3403,6 +3293,30 @@
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html",
     "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796461368.5750353,
+   "title": "O‘zbekiston davlat xaridlari tahlili uchun «AI-Expertiza» tizimini joriy etmoqda",
+   "text": "O‘zbekistonda investitsiya loyihalari va davlat xaridlarini avtomatik tahlil qilish hamda shaffoflikni oshirish uchun «AI-Expertiza» sun’iy intellekt platformasi ishga tushirilmoqda.",
+   "orig_title": "ИИ стал главным инспектором: как алгоритмы Узбекистана учатся ловить скрытые условия в ...",
+   "link": "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/",
+   "source": "pravda.ru",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Davlat xaridlarida inson omili va korrupsion cheklovlar kamayishi, narxlar oshirib ko‘rsatilishiga barham berilishi hamda mahalliy sifatli ishlab chiqaruvchilar uchun raqobat sharoitlari yaxshilanishi mumkin.",
+   "image": "https://img.pravda.ru/image/preview/article/0/6/1/2454061_amp.jpeg",
+   "domains": [
+    "pravda.ru",
+    "wired.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/",
+    "https://www.wired.com/category/artificial-intelligence/",
+    "https://www.forbes.com/councils/forbestechcouncil/2019/09/23/ai-in-procurement-where-were-headed/"
    ],
    "videos": []
   }
