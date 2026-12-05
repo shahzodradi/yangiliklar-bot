@@ -336,15 +336,11 @@
   "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH": 1796454200.557236,
   "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
   "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236,
-  "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/": 1796461368.5750353
+  "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/": 1796461368.5750353,
+  "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796115784.5970466,
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "soha": "AI"
-  },
   {
    "t": 1796119278.7280912,
    "title": "ИИ не заменит бухгалтера, но изменит профессию: основатель TuranOS о главных выводах WCOA 2026",
@@ -1238,6 +1234,11 @@
   {
    "t": 1796461368.5750353,
    "title": "ИИ стал главным инспектором: как алгоритмы Узбекистана учатся ловить скрытые условия в ...",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796464863.285875,
+   "title": "Президент Узбекистана Мирзиёев запустил проект ИИ развития языка",
    "soha": "AI O'zbekiston"
   }
  ],
@@ -3317,6 +3318,36 @@
     "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/",
     "https://www.wired.com/category/artificial-intelligence/",
     "https://www.forbes.com/councils/forbestechcouncil/2019/09/23/ai-in-procurement-where-were-headed/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796464863.285875,
+   "title": "O'zbekistonda sun'iy intellekt uchun tilni rivojlantirish loyihasi boshlandi",
+   "text": "Prezident Shavkat Миrziyoyev rahbarligida O'zbekistonda o'zbek tilini sun'iy intellekt uchun raqamlashtirish va milliy terminologik bazani yaratish tashabbusi start oldi.",
+   "orig_title": "Президент Узбекистана Мирзиёев запустил проект ИИ развития языка",
+   "link": "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html",
+   "source": "ridus.ru",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Gulasal Madrahimova",
+     "lavozim": "iqtisodiyot fakulteti dekani",
+     "fikr": "Biz 1 million sun'iy intellekt dasturchilari loyihasini o'rtachadan bir necha baravar yuqori daromad keltiruvchi imkoniyat sifatida ko'rishimiz mumkin.",
+     "url": "https://finance.yahoo.com/news/uzbekistan-economy-grows-2025-driven-115219188.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Raqamli xizmatlar va sun'iy intellekt yo'nalishining rivojlanishi yangi ish o'rinlari yaratilishiga va yuqori daromad manbalari paydo bo'lishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/uzbekistan-economy-grows-2025-driven-115219188.html",
+    "https://www.yahoo.com/news/world/articles/uzbekistan-marks-35-years-independence-115640341.html"
    ],
    "videos": []
   }
