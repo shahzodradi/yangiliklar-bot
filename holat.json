@@ -337,45 +337,11 @@
   "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/": 1796483215.1699376,
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": 1796483215.1699376,
   "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": 1796490251.488262,
-  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": 1796490251.488262
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": 1796490251.488262,
+  "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/": 1796497376.5671227
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796148077.2801542,
-   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-   "soha": "AI"
-  },
-  {
-   "t": 1796148077.2801542,
-   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-   "soha": "AI"
-  },
-  {
-   "t": 1796148077.2801542,
-   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-   "soha": "AI"
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "Adobe Firefly: How to create matching image, video and audio assets",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-   "soha": "AI"
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "soha": "AI"
-  },
-  {
-   "t": 1796151767.5716784,
-   "title": "Huang defends China chip strategy, denies national security violations",
-   "soha": "AI"
-  },
   {
    "t": 1796180762.688555,
    "title": "Third Busan International AI Film Festival Opens Dec. 3",
@@ -1205,6 +1171,11 @@
    "t": 1796490251.488262,
    "title": "Jensen Huang does not recall",
    "soha": "AI"
+  },
+  {
+   "t": 1796497376.5671227,
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1212,56 +1183,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796320879.1235495,
-   "title": "Senator Elizabeth Warren Nvidia rahbariyatini tanqid qildi",
-   "text": "Senator Elizabeth Warren Nvidia bosh direktori Jensen Huangni Xitoyga chip sotish, yolg'on va siyosiy aloqalar bo'yicha qattiq tanqid qildi.",
-   "orig_title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bu mojaro Nvidia kompaniyasining Xitoyga chip sotish siyosati va eksport nazorati qoidalarini yanada kuchaytirishga olib kelishi mumkin. AQSh parlamenti va hukumati sun'iy intellekt texnologiyalarining Xitoy harbiylari qo'liga o'tib ketishining oldini olish uchun qattiqroq cheklovlar joriy etishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-    "https://www.yahoo.com/news/politics/articles/under-oath-warren-warns-huang-160110937.html",
-    "https://www.yahoo.com/news/videos/watch-elizabeth-warrens-opening-remarks-152417632.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796320879.1235495,
-   "title": "Dew brauzeri AI agentlari bilan taqdim etildi",
-   "text": "Arc brauzeriga muqobil bo'lgan Dew yangi sun'iy intellekt agentlari bilan birga hozircha faqat Mac foydalanuvchilari uchun chiqarildi.",
-   "orig_title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Arc brauzerining yopilishi va Dew kabi yangi muqobil mahsulotlarning sun'iy intellekt agentlari bilan bozorga chiqishi raqobatni yanada kuchaytirishi mumkin. Foydalanuvchilar ish jarayonini avtomatlashtiruvchi va o'z sun'iy intellekt modellarini ulash imkonini beruvchi brauzerlarga qiziqish bildirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
-   "domains": [
-    "techcrunch.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-    "https://www.wired.com/story/alternative-browsers-built-in-ai-arc-sigmaos-brave-opera/"
-   ],
-   "videos": [
-    [
-     "https://x.com/MahyadGhassemi/status/2127888372664615421",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796353367.5189562,
    "title": "Algoma universiteti talabalari AI xakatonda g‘olib chiqdi",
@@ -3071,6 +2992,47 @@
     "https://www.yahoo.com/news/politics/articles/jensen-huang-divides-silicon-valley-110000799.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796497376.5671227,
+   "title": "AI va shifrlash xavfi haqidagi mish-mishlar vahima uyg‘otmoqda",
+   "text": "Texnologiya sohasidagi noaniq bayonotlar va asossiz taxminlar tufayli sun’iy intellekt shifrlash tizimlarini buzgani haqida xavotirlar paydo bo‘ldi, ammo mutaxassislar buni rad etmoqda.",
+   "orig_title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kriptografiya atrofidagi vahima davlatlar va kompaniyalarni kvantdan keyingi shifrlash standartlariga o‘tishni jadallashtirishga hamda kiberxavfsizlik xarajatlarini oshirishga majbur qilishi mumkin.",
+   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/191:100/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "https://www.yahoo.com/news/science/articles/inside-horrible-game-telephone-set-110016798.html",
+    "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+   ],
+   "videos": [
+    [
+     "https://x.com/elonmusk/status/2127095392907248028",
+     "X"
+    ],
+    [
+     "https://x.com/eastdakota/status/2128333858798186982",
+     "X"
+    ],
+    [
+     "https://x.com/eastdakota/status/2128381823898337691",
+     "X"
+    ],
+    [
+     "https://x.com/NewsFromGoogle/status/2127620422330126639",
+     "X"
+    ]
+   ]
   }
  ]
 }
