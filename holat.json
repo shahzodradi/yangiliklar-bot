@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/music/the-binding-of-isaac-rebirth-removes-ai-music-after-players-expose-suno-generated-tracks/ar-AA2i7Moq": 1795590149.5808012,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/chatgpt-5-6-fans-mourn-model-s-demise-as-openai-confirms-retirement-date/ar-AA2i8KIQ": 1795590149.5808012,
-  "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/": 1795590149.5808012,
-  "https://openai.com/index/searching-for-distant-planets-with-astra": 1795590149.5808012,
-  "https://daryo.uz/2026/11/25/hakerlar-aqsh-razvedka-idoralarining-tizimiga-buzib-kirdi-nyt/": 1795590149.5808012,
   "https://www.msn.com/en-us/news/other/chatgpt-just-got-a-major-gpt-62-upgrade-5-things-to-try-right-now/ar-AA2iaJzs": 1795593666.195283,
   "https://www.digitaltrends.com/computing/chatgpt-is-getting-a-chat-tuned-gpt-6-2-sol-and-it-can-offer-to-watch-for-a-price-drop/": 1795593666.195283,
   "https://menafn.com/1112018946/Uzbekistan-China-Discuss-AI-And-Digital-Technology-In-Agriculture": 1795597352.7167559,
@@ -340,25 +335,13 @@
   "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": 1796443289.3840697,
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697,
   "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": 1796446937.5033944,
-  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": 1796450481.4891412
+  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": 1796450481.4891412,
+  "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH": 1796454200.557236,
+  "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
+  "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796104885.5195558,
-   "title": "Anthropic says its AI hasn’t broken current encryption standards",
-   "soha": "AI"
-  },
-  {
-   "t": 1796104885.5195558,
-   "title": "The College Board says SAT test taker data was breached with help from AI",
-   "soha": "AI"
-  },
-  {
-   "t": 1796104885.5195558,
-   "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
-   "soha": "AI"
-  },
   {
    "t": 1796108604.5233264,
    "title": "AI K-pop song's TV chart show success sparks anger",
@@ -1263,6 +1246,21 @@
    "t": 1796450481.4891412,
    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
    "soha": "AI"
+  },
+  {
+   "t": 1796454200.557236,
+   "title": "How 'Light Box' explores Suno and the wrenching dilemma of AI music",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796454200.557236,
+   "title": "OpenAI Aborts Plan to Ditch Grok Build Following Cursor’s Acquisition",
+   "soha": "AI"
+  },
+  {
+   "t": 1796454200.557236,
+   "title": "Expanding AI access for California’s public servants",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1270,53 +1268,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796281340.7784374,
-   "title": "PRS For Music Suno kompaniyasiga qarshi sudga qo'shildi",
-   "text": "PRS For Music sun'iy intellekt orqali musiqa yaratuvchi Suno kompaniyasiga qarshi Daniyaning Koda tashkiloti tomonidan boshlangan sud ishiga rasman qo'shildi.",
-   "orig_title": "PRS For Music joins Koda in Danish legal action against Suno",
-   "link": "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648",
-   "source": "musicweek.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqa industriyasining sun'iy intellekt platformalariga qarshi huquqiy va sud jarayonlari kuchayishi, kompaniyalarning litsenziyalash bitimlarini tuzishga majbur bo‘lishi hamda foydalanuvchilar uchun pullik hisob raqamlari joriy etilishi kabi o‘zgarishlarga olib kelishi mumkin.",
-   "image": "https://www.musicweek.com/cimages/f8fe78d3a37ab73f24faab7c4c8ddb15.jpg",
-   "domains": [
-    "musicweek.com",
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648",
-    "https://techcrunch.com/2025/11/25/warner-music-signs-deal-with-ai-music-startup-suno-settles-lawsuit/",
-    "https://www.yahoo.com/entertainment/music/articles/umg-sony-music-file-second-171435929.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796281340.7784374,
-   "title": "Teylor Svift sun'iy intellekt musiqasiga qarshi kurashishini bildirdi",
-   "text": "Teylor Svift sun'iy intellekt yordamida yaratilgan musiqalarga nisbatan xavotir bildirib, o'z ijodini himoya qilish uchun zarur choralarni ko'rishini aytdi.",
-   "orig_title": "Taylor Swift Weighs in on AI: ‘I’ll Do Whatever I Need to Protect My Music’",
-   "link": "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
-   "source": "billboard.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "San'atkorlarning sun'iy intellekt texnologiyalariga qarshi huquqlarini himoya qilish borasidagi faolligi oshishi va raqamli platformalarda kontentni tarqatish hamda premyera qilish shartlarining o‘zgarishiga olib kelishi mumkin.",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8ID-e1796248610368.jpg?w=1024",
-   "domains": [
-    "billboard.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/",
-    "https://www.yahoo.com/entertainment/celebrity/interviews/articles/taylor-swift-talks-women-power-205152866.html",
-    "https://www.yahoo.com/entertainment/music/article/taylor-swift-releases-opalite-music-video-packed-with-cameos-from-domhnall-gleeson-graham-norton-lewis-capaldi-and-more-160936205.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796284867.0868225,
    "title": "Seoul vakillari AI yordamida drama va musiqa yaratishmoqda",
@@ -3392,6 +3343,73 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796454200.557236,
+   "title": "Suno va AI musiqa dilemmalari 'Light Box' podkastida tahlil qilindi",
+   "text": "'Light Box' podkasti muallifi Suno kabi AI xizmatlarining studiyalar bilan kelishuvlari ortidan bastakorlar duch kelayotgan murakkab ijodiy qiyinchiliklar va AI musiqasi ta'sirini muhokama qildi.",
+   "orig_title": "How 'Light Box' explores Suno and the wrenching dilemma of AI music",
+   "link": "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Striming platformalarida sun’iy intellekt treklarining taqiqlanishi haqiqiy ijodkorlarning daromadlarini himoya qilishi va striming kataloglarining tozalanishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+    "https://finance.yahoo.com/technology/ai/articles/musk-ai-push-faces-dilemma-170103778.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796454200.557236,
+   "title": "OpenAI o‘z modellarini Grok Build platformasida saqlab qoladi",
+   "text": "OpenAI Cursor xaridi ortidan Grok Build platformasidan o‘z modellarini olib tashlash rejasini bekor qildi. Foydalanuvchilar unda GPT modellaridan uchinchi tomon to‘lovlari orqali foydalanishlari mumkin.",
+   "orig_title": "OpenAI Aborts Plan to Ditch Grok Build Following Cursor’s Acquisition",
+   "link": "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/",
+   "source": "techrepublic.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Dasturchilar Grok Build platformasida OpenAI modellaridan foydalanishda davom etishi va kod yozish vositalari bozorida raqobat hamda hamkorlik barqarorlashishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/sam-altman-olive-branch-elon-113028179.html",
+    "https://finance.yahoo.com/technology/ai/articles/openai-spacex-friends-again-054114628.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796454200.557236,
+   "title": "OpenAI Kaliforniya davlat xizmatchilari uchun ChatGPT Enterprise narxini pasaytirdi",
+   "text": "OpenAI Kaliforniyaning shtat va mahalliy agentliklariga ChatGPT Enterprise xizmatini oylik platforma to‘lovisiz hamda foydalanish xarajatlariga 50 foizlik chegirma bilan taqdim etmoqda.",
+   "orig_title": "Expanding AI access for California’s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Davlat idoralarida hujjat aylanishi tezlashib, xizmat ko‘rsatish sifati oshishi hamda OpenAI uchun davlat sektorida yangi uzoq muddatli daromad manbai shakllanishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://openai.com/index/expanding-ai-access-california-government",
+    "https://finance.yahoo.com/markets/articles/openai-reportedly-trails-internal-targets-092014650.html",
+    "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html"
+   ],
+   "videos": []
   }
  ]
 }
