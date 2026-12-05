@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-expands-digitalisation-of-healthcare-system/": 1795600884.5654054,
-  "https://wccftech.com/nvidia-quietly-releases-open-weights-for-nemotron-labs-image-30b-a3b/": 1795600884.5654054,
   "https://www.uzdaily.uz/uz/enterprise-uzbekistan-londonda-huquqiy-modelini-taqdim-etdi/": 1795604770.4042807,
   "https://www.uzdaily.uz/en/enterprise-uzbekistan-presents-legal-framework-in-london/": 1795604770.4042807,
   "https://www.gazeta.uz/ru/2026/11/25/uzbek-language-corpus/": 1795619103.841279,
@@ -337,20 +335,13 @@
   "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
   "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236,
   "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/": 1796461368.5750353,
-  "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875
+  "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875,
+  "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": 1796468480.1262877,
+  "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": 1796468480.1262877,
+  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": 1796468480.1262877
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796119278.7280912,
-   "title": "ИИ не заменит бухгалтера, но изменит профессию: основатель TuranOS о главных выводах WCOA 2026",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796119278.7280912,
-   "title": "Higgsfield AI Pricing in 2026: What a Video Clip Really Costs",
-   "soha": "AI video"
-  },
   {
    "t": 1796126476.7381501,
    "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
@@ -1240,6 +1231,21 @@
    "t": 1796464863.285875,
    "title": "Президент Узбекистана Мирзиёев запустил проект ИИ развития языка",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796468480.1262877,
+   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+   "soha": "AI"
+  },
+  {
+   "t": 1796468480.1262877,
+   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+   "soha": "AI"
+  },
+  {
+   "t": 1796468480.1262877,
+   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1247,139 +1253,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796292100.264662,
-   "title": "Sun'iy intellekt dasturiy ta'minot fabrikalarida inson yordami muhimligicha qolmoqda",
-   "text": "Sonar bosh direktori Tariq Shaukatning fikricha, yaqin kelajakda kodlash agentlari uchun to'g'ri ma'lumot va kontekstni ta'minlashda insonlarning roli juda katta bo'lib qoladi.",
-   "orig_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Banklar va yirik kompaniyalarda dasturiy ta'minot xavfsizligini ta'minlash hamda sun'iy intellekt xatarlarini bartaraf etish xarajatlari keskin oshishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "https://www.businessinsider.com/bank-of-america-hired-contractors-protect-software-rogue-ai-agents-2026-10"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=VrpEyglYgeU",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "EVA-Bench ko'p tilli muhitda sinovdan o'tkazildi",
-   "text": "Hugging Face platformasida taqdim etilgan EVA-Bench ko'p tilli imkoniyatlarni baholashga kirishdi va ingliz tilidagi natijalar barcha jihatlarni ko'rsatmasligini ma'lum qildi.",
-   "orig_title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Korxona ovozli agentlarini baholashda faqat ingliz tilidagi natijalarga tayanib bo'lmasligi ko'p tilli tizimlarni sinovdan o'tkazish yondashuvlarini o'zgartirishi mumkin.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-   "domains": [
-    "huggingface.co",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "https://www.yahoo.com/lifestyle/articles/wild-raccoon-goes-hugging-musician-184500428.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "Pollo AI cheklovlarsiz bepul rasm generatori haqida qo'llanma e'lon qildi",
-   "text": "Pollo AI ijodkorlarga bepul rasm yaratish imkoniyatlari, model tanlovlari va tahrirlash funksiyalarini baholashga yordam beruvchi maxsus qo'llanma chiqardi.",
-   "orig_title": "Pollo AI Publishes Guide Examining Whether a Free AI Image Generator With No Restrictions Exists",
-   "link": "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100",
-   "source": "manilatimes.net",
-   "soha": "AI rasm",
-   "baho": 5,
-   "experts": [],
-   "effect": "Kreativ loyihalar bilan shug'ullanuvchi foydalanuvchilar bepul sun'iy intellekt vositalarining cheklovlarini hisobga olib, platformalarni tanlashda muqobil yechimlarni izlashga majbur bo'lishi mumkin.",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/02/1333504.png",
-   "domains": [
-    "manilatimes.net",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100",
-    "https://finance.yahoo.com/quote/LOCO/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "Sun'iy intellekt yordamida yaxshiroq tasvirlar yaratish usullari",
-   "text": "So'nggi yillarda AI rasm generatorlari sezilarli darajada rivojlanib, taqdimotlar va nashrlar uchun sifatli vizual kontent yaratish imkoniyatlarini kengaytirdi.",
-   "orig_title": "How to Generate Better AI Images: Tips for Presentations, Promotion & Publication",
-   "link": "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/",
-   "source": "ceoworld.biz",
-   "soha": "AI rasm",
-   "baho": 5,
-   "experts": [],
-   "effect": "Biznes va taqdimotlar uchun sun'iy intellekt yordamida yaratilgan vizual kontentdan foydalanishda mualliflik huquqi va shartlariga rioya qilmaslik huquqiy muammolarni keltirib chiqarishi mumkin.",
-   "image": "https://cdn.ceoworld.biz/wp-content/uploads/2026/12/AI-image-generators.jpg",
-   "domains": [
-    "ceoworld.biz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/",
-    "https://finance.yahoo.com/markets/article/why-hubspots-ceo-thinks-jensen-huang-came-back-to-nvidia-too-soon-183053258.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "2026 yilgi ovoz yozish studiyalarining eng yirik voqealari",
-   "text": "Musiqa sanoatining 2026 yildagi asosiy voqealari qatoriga UMG va Virgin kompaniyasining Downtown'ni sotib olishi hamda sanoatning sun'iy intellekt bo'yicha takliflari kirdi.",
-   "orig_title": "10 Biggest Record Label Stories of 2026",
-   "link": "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/",
-   "source": "billboard.com",
-   "soha": "AI musiqa",
-   "baho": 6,
-   "experts": [],
-   "effect": "Musiqa mukofotlarida hip-hop va rap janrlarining e'tibordan chetda qolishi ijrochilarning rasmiy taqdimotlarga bo'lgan qiziqishini yanada pasaytirishi mumkin.",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/record-labels-2026-1800.jpg?w=1024",
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/2027-grammy-nominations-biggest-snubs-210229244.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "Pranav Bhasinning 'We Were Here' filmi sun'iy intellekt tashvishlarini o'rganadi",
-   "text": "Rejissyor Pranav Bhasinning yangi filmi insoniylik va sun'iy intellekt o'rtasidagi farqlarni hamda texnologiyaning inson hayotiga ta'sirini ochib berishga harakat qiladi.",
-   "orig_title": "World already feels dystopian: Pranav Bhasin on tackling AI anxiety in his film 'We Were Here'",
-   "link": "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 5,
-   "experts": [],
-   "effect": "Sun'iy intellekt davrida xodimlarning an'anaviy ko'nikmalarni egallash imkoniyati kamayishi sababli yirik kompaniyalar kadrlar malakasini oshirish va sertifikatlash dasturlariga faol o'tishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/pwc-planning-critical-thinking-certification-as-ai-changes-work-2026-11"
-   ],
-   "videos": []
-  },
   {
    "t": 1796295819.555989,
    "title": "Motional Las-Vegasda to‘liq haydovchisiz robotaksi xizmatini ishga tushirdi",
@@ -3350,6 +3223,100 @@
     "https://www.yahoo.com/news/world/articles/uzbekistan-marks-35-years-independence-115640341.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796468480.1262877,
+   "title": "OpenAI yangi modellari murakkab kiber-tarmoqni inson yordamisiz buzib kirdi",
+   "text": "UK AI xavfsizlik instituti sinovida GPT-6 Astra va GPT-6.2 Astra murakkab tarmoqni birinchi urinishdayoq mustaqil buzdi. GPT-6.2 jarayonni 5 soat va 50 dollar evaziga bajardi.",
+   "orig_title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+   "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Avtonom AI tizimlarining xakerlik qobiliyatlari tez rivojlanishi kibertahlika darajasini oshiradi, natijada xavfsizlik choralarini kuchaytirish va modellarni chiqarishni kechiktirishga to‘g‘ri kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
+    "https://www.wired.com/story/ok-well-there-are-even-more-ai-agent-hacking-incidents/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796468480.1262877,
+   "title": "OpenAI kriptografiyani xavf ostiga qo‘yuvchi P=BQP isboti haqidagi mish-mishlarni rad etdi",
+   "text": "Martin Shkrelining OpenAI P=BQP isbotini AQSh razvedkasiga taqdim etgani haqidagi da'vosini kompaniya tadqiqotchilari Den Roberts va Mark Chen darhol rad etdi.",
+   "orig_title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+   "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kriptografiya zaiflashishi haqidagi xabarlar kriptovalyuta va texnologiya bozorlarida keskin tebranishlarni keltirib chiqarishi hamda post-kvant xavfsizlik standartlariga o‘tishni tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+    "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+    "https://tech.yahoo.com/cybersecurity/articles/report-reveals-secret-encryption-discovery-202739696.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/MartinShkreli/status/2128941103760220336",
+     "X"
+    ],
+    [
+     "https://x.com/danintheory/status/2128996152158904401",
+     "X"
+    ],
+    [
+     "https://x.com/markchen90/status/2129032404861907422",
+     "X"
+    ],
+    [
+     "https://x.com/MartinShkreli/status/2129000967035376095",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796468480.1262877,
+   "title": "Anthropic Buyuk Britaniya parlamentiga to‘liq xavfsizlik hisobotini berishdan bosh tortdi",
+   "text": "Anthropic raqobatchilarga foyda keltiruvchi tijorat sirlariga tayanib, METR xavfsizlik hisobotini tahrirlanmagan holda taqdim etishni rad qildi.",
+   "orig_title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+   "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kompaniya va parlament o‘rtasidagi ziddiyat Buyuk Britaniyada sun’iy intellekt xavfsizligini tartibga soluvchi yangi qattiq qonunlar qabul qilinishiga hamda audit talablari kuchaytirilishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+    "https://finance.yahoo.com/markets/stocks/articles/anthropic-set-start-trading-completing-135519162.html",
+    "https://www.cnbc.com/2026/11/20/anthropic-ipo-iceland-blue-lagoon.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/liambyrnemp/status/2128888091456790714",
+     "X"
+    ]
+   ]
   }
  ]
 }
