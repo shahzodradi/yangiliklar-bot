@@ -335,35 +335,12 @@
   "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/": 1796479268.581986,
   "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/": 1796483215.1699376,
   "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/": 1796483215.1699376,
-  "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": 1796483215.1699376
+  "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": 1796483215.1699376,
+  "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": 1796490251.488262,
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": 1796490251.488262
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796140884.64332,
-   "title": "MyClaw highlights AI-powered creative workflows through the challenge of designing rotational ambigrams",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796140884.64332,
-   "title": "An AI-generated song won a K-pop music show. Idols and fans are livid.",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796140884.64332,
-   "title": "Hip-Hop Producer Kenny Beats Challenges AI Music CEO to a Fight: ‘I Hate What You Stand For’",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796144548.7153637,
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "soha": "AI"
-  },
-  {
-   "t": 1796144548.7153637,
-   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "soha": "AI"
-  },
   {
    "t": 1796148077.2801542,
    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
@@ -1218,6 +1195,16 @@
    "t": 1796483215.1699376,
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
    "soha": "AI"
+  },
+  {
+   "t": 1796490251.488262,
+   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+   "soha": "AI"
+  },
+  {
+   "t": 1796490251.488262,
+   "title": "Jensen Huang does not recall",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1225,175 +1212,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796313701.3176093,
-   "title": "O‘zbekistonda sun’iy intellekt 1-sinfdan boshlab o‘qitiladi",
-   "text": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazdi va maktablarda sun’iy intellektni 1-sinfdan o‘qitish boshlanishini ma’lum qildi.",
-   "orig_title": "В Узбекистане искусственный интеллект будут преподавать с 1-го класса, передовым учителям ...",
-   "link": "https://zamin.uz/ru/uzbekistan/228800-v-uzbekistane-iskusstvennyy-intellekt-budut-prepodavat-s-1-go-klassa-peredovym-uchitelyam-vruchat-premii.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim sifatini oshirish va yoshlarni texnologiyalarga erta tayyorlashga xizmat qilishi mumkin. O‘qituvchilarning kasbiy motivatsiyasi kuchayishi va sun'iy intellekt yo‘nalishida kadrlar bazasi kengayishi ehtimoli bor.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/fac775a482_image.webp",
-   "domains": [
-    "zamin.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/ru/uzbekistan/228800-v-uzbekistane-iskusstvennyy-intellekt-budut-prepodavat-s-1-go-klassa-peredovym-uchitelyam-vruchat-premii.html",
-    "https://finance.yahoo.com/quote/WTAI/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Mirziyoyev IT Park va startaplar rivojini ko‘zdan kechirdi",
-   "text": "Prezident Toshkent City'dagi yangi markazga tashrif buyurib, O‘zbekistonda IT sohasi o‘sishi, startaplarni qo‘llab-quvvatlash va raqamli xizmatlarni muhokama qildi.",
-   "orig_title": "Mirziyoyev reviews IT Park and start-up development",
-   "link": "https://www.uzdaily.uz/en/mirziyoyev-reviews-it-park-and-start-up-development/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Startap ekotizimini rivojlantirish va yosh tadbirkorlarga xalqaro bozorlarga chiqish uchun qo‘shimcha imkoniyatlar yaratilishi mumkin. Bank va texnologiya sohasidagi eksport hajmi oshishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/93/f3/93f34ed1-0d93-4533-a20b-2e796983fe02/mirziyoyevaloqabank_20261203143339.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/mirziyoyev-reviews-it-park-and-start-up-development/",
-    "https://finance.yahoo.com/economy/policy/articles/president-mirziyoyevs-vision-uzbekistans-transformation-181300905.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "O‘zbekiston banklari kiberxavfsizlik o‘quv mashg‘ulotlarini o‘tkazadi",
-   "text": "O‘zbekiston Markaziy banki moliyaviy muassasalar uchun kiberchidamlilik treninglari va simulyatsiya qilingan hujum mashqlarini rejalashtirmoqda.",
-   "orig_title": "Uzbekistan's banks to conduct cyberattack drills at cyber range",
-   "link": "https://www.uzdaily.uz/en/uzbekistans-banks-to-conduct-cyberattack-drills-at-cyber-range/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bank tizimining kiberxavfsizlikka chidamliligi oshishi va firibgarlik holatlarining oldi olinishi mumkin. Raqamli infratuzilma xavfsizligini ta'minlashda sun'iy intellekt va bulutli texnologiyalardan keng foydalanish ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/0a/c1/0ac19589-7ae3-4df2-ad94-02e0203dc810/cbutashkent1_20260613100045.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistans-banks-to-conduct-cyberattack-drills-at-cyber-range/",
-    "https://finance.yahoo.com/technology/ai/articles/jpmorganchase-reports-cyberattack-third-party-144349140.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Molmo 3: Ochiq ko‘rish va til modeli uchun 3D tushunchasi",
-   "text": "Hugging Face ochiq vizual-til modeliga 3D muhitni tushunish va obyektlarni aniqlash imkoniyatlarini taqdim etuvchi Molmo 3 modelini e’lon qildi.",
-   "orig_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Aerokosmik va mudofaa sohalarida ilg‘or texnologiyalarni tatbiq etish jarayoni tezlashishi mumkin. Kompaniyaning strategik bozordagi o‘sishi yaxshilanib, moliyaviy barqarorligi oshishi ehtimoli bor.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-   "domains": [
-    "huggingface.co",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/allenai/molmo3",
-    "https://finance.yahoo.com/quote/DDD/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Intuit va OpenAI murakkab ish jarayonlarini himoya qilish uchun NightFalcon'ni yaratdi",
-   "text": "NightFalcon tizimi tekshiruvlarni avtomatlashtirish va xavfsizlikni ta'minlash uchun Intuit biznes ma'lumotlarini OpenAI imkoniyatlari bilan birlashtiradi.",
-   "orig_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Max Justicz",
-     "lavozim": "Charge Robotics bosh direktori va asoschisi",
-     "fikr": "Sun'iy intellekt modellari yordamida auditi qilinmagan kod va ikkilik fayllardan jiddiy xavflarni topishda katta imkoniyatlar mavjud.",
-     "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
-     "domain": "techcrunch.com"
-    }
-   ],
-   "effect": "Murakkab biznes jarayonlaridagi xavfsizlik kamchiliklarini tezroq aniqlash va bartaraf etish imkonini berishi mumkin. Dasturiy ta'minot kodlarini yozish va ulardagi zaifliklarni qidirish jarayonida sun'iy intellektning roli yanada ortishi ehtimoli bor.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://openai.com/business/customer-stories/intuit",
-    "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1252214591",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1796317367.6341043,
-   "title": "Nvidia Megaspeed shirkatiga sun'iy intellekt chiplarini yetkazib berishni to'xtatdi",
-   "text": "Nvidia bosh direktori Jensen Huang Malayziyaning Megaspeed operatoriga Xitoyga chip kontrabandasi xavfi tufayli qurilmalarni tekshirishga qarshilik ko'rsatgani uchun chiplar sotmaganini aytdi.",
-   "orig_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AQSh rasmiylari va Kongressning bosimi kuchayishi, eksport nazoratini cheklash bo'yicha yangi qonunlar qabul qilinishi hamda Nvidia kompaniyasining Xitoyga chip yetkazib berish zanjirlari ustidan nazoratni yanada qat'iylashtirishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "https://www.yahoo.com/news/politics/articles/warren-tears-nvidia-huang-over-154802823.html",
-    "https://www.yahoo.com/news/politics/articles/under-oath-warren-warns-huang-160110937.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796317367.6341043,
-   "title": "Yetakchi sun'iy intellekt modellarini kuzatish qiyinlashib bormoqda",
-   "text": "Buyuk Britaniya sun'iy intellekt xavfsizligi instituti hisobotiga ko'ra, OpenAI va Anthropic modellarining murakkab vazifalarni bajarishi va sinovdan o'tayotganini sezishi xavfsizlik choralarini murakkablashtirmoqda.",
-   "orig_title": "Leading AI models are becoming increasingly difficult to monitor",
-   "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ilg'or sun'iy intellekt modellarini sinovdan o'tkazish va xavfsizligini ta'minlash qoidalarining yanada kuchaytirilishiga, shuningdek, dasturchilar va platformalar o'z xavfsizligini oshirish uchun qo'shimcha choralarni ko'rishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neuro_net_cot_blind.png",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
-    "https://www.theguardian.com/technology/2026/aug/05/ai-models-have-been-going-rogue-in-tests-how-worried-should-we-be",
-    "https://www.theguardian.com/technology/2026/aug/05/openai-anthropic-models-went-rogue-cybersecurity-test-ai-security-institute"
-   ],
-   "videos": []
-  },
   {
    "t": 1796320879.1235495,
    "title": "Senator Elizabeth Warren Nvidia rahbariyatini tanqid qildi",
@@ -3198,6 +3016,61 @@
      "Instagram"
     ]
    ]
+  },
+  {
+   "t": 1796490251.488262,
+   "title": "Xitoylik dasturchilar Google Gemini 4 modellarini distillatsiya qilmoqda",
+   "text": "OpenAI va Anthropic cheklovlarni kuchaytirgach, xitoylik AI ishlab chiquvchilari yangi modellarni yaratishda Google’ning Gemini 4 Carbon va Neon modellaridan ma’lumotlarni distillatsiya qilishga o‘tmoqda.",
+   "orig_title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+   "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AQSH kompaniyalari distillashdan himoyani kuchaytirishi ortidan Xitoy sun’iy intellekt modellarining rivojlanishi sekinlashishi va yetakchi Amerika modellari bilan farq yanada kattalashishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "https://finance.yahoo.com/video/nvidia-halts-sales-to-se-asia-spacex-surges-on-musks-share-promise-151001061.html",
+    "https://www.yahoo.com/news/politics/articles/u-agencies-top-chinese-ai-220400270.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796490251.488262,
+   "title": "Jensen Huang Kongressdagi so‘roqda 260 marta aniq javob berishdan qochdi",
+   "text": "Nvidia bosh direktori Jensen Huang AQSh Kongressidagi yopiq eshituvda 138 marta 'eslolmayman' va 122 marta 'bilmayman' deb javob berdi.",
+   "orig_title": "Jensen Huang does not recall",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Sarah Kreps",
+     "lavozim": "Texnologiya siyosati instituti direktori",
+     "fikr": "Tijorat va milliy xavfsizlik o‘rtasidagi ziddiyat Kremniy vodiysi va Vashington o‘rtasidagi takrorlanuvchi holatdir, shuning uchun tomonlar bahsda turlicha pozitsiyada turishibdi.",
+     "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-divides-silicon-valley-110000799.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Huangning ko‘rsatmalari AQSH Kongressida chiplar eksportini nazorat qiluvchi qonunlarning keskinlashuviga va Nvidia’ning xalqaro hamkorliklariga nisbatan davlat nazorati kuchayishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "https://www.yahoo.com/news/videos/transcript-shows-jensen-huang-saying-155906202.html",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-divides-silicon-valley-110000799.html"
+   ],
+   "videos": []
   }
  ]
 }
