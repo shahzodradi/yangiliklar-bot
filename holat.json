@@ -318,15 +318,13 @@
   "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html": 1796533336.5270545,
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": 1796533336.5270545,
   "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/": 1796547847.8762934,
-  "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796547847.8762934
+  "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796547847.8762934,
+  "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/": 1796551266.2880359,
+  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/": 1796551266.2880359,
+  "https://www.i-scoop.eu/flux-3-1-image/": 1796551266.2880359
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796202390.5323362,
-   "title": "New AI animation contest launching in January offers $10,000 prize and Viu streaming debut",
-   "soha": "AI tanlov"
-  },
   {
    "t": 1796205668.3382761,
    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
@@ -1096,6 +1094,21 @@
    "t": 1796547847.8762934,
    "title": "Director Chu Chang-min joins AI film creation",
    "soha": "AI video"
+  },
+  {
+   "t": 1796551266.2880359,
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "soha": "AI"
+  },
+  {
+   "t": 1796551266.2880359,
+   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "soha": "AI"
+  },
+  {
+   "t": 1796551266.2880359,
+   "title": "FLUX 3.1 Image makes a frontier image for 1.5 cents, and European teams should test it on their own catalogue first",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1103,30 +1116,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796375180.491619,
-   "title": "O‘zbekiston IT-vizalar muddatini besh yilgacha uzaytiradi",
-   "text": "O‘zbekiston xorijiy mutaxassislar uchun beriladigan IT-vizalar amal qilish muddatini uch yildan besh yilgacha uzaytirishi ma'lum qilindi.",
-   "orig_title": "Узбекистан продлит IT-визы для иностранцев до пяти лет",
-   "link": "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/",
-   "source": "avesta.tj",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kiritilayotgan imtiyozlar va soliqlardan ozod qilish choralari IT sohasidagi xorijiy kompaniyalar uchun hududda faoliyat boshlashni rag‘batlantirishi va mamlakatga investitsiyalar oqimini oshirishi mumkin.",
-   "image": "https://avesta.tj/wp-content/uploads/2026/12/1899635d-7486-41e2-81f1-97d4e3eeeec4.jpeg",
-   "domains": [
-    "avesta.tj",
-    "finance.yahoo.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/",
-    "https://finance.yahoo.com/quote/V/analysis/",
-    "https://www.forbes.com/councils/forbestechcouncil/2025/10/27/how-foreign-companies-can-become-part-of-uzbekistans-growing-it-sector/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796378468.6510432,
    "title": "Google Phone Nano Banana integratsiyasi",
@@ -2690,6 +2679,78 @@
    "urls": [
     "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video",
     "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796551266.2880359,
+   "title": "OpenAI modeli matematika fanida yangi yutuqqa erishdi",
+   "text": "OpenAI sun’iy intellekt modeli Puankare gipotezasini isbotlashga yordam berdi va matematikada asrlik muammoni hal qilishga yaqinlashdi.",
+   "orig_title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Matematika sohasidagi ko'p yillik jumboqlarning hal etilishi sun'iy intellekt vositalarining ilmiy tadqiqotlardagi imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
+    "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796551266.2880359,
+   "title": "Ai2 kichik mini-internet muhitida samarali tadqiqot agentini o'qitdi",
+   "text": "Allen Institute for Artificial Intelligence atigi 17 dollar sarflab yaratgan qidiruv muhitida o'zining DR Tulu 2 agentini o'qitdi va u ko'plab yirik modellarni ortda qoldirdi.",
+   "orig_title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Simulyatsiya qilingan muhitda kichik hajmli tadqiqot agentlarini arzon narxlarda o'qitish kelgusida qimmatbaho API xarajatlarini keskin kamaytirishga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
+   "domains": [
+    "the-decoder.com",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+    "https://tech.yahoo.com/computing/articles/300-mini-pc-keep-home-223015780.html",
+    "https://finance.yahoo.com/quote/LU/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796551266.2880359,
+   "title": "Black Forest Labs FLUX 3.1 Image modelini taqdim etdi",
+   "text": "Black Forest Labs kompaniyasi 1 megapikselli tasvirlarni uch soniyada va 0.015 dollardan boshlanadigan narxda yaratuvchi FLUX 3.1 Image modelini chiqardi.",
+   "orig_title": "FLUX 3.1 Image makes a frontier image for 1.5 cents, and European teams should test it on their own catalogue first",
+   "link": "https://www.i-scoop.eu/flux-3-1-image/",
+   "source": "i-scoop.eu",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Arzon va tez ishlaydigan tasvir yaratish modellarining bozorga chiqishi raqobatni kuchaytirishi hamda foydalanuvchilar va dasturchilar uchun xarajatlarni qisqartirishi ehtimoli bor.",
+   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/flux-3-1-image-quality-vs-price.webp",
+   "domains": [
+    "i-scoop.eu",
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.i-scoop.eu/flux-3-1-image/",
+    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/",
+    "https://www.wired.com/story/meta-ai-llama-3/"
    ],
    "videos": []
   }
