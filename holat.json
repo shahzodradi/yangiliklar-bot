@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/": 1795676535.4774277,
   "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/": 1795680068.79551,
   "https://www.techrepublic.com/article/news-gpt-6-2-protein-design-biotech-it/": 1795690955.59051,
   "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/": 1795694488.268267,
@@ -322,11 +321,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796194948.4992576,
-   "title": "1BFS announces jury members for the world’s largest prize of its kind, worth $1 million",
-   "soha": "AI tanlov"
-  },
   {
    "t": 1796198498.3476744,
    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
