@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/": 1795672869.871753,
-  "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/": 1795672869.871753,
-  "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/": 1795672869.871753,
-  "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/": 1795672869.871753,
-  "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": 1795672869.871753,
   "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/": 1795676535.4774277,
   "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/": 1795680068.79551,
   "https://www.techrepublic.com/article/news-gpt-6-2-protein-design-biotech-it/": 1795690955.59051,
@@ -327,11 +322,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796191273.556909,
-   "title": "From Lyrics to the Big Screen: How AI Is Redefining Music Video Creation for Independent Artists",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796194948.4992576,
    "title": "1BFS announces jury members for the world’s largest prize of its kind, worth $1 million",
