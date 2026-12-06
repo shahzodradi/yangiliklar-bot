@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.musicbusinessworldwide.com/elevenlabs-in-early-talks-to-raise-at-33b-valuation-more-than-six-times-that-of-ai-music-rival-suno-report/": 1795698161.4741561,
   "https://www.advanced-television.com/2026/11/26/how-are-ai-video-generators-affecting-tv-and-digital-content-production/": 1795701665.3770628,
   "https://www.uzdaily.uz/ru/zameniat-li-ii-agenty-cheloveka-otvet-ishchut-300-ekspertov-na-ai-journey/": 1795705556.8875809,
   "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/": 1795705556.8875809,
@@ -321,30 +320,12 @@
   "https://www.i-scoop.eu/flux-3-1-image/": 1796551266.2880359,
   "https://www.msn.com/en-sg/entertainment/streaming-movies-and-tv/new-ai-animation-contest-launching-in-january-offers-10-000-prize-and-viu-streaming-debut/ar-AA2iGa2u": 1796555144.8429873,
   "https://pravdareport.com/news/world/175785-uzbekistan-ai-education-reform/": 1796558504.175552,
-  "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/": 1796558504.175552
+  "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/": 1796558504.175552,
+  "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": 1796562345.0612688,
+  "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": 1796562345.0612688
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796216614.713305,
-   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-   "soha": "AI"
-  },
-  {
-   "t": 1796216614.713305,
-   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-   "soha": "AI"
-  },
-  {
-   "t": 1796216614.713305,
-   "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-   "soha": "AI"
-  },
-  {
-   "t": 1796216614.713305,
-   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-   "soha": "AI"
-  },
   {
    "t": 1796220122.6615891,
    "title": "Fashion production enters its next generation: Black Forest Labs and Graswald AI announce TEXTUR 1",
@@ -1094,6 +1075,16 @@
    "t": 1796558504.175552,
    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796562345.0612688,
+   "title": "AI models may be building Plato's vision of one shared factual world",
+   "soha": "AI"
+  },
+  {
+   "t": 1796562345.0612688,
+   "title": "Pangram's own CEO says people trust the AI detector more than they should",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2611,6 +2602,78 @@
     "https://www.yahoo.com/entertainment/music/articles/tidal-rules-ai-generated-music-145848600.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796562345.0612688,
+   "title": "Stanford tadqiqotchilari AI modellari o‘rtasida signallarni qayta o‘qitmasdan ko‘chirishdi",
+   "text": "Stanford olimlari 12 ta turlicha AI modeli o‘rtasida ichki signallarni qayta o‘qitmasdan o‘tkazish yo‘lini topdi. Bu modellar umumiy faktlar bazasini qanday qabul qilishi haqidagi nazariyani tasdiqlaydi.",
+   "orig_title": "AI models may be building Plato's vision of one shared factual world",
+   "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Modellar o‘rtasida bilimlarni qayta o‘qitmasdan almashish imkoniyati kelgusida sun’iy intellekt tizimlarini yaratish xarajatlarini keskin kamaytirishi va hisoblash quvvatlarini tejashga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+    "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html",
+    "https://www.businessinsider.com/math-ai-tools-openai-terence-tao-ucla-2026-10"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796562345.0612688,
+   "title": "Pangram bosh direktori uning AI detektoriga haddan ortiq ishonmaslikka chaqirdi",
+   "text": "Pangram bosh direktori Maks Spero AI detektori mukammal emasligini aytdi. Ichki testlarda inson va AI hamkorligida yozilgan matnlarni aniqlash aniqligi atigi 65 foizni tashkil qilgan.",
+   "orig_title": "Pangram's own CEO says people trust the AI detector more than they should",
+   "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Eric S. Raymond",
+     "lavozim": "Kompyuter olimi",
+     "fikr": "Pangram butunlay foydasiz vosita bo‘lib, o‘zida mavjud bo‘lmagan nufuzni namoyish qiladi. Unga aslo tayanmaslik kerak.",
+     "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+     "domain": "the-decoder.com"
+    },
+    {
+     "kim": "John Degen",
+     "lavozim": "Kanada yozuvchilar uyushmasi bosh ijrochi direktori",
+     "fikr": "Afsuski, biz matnni qadrlash o‘rniga, unga avtomatik ishonmaslik va inson tomonidan yozilmaganini isbotlashga urinish davrida yashamoqdamiz.",
+     "url": "https://ca.news.yahoo.com/ai-detection-tools-pangram-blowing-090000538.html",
+     "domain": "ca.news.yahoo.com"
+    }
+   ],
+   "effect": "Detektor xatolari tufayli noshirlik va ta’lim sohasida mualliflarning asossiz ayblanish xavfi kuchayishi, tashkilotlarning bunday tekshiruv vositalariga ishonchi pasayishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+    "https://finance.yahoo.com/technology/ai/articles/pangram-raises-50-million-series-150000099.html",
+    "https://ca.news.yahoo.com/ai-detection-tools-pangram-blowing-090000538.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/max_spero_/status/2129245174878396507",
+     "X"
+    ],
+    [
+     "https://x.com/esrtweet/status/2129184823176511696",
+     "X"
+    ]
+   ]
   }
  ]
 }
