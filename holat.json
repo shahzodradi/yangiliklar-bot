@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/": 1795716071.1635885,
   "https://www.bandt.com.au/its-pushed-my-imagination-further-disrupt-ai-film-festival-winner-jamin-tasker-on-ais-impact-on-filmmaking/": 1795748749.9861858,
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/": 1795752061.496464,
   "https://daryo.uz/2026/11/26/hassa-tutsam-odamlar-yordam-bermay-qoyadi-suniy-intellekt-komagida-mustaqil-yashayotgan-kozi-ojiz-er-xotin-hikoyasi/": 1795755678.4438994,
@@ -316,25 +315,11 @@
   "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/": 1796558504.175552,
   "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": 1796562345.0612688,
   "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": 1796562345.0612688,
-  "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": 1796569405.5984163
+  "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": 1796569405.5984163,
+  "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya": 1796583720.5778008
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796234478.3306642,
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "soha": "AI"
-  },
-  {
-   "t": 1796234478.3306642,
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "soha": "AI"
-  },
-  {
-   "t": 1796234478.3306642,
-   "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796238225.5898213,
    "title": "O‘zbekistonda 18,5 mingga yaqin informatika o‘qituvchisining sun’iy intellekt bo‘yicha malakasi oshiriladi",
@@ -1019,6 +1004,11 @@
    "t": 1796569405.5984163,
    "title": "Less news coverage pushed Claude users to seek more voting guidance",
    "soha": "AI"
+  },
+  {
+   "t": 1796583720.5778008,
+   "title": "“AI bilan biznes: ishonch chegarasi qayerda?” ma’ruzasi",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1026,66 +1016,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796407272.2704058,
-   "title": "2026 AI Song Contest tanlovi g'oliblari e'lon qilindi",
-   "text": "2026 AI Song Contest finalida inson musiqachilari va GenAI jamoalari o'zlarining ijodiy ishlarini namoyish etib, jonli chiqishlar qilishdi.",
-   "orig_title": "2026 AI Song Contest showcases creativity of human musicians",
-   "link": "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
-   "source": "musically.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kino va televideniye bozorida striming xizmatlari o'rtasidagi raqobat yanada kuchayishi va foydalanuvchilar uchun yangi serial hamda shoular soni ortishi mumkin. Tomoshabinlar uchun turli platformalarda kontent tanlovi kengayishi ehtimoli bor.",
-   "image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-04T114524.998.png?fit=2000%2C1500&ssl=1",
-   "domains": [
-    "musically.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/",
-    "https://www.yahoo.com/entertainment/tv/articles/2026-premiere-dates-returning-series-170000967.html",
-    "https://www.yahoo.com/news/articles/eurovision-song-contest-final-kicks-190830463.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=V61bChNyQAM",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796407272.2704058,
-   "title": "Black Forest Labs FLUX 3.1 rasm modelini chiqardi",
-   "text": "Black Forest Labs kompaniyasi FLUX 3.1 Image modelini taqdim etdi. U uch soniyada 1 megapiksellik tasvir yaratishi yoki tahrirlashi mumkin.",
-   "orig_title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-   "source": "The Decoder",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Percy Liang",
-     "lavozim": "Stanford University dotsenti",
-     "fikr": "Agar dasturchilar yangi modelni yetakchi tijorat mahsulotlari darajasida samarali deb topsa, ko'pchilik Meta taklifiga o'tishi mumkin.",
-     "url": "https://www.wired.com/story/meta-ai-llama-3/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt va tasvir yaratish bozorida narxlar pasayishi hamda tezkor tahrirlash imkoniyatlari tufayli reklama va kontent yaratuvchilar uchun xarajatlar qisqarishi mumkin. Kompaniyalar o'rtasidagi raqobat kuchayib, ochiq kodli va arzon modellar ommalashish ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/",
-    "https://www.wired.com/story/meta-ai-llama-3/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796411255.7738044,
    "title": "Alibaba qwen3.8-27b modeli mashhurlikda birinchi o'rinni egalladi",
@@ -2433,6 +2363,28 @@
     "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slumps-over-10-us-111449593.html",
     "https://finance.yahoo.com/quote/NOW/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796583720.5778008,
+   "title": "Toshkentdagi IT Park'da AI va biznes mavzusida ma’ruza bo‘lib o‘tadi",
+   "text": "10-dekabr kuni Toshkentdagi IT Park binosida OSNOVA ta’lim platformasi tomonidan sun’iy intellekt va biznesga bag‘ishlangan tadbir o‘tkaziladi.",
+   "orig_title": "“AI bilan biznes: ishonch chegarasi qayerda?” ma’ruzasi",
+   "link": "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya",
+   "source": "anons.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kompaniyalar sun’iy intellekt vositalarini biznes jarayonlariga integratsiya qilishda ma’lumotlar xavfsizligini ta’minlash hamda xatolar bo‘yicha mas’uliyatni aniq belgilash choralarini kuchaytirishi mumkin.",
+   "image": "https://anons.uz/storage/uploads/2026/12/6/1796567493_hero.jpg",
+   "domains": [
+    "anons.uz",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya",
+    "https://www.businessinsider.com/category/generative-ai"
    ],
    "videos": []
   }
