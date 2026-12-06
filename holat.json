@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/": 1795680068.79551,
   "https://www.techrepublic.com/article/news-gpt-6-2-protein-design-biotech-it/": 1795690955.59051,
   "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/": 1795694488.268267,
   "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/": 1795694488.268267,
@@ -317,35 +316,12 @@
   "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": 1796526184.5527053,
   "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/": 1796529662.4869766,
   "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html": 1796533336.5270545,
-  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": 1796533336.5270545
+  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": 1796533336.5270545,
+  "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/": 1796547847.8762934,
+  "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796547847.8762934
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796198498.3476744,
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "soha": "AI"
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "soha": "AI"
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-   "soha": "AI"
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "soha": "AI"
-  },
-  {
-   "t": 1796198498.3476744,
-   "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-   "soha": "AI"
-  },
   {
    "t": 1796202390.5323362,
    "title": "New AI animation contest launching in January offers $10,000 prize and Viu streaming debut",
@@ -1110,6 +1086,16 @@
    "t": 1796533336.5270545,
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "soha": "AI"
+  },
+  {
+   "t": 1796547847.8762934,
+   "title": "A year ago, AI could not speak Uzbek — about Kotib AI, the startup whose founder met the President",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796547847.8762934,
+   "title": "Director Chu Chang-min joins AI film creation",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1117,152 +1103,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796371280.4369075,
-   "title": "O‘zbekistonda IT Park rezidentlari uchun soliq imtiyozlari kengaytiriladi",
-   "text": "Prezident Shavkat Mirziyoyev IT Park rezidentlari uchun yangi soliq imtiyozlari, jumladan tumanlardagi kompaniyalar uchun to‘liq soliq ozod qilishlarini e'lon qildi.",
-   "orig_title": "Uzbekistan to introduce new tax incentives for IT Park residents and expand AI education",
-   "link": "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Chekka tumanlardagi kompaniyalar uchun soliq imtiyozlari va moliyaviy yordamlar hududlarda IT xizmatlari va infratuzilmaning jadal rivojlanishiga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/10/10/c9022a1240beb6dc0e59026c2b4bbdc5e05d103fb66ac6cb437ec8fb877d66e5.webp",
-   "domains": [
-    "daryo.uz",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/",
-    "https://www.theguardian.com/music/2026/nov/20/peter-gabriel-interview-ai-music-bonobo-ape-duets-jurassic-park-plants"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Nvidia rahbari Jensen Huang AQSh Senatida ko‘rsatma berdi",
-   "text": "Nvidia bosh direktori Jensen Huang AQSh senatorlari savollariga javob berib, so‘nggi tanqidlar va siyosiy munozaralar yuzasidan o‘z pozitsiyasini tushuntirdi.",
-   "orig_title": "Jensen Huang’s Story Keeps Changing",
-   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AQSh senatidagi tergov va qoidabuzarliklar Nvidia kompaniyasining eksport siyosati hamda global ta'minot zanjiri shaffofligini qayta ko'rib chiqishga majbur qilishi mumkin.",
-   "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/191:100/w_1280,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg",
-   "domains": [
-    "wired.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-    "https://www.businessinsider.com/jensen-huang-senate-hearing-china-social-media-reactions-weibo-2026-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Jensen Huang Nvidia'dan ketgani haqida izoh berdi",
-   "text": "Nvidia bosh direktori Jensen Huang kompaniya qoidalarini buzgani sababli lavozimidan iste'foga chiqqanini va kengash uni ketishga majbur qilmaganini ma'lum qildi.",
-   "orig_title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Rahbariyatdagi mojarolar va qoidabuzarliklar investorlar ishonchiga salbiy ta'sir ko'rsatib, kompaniya aksiyalari narxining tushishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "https://www.yahoo.com/news/politics/articles/jensen-huang-says-feels-terribly-191931938.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Amazon xavfsizlik qoidalariga zid keluvchi AI o‘yinchoqlarni taqiqladi",
-   "text": "Tadqiqotchilar bolalar xavfsizligiga tahdid soluvchi kamchiliklarni aniqlagach, Amazon sun'iy intellektga ega o‘yinchoqlar savdosini chekladi.",
-   "orig_title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Bolalar xavfsizligini ta'minlash maqsadida AI o'yinchoqlar savdosining cheklanishi ushbu bozordagi qoidalar va talablarning keskin qat'iylashishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-    "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=uGPKv5-Aqug",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Automattic WordPress uchun mo‘ljallangan AI dizayn vositasini sotib oldi",
-   "text": "Automattic kompaniyasi Andy Peatling tomonidan yaratilgan Miles nomli AI dizayn vositasini o‘z tarkibiga qo‘shib oldi.",
-   "orig_title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun'iy intellekt dizayn vositalarining integratsiyasi foydalanuvchilarga veb-sayt yaratish jarayonini tezlashtirish va yanada qulaylashtirish imkonini berishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-    "https://finance.yahoo.com/technology/ai/articles/best-ai-design-tools-2026-100000469.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Xaridorlar uchun yaratilgan AI xarid agentlari sinovdan o‘tdi",
-   "text": "Qora juma oldidan texnologiya kompaniyalari foydalanuvchilar nomidan xaridni amalga oshiruvchi sun'iy intellekt agentlarini taqdim etdi.",
-   "orig_title": "My AI shopping agent failed me on Black Friday",
-   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Xaridlarni amalga oshirishda sun'iy intellekt agentlarining yetarli darajada ishonchli ishlamasligi kelgusida iste'molchilarning bu texnologiyaga bo'lgan talabini vaqtinchalik pasaytirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "https://finance.yahoo.com/technology/ai/articles/black-friday-put-ai-shopping-080000379.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=We8BTITLvb4",
-     "YouTube"
-    ],
-    [
-     "https://x.com/GeminiApp/status/2122737596971503885",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796375180.491619,
    "title": "O‘zbekiston IT-vizalar muddatini besh yilgacha uzaytiradi",
@@ -2807,6 +2647,51 @@
      "Instagram"
     ]
    ]
+  },
+  {
+   "t": 1796547847.8762934,
+   "title": "Kotib AI startapi o‘zbek tilidagi ovozli agentlar platformasiga aylandi",
+   "text": "O‘zbekistondagi Kotib AI startapi Telegram botidan keng ko‘lamli ovozli agentlar va matnni aniqlash platformasiga aylandi. Loyiha asoschisi davlat rahbari bilan ham uchrashgan.",
+   "orig_title": "A year ago, AI could not speak Uzbek — about Kotib AI, the startup whose founder met the President",
+   "link": "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Davlat tomonidan soliq imtiyozlari va superkompyuterdan bepul foydalanish imkoniyatining berilishi mahalliy sun’iy intellekt startaplarining tez sur’atlarda rivojlanishiga hamda xorijiy investitsiyalar oqimining oshishiga olib kelishi mumkin.",
+   "image": "https://gocdn.daryo.uz/og/2026/12/06/0a30d447f1b1a60489c6b24988049019d3a541a556c4d9bba307aa0e240d6bd5.webp",
+   "domains": [
+    "daryo.uz",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/",
+    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
+    "https://techcrunch.com/2026/09/16/former-infosys-chiefs-ai-startup-adds-50m-to-seed-weeks-after-initial-raise/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796547847.8762934,
+   "title": "Mashhur rejissyor Chu Chang-min AI yordamida film yaratishni o‘rganmoqda",
+   "text": "\"Gwanghae\" filmi bilan tanilgan 10 millionlik auditoriyaga ega rejissyor Chu Chang-min Janubiy Koreya milliy san'at universitetida AI kino yaratish bo‘yicha tahsil oldi.",
+   "orig_title": "Director Chu Chang-min joins AI film creation",
+   "link": "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Harbiy sohada sun’iy intellekt tizimlaridan foydalanish bo‘yicha xalqaro darajada axloqiy va huquqiy nazorat talablari yanada kuchayishi hamda xalqaro tashkilotlar tomonidan yangi cheklovlar muhokama qilinishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video",
+    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
+   ],
+   "videos": []
   }
  ]
 }
