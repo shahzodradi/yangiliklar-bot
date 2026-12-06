@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.financialexpress.com/business/eloelo-group-introduces-ai-platform-to-simplify-film-production-4393965/": 1795662341.2942443,
-  "https://www.dezeen.com/2026/11/25/adobes-creative-agent-now-in-creative-cloud-tools-and-firefly/": 1795662341.2942443,
-  "https://siliconangle.com/2026/11/25/voice-ai-startup-elevenlabs-reportedly-seeking-new-funding-at-33b-valuation/": 1795662341.2942443,
   "https://www.manilatimes.net/2026/11/26/tmt-newswire/plentisoft/hong-kong-launches-the-global-greenlight-fast-track-with-1-million-creator-subsidy-pool-uniting-37-leading-us-european-and-global-ai-film-institutions/2478420": 1795665681.9929657,
   "https://www.msn.com/en-us/news/other/a-sniper-wielding-fish-made-without-ai-tops-the-popularity-chart-in-epic-games-50000-ai-contest/ar-AA2i8ev6": 1795665681.9929657,
   "https://www.macobserver.com/news/tidal-bans-fully-ai-music-while-apple-music-keeps-using-labels/": 1795665681.9929657,
@@ -338,40 +335,11 @@
   "https://www.arabtimesonline.com/news/kuwait-filmathon-names-10-ai-film-competition-winners/": 1796526184.5527053,
   "https://www.jsonline.com/press-release/story/277004/protoface-announces-cheapest-seedance-2-5-api-pricing-among-major-providers-from-480p-to-native-4k/": 1796526184.5527053,
   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": 1796526184.5527053,
-  "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": 1796526184.5527053
+  "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": 1796526184.5527053,
+  "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/": 1796529662.4869766
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796180762.688555,
-   "title": "Third Busan International AI Film Festival Opens Dec. 3",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796180762.688555,
-   "title": "Thai AI teams win Sea and OpenAI Codex hackathon in Bangkok",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796180762.688555,
-   "title": "Federal Judge Orders Udio to Produce ‘Prompt and Output Logs’ by December 18 in Sony Music Legal Battle",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796180762.688555,
-   "title": "Germany calls on EU to make AI companies like Suno pay rightsholders for AI-generated music (report)",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796180762.688555,
-   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-   "soha": "AI"
-  },
-  {
-   "t": 1796180762.688555,
-   "title": "Anthropic seemed poised to end privacy — then its research dropped",
-   "soha": "AI"
-  },
   {
    "t": 1796184082.5454113,
    "title": "The Chicks join Jason Isbell's Suno lawsuit as amended complaint names 16 new plaintiffs",
@@ -1195,6 +1163,11 @@
   {
    "t": 1796526184.5527053,
    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+   "soha": "AI"
+  },
+  {
+   "t": 1796529662.4869766,
+   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
    "soha": "AI"
   }
  ],
@@ -2982,6 +2955,29 @@
     "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
     "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-buy-2-ai-012302831.html",
     "https://finance.yahoo.com/technology/ai/articles/freehand-raises-75m-scale-ai-130000037.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796529662.4869766,
+   "title": "DoorDash xavfsizlik tizimida sun'iy intellekt orqali ma'lumotlar sizib chiqdi",
+   "text": "DoorDash kompaniyasi xakerlar avtomatlashtirilgan sun'iy intellekt vositalaridan foydalangan holda AQSh, Kanada, Avstraliya va Yangi Zelandiyadagi foydalanuvchilar ma'lumotlariga ruxsatsiz kirib olganini tasdiqladi.",
+   "orig_title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Foydalanuvchilarning shaxsiy ma'lumotlari sizib chiqishi ularning firibgarlar va soxta xabarlar nishoniga aylanish xavfini oshirishi mumkin. Kompaniya esa kiberxavfsizlik choralarini kuchaytirish va sun'iy intellekt yordamida himoya tizimlarini kengaytirishga majbur bo'ladi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+    "https://www.yahoo.com/news/us/articles/doordash-hacked-ai-data-breach-125019198.html",
+    "https://www.yahoo.com/news/us/articles/hackers-used-ai-steal-doordash-222857850.html"
    ],
    "videos": []
   }
