@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/": 1795799182.612519,
-  "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/": 1795799182.612519,
   "https://www.uzdaily.uz/en/eurasian-development-bank-to-support-uzbekistan-ai-cluster/": 1795806184.9444363,
   "https://en.softonic.com/articles/adobe-firefly-black-friday-2026-which-paid-plan-fits-your-workflow-up-to-60-off-through-dec-6": 1795806184.9444363,
   "https://www.msn.com/en-ae/money/general/1-billion-followers-summit-announces-jury-members-for-world-s-largest-prize-of-its-kind-worth-1-million/ar-AA2imuqE": 1795834939.0534382,
@@ -331,18 +329,8 @@
   "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/": 1796663045.5560653,
   "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/": 1796663045.5560653
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
-  {
-   "t": 1796320879.1235495,
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "soha": "AI"
-  },
-  {
-   "t": 1796320879.1235495,
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "soha": "AI"
-  },
   {
    "t": 1796353367.5189562,
    "title": "Algoma students win AI hackathon with security platform Sync",
@@ -939,61 +927,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796490251.488262,
-   "title": "Xitoylik dasturchilar Google Gemini 4 modellarini distillatsiya qilmoqda",
-   "text": "OpenAI va Anthropic cheklovlarni kuchaytirgach, xitoylik AI ishlab chiquvchilari yangi modellarni yaratishda Google’ning Gemini 4 Carbon va Neon modellaridan ma’lumotlarni distillatsiya qilishga o‘tmoqda.",
-   "orig_title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-   "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AQSH kompaniyalari distillashdan himoyani kuchaytirishi ortidan Xitoy sun’iy intellekt modellarining rivojlanishi sekinlashishi va yetakchi Amerika modellari bilan farq yanada kattalashishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-    "https://finance.yahoo.com/video/nvidia-halts-sales-to-se-asia-spacex-surges-on-musks-share-promise-151001061.html",
-    "https://www.yahoo.com/news/politics/articles/u-agencies-top-chinese-ai-220400270.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796490251.488262,
-   "title": "Jensen Huang Kongressdagi so‘roqda 260 marta aniq javob berishdan qochdi",
-   "text": "Nvidia bosh direktori Jensen Huang AQSh Kongressidagi yopiq eshituvda 138 marta 'eslolmayman' va 122 marta 'bilmayman' deb javob berdi.",
-   "orig_title": "Jensen Huang does not recall",
-   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Sarah Kreps",
-     "lavozim": "Texnologiya siyosati instituti direktori",
-     "fikr": "Tijorat va milliy xavfsizlik o‘rtasidagi ziddiyat Kremniy vodiysi va Vashington o‘rtasidagi takrorlanuvchi holatdir, shuning uchun tomonlar bahsda turlicha pozitsiyada turishibdi.",
-     "url": "https://www.yahoo.com/news/politics/articles/jensen-huang-divides-silicon-valley-110000799.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Huangning ko‘rsatmalari AQSH Kongressida chiplar eksportini nazorat qiluvchi qonunlarning keskinlashuviga va Nvidia’ning xalqaro hamkorliklariga nisbatan davlat nazorati kuchayishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-    "https://www.yahoo.com/news/videos/transcript-shows-jensen-huang-saying-155906202.html",
-    "https://www.yahoo.com/news/politics/articles/jensen-huang-divides-silicon-valley-110000799.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796497376.5671227,
    "title": "AI va shifrlash xavfi haqidagi mish-mishlar vahima uyg‘otmoqda",
