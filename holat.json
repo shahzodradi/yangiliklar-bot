@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/": 1795791817.6167395,
-  "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/": 1795795306.0116005,
-  "https://www.eweek.com/news/openai-gpt-6-2-astra-humanoid-robotics-benchmark/": 1795795306.0116005,
   "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/": 1795799182.612519,
   "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/": 1795799182.612519,
   "https://www.uzdaily.uz/en/eurasian-development-bank-to-support-uzbekistan-ai-cluster/": 1795806184.9444363,
@@ -323,50 +320,14 @@
   "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/": 1796655749.468807,
   "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 1796655749.468807,
   "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": 1796655749.468807,
-  "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html": 1796655749.468807
+  "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html": 1796655749.468807,
+  "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/": 1796659406.6759076,
+  "https://www.eweek.com/newsletter/daily-tech-insider/2026-12-07/": 1796659406.6759076,
+  "https://www.newsbytesapp.com/news/science/ai-music-found-on-streaming-platforms-without-any-labeling/story": 1796659406.6759076,
+  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 1796659406.6759076
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796310219.617923,
-   "title": "O‘zbekistonda sun’iy intellekt 1-sinfdan boshlab o‘rgatiladi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796310219.617923,
-   "title": "Mirziyoyev raqamli sohaga 20 milliard dollar jalb qiliş maqsadini qöydi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796310219.617923,
-   "title": "Mistral AI applies language model architecture to vehicle crash physics",
-   "soha": "AI"
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "В Узбекистане искусственный интеллект будут преподавать с 1-го класса, передовым учителям ...",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Mirziyoyev reviews IT Park and start-up development",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Uzbekistan's banks to conduct cyberattack drills at cyber range",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "soha": "AI"
-  },
-  {
-   "t": 1796313701.3176093,
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "soha": "AI"
-  },
   {
    "t": 1796317367.6341043,
    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
@@ -931,6 +892,26 @@
    "t": 1796655749.468807,
    "title": "InsMelo Expands Its AI Creative Platform with New Text-to-Video and Image-to-Video Capabilities",
    "soha": "AI video"
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "AI Can Reshoot Your Video From New Angles",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "Spotify, YouTube, and Apple Music hosting unlabeled AI tracks: Report",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -938,83 +919,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796483215.1699376,
-   "title": "YouTube to'liq sun’iy intellekt yaratgan qo'shiqlarga to'lovni to'xtatmoqda",
-   "text": "YouTube obuna daromadlaridan sun’iy intellekt yaratgan treklarga pul ajratishni bekor qiladi va artistlar ovozi nusxalanishini aniqlovchi vositani ishga tushiradi.",
-   "orig_title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-   "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-   "source": "The Decoder",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqa oqimlarida sun’iy intellekt orqali yaratilgan past sifatli kontent kamayib, haqiqiy ijrochilarning daromadi va mualliflik huquqlari himoyasi oshishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-    "https://www.yahoo.com/entertainment/music/articles/youtube-add-voice-likeness-detection-215039870.html",
-    "https://www.businessinsider.com/dad-chatgpt-tutor-helps-my-kids-get-better-grades-2026-8"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796483215.1699376,
-   "title": "Anthropic va OpenAI yangi modellar xavfini birgalikda baholash ustida ishlamoqda",
-   "text": "OpenAI va Anthropic sun’iy intellekt modellari haddan tashqari kuchayib ketishini monitoring qilish uchun pretraining ko‘rsatkichlarini solishtirish bo‘yicha hamkorlik qilmoqda.",
-   "orig_title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-   "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yetakchi laboratoriyalarning umumiy xavfsizlik chegaralarini belgilashi AI modellarining nazoratsiz kuchayish xavfini pasaytirishi va sohani tartibga solishga turtki berishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-    "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-    "https://www.yahoo.com/news/science/articles/openai-ceo-says-bad-things-100402242.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796483215.1699376,
-   "title": "Odyssey robotlarni boshqarish uchun dunyo modellarini ishlab chiqmoqda",
-   "text": "Odyssey startapi real dunyoda robotlar va mexanik uskunalarni harakatlantirish uchun maxsus AI dunyo modellarini yaratmoqda.",
-   "orig_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Katta hajmdagi videolarda o‘rgatilgan dunyo modellari robototexnika sohasidagi taraqqiyotni tezlashtirishi va video ma’lumotlar bozorida talab hamda narxlarni oshirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-    "https://finance.yahoo.com/news/inside-nvidia-ceo-jensen-huang-030100548.html",
-    "https://tech.yahoo.com/ai/gemini/articles/amazon-com-speeds-data-center-221220480.html"
-   ],
-   "videos": [
-    [
-     "https://www.instagram.com/reel/Dgaq0QZP3yZ/",
-     "Instagram"
-    ]
-   ]
-  },
   {
    "t": 1796490251.488262,
    "title": "Xitoylik dasturchilar Google Gemini 4 modellarini distillatsiya qilmoqda",
@@ -2132,6 +2036,70 @@
     "https://www.businessinsider.com/video-cover-letters-how-make-mistakes-avoid-career-experts-2025-4",
     "https://www.forbes.com/creator-economy/"
    ],
+   "videos": []
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "Mustaqil artist Udio ustidan sudga murojaat qildi",
+   "text": "Iowa shtatidan bo'lgan artist Zanther Udio generatori uning qo'shig'i naqoratini faqat o'zining ismi ko'rsatilgan prompt asosida qayta yaratganini da'vo qilib sudga berdi.",
+   "orig_title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
+   "link": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
+   "source": "musicbusinessworldwide.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "Higgsfield va Luma videolarni yangi burchaklardan qayta suratga olishga imkon beradi",
+   "text": "Higgsfield va Luma kabi AI video muharrirlari bitta telefonda olingan haqiqiy kadrlar asosida yangi kamera burchaklarini yaratishga yordam beradi.",
+   "orig_title": "AI Can Reshoot Your Video From New Angles",
+   "link": "https://www.eweek.com/newsletter/daily-tech-insider/2026-12-07/",
+   "source": "eweek.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "Spotify va YouTube platformalarida markirovkalanmagan AI treklar aniqlandi",
+   "text": "Sienna Rose va Enlly Blue kabi mashhur ijrochilar nomidan foydalangan holda sun'iy intellekt yordamida yaratilgan musiqiy treklar yirik platformalarda tegishli belgisiz efirga uzatilmoqda.",
+   "orig_title": "Spotify, YouTube, and Apple Music hosting unlabeled AI tracks: Report",
+   "link": "https://www.newsbytesapp.com/news/science/ai-music-found-on-streaming-platforms-without-any-labeling/story",
+   "source": "newsbytesapp.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796659406.6759076,
+   "title": "OpenAI maktabdagi otishma ishi bo'yicha da'volarni rad etishni talab qilmoqda",
+   "text": "OpenAI Tumbler Ridge maktabidagi otishma bo'yicha berilgan da'volarni rad etishni so'ramoqda va ChatGPT suhbatlarini yashirin saqlash bo'yicha iltimosi sud tomonidan rad etilganidan keyin mas'uliyatni rad etmoqda.",
+   "orig_title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
