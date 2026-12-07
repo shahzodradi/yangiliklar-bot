@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.telegraphindia.com/entertainment/pranav-bhasins-we-were-here-qualifies-for-99th-oscars-in-live-action-short-category/cid/2191619": 1795777367.8796756,
-  "https://en.tempo.co/read/2124548/alibaba-cloud-expands-ai-ties-with-three-indonesian-firms": 1795777367.8796756,
   "https://variety.com/2026/film/festivals/ai-horror-short-sikkal-wif-india-google-flow-filmathon-1236957898/": 1795780865.6701424,
   "https://huggingface.co/blog/video-trainium3": 1795784797.242966,
   "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/": 1795791817.6167395,
@@ -318,45 +316,12 @@
   "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658": 1796637680.5708442,
   "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/": 1796637680.5708442,
   "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": 1796637680.5708442,
-  "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": 1796637680.5708442
+  "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": 1796637680.5708442,
+  "https://www.gigwise.com/telling-a-duets-story-with-an-ai-music-video-generator/": 1796641569.0565717,
+  "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4": 1796641569.0565717
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796292100.264662,
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "soha": "AI"
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "soha": "AI"
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "Pollo AI Publishes Guide Examining Whether a Free AI Image Generator With No Restrictions Exists",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "How to Generate Better AI Images: Tips for Presentations, Promotion & Publication",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "10 Biggest Record Label Stories of 2026",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796292100.264662,
-   "title": "World already feels dystopian: Pranav Bhasin on tackling AI anxiety in his film 'We Were Here'",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796295819.555989,
-   "title": "Motional goes driverless in Las Vegas",
-   "soha": "AI"
-  },
   {
    "t": 1796303099.8404968,
    "title": "Uzbekistan to train nearly 18,500 computer science teachers in artificial intelligence",
@@ -936,6 +901,16 @@
    "t": 1796637680.5708442,
    "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
    "soha": "AI"
+  },
+  {
+   "t": 1796641569.0565717,
+   "title": "Telling a Duet’s Story With an AI Music Video Generator",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796641569.0565717,
+   "title": "Director Choo Chang-min turns to AI for new creative opportunity",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -943,100 +918,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796468480.1262877,
-   "title": "OpenAI yangi modellari murakkab kiber-tarmoqni inson yordamisiz buzib kirdi",
-   "text": "UK AI xavfsizlik instituti sinovida GPT-6 Astra va GPT-6.2 Astra murakkab tarmoqni birinchi urinishdayoq mustaqil buzdi. GPT-6.2 jarayonni 5 soat va 50 dollar evaziga bajardi.",
-   "orig_title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-   "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Avtonom AI tizimlarining xakerlik qobiliyatlari tez rivojlanishi kibertahlika darajasini oshiradi, natijada xavfsizlik choralarini kuchaytirish va modellarni chiqarishni kechiktirishga to‘g‘ri kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
-    "https://www.wired.com/story/ok-well-there-are-even-more-ai-agent-hacking-incidents/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796468480.1262877,
-   "title": "OpenAI kriptografiyani xavf ostiga qo‘yuvchi P=BQP isboti haqidagi mish-mishlarni rad etdi",
-   "text": "Martin Shkrelining OpenAI P=BQP isbotini AQSh razvedkasiga taqdim etgani haqidagi da'vosini kompaniya tadqiqotchilari Den Roberts va Mark Chen darhol rad etdi.",
-   "orig_title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-   "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kriptografiya zaiflashishi haqidagi xabarlar kriptovalyuta va texnologiya bozorlarida keskin tebranishlarni keltirib chiqarishi hamda post-kvant xavfsizlik standartlariga o‘tishni tezlashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/synthwave_pbqp-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-    "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
-    "https://tech.yahoo.com/cybersecurity/articles/report-reveals-secret-encryption-discovery-202739696.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/MartinShkreli/status/2128941103760220336",
-     "X"
-    ],
-    [
-     "https://x.com/danintheory/status/2128996152158904401",
-     "X"
-    ],
-    [
-     "https://x.com/markchen90/status/2129032404861907422",
-     "X"
-    ],
-    [
-     "https://x.com/MartinShkreli/status/2129000967035376095",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796468480.1262877,
-   "title": "Anthropic Buyuk Britaniya parlamentiga to‘liq xavfsizlik hisobotini berishdan bosh tortdi",
-   "text": "Anthropic raqobatchilarga foyda keltiruvchi tijorat sirlariga tayanib, METR xavfsizlik hisobotini tahrirlanmagan holda taqdim etishni rad qildi.",
-   "orig_title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-   "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kompaniya va parlament o‘rtasidagi ziddiyat Buyuk Britaniyada sun’iy intellekt xavfsizligini tartibga soluvchi yangi qattiq qonunlar qabul qilinishiga hamda audit talablari kuchaytirilishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-    "https://finance.yahoo.com/markets/stocks/articles/anthropic-set-start-trading-completing-135519162.html",
-    "https://www.cnbc.com/2026/11/20/anthropic-ipo-iceland-blue-lagoon.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/liambyrnemp/status/2128888091456790714",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796475914.4746916,
    "title": "Hindistonlik muhandis asos solgan AI startap 66 million dollar investitsiya jalb qildi",
@@ -2063,6 +1944,68 @@
     "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
     "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796641569.0565717,
+   "title": "AI musiqa va video generatorlari duetlar yaratishda qo'llanmoqda",
+   "text": "Sun'iy intellektga asoslangan video generatorlar vokal moslashuvi va tahrirlanadigan kadrlar orqali artistlar o'rtasidagi duet vizuallarini qo'llab-quvvatlamoqda.",
+   "orig_title": "Telling a Duet’s Story With an AI Music Video Generator",
+   "link": "https://www.gigwise.com/telling-a-duets-story-with-an-ai-music-video-generator/",
+   "source": "gigwise.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ta'lim jarayonida suniy intellekt vositalaridan foydalanish o'quvchilarning harakat qilish istagini oshirishi, biroq ayni paytda stress darajasini ham ko'paytirishi mumkin.",
+   "image": "https://www.gigwise.com/wp-content/uploads/2026/12/ai-music-video-generator-duet-story.jpg",
+   "domains": [
+    "gigwise.com",
+    "yahoo.com",
+    "bbc.com"
+   ],
+   "urls": [
+    "https://www.gigwise.com/telling-a-duets-story-with-an-ai-music-video-generator/",
+    "https://www.yahoo.com/news/us/articles/ai-matching-children-foster-homes-101233167.html",
+    "https://www.bbc.com/news/articles/c6pw47q19kngo"
+   ],
+   "videos": [
+    [
+     "https://www.instagram.com/reel/C2hZWbihwT_/",
+     "Instagram"
+    ],
+    [
+     "https://www.instagram.com/reel/C03hPq4BJtg/",
+     "Instagram"
+    ],
+    [
+     "https://www.instagram.com/reel/CyTAfQ0h3eX/",
+     "Instagram"
+    ],
+    [
+     "https://www.instagram.com/reel/C6Dv035BxFX/",
+     "Instagram"
+    ]
+   ]
+  },
+  {
+   "t": 1796641569.0565717,
+   "title": "Rejissyor Choo Chang-min sun'iy intellekt texnologiyalarini o'rganmoqda",
+   "text": "Taniqli rejissyor Choo Chang-min Koreya Milliy san'at universitetida sun'iy intellekt yordamida ijod qilish usullarini o'rgana boshladi.",
+   "orig_title": "Director Choo Chang-min turns to AI for new creative opportunity",
+   "link": "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Maxfiy harbiy texnologiyalar va suniy intellekt tizimlarining fosh etilishi xalqaro miqyosda jiddiy muhokamalar va siyosiy keskinliklarni keltirib chiqarishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video",
+    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
    ],
    "videos": []
   }
