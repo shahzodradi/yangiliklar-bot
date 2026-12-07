@@ -324,20 +324,15 @@
   "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/": 1796659406.6759076,
   "https://www.eweek.com/newsletter/daily-tech-insider/2026-12-07/": 1796659406.6759076,
   "https://www.newsbytesapp.com/news/science/ai-music-found-on-streaming-platforms-without-any-labeling/story": 1796659406.6759076,
-  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 1796659406.6759076
+  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 1796659406.6759076,
+  "https://www.detroitnews.com/press-release/story/208333/apixo-ai-introduces-alibabas-happywan-video-model-on-its-website/": 1796663045.5560653,
+  "https://news.marketersmedia.com/which-ai-video-generator-should-you-use-in-2027-plans-and-models-checked/89212160": 1796663045.5560653,
+  "https://www.msn.com/en-us/entertainment/music/biggest-ai-music-stories-2026-suno-lawsuits-spotify-remix-tool-more/ar-AA2iNJYg": 1796663045.5560653,
+  "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/": 1796663045.5560653,
+  "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/": 1796663045.5560653
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796317367.6341043,
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "soha": "AI"
-  },
-  {
-   "t": 1796317367.6341043,
-   "title": "Leading AI models are becoming increasingly difficult to monitor",
-   "soha": "AI"
-  },
   {
    "t": 1796320879.1235495,
    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -911,6 +906,31 @@
   {
    "t": 1796659406.6759076,
    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "soha": "AI"
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "APIXO AI Introduces Alibaba’s HappyWan Video Model on Its Website",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "Which AI Video Generator Should You Use in 2027? Plans and Models Checked",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "Biggest AI music stories 2026: Suno lawsuits, Spotify remix tool, more",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+   "soha": "AI"
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
    "soha": "AI"
   }
  ],
@@ -2098,6 +2118,99 @@
    "experts": [],
    "effect": null,
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "APIXO AI introduces Alibaba’s HappyWan video model",
+   "text": "HappyWan is designed for video clips up to 45 seconds long and can combine image, video and audio references.",
+   "orig_title": "APIXO AI Introduces Alibaba’s HappyWan Video Model on Its Website",
+   "link": "https://www.detroitnews.com/press-release/story/208333/apixo-ai-introduces-alibabas-happywan-video-model-on-its-website/",
+   "source": "detroitnews.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "Choosing the right AI video generator in 2027",
+   "text": "For independent creators needing native 1080p and synchronized sound, Kling AI Standard provides both on Kling VIDEO 3.0.",
+   "orig_title": "Which AI Video Generator Should You Use in 2027? Plans and Models Checked",
+   "link": "https://news.marketersmedia.com/which-ai-video-generator-should-you-use-in-2027-plans-and-models-checked/89212160",
+   "source": "news.marketersmedia.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "Biggest AI music stories of 2026",
+   "text": "As litigation continued to pile up, the music industry made new strides toward handling generative AI tools like Suno.",
+   "orig_title": "Biggest AI music stories 2026: Suno lawsuits, Spotify remix tool, more",
+   "link": "https://www.msn.com/en-us/entertainment/music/biggest-ai-music-stories-2026-suno-lawsuits-spotify-remix-tool-more/ar-AA2iNJYg",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "Anthropic CEO says investor used threats over state safety rules",
+   "text": "Anthropic CEO Dario Amodei writes that an investor made mafia-style threats in 2024 to pressure the company against safety regulations.",
+   "orig_title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+   "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-1200x670.png",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://x.com/DarioAmodei/status/2129813875638100084",
+     "X"
+    ],
+    [
+     "https://x.com/CharlieBull0ck/status/2127408729750421828",
+     "X"
+    ],
+    [
+     "https://x.com/DarioAmodei/status/2129780817027379486",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796663045.5560653,
+   "title": "G42 CEO warns global AI rules will arrive too late",
+   "text": "G42 CEO Peng Xiao says there is no reliable way to contain autonomous AI systems, warning of a major incident.",
+   "orig_title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+   "link": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/G42-Pen-Xiao-Gitex2026-Dez-scaled.jpg",
    "domains": [],
    "urls": [],
    "videos": []
