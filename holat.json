@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://huggingface.co/blog/video-trainium3": 1795784797.242966,
   "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/": 1795791817.6167395,
   "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/": 1795795306.0116005,
   "https://www.eweek.com/news/openai-gpt-6-2-astra-humanoid-robotics-benchmark/": 1795795306.0116005,
@@ -319,25 +318,11 @@
   "https://www.gigwise.com/telling-a-duets-story-with-an-ai-music-video-generator/": 1796641569.0565717,
   "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4": 1796641569.0565717,
   "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/": 1796644997.3344731,
-  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644997.3344731
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644997.3344731,
+  "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": 1796652069.5019786
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
-  {
-   "t": 1796303099.8404968,
-   "title": "Uzbekistan to train nearly 18,500 computer science teachers in artificial intelligence",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796303099.8404968,
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "soha": "AI"
-  },
-  {
-   "t": 1796303099.8404968,
-   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-   "soha": "AI"
-  },
   {
    "t": 1796306477.773582,
    "title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazmoqda",
@@ -922,6 +907,11 @@
    "t": 1796644997.3344731,
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
    "soha": "AI"
+  },
+  {
+   "t": 1796652069.5019786,
+   "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -929,67 +919,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796475914.4746916,
-   "title": "Hindistonlik muhandis asos solgan AI startap 66 million dollar investitsiya jalb qildi",
-   "text": "Ashesh Jain tomonidan AQShda tashkil etilgan sun'iy intellekt startapi investorlardan 66 million dollar moliyalashtirish jalb qildi.",
-   "orig_title": "IITian's journey from ‘small Indian town’ to building AI startup in US that raised $66 million in funding",
-   "link": "https://www.hindustantimes.com/trending/iitians-journey-from-small-indian-town-to-building-ai-startup-in-us-that-raised-66-million-in-funding-101796441867355.html",
-   "source": "hindustantimes.com",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun'iy intellekt sektoridagi aksiyalar narxining tushishi va bozor ishtirokchilarining ehtiyotkorligi davom etishi mumkin. Bu holat texnologik kompaniyalarning umumiy qiymatini qayta baholashga va investorlar ishonchining qisqa muddatli pasayishiga olib kelishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "hindustantimes.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.hindustantimes.com/trending/iitians-journey-from-small-indian-town-to-building-ai-startup-in-us-that-raised-66-million-in-funding-101796441867355.html",
-    "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-warns-anthropic-investors-230000036.html",
-    "https://www.businessinsider.com/tech-sell-off-ai-bubble-ending-stock-market-outlook-2026-11"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=T50u-Ka1XAs",
-     "YouTube"
-    ],
-    [
-     "https://x.com/asheshjain399/status/2128936752320540992",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796479268.581986,
-   "title": "Minimax M4 modeli Xitoyda yangi natijalarni ko‘rsatdi",
-   "text": "Xitoyning Minimax kompaniyasi matn va rasmlar uchun mo‘ljallangan yangi M4 modelini taqdim etdi. Model Huawei chiplarida ishlaydi.",
-   "orig_title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bu yangilik sun'iy intellekt bozorida xarajatlarning sezilarli darajada kamayishiga va mahalliy chiplardan foydalanish orqali AQSh sanksiyalari ta'sirini yumshatishga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/minimax_m4.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-    "https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html",
-    "https://finance.yahoo.com/technology/ai/articles/china-minimax-surges-release-m4-040149086.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/RyanLeeMiniMax/status/2129012679625097600",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796483215.1699376,
    "title": "YouTube to'liq sun’iy intellekt yaratgan qo'shiqlarga to'lovni to'xtatmoqda",
@@ -2068,6 +1997,28 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796652069.5019786,
+   "title": "AI video startapi Higgsfield 15 milliard dollarlik baholashga yaqinlashmoqda",
+   "text": "Higgsfield Inc. sun'iy intellekt video startapini taxminan 15 milliard dollarga baholovchi yangi investisiya raundini yakunlashga tayyorlanmoqda.",
+   "orig_title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
+   "source": "bloomberg.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Moliyaviy qiyinchiliklar va xodimlar sug‘urtasining bekor qilinishi startapning obro‘siga jiddiy putur yetkazishi mumkin. Janubiy Koreyaning Base Group kompaniyasidan kutilayotgan sarmoya kelgusida biznes aloqalarini yanada chuqurlashtirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "cnbc.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
+    "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
+   ],
+   "videos": []
   }
  ]
 }
