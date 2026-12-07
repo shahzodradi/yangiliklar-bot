@@ -319,15 +319,14 @@
   "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4": 1796641569.0565717,
   "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/": 1796644997.3344731,
   "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644997.3344731,
-  "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": 1796652069.5019786
+  "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": 1796652069.5019786,
+  "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/": 1796655749.468807,
+  "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 1796655749.468807,
+  "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": 1796655749.468807,
+  "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html": 1796655749.468807
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796306477.773582,
-   "title": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar sohasidagi investor va tadbirkorlar bilan uchrashuv o‘tkazmoqda",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796310219.617923,
    "title": "O‘zbekistonda sun’iy intellekt 1-sinfdan boshlab o‘rgatiladi",
@@ -911,6 +910,26 @@
   {
    "t": 1796652069.5019786,
    "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "AI Film Gods Don’t Give Gifts Ruled Ineligible for Best Animated Feature Oscar",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "soha": "AI"
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "soha": "AI"
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "InsMelo Expands Its AI Creative Platform with New Text-to-Video and Image-to-Video Capabilities",
    "soha": "AI video"
   }
  ],
@@ -2017,6 +2036,101 @@
    "urls": [
     "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
     "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "Gods Don’t Give Gifts filmi 'Eng yaxshi animatsion film' Oskar mukofotiga loyiq topilmadi",
+   "text": "Kino akademiyasi sun'iy intellekt yordamida yaratilgan Gods Don’t Give Gifts animatsion filmini Oskar mukofotiga nomzod sifatida qabul qilmadi.",
+   "orig_title": "AI Film Gods Don’t Give Gifts Ruled Ineligible for Best Animated Feature Oscar",
+   "link": "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/",
+   "source": "25yearslatersite.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan kinofilmlarning nufuzli mukofotlarga da'vogar bo'lishi qiyinlashishi va kelgusida sun'iy intellekt filmlari uchun alohida taqdirlash toifalari joriy etilishiga olib kelishi mumkin.",
+   "image": "https://25yearslatersite.com/wp-content/uploads/2026/12/image_b5d03f3b.webp",
+   "domains": [
+    "25yearslatersite.com",
+    "yahoo.com",
+    "uk.movies.yahoo.com"
+   ],
+   "urls": [
+    "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/",
+    "https://www.yahoo.com/entertainment/movies/articles/ai-film-gods-don-t-214226223.html",
+    "https://uk.movies.yahoo.com/gods-don-t-gifts-producer-211300792.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "Meta'ning Muse shaxsiy sun'iy intellekt agenti Yevropa Ittifoqida ishga tushirildi",
+   "text": "Meta kompaniyasi o'zining shaxsiy AI agenti Muse'ni Yevropa Ittifoqi bozorida taqdim etdi va foydalanuvchilarga turli xizmatlarni bajarishda yordam berishni boshladi.",
+   "orig_title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "source": "Meta Newsroom",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Shaxsiy sun'iy intellekt agentlarining bozorga kirib kelishi iste'molchilarning xarid qilish odatlarini o'zgartirib, chakana savdo va elektron tijorat sohasida yangi raqobat muhitini yaratishi mumkin.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200",
+   "domains": [
+    "about.fb.com",
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+    "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+    "https://finance.yahoo.com/technology/ai/articles/dxl-expands-customer-reach-metas-120100773.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "Cohere ochiq kodli transkripsiya modelini yangilab, nano versiyasini chiqardi",
+   "text": "Cohere kompaniyasi o'zining transkripsiya modeliga nutqni tozalash rejimini qo'shdi va kichikroq nano versiyasini taqdim etdi.",
+   "orig_title": "Cohere updates its open-source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ochiq kodli transkripsiya modellarining takomillashishi dasturchilarga xarajatlarni kamaytirish va ovozli tanib olish texnologiyalarini ilovalarga integratsiya qilishda keng imkoniyatlar yaratishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "https://finance.yahoo.com/quote/NNOX/",
+    "https://finance.yahoo.com/quote/NNDM/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796655749.468807,
+   "title": "InsMelo o'zining AI ijodiy platformasiga matndan video va rasmdan video yaratish imkoniyatlarini qo'shdi",
+   "text": "Asosan musiqa yaratish vositalari bilan tanilgan InsMelo platformasi foydalanuvchilarga oddiy matn va rasmlar yordamida AI video yaratish imkonini beruvchi yangi funksiyalarni joriy qildi.",
+   "orig_title": "InsMelo Expands Its AI Creative Platform with New Text-to-Video and Image-to-Video Capabilities",
+   "link": "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Matn va tasvirlardan tezkor video yaratish imkoniyatlarining kengayishi qisqa metrajli kontent yaratish jarayonini soddalashtirib, raqamli marketing va ijtimoiy tarmoqlar bozoriga ta'sir ko'rsatishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/c8a40821fbbad74c161b3a0149e0dee8265f6e4088f62d174effd6badc2ada07/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F15970cf02ed73a674dc7feee289e5558.jpg",
+   "domains": [
+    "finance.yahoo.com",
+    "businessinsider.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html",
+    "https://www.businessinsider.com/video-cover-letters-how-make-mistakes-avoid-career-experts-2025-4",
+    "https://www.forbes.com/creator-economy/"
    ],
    "videos": []
   }
