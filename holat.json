@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://24.kg/article/kyrgyzstan-provalilsya-v-rejtinge-gotovnosti-k-ii-otstav-ot-sosedej": 1795763254.7116108,
-  "https://www.sherbrookerecord.com/of-artists-and-algorithms-rethinking-creativity-in-the-age-of-ai/": 1795763254.7116108,
   "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/": 1795766481.5418148,
   "https://www.moneycontrol.com/technology/eloelo-group-launches-dolphin-ai-film-studio-at-iffi-2026-with-world-lock-technology-and-micro-drama-support-article-14089912.html": 1795770203.5510864,
   "https://www.telegraphindia.com/entertainment/pranav-bhasins-we-were-here-qualifies-for-99th-oscars-in-live-action-short-category/cid/2191619": 1795777367.8796756,
@@ -316,15 +314,11 @@
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": 1796612743.9803507,
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": 1796612743.9803507,
   "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": 1796616068.6086125,
-  "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms": 1796619944.5444248
+  "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms": 1796619944.5444248,
+  "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh": 1796630472.5475366
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796284867.0868225,
-   "title": "Seoul's 5060 generation jumps into AI drama and music production",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796288562.6072674,
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -924,6 +918,11 @@
    "t": 1796619944.5444248,
    "title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
    "soha": "AI"
+  },
+  {
+   "t": 1796630472.5475366,
+   "title": "YouTube stands by original artists, stops paying subscription revenue for AI-generated music",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1950,6 +1949,28 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796630472.5475366,
+   "title": "YouTube AI musiqalarni daromad taqsimotidan chiqarib tashlaydi",
+   "text": "YouTube platformasi mualliflik huquqini himoya qilish maqsadida to'liq sun'iy intellekt yordamida yaratilgan musiqalarni obuna daromadidan mahrum qilmoqda.",
+   "orig_title": "YouTube stands by original artists, stops paying subscription revenue for AI-generated music",
+   "link": "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan musiqalarni monetizatsiyadan chiqarish firibgarlarning platformaga past sifatli kontent yuklashdan manfaatdorligini kamaytirishi mumkin. Bu o'zgarish obuna tushumlarini haqiqiy san'atkorlarga yo'naltirib, musiqa sanoatidagi mualliflik huquqi va adolatli to'lovlar bilan bog'liq xavotirlarni yumshatish ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/music/articles/youtube-add-voice-likeness-detection-215039870.html",
+    "https://tech.yahoo.com/social-media/articles/youtube-demonetizes-ai-generated-music-211542751.html"
+   ],
+   "videos": []
   }
  ]
 }
