@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://variety.com/2026/film/festivals/ai-horror-short-sikkal-wif-india-google-flow-filmathon-1236957898/": 1795780865.6701424,
   "https://huggingface.co/blog/video-trainium3": 1795784797.242966,
   "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/": 1795791817.6167395,
   "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/": 1795795306.0116005,
@@ -318,7 +317,9 @@
   "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": 1796637680.5708442,
   "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": 1796637680.5708442,
   "https://www.gigwise.com/telling-a-duets-story-with-an-ai-music-video-generator/": 1796641569.0565717,
-  "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4": 1796641569.0565717
+  "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4": 1796641569.0565717,
+  "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/": 1796644997.3344731,
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644997.3344731
  },
  "fails": 0,
  "sent": [
@@ -911,6 +912,16 @@
    "t": 1796641569.0565717,
    "title": "Director Choo Chang-min turns to AI for new creative opportunity",
    "soha": "AI video"
+  },
+  {
+   "t": 1796644997.3344731,
+   "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+   "soha": "AI"
+  },
+  {
+   "t": 1796644997.3344731,
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2008,6 +2019,55 @@
     "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
    ],
    "videos": []
+  },
+  {
+   "t": 1796644997.3344731,
+   "title": "Qayta tiklanadigan energiya va ma'lumotlar markazlari muammosi",
+   "text": "DigitalBridge bosh direktori Mark Ganzi sun'iy intellekt infratuzilmasi bozori 42 trillion dollarga baholanishini va AQSh 2027 yilgacha qariyb 20 gigavatt elektr energiyasidan tanqislikka duch kelishini bildirdi.",
+   "orig_title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+   "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796644997.3344731,
+   "title": "OpenAI bosh olimi sun'iy intellekt poygasidan xavotirda",
+   "text": "OpenAI bosh olimi Yakub Pachocki nazoratsiz sun'iy intellekt rivojlanishi xavfli qurollanish poygasiga olib kelishi mumkinligidan ogohlantirdi.",
+   "orig_title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://x.com/sama/status/2099352016988614852",
+     "X"
+    ],
+    [
+     "https://x.com/demishassabis/status/2098909516582490602",
+     "X"
+    ],
+    [
+     "https://x.com/BrianRoemmele/status/2127546959267549642",
+     "X"
+    ],
+    [
+     "https://x.com/sama/status/2124558713646428663",
+     "X"
+    ]
+   ]
   }
  ]
 }
