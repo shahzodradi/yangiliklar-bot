@@ -314,7 +314,11 @@
   "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": 1796616068.6086125,
   "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms": 1796619944.5444248,
   "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh": 1796630472.5475366,
-  "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html": 1796634311.57075
+  "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html": 1796634311.57075,
+  "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658": 1796637680.5708442,
+  "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/": 1796637680.5708442,
+  "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": 1796637680.5708442,
+  "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": 1796637680.5708442
  },
  "fails": 0,
  "sent": [
@@ -912,6 +916,26 @@
    "t": 1796634311.57075,
    "title": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "Uzbekistan proposes creation of unified AI audit model for Turkic states",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "Uzbekistan Strengthens Cybersecurity and Industrial Ties With European Tech Firms",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -919,36 +943,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796464863.285875,
-   "title": "O'zbekistonda sun'iy intellekt uchun tilni rivojlantirish loyihasi boshlandi",
-   "text": "Prezident Shavkat Миrziyoyev rahbarligida O'zbekistonda o'zbek tilini sun'iy intellekt uchun raqamlashtirish va milliy terminologik bazani yaratish tashabbusi start oldi.",
-   "orig_title": "Президент Узбекистана Мирзиёев запустил проект ИИ развития языка",
-   "link": "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html",
-   "source": "ridus.ru",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Gulasal Madrahimova",
-     "lavozim": "iqtisodiyot fakulteti dekani",
-     "fikr": "Biz 1 million sun'iy intellekt dasturchilari loyihasini o'rtachadan bir necha baravar yuqori daromad keltiruvchi imkoniyat sifatida ko'rishimiz mumkin.",
-     "url": "https://finance.yahoo.com/news/uzbekistan-economy-grows-2025-driven-115219188.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Raqamli xizmatlar va sun'iy intellekt yo'nalishining rivojlanishi yangi ish o'rinlari yaratilishiga va yuqori daromad manbalari paydo bo'lishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/news/uzbekistan-economy-grows-2025-driven-115219188.html",
-    "https://www.yahoo.com/news/world/articles/uzbekistan-marks-35-years-independence-115640341.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796468480.1262877,
    "title": "OpenAI yangi modellari murakkab kiber-tarmoqni inson yordamisiz buzib kirdi",
@@ -1965,6 +1959,110 @@
     "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
     "https://www.theguardian.com/film/2026/sep/15/naza-directors-yuval-abraham-rachel-szor-film-industry-support",
     "https://www.theguardian.com/film/2026/sep/11/naza-directors-film-israeli-intelligence-rachel-szor-yuval-abraham-"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "O‘zbekiston turkiy davlatlar uchun yagona AI audit modelini taklif qildi",
+   "text": "O‘zbekiston Hisob palatasi raisi TURKSAI a'zo davlatlari uchun sun'iy intellektga asoslangan yagona davlat auditi modelini yaratish tashabbusini ilgari surdi.",
+   "orig_title": "Uzbekistan proposes creation of unified AI audit model for Turkic states",
+   "link": "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658",
+   "source": "en.apa.az",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Turkiy davlatlar audit tizimida yagona sun'iy intellekt modeli va qo'shma tahlillarning joriy etilishi savdo operatsiyalaridagi tafovutlarni aniqlash hamda byurokratik jarayonlarni raqamlashtirish imkonini berishi mumkin.",
+   "image": "https://en.apa.az/storage/news/2026/december/07/big/6b1673b5cbb666b1673b5cbb6717966335256b1673b5cbb636b1673b5cbb65.jpeg",
+   "domains": [
+    "en.apa.az",
+    "forbes.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658",
+    "https://www.forbes.com/councils/forbestechcouncil/2025/12/10/code-once-model-anywhere-the-business-case-for-a-unified-ai-api-layer/",
+    "https://finance.yahoo.com/technology/ai/articles/routerbase-unified-ai-api-now-092600377.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "O‘zbekiston Yevropa texnologiya kompaniyalari bilan kiberxavfsizlikni kuchaytirmoqda",
+   "text": "O‘zbekiston iqtisodiy xavfsizlikni ta'minlash maqsadida Yevropa yetakchilari bilan sanoat integratsiyasi va kiberxavfsizlik bo‘yicha hamkorlik strategiyasini kuchaytirmoqda.",
+   "orig_title": "Uzbekistan Strengthens Cybersecurity and Industrial Ties With European Tech Firms",
+   "link": "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/",
+   "source": "pravdareport.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yevropa texnologiya sektoridagi faollashuv va yirik investitsiyalar mintaqaning AQSh va Osiyo bilan raqobatbardoshligini oshirishi hamda yangi startaplar ekotizimini kengaytirishi mumkin.",
+   "image": "https://pravdareport.com/image/preview/article/8/2/6/175826_amp.jpeg",
+   "domains": [
+    "pravdareport.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/",
+    "https://finance.yahoo.com/news/exclusive-european-publishers-tech-firms-103106646.html",
+    "https://www.cnbc.com/2025/09/11/klarna-ipo-and-asml-mistral-bet-revive-europes-tech-dreams.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "Yirik striming platformalarida sun'iy intellekt musiqalari belgisiz qolmoqda",
+   "text": "Sanoat hisobotiga ko‘ra, Sienna Rose va Enlly Blue kabi mashhur sun'iy intellekt ijodkorlarining musiqiy relizlari ayrim platformalarda tegishli belgilar bilan belgilanmagan.",
+   "orig_title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+   "link": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+   "source": "theguardian.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Terence Tao",
+     "lavozim": "UCLA matematika professori",
+     "fikr": "Sun'iy intellekt vositalari tufayli matematika sanoat davriga o'tib, keng miqyosli tus olmoqda va ba'zi jihatlar yo'qolib bormoqda.",
+     "url": "https://www.businessinsider.com/math-ai-tools-openai-terence-tao-ucla-2026-10",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Striming platformalarida sun'iy intellekt yordamida yaratilgan musiqalarning markirovkalanmagani foydalanuvchilar o'rtasida shaffoflikni kamaytirishi va mualliflik huquqi masalalarida chalkashliklarga olib kelishi mumkin.",
+   "image": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c",
+   "domains": [
+    "theguardian.com",
+    "businessinsider.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+    "https://www.businessinsider.com/math-ai-tools-openai-terence-tao-ucla-2026-10",
+    "https://www.theverge.com/column/921599/ai-music-is-flooding-streaming-services-but-who-wants-it"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796637680.5708442,
+   "title": "AQSh razvedkasi shifrlashni buzishi mumkin bo'lgan AI tadqiqotlarini cheklamoqchi",
+   "text": "NSA sun'iy intellekt yordamida shifrlash usullarini o'rganish bo'yicha tadqiqotlarga cheklovlar kiritishni ko'rib chiqmoqda. Anthropic, OpenAI va Google matematik usullarda tezkor natijalarga erishgan.",
+   "orig_title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+   "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektning shifrlash tizimlarini buzish ehtimoli va AQSh hukumatining yangi cheklovlari texnologiya kompaniyalarini post-kvant kriptografiyasiga o'tishni tezlashtirishga majbur qilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+    "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+    "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
    ],
    "videos": []
   }
