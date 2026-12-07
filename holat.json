@@ -316,55 +316,13 @@
   "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": 1796562345.0612688,
   "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": 1796562345.0612688,
   "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": 1796569405.5984163,
-  "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya": 1796583720.5778008
+  "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya": 1796583720.5778008,
+  "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796612743.9803507,
+  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": 1796612743.9803507,
+  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": 1796612743.9803507
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796238225.5898213,
-   "title": "O‘zbekistonda 18,5 mingga yaqin informatika o‘qituvchisining sun’iy intellekt bo‘yicha malakasi oshiriladi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796238225.5898213,
-   "title": "NASA saratonni o‘rganuvchi sun’iy intellekt yaratdi",
-   "soha": "AI"
-  },
-  {
-   "t": 1796238225.5898213,
-   "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-   "soha": "AI"
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Pika Enact and Google Veo: Two Different Visions for AI Video Creation",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Pollo AI vs Higgsfield: Which Is Better for Cinematic Marketing Videos?",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Hailuo AI Pricing Explained: Which Plan Gives The Most Video Per Dollar Going Into 2027",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Adobe Firefly vs Runway: Which Is Better in 2026?",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-   "soha": "AI"
-  },
-  {
-   "t": 1796266961.1690319,
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "soha": "AI"
-  },
   {
    "t": 1796270473.3192384,
    "title": "AI-generated track wins South Korean TV music competition, beating new singles from ILLIT and TXT",
@@ -1009,6 +967,21 @@
    "t": 1796583720.5778008,
    "title": "“AI bilan biznes: ishonch chegarasi qayerda?” ma’ruzasi",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796612743.9803507,
+   "title": "Apple could build an App Store for AI agents",
+   "soha": "AI"
+  },
+  {
+   "t": 1796612743.9803507,
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "soha": "AI"
+  },
+  {
+   "t": 1796612743.9803507,
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1016,297 +989,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796411255.7738044,
-   "title": "Alibaba qwen3.8-27b modeli mashhurlikda birinchi o'rinni egalladi",
-   "text": "Hugging Face platformasining so'nggi hisobotiga ko'ra, Alibaba kompaniyasining Qwen3.8-27B ochiq modeli eng ko'p yoqilgan sun'iy intellekt modellari orasida birinchi o'rinni egalladi.",
-   "orig_title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Neil Shah",
-     "lavozim": "Counterpoint Research asoschilaridan biri",
-     "fikr": "Eng qobiliyatli ochiq vaznli modellarni taklif qila olgan kompaniya bu poygada ilgarilab ketadi. Alibaba Silikon vodiysiga jiddiy muqobil bo‘lib, Metani ortda qoldirgan holda yetakchiga aylanishni ko‘zlamoqda.",
-     "url": "https://www.cnbc.com/2026/08/17/alibaba-meta-qwen-open-weight-ai-laptop-models.html",
-     "domain": "cnbc.com"
-    },
-    {
-     "kim": "Nick Patience",
-     "lavozim": "Futurum Group sun’iy intellekt bo‘yicha rahbari",
-     "fikr": "Metaning yana ochiq vaznli modellarga qaytishi Xitoy laboratoriyalarining bozorni egallab olishiga javob bo‘ldi. Alibaba Qwen’ni apparat ta’minoti integratsiyasi uchun eng ishonchli AQShdan tashqari modelga aylantirdi.",
-     "url": "https://www.cnbc.com/2026/08/17/alibaba-meta-qwen-open-weight-ai-laptop-models.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "Qwen kabi ixcham ochiq modellarning ommalashishi sun’iy intellekt hisoblashlarini ma’lumotlar markazlaridan shaxsiy qurilmalarga ko‘chirib, AQSh yopiq tizimlari monopoliyasini zaiflashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/hugging_face_blue.png",
-   "domains": [
-    "the-decoder.com",
-    "tech.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-    "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html",
-    "https://www.cnbc.com/2026/08/17/alibaba-meta-qwen-open-weight-ai-laptop-models.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796411255.7738044,
-   "title": "Yevropa ittifoqi sanoat sun'iy intellekt va chip loyihalarini boshladi",
-   "text": "Parijdagi sammitda Yevropa ittifoqi va sakkizta yirik korporatsiya chip ishlab chiqarish hamda sanoat sun'iy intellektini rivojlantirish bo'yicha sakkizta yangi loyihani e'lon qildi.",
-   "orig_title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-   "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Loyiha Yevropaning AQSh va Xitoy texnologiyalariga qaramligini kamaytirishi, avtomobilsozlik va mudofaa sohalarida mahalliy chiplarni ko‘paytirib, qit’a iqtisodiyotiga yiliga 150 mlrd yevrogacha daromad keltirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/eu_ai_summit.png",
-   "domains": [
-    "the-decoder.com",
-    "markets.businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-    "https://markets.businessinsider.com/funds/world-ex-us-alpha-tilts-enhanced-fund-f-us09260l1338",
-    "https://finance.yahoo.com/technology/ai/articles/european-chip-stocks-fall-u-115309611.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "AI Song Contest 2026 tanlovi g‘olibi Bangkokda aniqlandi",
-   "text": "Bangkokda o‘tgan jonli taqdimotda 365 ta arizadan saralangan 14 ta finalist orasidan AI Song Contest 2026 xalqaro tanlovi g‘olibi e’lon qilindi.",
-   "orig_title": "AI Song Contest selects 2026 winner",
-   "link": "https://rainnews.com/ai-song-contest-selects-2026-winner/",
-   "source": "rainnews.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun’iy intellekt asosida musiqa yaratish ko‘rik-tanlovlari an’anaviy san’at bilan texnologiya uyg‘unlashuvini kuchaytirib, ijodiy sohalarda yangi avlod mualliflarining tanilishiga yo‘l ochishi mumkin.",
-   "image": null,
-   "domains": [
-    "rainnews.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://rainnews.com/ai-song-contest-selects-2026-winner/",
-    "https://finance.yahoo.com/media-advertising/articles/agoda-brings-eurovision-song-contest-093000722.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=MdbbLYgNNfw",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=koV02CXvtis",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=6oCH3c8OwZk",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=zKTkeTdymWQ",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "Alibaba’ning Wan 4.0 modeli Higgsfield Arena reytingida yetakchilik qilmoqda",
-   "text": "Hali rasman taqdim etilmagan Wan 4.0 modeli “Black Falcon” kod nomi ostida Higgsfield Arena platformasida sinovdan o‘tib, birinchi o‘ringa chiqib oldi.",
-   "orig_title": "Alibaba’s Wan 4.0 reportedly tops Higgsfield Arena under ‘Black Falcon’ codename",
-   "link": "https://cryptobriefing.com/alibaba-wan-4-black-falcon-higgsfield-arena/",
-   "source": "cryptobriefing.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Alibaba’ning yangi modeli yetakchilikka chiqsa, video generatsiyasi sohasida raqobat kuchayib, kontent yaratuvchilar uchun yanada sifatli va ko‘p qirrali montaj imkoniyatlari arzonlashishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/04185912/library-alibaba-s-wan-4-0-reportedly-tops-higgsfield-arena-under.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/alibaba-wan-4-black-falcon-higgsfield-arena/",
-    "https://finance.yahoo.com/technology/ai/articles/higgsfield-cinema-studio-4-0-130000643.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "YouTube sun’iy intellekt orqali yaratilgan musiqalarni monetizatsiyadan chiqarmoqchi",
-   "text": "Variety xabariga ko‘ra, YouTube platformadagi ko‘plab AI musiqalardan daromad olish imkoniyatini cheklashni rejalashtirmoqda.",
-   "orig_title": "YouTube Plans to Demonetize AI Music Across Platform",
-   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/youtube-plans-to-demonetize-ai-music-across-platform/ar-AA2iTjlG",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "To‘liq SI tomonidan yaratilgan musiqalardan olingan daromadning cheklanishi sun’iy treklarni ko‘paytiruvchi studiyalar biznes modeliga zarba berib, litsenziyali an’anaviy ijodkorlarni himoya qilishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/media-advertising/articles/youtube-plans-demonetize-ai-music-214311783.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "Yangi AI vositalari videoda olinmagan burchaklarni generatsiya qilmoqda",
-   "text": "Higgsfield va World Labs’ning Atlas kabi yangi tizimlari real videolavhalardan sun’iy ravishda yangi kamera burchaklarini yaratish imkonini bermoqda.",
-   "orig_title": "AI Video Can Show You a Shot No Camera Took",
-   "link": "https://www.eweek.com/news/ai-video-new-camera-angles/",
-   "source": "eweek.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Haqiqiy videoni yangi sun’iy rakurslar bilan boyitish texnologiyasi kontent ishlab chiqarish xarajatlarini keskin tushirishi, ammo soxta videolarni haqiqatdan ajratishni yanada qiyinlashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "OpenAI’ning yillik daromadi 50 milliard dollarga yetgani aytilmoqda",
-   "text": "Choraklik hisobotda hisob-kitob muammolari bo‘lishiga qaramay, OpenAI kompaniyasining yillik daromad sur’ati 50 milliard dollar atrofida ekani ma’lum qilindi.",
-   "orig_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "DanielOliveira",
-     "lavozim": "Simply Wall St mustaqil investori",
-     "fikr": "Netskope’ning so‘nggi chorak natijalari uning bulut va SI vositalari xavfsizligi bo‘yicha rejalari qanchalik amalga oshayotganini ko‘rsatadi, yillik doimiy tushumi rekord darajada oshgan.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/top-3-cybersecurity-stocks-revenue-011128193.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "OpenAI tushumi o‘sish sur’atining sekinlashishi uning bahosini pasaytirib, xarajatlarni qoplash uchun obuna narxlarini oshirish yoki reklamaga ko‘proq tayanishga majbur qilishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "https://finance.yahoo.com/technology/ai/articles/top-3-cybersecurity-stocks-revenue-011128193.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/thsottiaux/status/2125784147889393806",
-     "X"
-    ],
-    [
-     "https://x.com/ns123abc/status/2128911006709457268",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "TSMC AI chiplari talabi tufayli Arizona zavodiga 100 mlrd dollar kiritadi",
-   "text": "AI chiplariga bo‘lgan yuqori talab ortidan TSMC kompaniyasi Arizonadagi yangi chip ishlab chiqarish zavodiga yana 100 milliard dollar investitsiya kiritmoqda.",
-   "orig_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "TSMC’ning AQShdagi yirik yarimo‘tkazgich loyihasi ilg‘or chiplarga bo‘lgan taqchillikni yumshatishi hamda mahalliy texnologiya gigantlarining Osiyo ta’minot zanjiriga qaramligini kamaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "https://finance.yahoo.com/technology/articles/tsmc-says-not-increased-investment-014625801.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=1wjlJqF8XK0",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "Nvidia SEC hisobotida rahbariyatdagi muammolarni tan oldi",
-   "text": "Kompaniya o‘zining choraklik hisoboti kechikayotgani sababini yuqori rahbariyatdagi muammolar va Jensen Huang bo‘yicha davom etayotgan tekshiruvlar bilan izohladi.",
-   "orig_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kompaniya ichki nazoratidagi kamchiliklar va tergovlar Nvidia aksiyalari narxiga bosimni oshirib, AQSh regulyatorlari tomonidan eksport nazorati bo‘yicha jarimalar yoki tekshiruvlar kuchayishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "Apollo Research OpenAI mustaqil ekspertlar faoliyatini cheklayotganini bildirdi",
-   "text": "Apollo Research vakili OpenAI laboratoriyada mustaqil baholovchilarning xavfsizlikni tekshirish imkoniyatlarini cheklayotganini ma’lum qildi.",
-   "orig_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "OpenAI’ning mustaqil tekshiruvchilarga kirishni cheklashi qonunchilar va jamoatchilikda xavfsizlikka nisbatan shubhalarni kuchaytirib, davlat tomonidan majburiy qat’iy tartibga solish choralarini tezlashtirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "https://www.businessinsider.com/openai-acquires-tbpn-tech-talk-show-in-media-push-2026-4"
-   ],
-   "videos": [
-    [
-     "https://x.com/AlexMeinke/status/2128595130068152706",
-     "X"
-    ],
-    [
-     "https://x.com/markchen90/status/2128970794877526406",
-     "X"
-    ],
-    [
-     "https://x.com/madisonmills22/status/2128890814504067090",
-     "X"
-    ],
-    [
-     "https://x.com/tszzl/status/2128748656207761686",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796443289.3840697,
    "title": "O'zbekistonda sun'iy intellekt uchun milliy atamalar bazasi yaratilmoqda",
@@ -2385,6 +2067,94 @@
    "urls": [
     "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya",
     "https://www.businessinsider.com/category/generative-ai"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796612743.9803507,
+   "title": "Apple AI agentlar uchun maxsus App Store yaratishi mumkin",
+   "text": "Bloomberg ma'lumotlariga ko'ra, Apple Siri'ni to'liq AI agentiga aylantirish bilan birga uchinchi tomon AI agentlari uchun maxsus App Store bo'limini ishga tushirishni rejalashtirmoqda.",
+   "orig_title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Jason Calacanis",
+     "lavozim": "This Week in Startups boshlovchisi",
+     "fikr": "Apple oxirgi bo‘lib kirib kelishiga qaramay, 24 oy ichida dunyodagi eng yaxshi uchta agentdan biriga ega bo‘ladi.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/apple-one-top-three-agents-002624803.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Mazkur sun'iy intellekt agenti bozordagi raqobatni keskin kuchaytirishi hamda boshqa texnologiya gigantlari va yangi platformalar uchun jiddiy raqobat muhitini yaratishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "https://finance.yahoo.com/technology/ai/articles/apple-enters-ai-agent-race-193003515.html",
+    "https://finance.yahoo.com/technology/ai/articles/apple-one-top-three-agents-002624803.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796612743.9803507,
+   "title": "Anything AI ilova yaratish xizmatini yopishini e'lon qildi",
+   "text": "100 million dollarlik baholashga erishganidan bir yil o'tib, vibe-coding startapi Anything o'z xizmatini yopmoqda va foydalanuvchilariga Replit platformasiga o'tishni tavsiya qilmoqda.",
+   "orig_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ushbu startapning yopilishi vibe-coding bozoridagi raqobat muhitiga ta'sir ko‘rsatib, foydalanuvchilarning muqobil platformalarga ommaviy ravishda ko‘chishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "https://finance.yahoo.com/news/anthropic-ceo-dario-amodei-20-182551685.html",
+    "https://www.theverge.com/tech/1016389/microsoft-garage-closure-hackathon-notepad"
+   ],
+   "videos": [
+    [
+     "https://x.com/tokifyi/status/2129370119604482364",
+     "X"
+    ],
+    [
+     "https://x.com/anything/status/2093037464126419276",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796612743.9803507,
+   "title": "AQSh bosh prokurori Nvidia hech qanday jinoyat sodir etmaganini aytdi",
+   "text": "AQSh bosh prokurori Todd Blanche teleko'rsatuvlarda chiqish qilib, Senat eshituvlaridan so'ng Nvidia kompaniyasi hech qanday qonunbuzarlikka yo'l qo'ymaganini ta'kidladi.",
+   "orig_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Bosh prokurorning bu bayonoti Nvidia aksiyalarining barqarorligini ta'minlashi hamda kompaniya atrofidagi huquqiy bosimni qisman yumshatishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "https://www.yahoo.com/news/politics/articles/blanche-says-no-evidence-huang-213321290.html",
+    "https://www.businessinsider.com/todd-blanche-doj-evidence-nvidia-jensen-huang-criminal-law-2026-12"
    ],
    "videos": []
   }
