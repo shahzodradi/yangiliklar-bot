@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/": 1795766481.5418148,
-  "https://www.moneycontrol.com/technology/eloelo-group-launches-dolphin-ai-film-studio-at-iffi-2026-with-world-lock-technology-and-micro-drama-support-article-14089912.html": 1795770203.5510864,
   "https://www.telegraphindia.com/entertainment/pranav-bhasins-we-were-here-qualifies-for-99th-oscars-in-live-action-short-category/cid/2191619": 1795777367.8796756,
   "https://en.tempo.co/read/2124548/alibaba-cloud-expands-ai-ties-with-three-indonesian-firms": 1795777367.8796756,
   "https://variety.com/2026/film/festivals/ai-horror-short-sikkal-wif-india-google-flow-filmathon-1236957898/": 1795780865.6701424,
@@ -315,25 +313,11 @@
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": 1796612743.9803507,
   "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": 1796616068.6086125,
   "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms": 1796619944.5444248,
-  "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh": 1796630472.5475366
+  "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh": 1796630472.5475366,
+  "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html": 1796634311.57075
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796288562.6072674,
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796288562.6072674,
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "soha": "AI"
-  },
-  {
-   "t": 1796288562.6072674,
-   "title": "Build Your Facebook Dating Profile With Instagram",
-   "soha": "AI"
-  },
   {
    "t": 1796292100.264662,
    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
@@ -923,6 +907,11 @@
    "t": 1796630472.5475366,
    "title": "YouTube stands by original artists, stops paying subscription revenue for AI-generated music",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796634311.57075,
+   "title": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -930,30 +919,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796461368.5750353,
-   "title": "O‘zbekiston davlat xaridlari tahlili uchun «AI-Expertiza» tizimini joriy etmoqda",
-   "text": "O‘zbekistonda investitsiya loyihalari va davlat xaridlarini avtomatik tahlil qilish hamda shaffoflikni oshirish uchun «AI-Expertiza» sun’iy intellekt platformasi ishga tushirilmoqda.",
-   "orig_title": "ИИ стал главным инспектором: как алгоритмы Узбекистана учатся ловить скрытые условия в ...",
-   "link": "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/",
-   "source": "pravda.ru",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Davlat xaridlarida inson omili va korrupsion cheklovlar kamayishi, narxlar oshirib ko‘rsatilishiga barham berilishi hamda mahalliy sifatli ishlab chiqaruvchilar uchun raqobat sharoitlari yaxshilanishi mumkin.",
-   "image": "https://img.pravda.ru/image/preview/article/0/6/1/2454061_amp.jpeg",
-   "domains": [
-    "pravda.ru",
-    "wired.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/",
-    "https://www.wired.com/category/artificial-intelligence/",
-    "https://www.forbes.com/councils/forbestechcouncil/2019/09/23/ai-in-procurement-where-were-headed/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796464863.285875,
    "title": "O'zbekistonda sun'iy intellekt uchun tilni rivojlantirish loyihasi boshlandi",
@@ -1969,6 +1934,37 @@
    "urls": [
     "https://www.yahoo.com/entertainment/music/articles/youtube-add-voice-likeness-detection-215039870.html",
     "https://tech.yahoo.com/social-media/articles/youtube-demonetizes-ai-generated-music-211542751.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796634311.57075,
+   "title": "Berlin kinofestivali sun'iy intellekt elementiga ega film bilan ochiladi",
+   "text": "Alireza Golafshanning «Zoma» nomli sud dramasi 77-Berlin kinofestivalining ochilish filmi bo'ladi. Nemis tilidagi kartina sun'iy intellekt elementi bilan birga suratga olingan.",
+   "orig_title": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
+   "link": "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
+   "source": "yahoo.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Tricia Tuttle",
+     "lavozim": "Festival direktori",
+     "fikr": "Zoma film texnologiyalar insoniyatning uzoq yillik qarashlarini so‘roq ostiga qo‘shayotgan bir paytda noyob inson bo‘lish nimani anglatishini o‘ylashga undashini aytdi.",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Sun'iy intellektning mustaqil harakat qilish masalasini ko'taruvchi ushbu film tomoshabinlar va kinoijodkorlar orasida texnologiyaning huquqiy hamda axloqiy chegaralari bo'yicha muhokamalarni yanada kuchaytirishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/e7766513da5c7ffed6c4a5182f93ecdb7c44a2047bb11d797305b2e56faf39ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fb5a6b358e9d9cc210a384012c00e7174.jpg_up.jpg",
+   "domains": [
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
+    "https://www.theguardian.com/film/2026/sep/15/naza-directors-yuval-abraham-rachel-szor-film-industry-support",
+    "https://www.theguardian.com/film/2026/sep/11/naza-directors-film-israeli-intelligence-rachel-szor-yuval-abraham-"
    ],
    "videos": []
   }
