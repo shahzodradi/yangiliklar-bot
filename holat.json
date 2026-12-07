@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/11/26/hassa-tutsam-odamlar-yordam-bermay-qoyadi-suniy-intellekt-komagida-mustaqil-yashayotgan-kozi-ojiz-er-xotin-hikoyasi/": 1795755678.4438994,
-  "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/": 1795755678.4438994,
-  "https://www.nur.kz/technologies/software/2461516-kazahstan-zanyal-58-mesto-v-globalnom-reytinge-gotovnosti-k-vnedreniyu-ii/": 1795755678.4438994,
   "https://24.kg/article/kyrgyzstan-provalilsya-v-rejtinge-gotovnosti-k-ii-otstav-ot-sosedej": 1795763254.7116108,
   "https://www.sherbrookerecord.com/of-artists-and-algorithms-rethinking-creativity-in-the-age-of-ai/": 1795763254.7116108,
   "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/": 1795766481.5418148,
@@ -318,25 +315,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796612743.9803507,
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": 1796612743.9803507,
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": 1796612743.9803507,
-  "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": 1796616068.6086125
+  "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": 1796616068.6086125,
+  "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms": 1796619944.5444248
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796270473.3192384,
-   "title": "AI-generated track wins South Korean TV music competition, beating new singles from ILLIT and TXT",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796270473.3192384,
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "soha": "AI"
-  },
-  {
-   "t": 1796270473.3192384,
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "soha": "AI"
-  },
   {
    "t": 1796274347.9323263,
    "title": "The demand for frontier intelligence",
@@ -986,6 +969,11 @@
    "t": 1796616068.6086125,
    "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
    "soha": "AI"
+  },
+  {
+   "t": 1796619944.5444248,
+   "title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -993,113 +981,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796443289.3840697,
-   "title": "O'zbekistonda sun'iy intellekt uchun milliy atamalar bazasi yaratilmoqda",
-   "text": "O'zbekistonda sun'iy intellektni o'zbek tilida fikrlashga o'rgatish maqsadida milliy atamalar bazasini yaratish dasturi boshlandi.",
-   "orig_title": "\"Научить ИИ мыслить по-узбекски\": журналист о том, как страна входит в эпоху ИИ",
-   "link": "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii",
-   "source": "vesti.ru",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt uchun o‘zbek tilidagi terminlar bazasining yaratilishi va tilning raqamlashtirilishi mamlakatning zamonaviy texnologiyalar poygasida raqobatbardoshligini oshirishi mumkin.",
-   "image": "https://cdn.vesti.ru/photobank/prod/medium/157/474/56.jpg",
-   "domains": [
-    "vesti.ru",
-    "businessinsider.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii",
-    "https://www.businessinsider.com/category/artificial-intelligence",
-    "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796443289.3840697,
-   "title": "Milliarderlar o'z sarmoyalarining asosiy qismini sun'iy intellektga yo'naltirmoqda",
-   "text": "UBS hisobotiga ko'ra, dunyodagi boy investorlar o'z kapitalining qariyb 40 foizini sun'iy intellekt loyihalariga tikmoqda.",
-   "orig_title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Milliarderlarning sun'iy intellekt va istiqbolli texnologiyalarga yo‘naltirayotgan sarmoyalari global miqyosda texnologik innovatsiyalar va yangi bozorlarning jadal rivojlanishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-    "https://finance.yahoo.com/markets/stocks/articles/ubs-billionaire-ambitions-report-puts-133000961.html",
-    "https://finance.yahoo.com/technology/ai/articles/now-record-3-300-billionaires-080000765.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796443289.3840697,
-   "title": "Hugging Face platformasida yangi Physical AI modeli taqdim etildi",
-   "text": "Ash deb nomlangan ilg'or jismoniy sun'iy intellekt modeli chekka qurilmalar uchun maxsus ishlab chiqildi.",
-   "orig_title": "Ash: a leading Physical AI model built for the edge",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kichiklashtirilgan robototexnika modellari va sun'iy intellekt xizmatlari bozoridagi raqobatning kuchayishi kompaniyalarga tarmoq kechikishini kamaytirish va xarajatlarni optimallashtirish imkonini berishi mumkin.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
-   "domains": [
-    "huggingface.co",
-    "businessinsider.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "https://www.businessinsider.com/anthropic-tops-openai-business-ai-adoption-ramp-index-2026-5",
-    "https://www.yahoo.com/entertainment/taylor-swift-squeezes-close-pal-221741247.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796446937.5033944,
-   "title": "Jensen Huangning ko‘rsatuvi Nvidia muammolarini yanada kattalashtirdi",
-   "text": "Jensen Huang chip savdosi bilan bog‘liq ayblovlarga barham berish uchun Kongressga bordi, biroq uning guvohligi kutilmagan qarama-qarshi ta'sir ko‘rsatdi.",
-   "orig_title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bu mojaro Nvidia kompaniyasi aksiyalari va moliyaviy hisobotlariga qattiq bosim o'tkazishi hamda AQSh rasmiylarining sun'iy intellekt chiplari ta'minot zanjiri ustidan nazoratni keskin kuchaytirishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "https://www.yahoo.com/news/politics/articles/jensen-huang-testify-third-time-223851892.html",
-    "https://www.yahoo.com/news/politics/articles/trump-leaves-jensen-huang-fate-135900265.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/aaronback/status/2128562936688132535",
-     "X"
-    ],
-    [
-     "https://x.com/cspan/status/2128532743105503649",
-     "X"
-    ],
-    [
-     "https://x.com/sentoddyoung/status/2125672599598374914",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796450481.4891412,
    "title": "Donald Trump Nvidia rahbari Jensen Huangni qo‘llab-quvvatladi",
@@ -2185,6 +2066,35 @@
     "https://au.news.yahoo.com/sacred-object-mathematics-riemann-hypothesis-043209217.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796619944.5444248,
+   "title": "Interlatent sun’iy intellekt startapi Y Combinator dasturiga qabul qilindi",
+   "text": "Madhuri Dixitning 21 yoshli o‘g‘li Ryan Nene asos solgan Interlatent startapi va uning Ivy platformasi Y Combinator akseleratoridan sarmoya oldi.",
+   "orig_title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
+   "link": "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms",
+   "source": "economictimes.indiatimes.com",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt va yuridik texnologiyalar bozorida kichikroq jamoalar ham yirik ishlarni bajarish imkoniga ega bo'lishi va raqobat muhiti o'zgarishi mumkin.",
+   "image": "https://img.etimg.com/thumb/msid-136514218,width-1200,height-900,imgsize-1210328,overlay-economictimes/articleshow.jpg",
+   "domains": [
+    "economictimes.indiatimes.com",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms",
+    "https://www.businessinsider.com/fluxcap-seed-round-funding-combinator-legal-ai-newsletter-2026-11",
+    "https://techcrunch.com/2022/08/02/y-combinator-narrows-current-cohort-size-by-40-citing-downturn-and-funding-environment/"
+   ],
+   "videos": [
+    [
+     "https://x.com/MadhuriDixit/status/2128820719547248946",
+     "X"
+    ]
+   ]
   }
  ]
 }
