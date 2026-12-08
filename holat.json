@@ -352,35 +352,11 @@
   "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/": 1796738520.2578995,
   "https://timesofindia.indiatimes.com/technology/tech-news/three-glowing-bananas-google-executive-drops-cryptic-post-teasing-nano-banana-3/articleshow/136556788.cms": 1796738520.2578995,
   "https://openai.com/index/millennium-expands-openai-access": 1796738520.2578995,
-  "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/": 1796738520.2578995
+  "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/": 1796738520.2578995,
+  "https://cryptobriefing.com/google-gemini-nano-banana-3-rollout/": 1796745683.7069242
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796396873.7881649,
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "soha": "AI"
-  },
-  {
-   "t": 1796396873.7881649,
-   "title": "LinkedIn still has a ton of AI posts",
-   "soha": "AI"
-  },
-  {
-   "t": 1796396873.7881649,
-   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-   "soha": "AI"
-  },
-  {
-   "t": 1796396873.7881649,
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "soha": "AI"
-  },
-  {
-   "t": 1796396873.7881649,
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "soha": "AI"
-  },
   {
    "t": 1796404002.0373867,
    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
@@ -995,6 +971,11 @@
    "t": 1796738520.2578995,
    "title": "AI systems raise more money and collect more signatures than seasoned pros",
    "soha": "AI"
+  },
+  {
+   "t": 1796745683.7069242,
+   "title": "Google begins rolling out Nano Banana 3 to some Gemini users",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1002,29 +983,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796569405.5984163,
-   "title": "AQSh saylovlarida foydalanuvchilar Claude AI'dan siyosiy maslahatlar so‘radi",
-   "text": "Saylov kuni Claude.ai suhbatlarining qariyb 10 foizi siyosatga oid bo‘ldi. Ommaviy axborot vositalarida kam yoritilgan mavzular bo‘yicha odamlar AI'ga ko‘proq murojaat qilgan.",
-   "orig_title": "Less news coverage pushed Claude users to seek more voting guidance",
-   "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kriptovalyuta va raqamli aktivlar xavfsizligini ta'minlash uchun shifrlash tizimlarini tezkor yangilash talab etilishi mumkin. Sun'iy intellekt taraqqiyoti mavjud kriptografik protokollarga xavf tug'dirishi sababli bozor ishtirokchilarida xavotirlar ortishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-    "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slumps-over-10-us-111449593.html",
-    "https://finance.yahoo.com/quote/NOW/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796583720.5778008,
    "title": "Toshkentdagi IT Park'da AI va biznes mavzusida ma’ruza bo‘lib o‘tadi",
@@ -2656,6 +2614,29 @@
     "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
     "https://www.wired.com/story/uk-lawmakers-are-scrambling-in-response-to-ai-summer-of-chaos/",
     "https://www.theguardian.com/technology/2026/sep/18/a-critical-moment-concern-uk-is-not-up-to-speed-in-acting-on-ai-risks"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796745683.7069242,
+   "title": "Google Gemini foydalanuvchilariga Nano Banana 3 taqdim etilmoqda",
+   "text": "Google kompaniyasi Gemini foydalanuvchilari uchun Nano Banana 3 rasm yaratish modelini tarqatishni boshladi.",
+   "orig_title": "Google begins rolling out Nano Banana 3 to some Gemini users",
+   "link": "https://cryptobriefing.com/google-gemini-nano-banana-3-rollout/",
+   "source": "cryptobriefing.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Google sun'iy intellekt va tasvir yaratish modellarining yangi versiyalarini jadal chiqarishi raqobatni kuchaytirishi va dasturchilar hamda dizaynerlar uchun ish jarayonini tezlashtirishi mumkin. Shuningdek, AI vositalarini uchinchi tomon ilovalari va muharrirlariga integratsiya qilish kelgusida foydalanuvchilarning sun'iy intellekt xizmatlaridan foydalanish imkoniyatlarini yanada osonlashtirishi ehtimoli bor.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/08101904/library-google-begins-rolling-out-nano-banana-3-to-some-gemini-u.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/google-gemini-nano-banana-3-rollout/",
+    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
+    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
    ],
    "videos": []
   }
