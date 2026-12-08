@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/eurasian-development-bank-to-support-uzbekistan-ai-cluster/": 1795806184.9444363,
-  "https://en.softonic.com/articles/adobe-firefly-black-friday-2026-which-paid-plan-fits-your-workflow-up-to-60-off-through-dec-6": 1795806184.9444363,
-  "https://www.msn.com/en-ae/money/general/1-billion-followers-summit-announces-jury-members-for-world-s-largest-prize-of-its-kind-worth-1-million/ar-AA2imuqE": 1795834939.0534382,
-  "https://www.msn.com/en-us/money/general/kuaishou-s-kling-launches-8k-image-model-as-revenue-goes-quiet/ar-AA2io9MD": 1795834939.0534382,
-  "https://www.msn.com/en-us/news/other/tidal-to-reject-and-remove-music-that-is-100-ai/ar-AA2icM25": 1795834939.0534382,
   "https://www.freep.com/press-release/story/277263/silicon-valley-ai-film-festival-connects-eastern-creativity-and-ai-innovation-in-shanghai/": 1795838472.825607,
   "https://www.msn.com/en-ca/news/other/brampton-hackathon-asks-students-to-use-ai-to-fix-local-businesses-issues/ar-AA2i3l3w": 1795838472.825607,
   "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/": 1795838472.825607,
@@ -332,50 +327,13 @@
   "https://www.uzdaily.uz/en/world-bank-delegation-reviews-uzbekistans-it-sector/": 1796670170.6798904,
   "https://www.usatoday.com/press-release/story/61777/alibaba-cloud-unveils-happywan-next-generation-flagship-ai-video-model-tops-seedance-2-5-in-independent-blind-benchmarks/": 1796670170.6798904,
   "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": 1796670170.6798904,
-  "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/": 1796670170.6798904
+  "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/": 1796670170.6798904,
+  "https://www.cincinnati.com/press-release/story/159339/fal-releases-happy-wan-on-api-mcp-to-unlock-the-future-of-ai-video/": 1796698985.2075157,
+  "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/": 1796698985.2075157,
+  "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/": 1796698985.2075157
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796353367.5189562,
-   "title": "Algoma students win AI hackathon with security platform Sync",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "Excitement mounts as AI Film Festival calls for global entries",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "В Узбекистане искусственный интеллект становится предметом в расписании каждого школьника",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "soha": "AI"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-   "soha": "AI"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
-   "soha": "AI"
-  },
-  {
-   "t": 1796353367.5189562,
-   "title": "PRS for Music Joins Koda’s Suno Lawsuit, Accuses the ‘Parasitic’ Platform of ‘Deliberately and Unapologetically Disregarding’ Songwriter Rights",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796356889.6519144,
    "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -950,6 +908,21 @@
    "t": 1796670170.6798904,
    "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
    "soha": "AI"
+  },
+  {
+   "t": 1796698985.2075157,
+   "title": "fal releases Happy Wan on API & MCP to unlock the future of AI video",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796698985.2075157,
+   "title": "Suno Plans Human-Authored Badges and Private Song Liner Notes",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796698985.2075157,
+   "title": "Suno Endorses YouTube’s Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -957,154 +930,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796497376.5671227,
-   "title": "AI va shifrlash xavfi haqidagi mish-mishlar vahima uyg‘otmoqda",
-   "text": "Texnologiya sohasidagi noaniq bayonotlar va asossiz taxminlar tufayli sun’iy intellekt shifrlash tizimlarini buzgani haqida xavotirlar paydo bo‘ldi, ammo mutaxassislar buni rad etmoqda.",
-   "orig_title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kriptografiya atrofidagi vahima davlatlar va kompaniyalarni kvantdan keyingi shifrlash standartlariga o‘tishni jadallashtirishga hamda kiberxavfsizlik xarajatlarini oshirishga majbur qilishi mumkin.",
-   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/191:100/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-    "https://www.yahoo.com/news/science/articles/inside-horrible-game-telephone-set-110016798.html",
-    "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
-   ],
-   "videos": [
-    [
-     "https://x.com/elonmusk/status/2127095392907248028",
-     "X"
-    ],
-    [
-     "https://x.com/eastdakota/status/2128333858798186982",
-     "X"
-    ],
-    [
-     "https://x.com/eastdakota/status/2128381823898337691",
-     "X"
-    ],
-    [
-     "https://x.com/NewsFromGoogle/status/2127620422330126639",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "Kuwait Filmathon AI film tanlovi g‘oliblarini e’lon qildi",
-   "text": "Kuwait Memory birinchi Kuwait Filmathon doirasida o‘tkazilgan AI film tanlovining 10 nafar sovrindorini ma’lum qildi.",
-   "orig_title": "Kuwait Filmathon names 10 AI film competition winners",
-   "link": "https://www.arabtimesonline.com/news/kuwait-filmathon-names-10-ai-film-competition-winners/",
-   "source": "arabtimesonline.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kuvaytda milliy kontent va madaniy merosni saqlashda sun’iy intellekt vositalaridan foydalanish ko‘lami kengayishi hamda mahalliy ijodkorlarning raqamli ko‘nikmalari oshishi mumkin.",
-   "image": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/05/thumbs/400x400/152937.jpg",
-   "domains": [
-    "arabtimesonline.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.arabtimesonline.com/news/kuwait-filmathon-names-10-ai-film-competition-winners/",
-    "https://finance.yahoo.com/news/kuwait-ai-data-center-market-151700827.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "Protoface Seedance 2.5 API uchun arzon narxlarni taqdim etdi",
-   "text": "Kompaniya Seedance 2.5 API narxlarini sekundiga 0.08 dollardan, 4K sifatdagisini esa 0.89 dollardan boshlanishini e’lon qildi.",
-   "orig_title": "Protoface Announces Cheapest Seedance 2.5 API Pricing Among Major Providers, From 480p to Native 4K",
-   "link": "https://www.jsonline.com/press-release/story/277004/protoface-announces-cheapest-seedance-2-5-api-pricing-among-major-providers-from-480p-to-native-4k/",
-   "source": "jsonline.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun’iy intellekt video yaratish xizmatlari bozorida narxlar raqobati kuchayishi, bu esa dasturchilar va kompaniyalar uchun 4K formatdagi generativ modellardan foydalanish xarajatlarini pasaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/quote/VOO/",
-    "https://finance.yahoo.com/quote/MAT/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "OpenAI va Anthropic kriptografiya zaifliklari xavfi bo‘yicha bayonot berdi",
-   "text": "Kompaniyalar internet kriptografiyasidagi zaifliklar yuzasidan qo‘shma bayonot chiqarib, ular zudlik bilan tahdid solmasligini ma’lum qildi.",
-   "orig_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Zeynep Tufekci",
-     "lavozim": "Sotsiolog",
-     "fikr": "Vaziyat noaniq taxminlarga asoslangan sun’iy vahima bo‘lsa-da, sun’iy intellekt sanoatida hisobdorlik, standartlar, monitoring va qonuniy javobgarlik tizimi joriy etilishi zarur.",
-     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "domain": "techcrunch.com"
-    }
-   ],
-   "effect": "Kriptovalyuta bozorlarida beqarorlik davom etishi hamda IT-kompaniyalar va hukumatlarning post-kvant shifrlash standartlariga o‘tish harakatlari sezilarli darajada tezlashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-   "domains": [
-    "techcrunch.com",
-    "ca.finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "https://ca.finance.yahoo.com/news/ai-models-anthropic-openai-found-212621265.html",
-    "https://www.yahoo.com/news/us/articles/world-not-ending-u-ai-173600518.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/eastdakota/status/2128333858798186982",
-     "X"
-    ],
-    [
-     "https://x.com/kaepora/status/2128384147601436950",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "Freehand AI agentlar xarajatini ikki baravar kamaytirdi",
-   "text": "Freehand tizimi OpenAI, Anthropic va Google modellarining standart qobiqlarini sinovlarda ortda qoldirib, xarajatni 50 foizga qisqartirdi.",
-   "orig_title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AI agentlarini ishlab chiqishda murakkab qoidalar o‘rniga to‘liq til modellariga tayanish tendensiyasi kuchayib, avtonom dasturiy ta’minot yaratish xarajatlari va vaqti qisqarishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-    "https://finance.yahoo.com/markets/stocks/articles/forget-nvidia-buy-2-ai-012302831.html",
-    "https://finance.yahoo.com/technology/ai/articles/freehand-raises-75m-scale-ai-130000037.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796529662.4869766,
    "title": "DoorDash xavfsizlik tizimida sun'iy intellekt orqali ma'lumotlar sizib chiqdi",
@@ -2277,6 +2102,74 @@
    "urls": [
     "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
     "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796698985.2075157,
+   "title": "Alibaba HappyWan AI video modeli taqdim etildi",
+   "text": "Alibaba kompaniyasi fal platformasida yangi HappyWan AI video modelini chiqardi. Model bitta urinishda 45 sekundgacha video yaratish imkonini beradi.",
+   "orig_title": "fal releases Happy Wan on API & MCP to unlock the future of AI video",
+   "link": "https://www.cincinnati.com/press-release/story/159339/fal-releases-happy-wan-on-api-mcp-to-unlock-the-future-of-ai-video/",
+   "source": "cincinnati.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video yaratish tezligi va sifati oshishi, animatsiya va kino sanoatida xarajatlar kamayishi mumkin. Shuningdek, kontent yaratuvchilar uchun raqobat kuchayishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+    "https://finance.yahoo.com/sectors/technology/articles/fal-launches-happyhorse-1-0-021800135.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796698985.2075157,
+   "title": "Suno inson muallifligini bildiruvchi nishonlarni joriy qilmoqda",
+   "text": "Suno platformasi ijodkorlarga musiqa yaratishdagi inson mehnatini hujjatlashtirish va ko'rsatish uchun maxsus 'Liner Notes' hamda inson nishonlarini qo'shishini e'lon qildi.",
+   "orig_title": "Suno Plans Human-Authored Badges and Private Song Liner Notes",
+   "link": "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/",
+   "source": "unite.ai",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa sanoatida mualliflik huquqini himoya qilish kuchayishi va litsenziyalangan ma'lumotlar asosida ishlaydigan sun'iy intellekt modellarining ulushi oshishi mumkin.",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/suno-plans-human-authored-badges-and-private-song-liner-notes.jpg",
+   "domains": [
+    "unite.ai",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/",
+    "https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/",
+    "https://techcrunch.com/2025/06/26/suno-snaps-up-wavtool-for-its-ai-music-editing-tools-amid-ongoing-dispute-with-music-labels/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796698985.2075157,
+   "title": "Suno YouTube'ning sun'iy intellekt qo'shiqlarini monetizatsiyadan chiqarish qarorini qo'llab-quvvatladi",
+   "text": "Suno rahbariyati YouTube'ning to'liq sun'iy intellekt yordamida yaratilgan qo'shiqlarni monetizatsiyadan mahrum qilish qarorini ma'qullab, inson san'atini ustuvor qo'yishini bildirdi.",
+   "orig_title": "Suno Endorses YouTube’s Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music",
+   "link": "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
+   "source": "variety.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Platformalarda to'liq sun'iy intellekt yordamida yaratilgan past sifatli qo'shiqlar kamayishi va inson mehnati bilan qilingan ijodiy ishlar ko'proq qadrlanishi mumkin.",
+   "image": "https://variety.com/wp-content/uploads/2026/06/Suno_1-1.png?w=1000&h=563&crop=1",
+   "domains": [
+    "variety.com",
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
+    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
+    "https://www.theguardian.com/us-news/live/2026/nov/01/trump-midterm-rallies-iowa-kansas"
    ],
    "videos": []
   }
