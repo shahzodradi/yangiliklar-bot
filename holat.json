@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/": 1795864037.4923882,
   "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": 1795867268.789745,
   "https://gcn.com/developers-open-source-tools-google-flow/23585/": 1795874470.4300895,
   "https://www.msn.com/en-in/news/other/from-kerala-to-goa-malayali-creators-make-their-mark-at-iffi-s-first-ai-filmathon/ar-AA2iqXiY": 1795888868.5369606,
@@ -346,20 +345,12 @@
   "https://www.msn.com/en-xl/news/other/alibaba-s-happywan-model-stretches-ai-video-clips-to-45-seconds-topping-rivals/ar-AA2j5kET": 1796724082.3121626,
   "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html": 1796724082.3121626,
   "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/": 1796724082.3121626,
-  "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535": 1796724082.3121626
+  "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535": 1796724082.3121626,
+  "https://www.uzdaily.uz/en/uzbekistan-studies-japans-use-of-ai-in-tax-administration/": 1796728255.5191932,
+  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": 1796728255.5191932
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796382269.2149851,
-   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-   "soha": "AI"
-  },
-  {
-   "t": 1796382269.2149851,
-   "title": "AI detection start-up Pangram raises $50m in round led by A16z",
-   "soha": "AI"
-  },
   {
    "t": 1796385684.571794,
    "title": "Mirziyoyev Seeks $20 Billion for Uzbekistan’s Tech Sector",
@@ -984,6 +975,16 @@
    "t": 1796724082.3121626,
    "title": "YouTube Cracks Down on AI-Generated Songs",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796728255.5191932,
+   "title": "Uzbekistan studies Japan's use of AI in tax administration",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796728255.5191932,
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -991,27 +992,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796555144.8429873,
-   "title": "Yanvarda 10 000 dollar mukofotli yangi AI animatsiya tanlovi boshlanadi",
-   "text": "Yangi e'lon qilingan AI animatsiya tanlovi g'olibiga 10 000 dollar mukofot va ishini Viu strimingida namoyish etish imkoniyatini taqdim etadi.",
-   "orig_title": "New AI animation contest launching in January offers $10,000 prize and Viu streaming debut",
-   "link": "https://www.msn.com/en-sg/entertainment/streaming-movies-and-tv/new-ai-animation-contest-launching-in-january-offers-10-000-prize-and-viu-streaming-debut/ar-AA2iGa2u",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektning fundamental ilmiy muammolarni yechishdagi ishtiroki ilmiy mukofotlar va mualliflik huquqi qoidalarini qayta ko‘rib chiqishga hamda texnologiya gigantlarining hisoblash quvvatlariga investitsiyalarini oshirishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/news/science/articles/institute-unsure-ai-assisted-mathematician-071523314.html",
-    "https://www.yahoo.com/lifestyle/articles/join-wqads-10-days-christmas-205254680.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796558504.175552,
    "title": "O‘zbekiston maktablarida majburiy sun’iy intellekt ta’limi joriy etilmoqda",
@@ -2592,6 +2572,38 @@
    "urls": [
     "https://www.yahoo.com/entertainment/music/articles/youtube-cracks-down-ai-generated-102825201.html"
    ],
+   "videos": []
+  },
+  {
+   "t": 1796728255.5191932,
+   "title": "O‘zbekiston soliq ma'muriyatchiligida sun'iy intellektni o‘rganmoqda",
+   "text": "O‘zbekiston Soliq qo‘mitasi delegatsiyasi Yaponiya Milliy soliq agentligiga tashrif buyurib, soliq ma'muriyatchiligida sun'iy intellekt va raqamli texnologiyalarni qo‘llash tajribasini o‘rgandi.",
+   "orig_title": "Uzbekistan studies Japan's use of AI in tax administration",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-studies-japans-use-of-ai-in-tax-administration/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://www.uzdaily.uz/media/filer_public/a8/7c/a87caf5e-4114-4bb1-bc45-dd177f863605/nalogjapanai0812_20261208080319.webp",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796728255.5191932,
+   "title": "Inco AI agentlar yordamida sun'iy intellekt ishini tezlashtirmoqda",
+   "text": "Yangi tashkil etilgan Inco startapi boshqa sun'iy intellekt modellarini tezroq va arzonroq ishlatish uchun AI agentlaridan foydalanib, 45 million dollar investitsiya jalb qildi.",
+   "orig_title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
