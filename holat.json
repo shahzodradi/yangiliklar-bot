@@ -353,7 +353,12 @@
   "https://timesofindia.indiatimes.com/technology/tech-news/three-glowing-bananas-google-executive-drops-cryptic-post-teasing-nano-banana-3/articleshow/136556788.cms": 1796738520.2578995,
   "https://openai.com/index/millennium-expands-openai-access": 1796738520.2578995,
   "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/": 1796738520.2578995,
-  "https://cryptobriefing.com/google-gemini-nano-banana-3-rollout/": 1796745683.7069242
+  "https://cryptobriefing.com/google-gemini-nano-banana-3-rollout/": 1796745683.7069242,
+  "https://www.uzdaily.uz/en/uzbekistan-proposes-four-audit-initiatives-to-turksai-members/": 1796749441.5497694,
+  "https://www.jsonline.com/press-release/story/277524/insmelo-adds-text-to-video-and-image-to-video-features-turning-simple-prompts-and-still-photos-into-catchy-videos/": 1796749441.5497694,
+  "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/": 1796749441.5497694,
+  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": 1796749441.5497694,
+  "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/": 1796749441.5497694
  },
  "fails": 0,
  "sent": [
@@ -976,6 +981,31 @@
    "t": 1796745683.7069242,
    "title": "Google begins rolling out Nano Banana 3 to some Gemini users",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "Uzbekistan proposes four audit initiatives to TURKSAI members",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "InsMelo Adds Text-to-Video and Image-to-Video Features, Turning Simple Prompts and Still Photos into Catchy Videos",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "Roblox brings its AI game creation tool Build to the US",
+   "soha": "AI"
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "soha": "AI"
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2637,6 +2667,122 @@
     "https://cryptobriefing.com/google-gemini-nano-banana-3-rollout/",
     "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
     "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "O‘zbekiston TURKSAI a'zolariga sun'iy intellekt modeli tashabbusini taklif qildi",
+   "text": "O‘zbekiston Hisob palatasi TURKSAI tashkiloti a'zolariga umumiy sun'iy intellekt modeli, parallel ma'lumotlarni tahlil qilish va raqamli audit laboratoriyasini o‘z ichiga olgan to‘rtta tashabbusni ilgari surdi.",
+   "orig_title": "Uzbekistan proposes four audit initiatives to TURKSAI members",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-proposes-four-audit-initiatives-to-turksai-members/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli audit va sun'iy intellekt texnologiyalarining joriy etilishi davlat mablag'laridan foydalanish ustidan nazoratni kuchaytirib, huquqbuzarliklarning oldini olish samaradorligini oshirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/3f/8b/3f8bae7b-3526-4faa-a16d-89241a0ef543/hisobpalataturksai0812_20261208115438.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-proposes-four-audit-initiatives-to-turksai-members/",
+    "https://finance.yahoo.com/sectors/technology/articles/ai-pioneers-unite-launch-shared-123000500.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "InsMelo AI matn va rasmdan video yaratish funksiyalarini qo‘shdi",
+   "text": "InsMelo AI platformasi foydalanuvchilarga oddiy matnli so‘rovlar va suratlardan qisqa vaqt ichida tayyor videolar yaratish imkonini beruvchi yangi funksiyalarni taqdim etdi.",
+   "orig_title": "InsMelo Adds Text-to-Video and Image-to-Video Features, Turning Simple Prompts and Still Photos into Catchy Videos",
+   "link": "https://www.jsonline.com/press-release/story/277524/insmelo-adds-text-to-video-and-image-to-video-features-turning-simple-prompts-and-still-photos-into-catchy-videos/",
+   "source": "jsonline.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Matn va suratlarni tezda sifatli videoga aylantiruvchi vositalarning paydo bo'lishi kontent yaratish jarayonini soddalashtirib, ijtimoiy tarmoqlar va raqamli marketing bozorida raqobatni yanada kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.cnbc.com/news-videos/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "Roblox o‘zining Build sun'iy intellekt o‘yin yaratish vositasini AQShda ishga tushirdi",
+   "text": "Roblox kompaniyasining Build vositasi yordamida 1,3 milliondan ortiq o‘yinchi 300 mingdan ziyod o‘yin yaratishga muvaffaq bo‘ldi va bu xizmat endi AQSh foydalanuvchilari uchun ochildi.",
+   "orig_title": "Roblox brings its AI game creation tool Build to the US",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "O'yin yaratish jarayonining sun'iy intellekt yordamida osonlashishi yangi mualliflar sonini keskin oshirib, platformada raqobatni kuchaytirishi va past sifatli o'yinlar ko'payishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "Bites sun'iy intellekt yordamida ovqat buyurtma qilish ilovasi uchun 6 million dollar mablag‘ yig‘di",
+   "text": "Grubhub asoschilaridan biri tomonidan tashkil etilgan Bites startapi ChatGPT kabi sun'iy intellekt yordamchilari orqali foydalanuvchilarni to‘g‘ridan-to‘g‘ri restoranlar bilan bog‘lash orqali yetkazib berish bozorini o‘zgartirishni maqsad qilgan.",
+   "orig_title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Vositachilarsiz ishlaydigan sun'iy intellektga asoslangan buyurtma platformalarining kengayishi yetkazib berish xizmatlari komissiyalarini pasaytirib, an'anaviy agregatorlar bozoridagi monopoliyaga putur yetkazishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+   "domains": [
+    "techcrunch.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796749441.5497694,
+   "title": "Genuar tadqiqotchilari sun'iy intellekt yordamida qarishga qarshi dori qidirish jarayonini tezlashtirmoqda",
+   "text": "Garvard genetik olimi David Sinclair laboratoriyasi sun'iy intellekt yordamida bir necha hafta ichida 65 milliard virtual molekulani tekshirib chiqdi, bu esa avvallari o‘nlab yillarni talab qilgan edi.",
+   "orig_title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+   "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "David Sinclair",
+     "lavozim": "genetik",
+     "fikr": "Sun'iy intellekt hujayralarni yoshartiruvchi birikmalarni topish vaqtini keskin qisqartirishi mumkin.",
+     "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt texnologiyalarining tadqiqotlarga tatbiq etilishi qarishga qarshi dorilarni izlash jarayonini tezlashtirib, biotexnologiya bozorida yangi mahsulotlar paydo bo'lishini va investitsiyalar oqimini oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-David-Sinclair-scaled.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+    "https://finance.yahoo.com/quote/DINO/"
    ],
    "videos": []
   }
