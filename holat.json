@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": 1795892685.7835941,
-  "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": 1795892685.7835941,
-  "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/": 1795892685.7835941,
-  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 1795892685.7835941,
   "https://www.yahoo.com/entertainment/music/articles/chicks-willie-col-n-carl-154051118.html": 1795921831.7108817,
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819,
   "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673,
@@ -361,7 +357,13 @@
   "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": 1796752926.7499077,
   "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": 1796752926.7499077,
   "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": 1796752926.7499077,
-  "https://www.msn.com/en-us/entertainment/music/suno-sparks-user-backlash-after-app-says-it-supports-youtube-s-ai-music-ban/ar-AA2j71iS": 1796752926.7499077
+  "https://www.msn.com/en-us/entertainment/music/suno-sparks-user-backlash-after-app-says-it-supports-youtube-s-ai-music-ban/ar-AA2j71iS": 1796752926.7499077,
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": 1796756783.8251207,
+  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": 1796756783.8251207,
+  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": 1796756783.8251207,
+  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": 1796756783.8251207,
+  "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": 1796756783.8251207,
+  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": 1796756783.8251207
  },
  "fails": 0,
  "sent": [
@@ -1019,6 +1021,36 @@
    "t": 1796752926.7499077,
    "title": "Suno sparks user backlash after app says it supports YouTube’s AI music ban",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "soha": "AI"
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "soha": "AI"
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "soha": "AI"
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1026,28 +1058,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796583720.5778008,
-   "title": "Toshkentdagi IT Park'da AI va biznes mavzusida ma’ruza bo‘lib o‘tadi",
-   "text": "10-dekabr kuni Toshkentdagi IT Park binosida OSNOVA ta’lim platformasi tomonidan sun’iy intellekt va biznesga bag‘ishlangan tadbir o‘tkaziladi.",
-   "orig_title": "“AI bilan biznes: ishonch chegarasi qayerda?” ma’ruzasi",
-   "link": "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya",
-   "source": "anons.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kompaniyalar sun’iy intellekt vositalarini biznes jarayonlariga integratsiya qilishda ma’lumotlar xavfsizligini ta’minlash hamda xatolar bo‘yicha mas’uliyatni aniq belgilash choralarini kuchaytirishi mumkin.",
-   "image": "https://anons.uz/storage/uploads/2026/12/6/1796567493_hero.jpg",
-   "domains": [
-    "anons.uz",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya",
-    "https://www.businessinsider.com/category/generative-ai"
-   ],
-   "videos": []
-  },
   {
    "t": 1796612743.9803507,
    "title": "Apple AI agentlar uchun maxsus App Store yaratishi mumkin",
@@ -2904,6 +2914,138 @@
    ],
    "urls": [
     "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Google Nano Banana 3 rasm modelini rasman taqdim etdi",
+   "text": "Google Search va Gemini uchun Nano Banana 3 modelini chiqardi. U shaffof fonlar, qatlamlar va 8K sifatgacha oshirish kabi aniq tahrirlash imkoniyatlarini taqdim etadi.",
+   "orig_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google AI",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Tasvir yaratish va tahrirlash vositalarining yanada takomillashuvi raqobatni kuchaytirishi va foydalanuvchilarga professional darajadagi imkoniyatlarni taqdim etishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+   "domains": [
+    "blog.google",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Microsoft: Insoniyat sun’iy intellekt ustidan nazoratni yo‘qotdi",
+   "text": "Microsoft prezidenti Bred Smit Vashingtondagi nutqida insoniyat sun’iy intellekt ustidan nazoratni boy berganini aytib, Kongressni zudlik bilan qonuniy choralar ko‘rishga chaqirdi.",
+   "orig_title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt xavfsizligi bo'yicha qat'iy qonunchilik choralarining ko'rilishi va texnologiyalarga cheklovlar o'rnatilishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "https://www.yahoo.com/news/science/articles/microsoft-warns-ai-agents-speaking-172128517.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Canva platformasi Cora nomli yangi AI assistentini ishga tushirdi",
+   "text": "Canva o‘sish sur’ati sekinlashishi va qisqartirishlardan so‘ng platformada dizayn jarayonlarini osonlashtirish uchun yangi Cora AI assistentini taqdim etdi.",
+   "orig_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt xarajatlarining keskin kamayishi kompaniyaning bozor raqobatbardoshligini oshirishi va foydalanuvchilar sonining ko'payishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "AQShda Nvidia chiplarini noqonuniy sotgan uch kishi ayblandi",
+   "text": "AQSh rasmiylari eksport nazorati qoidalarini buzib, Nvidia grafik protsessorlarini chetlab o‘tish orqali Megaspeed kompaniyasiga noqonuniy yetkazib berishda ayblanuvchi 3 kishini hibsga oldi.",
+   "orig_title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Eksport nazorati qoidalarini buzish bilan bog'liq j jinoiy ishlar Nvidia kompaniyasining faoliyatiga nisbatan davlat tekshiruvlarini yanada kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+   "domains": [
+    "techcrunch.com",
+    "straitstimes.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+    "https://www.straitstimes.com/world/united-states/us-indicts-three-on-smuggling-nvidia-chips-to-china"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Google AI rasmlar uchun yangi interfeys ustida ishlamoqda",
+   "text": "Google DeepMind Apple kompaniyasining sobiq dizayneri Jonni Manzarini ishga oldi. Kompaniya matnli so‘rovlardan tashqari yuqori sifatli vizual yaratish interfeyslarini taqdim etmoqda.",
+   "orig_title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+   "source": "Wired AI",
+   "soha": "AI rasm",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kino sanoati va ijodiy yo'nalishlarda sun'iy intellekt vositalarining integratsiyasi tezlashishi hamda badiiy kontent yaratish jarayonlari o'zgarishi mumkin.",
+   "image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png",
+   "domains": [
+    "wired.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "https://techcrunch.com/2026/06/22/google-deepmind-bets-75m-on-ais-future-in-hollywood-with-a24-deal/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796756783.8251207,
+   "title": "Nori oilaviy vazifalarni boshqaruvchi SuperNori AI agentini taqdim etdi",
+   "text": "Nori kompaniyasi ovqat rejalashtirish, xaridlarni buyurtma qilish va oilaviy hujjatlarni tartibga solish qobiliyatiga ega SuperNori AI agentini e’lon qildi.",
+   "orig_title": "Nori launches an AI agent to help families manage their everyday lives",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Oilaviy maishiy jarayonlarni avtomatlashtirishga qaratilgan shaxsiy yordamchilar bozorida raqobatning kuchayishi va foydalanuvchilar qiziqishi ortishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "https://www.businessinsider.com/biggest-ai-deals-acquisitions-of-the-year-2025-12"
    ],
    "videos": []
   }
