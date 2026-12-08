@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/news/other/from-kerala-to-goa-malayali-creators-make-their-mark-at-iffi-s-first-ai-filmathon/ar-AA2iqXiY": 1795888868.5369606,
-  "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/": 1795888868.5369606,
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": 1795892685.7835941,
   "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": 1795892685.7835941,
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/": 1795892685.7835941,
@@ -358,25 +356,15 @@
   "https://www.jsonline.com/press-release/story/277524/insmelo-adds-text-to-video-and-image-to-video-features-turning-simple-prompts-and-still-photos-into-catchy-videos/": 1796749441.5497694,
   "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/": 1796749441.5497694,
   "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": 1796749441.5497694,
-  "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/": 1796749441.5497694
+  "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/": 1796749441.5497694,
+  "https://www.uzdaily.uz/ru/nalogovyi-komitet-uzbekistana-izuchaet-primenenie-ii-v-iaponii/": 1796752926.7499077,
+  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": 1796752926.7499077,
+  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": 1796752926.7499077,
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": 1796752926.7499077,
+  "https://www.msn.com/en-us/entertainment/music/suno-sparks-user-backlash-after-app-says-it-supports-youtube-s-ai-music-ban/ar-AA2j71iS": 1796752926.7499077
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796404002.0373867,
-   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-   "soha": "AI"
-  },
-  {
-   "t": 1796407272.2704058,
-   "title": "2026 AI Song Contest showcases creativity of human musicians",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796407272.2704058,
-   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796411255.7738044,
    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
@@ -1006,6 +994,31 @@
    "t": 1796749441.5497694,
    "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
    "soha": "AI"
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Налоговый комитет Узбекистана изучает применение ИИ в Японии",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "soha": "AI"
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "soha": "AI"
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Suno sparks user backlash after app says it supports YouTube’s AI music ban",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -2783,6 +2796,114 @@
    "urls": [
     "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
     "https://finance.yahoo.com/quote/DINO/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "O'zbekiston soliq idorasi Yaponiya tajribasini o'rganmoqda",
+   "text": "O'zbekiston Soliq qo'mitasi delegatsiyasi raqamlashtirish va soliq ma'muriyatchiligida sun'iy intellektni qo'llash tajribasini o'rganish uchun Yaponiyaga tashrif buyurdi.",
+   "orig_title": "Налоговый комитет Узбекистана изучает применение ИИ в Японии",
+   "link": "https://www.uzdaily.uz/ru/nalogovyi-komitet-uzbekistana-izuchaet-primenenie-ii-v-iaponii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu tashrif soliq ma'muriyatchiligini raqamlashtirish jarayonini tezlashtirishi, sun'iy intellekt texnologiyalarini amaliyotga joriy etish orqali idora xodimlarining salohiyatini oshirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/a8/7c/a87caf5e-4114-4bb1-bc45-dd177f863605/nalogjapanai0812_20261208080319.webp",
+   "domains": [
+    "uzdaily.uz",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/nalogovyi-komitet-uzbekistana-izuchaet-primenenie-ii-v-iaponii/",
+    "https://www.cnbc.com/select/best-tax-relief/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Google Nano Banana 3 AI rasm generatori taqdim etildi",
+   "text": "Google o'zining yangi Nano Banana 3 rasm modelini e'lon qildi. Model qatlamli tahrirlash, shaffof fonlar va maxsus uslublarni qo'llab-quvvatlaydi.",
+   "orig_title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+   "source": "The Verge AI",
+   "soha": "AI rasm",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bozorda sifatli vizual kontent yaratish imkoniyatlari kengayishi, sun'iy intellektga asoslangan tasvir generatorlari orasidagi raqobat yanada kuchayishi va reklama beruvchilar uchun xarajatlar qisqarishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
+   "domains": [
+    "theverge.com",
+    "malaysia.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Canva platformasi uchun yangi Cora AI agentini chiqardi",
+   "text": "Canva o'zining butun platformasi bo'ylab dizayn yaratishga qodir bo'lgan Cora nomli yangi sun'iy intellekt agentini taqdim etdi.",
+   "orig_title": "Canva’s new AI agent can design across its entire platform",
+   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalarining imkoniyatlari kengayib, foydalanuvchilarga bir nechta bosqichli murakkab dizayn vazifalarini avtomatlashtirish va platformalararo samarali ishlash imkonini berishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "domains": [
+    "theverge.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "https://www.businessinsider.com/biggest-ai-deals-acquisitions-of-the-year-2025-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Pokémon Go yaratuvchilari Vega 3D xaritalash modelini yaratdi",
+   "text": "Niantic Spatial fotosuratlar va sensor ma'lumotlarini 3D xaritaga aylantiruvchi Vega sun'iy intellekt modelini taqdim etdi.",
+   "orig_title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sanoat infratuzilmasi, qurilish maydonchalari va ma'lumotlar markazlarini uch o'lchamli xaritaga tushirish jarayoni sezilarli darajada tezlashib, robototexnika va navigatsiya tizimlari rivojlanishiga ijobiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+   "domains": [
+    "technologyreview.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "https://www.yahoo.com/news/us/articles/las-vegas-man-gets-12-102851618.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796752926.7499077,
+   "title": "Suno foydalanuvchilari kompaniyaning qaroridan norozi bo'ldi",
+   "text": "Suno rahbariyati YouTube'ning sun'iy intellekt musiqa taqiqini qo'llab-quvvatlagach, foydalanuvchilar tomonidan keskin tanqidlarga uchradi.",
+   "orig_title": "Suno sparks user backlash after app says it supports YouTube’s AI music ban",
+   "link": "https://www.msn.com/en-us/entertainment/music/suno-sparks-user-backlash-after-app-says-it-supports-youtube-s-ai-music-ban/ar-AA2j71iS",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Striming platformalarining sun'iy intellekt musiqasiga qarshi keskin choralari kontent yaratuvchilar va platformalar o'rtasidagi munosabatlarga ta'sir ko'rsatib, mualliflik huquqini himoya qilish siyosatini kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
    ],
    "videos": []
   }
