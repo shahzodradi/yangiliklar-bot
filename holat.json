@@ -340,45 +340,11 @@
   "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": 1796713355.1146107,
   "https://ru.apa.az/ikt/uzbekistan-predlozil-sozdat-edinuyu-model-ii-dlya-audita-v-tyurkskix-gosudarstvax-688635": 1796716872.7155917,
   "https://www.jsonline.com/press-release/story/277388/magicshot-offers-free-ai-video-photo-and-voice-tools-with-no-card-required/": 1796716872.7155917,
-  "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/": 1796716872.7155917
+  "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/": 1796716872.7155917,
+  "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/": 1796720843.534076
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796371280.4369075,
-   "title": "Uzbekistan to introduce new tax incentives for IT Park residents and expand AI education",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Jensen Huang’s Story Keeps Changing",
-   "soha": "AI"
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "soha": "AI"
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "soha": "AI"
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "soha": "AI"
-  },
-  {
-   "t": 1796371280.4369075,
-   "title": "My AI shopping agent failed me on Black Friday",
-   "soha": "AI"
-  },
-  {
-   "t": 1796375180.491619,
-   "title": "Узбекистан продлит IT-визы для иностранцев до пяти лет",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796378468.6510432,
    "title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
@@ -988,6 +954,11 @@
    "t": 1796716872.7155917,
    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
    "soha": "AI"
+  },
+  {
+   "t": 1796720843.534076,
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -995,51 +966,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796547847.8762934,
-   "title": "Kotib AI startapi o‘zbek tilidagi ovozli agentlar platformasiga aylandi",
-   "text": "O‘zbekistondagi Kotib AI startapi Telegram botidan keng ko‘lamli ovozli agentlar va matnni aniqlash platformasiga aylandi. Loyiha asoschisi davlat rahbari bilan ham uchrashgan.",
-   "orig_title": "A year ago, AI could not speak Uzbek — about Kotib AI, the startup whose founder met the President",
-   "link": "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Davlat tomonidan soliq imtiyozlari va superkompyuterdan bepul foydalanish imkoniyatining berilishi mahalliy sun’iy intellekt startaplarining tez sur’atlarda rivojlanishiga hamda xorijiy investitsiyalar oqimining oshishiga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/og/2026/12/06/0a30d447f1b1a60489c6b24988049019d3a541a556c4d9bba307aa0e240d6bd5.webp",
-   "domains": [
-    "daryo.uz",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/",
-    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
-    "https://techcrunch.com/2026/09/16/former-infosys-chiefs-ai-startup-adds-50m-to-seed-weeks-after-initial-raise/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796547847.8762934,
-   "title": "Mashhur rejissyor Chu Chang-min AI yordamida film yaratishni o‘rganmoqda",
-   "text": "\"Gwanghae\" filmi bilan tanilgan 10 millionlik auditoriyaga ega rejissyor Chu Chang-min Janubiy Koreya milliy san'at universitetida AI kino yaratish bo‘yicha tahsil oldi.",
-   "orig_title": "Director Chu Chang-min joins AI film creation",
-   "link": "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Harbiy sohada sun’iy intellekt tizimlaridan foydalanish bo‘yicha xalqaro darajada axloqiy va huquqiy nazorat talablari yanada kuchayishi hamda xalqaro tashkilotlar tomonidan yangi cheklovlar muhokama qilinishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video",
-    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
-   ],
-   "videos": []
-  },
   {
    "t": 1796551266.2880359,
    "title": "OpenAI modeli matematika fanida yangi yutuqqa erishdi",
@@ -2580,6 +2506,34 @@
     "https://finance.yahoo.com/economy/articles/report-reveals-1-5-million-171500834.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796720843.534076,
+   "title": "Ex-Anthropic Researcher Wants to Fix AI Safety Testing",
+   "text": "Denis Shilov argues that frontier labs engage in safety theater rather than proper security testing and proposes White Circle as an alternative.",
+   "orig_title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt xavfsizligini ta'minlash va mustaqil nazorat qatlamlarini joriy etishga bo'lgan talabning ortishi bozorda shu sohaga ixtisoslashgan startaplar uchun moliyalashtirish hajmini yanada oshirishi va yirik kompaniyalarning xavfsizlik standartlarini qayta ko'rib chiqishiga sabab bo'lishi mumkin.",
+   "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "https://finance.yahoo.com/sectors/technology/articles/exclusive-white-circle-raises-11-060000767.html",
+    "https://finance.yahoo.com/sectors/technology/articles/white-circle-ai-control-platform-111900937.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/mixedenn/status/1846176242757669268",
+     "X"
+    ]
+   ]
   }
  ]
 }
