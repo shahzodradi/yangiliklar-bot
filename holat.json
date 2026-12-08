@@ -341,15 +341,15 @@
   "https://ru.apa.az/ikt/uzbekistan-predlozil-sozdat-edinuyu-model-ii-dlya-audita-v-tyurkskix-gosudarstvax-688635": 1796716872.7155917,
   "https://www.jsonline.com/press-release/story/277388/magicshot-offers-free-ai-video-photo-and-voice-tools-with-no-card-required/": 1796716872.7155917,
   "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/": 1796716872.7155917,
-  "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/": 1796720843.534076
+  "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/": 1796720843.534076,
+  "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html": 1796724082.3121626,
+  "https://www.msn.com/en-xl/news/other/alibaba-s-happywan-model-stretches-ai-video-clips-to-45-seconds-topping-rivals/ar-AA2j5kET": 1796724082.3121626,
+  "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html": 1796724082.3121626,
+  "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/": 1796724082.3121626,
+  "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535": 1796724082.3121626
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796378468.6510432,
-   "title": "Google Phone could soon let you create personalized Calling Cards with Nano Banana",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796382269.2149851,
    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
@@ -959,6 +959,31 @@
    "t": 1796720843.534076,
    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
    "soha": "AI"
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Hainan festival spotlights emerging AI film talent",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Kazakhstan-founded Higgsfield seeks funding at $15bn valuation, nearly tripling August figure",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Suno CEO Issues a Surprising Response to YouTube’s AI Demonetization",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "YouTube Cracks Down on AI-Generated Songs",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -966,78 +991,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796551266.2880359,
-   "title": "OpenAI modeli matematika fanida yangi yutuqqa erishdi",
-   "text": "OpenAI sun’iy intellekt modeli Puankare gipotezasini isbotlashga yordam berdi va matematikada asrlik muammoni hal qilishga yaqinlashdi.",
-   "orig_title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Matematika sohasidagi ko'p yillik jumboqlarning hal etilishi sun'iy intellekt vositalarining ilmiy tadqiqotlardagi imkoniyatlarini kengaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
-    "https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796551266.2880359,
-   "title": "Ai2 kichik mini-internet muhitida samarali tadqiqot agentini o'qitdi",
-   "text": "Allen Institute for Artificial Intelligence atigi 17 dollar sarflab yaratgan qidiruv muhitida o'zining DR Tulu 2 agentini o'qitdi va u ko'plab yirik modellarni ortda qoldirdi.",
-   "orig_title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Simulyatsiya qilingan muhitda kichik hajmli tadqiqot agentlarini arzon narxlarda o'qitish kelgusida qimmatbaho API xarajatlarini keskin kamaytirishga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg",
-   "domains": [
-    "the-decoder.com",
-    "tech.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-    "https://tech.yahoo.com/computing/articles/300-mini-pc-keep-home-223015780.html",
-    "https://finance.yahoo.com/quote/LU/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796551266.2880359,
-   "title": "Black Forest Labs FLUX 3.1 Image modelini taqdim etdi",
-   "text": "Black Forest Labs kompaniyasi 1 megapikselli tasvirlarni uch soniyada va 0.015 dollardan boshlanadigan narxda yaratuvchi FLUX 3.1 Image modelini chiqardi.",
-   "orig_title": "FLUX 3.1 Image makes a frontier image for 1.5 cents, and European teams should test it on their own catalogue first",
-   "link": "https://www.i-scoop.eu/flux-3-1-image/",
-   "source": "i-scoop.eu",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Arzon va tez ishlaydigan tasvir yaratish modellarining bozorga chiqishi raqobatni kuchaytirishi hamda foydalanuvchilar va dasturchilar uchun xarajatlarni qisqartirishi ehtimoli bor.",
-   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/flux-3-1-image-quality-vs-price.webp",
-   "domains": [
-    "i-scoop.eu",
-    "techcrunch.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.i-scoop.eu/flux-3-1-image/",
-    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/",
-    "https://www.wired.com/story/meta-ai-llama-3/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796555144.8429873,
    "title": "Yanvarda 10 000 dollar mukofotli yangi AI animatsiya tanlovi boshlanadi",
@@ -2534,6 +2487,112 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Hainan festival spotlights emerging AI film talent",
+   "text": "The 8th Hainan Island International Film Festival's AI Film Gala opened in Sanya, highlighting technology-driven cinema possibilities.",
+   "orig_title": "Hainan festival spotlights emerging AI film talent",
+   "link": "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html",
+   "source": "chinadaily.com.cn",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan kinoijodiyot tanlovlari va platformalarning kengayishi an'anaviy kino sanoatida yangi g'oyalar va mutaxassislarni jalb qilish jarayonini tezlashtirishi mumkin.",
+   "image": "https://img2.chinadaily.com.cn/images/202612/08/6b17cecce4b03ebf74652f45.jpeg",
+   "domains": [
+    "chinadaily.com.cn",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html",
+    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds",
+   "text": "Alibaba Group Holding released HappyWan, an AI video model extending clip lengths to 45 seconds without splicing shorter segments together.",
+   "orig_title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
+   "link": "https://www.msn.com/en-xl/news/other/alibaba-s-happywan-model-stretches-ai-video-clips-to-45-seconds-topping-rivals/ar-AA2j5kET",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Ushbu texnologiya videolarni yaratish jarayonini tezlashtirib, reklama va qisqa metrajli filmlar ishlab chiqarish narxlarini pasaytirishi hamda kichik ijodiy jamoalarga yirik kinostudiyalar bilan raqobat qilish imkonini berishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Higgsfield seeks funding at $15bn valuation",
+   "text": "AI video generation startup Higgsfield is preparing to raise additional funding at a valuation of about $15 billion.",
+   "orig_title": "Kazakhstan-founded Higgsfield seeks funding at $15bn valuation, nearly tripling August figure",
+   "link": "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyaning yuqori baholanishi va yirik investitsiyalarni jalb qilishi sun'iy intellektga asoslangan video yaratish vositalari bozorida raqobatni keskin kuchaytirishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "domains": [
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html",
+    "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "Suno CEO supports YouTube’s AI demonetization",
+   "text": "Suno's CEO Mikey Shulman issued a statement supporting YouTube's decision to demonetize fully AI-generated songs from subscription payouts.",
+   "orig_title": "Suno CEO Issues a Surprising Response to YouTube’s AI Demonetization",
+   "link": "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/",
+   "source": "digitalmusicnews.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Striming platformalarining sun'iy intellekt qo'shiqlarga cheklovlar qo'yishi musiqa bozorida inson ijodiga asoslangan kontentning qadrini oshirishi hamda mualliflik huquqi nizolarini kamaytirishi mumkin.",
+   "image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/suno-ceo-responds-to-youtube-ai-demonetization.png",
+   "domains": [
+    "digitalmusicnews.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/",
+    "https://www.yahoo.com/entertainment/videos/sunos-ai-model-disrupting-music-160928755.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796724082.3121626,
+   "title": "YouTube Cracks Down on AI-Generated Songs",
+   "text": "Fully AI-generated songs will be removed from subscription payouts on YouTube and will not receive royalties.",
+   "orig_title": "YouTube Cracks Down on AI-Generated Songs",
+   "link": "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535",
+   "source": "gizmodo.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "YouTube va boshqa striming xizmatlarining sun'iy intellekt treklarini monetizatsiyadan chiqarishi platformalardagi past sifatli kontent oqimini kamaytirib, professional musiqachilarning daromadlarini himoya qilishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/music/articles/youtube-cracks-down-ai-generated-102825201.html"
+   ],
+   "videos": []
   }
  ]
 }
