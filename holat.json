@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.freep.com/press-release/story/277263/silicon-valley-ai-film-festival-connects-eastern-creativity-and-ai-innovation-in-shanghai/": 1795838472.825607,
-  "https://www.msn.com/en-ca/news/other/brampton-hackathon-asks-students-to-use-ai-to-fix-local-businesses-issues/ar-AA2i3l3w": 1795838472.825607,
-  "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/": 1795838472.825607,
-  "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/": 1795838472.825607,
   "https://www.thehypemagazine.com/2026/11/25/ai-music-labeling-double-standard-hypebot-op-ed/": 1795842219.405864,
   "https://www.uzdaily.uz/ru/v-kazakhstane-vpervye-razrabotali-zakonoproekt-s-pomoshchiu-ii-platformy-ai-quryltai/": 1795842219.405864,
   "https://www.gazeta.uz/oz/2026/11/27/infinbank-uz/": 1795849501.6107714,
@@ -330,7 +326,9 @@
   "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/": 1796670170.6798904,
   "https://www.cincinnati.com/press-release/story/159339/fal-releases-happy-wan-on-api-mcp-to-unlock-the-future-of-ai-video/": 1796698985.2075157,
   "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/": 1796698985.2075157,
-  "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/": 1796698985.2075157
+  "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/": 1796698985.2075157,
+  "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal": 1796702486.538891,
+  "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/": 1796702486.538891
  },
  "fails": 0,
  "sent": [
@@ -923,6 +921,16 @@
    "t": 1796698985.2075157,
    "title": "Suno Endorses YouTube’s Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796702486.538891,
+   "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796702486.538891,
+   "title": "Suno CEO Agrees With YouTube’s Call to Cut Pay for Fully AI-Generated Songs: ‘Demonetizing Low-Intent Music Is Good’",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -930,29 +938,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796529662.4869766,
-   "title": "DoorDash xavfsizlik tizimida sun'iy intellekt orqali ma'lumotlar sizib chiqdi",
-   "text": "DoorDash kompaniyasi xakerlar avtomatlashtirilgan sun'iy intellekt vositalaridan foydalangan holda AQSh, Kanada, Avstraliya va Yangi Zelandiyadagi foydalanuvchilar ma'lumotlariga ruxsatsiz kirib olganini tasdiqladi.",
-   "orig_title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Foydalanuvchilarning shaxsiy ma'lumotlari sizib chiqishi ularning firibgarlar va soxta xabarlar nishoniga aylanish xavfini oshirishi mumkin. Kompaniya esa kiberxavfsizlik choralarini kuchaytirish va sun'iy intellekt yordamida himoya tizimlarini kengaytirishga majbur bo'ladi.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-    "https://www.yahoo.com/news/us/articles/doordash-hacked-ai-data-breach-125019198.html",
-    "https://www.yahoo.com/news/us/articles/hackers-used-ai-steal-doordash-222857850.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796533336.5270545,
    "title": "Musiqachi Kenny Beats Suno bosh direktorini jangga chorladi",
@@ -2170,6 +2155,52 @@
     "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
     "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
     "https://www.theguardian.com/us-news/live/2026/nov/01/trump-midterm-rallies-iowa-kansas"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796702486.538891,
+   "title": "Alibaba’dan yangi HappyWan video modeli",
+   "text": "Alibaba kompaniyasi Wan 4.0 nomi bilan ham tanilgan HappyWan AI video modelini taqdim etdi, u bir urinishda ovoz bilan 45 soniyagacha video yaratadi.",
+   "orig_title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
+   "link": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+   "source": "thenextweb.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video yaratish bozorida raqobat yanada kuchayishi va Xitoy kompaniyalarining mavqei mustahkamlanishi mumkin. Foydalanuvchilar uchun esa uzoqroq va yuqori sifatli videolarni qulay shartlarda yaratish imkoniyati kengayishi ehtimoli bor.",
+   "image": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
+   "domains": [
+    "thenextweb.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+    "https://techcrunch.com/2025/04/03/teen-with-4-0-gpa-who-built-the-viral-cal-ai-app-was-rejected-by-15-top-universities/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796702486.538891,
+   "title": "Suno CEO YouTube ning AI qo'shiqlar siyosatini qo'llab-quvvatladi",
+   "text": "Suno rahbari Mikey Shulman YouTube va Tidal platformalarining to'liq sun'iy intellekt tomonidan yaratilgan qo'shiqlarni monetizatsiyadan chiqarish qarorini ma'qulladi.",
+   "orig_title": "Suno CEO Agrees With YouTube’s Call to Cut Pay for Fully AI-Generated Songs: ‘Demonetizing Low-Intent Music Is Good’",
+   "link": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+   "source": "billboard.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "To'liq sun'iy intellekt yordamida yaratilgan past sifatli musiqa kontenti kamayishi va musiqiy platformalarda inson ijodiga asoslangan asarlar ustuvor bo'lishi mumkin. Bu holat ijodkorlar huquqlarini himoya qilish va striming xizmatlarida monetizatsiya qoidalarining o'zgarishiga olib kelishi ehtimoli bor.",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/01/feature-mikey-shulman-suno-billboard-2026-bb1-simon-simard-1-1800_2ecee0.jpg?w=1024",
+   "domains": [
+    "billboard.com",
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
+    "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
+    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html"
    ],
    "videos": []
   }
