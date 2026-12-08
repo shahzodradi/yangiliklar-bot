@@ -351,7 +351,7 @@
   "https://www.musicbusinessworldwide.com/china-mobiles-migu-music-launches-ai-model-for-chinese-guofeng-music-says-it-beats-googles-lyria/": 1796731294.5878675,
   "https://www.tokenpost.com/news/technology/71113": 1796731294.5878675
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
   {
    "t": 1796389763.570417,
@@ -989,53 +989,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796558504.175552,
-   "title": "O‘zbekiston maktablarida majburiy sun’iy intellekt ta’limi joriy etilmoqda",
-   "text": "O‘zbekiston mehnat bozorini yangilash va raqamli mutaxassislar avlodini tayyorlash maqsadida kelgusi o‘quv yilidan boshlab milliy maktab o‘quv dasturiga majburiy AI darslarini kiritmoqda.",
-   "orig_title": "Uzbekistan integrates mandatory AI training into national school curriculum starting next term",
-   "link": "https://pravdareport.com/news/world/175785-uzbekistan-ai-education-reform/",
-   "source": "pravdareport.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim dasturlariga sun'iy intellekt bo'yicha majburiy darslarning kiritilishi kelgusida raqamli texnologiyalar sohasida malakali kadrlar yetishishiga va mutaxassislar tayyorlash salohiyatining oshishiga olib kelishi mumkin.",
-   "image": "https://pravdareport.com/image/preview/article/7/8/5/175785_amp.jpeg",
-   "domains": [
-    "pravdareport.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://pravdareport.com/news/world/175785-uzbekistan-ai-education-reform/",
-    "https://www.yahoo.com/news/politics/articles/openai-pushes-mandatory-national-ai-234825578.html",
-    "https://finance.yahoo.com/news/bausch-lomb-mandatory-ai-training-011301541.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796558504.175552,
-   "title": "Tidal sun'iy intellekt yordamida yaratilgan 29 million qo‘shiqni olib tashlaydi",
-   "text": "Tidal platformasidan 29 millionga yaqin AI qo‘shiqlarni o‘chirib tashlash va kelgusida bunday treklarni yuklashni taqiqlash orqali ijrochilar va tinglovchilar huquqlarini himoya qilishga kirishdi.",
-   "orig_title": "Tidal Is Building a Safe Haven From AI Music Slop",
-   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-   "source": "Wired AI",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Striming platformalarining sun'iy intellekt yordamida yaratilgan musiqalarni taqiqlashi va markirovka qilishi kelgusida mualliflik huquqini himoya qilishni kuchaytirishi hamda platformalardagi kontent sifatini oshirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-    "https://www.yahoo.com/entertainment/music/articles/youtube-label-ai-generated-songs-203128830.html",
-    "https://www.yahoo.com/entertainment/music/articles/tidal-rules-ai-generated-music-145848600.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796562345.0612688,
    "title": "Stanford tadqiqotchilari AI modellari o‘rtasida signallarni qayta o‘qitmasdan ko‘chirishdi",
