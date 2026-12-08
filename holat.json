@@ -336,7 +336,10 @@
   "https://www.marketscreener.com/news/fal-announces-availability-of-alibaba-happywan-ai-video-model-ce7851d3df8df222": 1796709693.5404356,
   "https://www.msn.com/en-in/entertainment/music/suno-to-introduce-new-label-for-ai-generated-music-to-distinguish-human-assisted-tracks/ar-AA2j4xFr": 1796709693.5404356,
   "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": 1796709693.5404356,
-  "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/": 1796709693.5404356
+  "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/": 1796709693.5404356,
+  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": 1796713355.1146107,
+  "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/": 1796713355.1146107,
+  "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": 1796713355.1146107
  },
  "fails": 0,
  "sent": [
@@ -953,6 +956,21 @@
   {
    "t": 1796709693.5404356,
    "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+   "soha": "AI"
+  },
+  {
+   "t": 1796713355.1146107,
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "soha": "AI"
+  },
+  {
+   "t": 1796713355.1146107,
+   "title": "Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796713355.1146107,
+   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
    "soha": "AI"
   }
  ],
@@ -2393,6 +2411,90 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1796713355.1146107,
+   "title": "Instinct va DoorDash agentlar yordamida yetkazib berish xizmatini boshladi",
+   "text": "Instinct va DoorDash kompaniyalari ovqat buyurtma qilish jarayonini avtomatlashtirish uchun yangi hamkorlikni yo'lga qo'ydi.",
+   "orig_title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Agentlar orqali buyurtma berish xizmatlari foydalanuvchilarning ilovalarni ochish vaqtini qisqartirishi mumkin, biroq hozircha bunday yechimlarga talab yuqori bo'lmasligi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "https://finance.yahoo.com/news/amazon-same-day-grocery-delivery-171420562.html",
+    "https://sports.yahoo.com/articles/jameis-winstons-doordash-ad-hilariously-114500466.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/noahrshinn/status/2130037682730590613",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796713355.1146107,
+   "title": "Tadqiqotchilar oldindan o'qitilgan modellarda rasm tahrirlash imkoniyatini ochdi",
+   "text": "Mutaxassislar qo'shimcha sakkiz soatlik mashg'ulot yordamida mavjud AI rasm generatorlariga yangi funksiyalar qo'shishdi.",
+   "orig_title": "Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training",
+   "link": "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/",
+   "source": "unite.ai",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Amrit Jassal",
+     "lavozim": "Bosh texnologiya direktori va hammuassis",
+     "fikr": "Katta tillar modellarining yuqori xarajatlari sababli sun'iy intellekt sanoati ixtisoslashgan kichik modellarga o'tishi kutilmoqda.",
+     "url": "https://www.forbes.com/councils/forbestechcouncil/2025/10/23/unlocking-the-value-of-enterprise-ai-with-small-language-models/",
+     "domain": "forbes.com"
+    }
+   ],
+   "effect": "Oldindan o'qitilgan modellarni qisqa qo'shimcha o'qitish orqali moslashtirish kompaniyalarga noldan model yaratish xarajatlarini sezilarli darajada kamaytirish va sun'iy intellektni joriy etishni tezlashtirish imkonini berishi mumkin.",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/11/any-order-image-generation-hero.png",
+   "domains": [
+    "unite.ai",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/",
+    "https://www.forbes.com/councils/forbestechcouncil/2025/04/28/the-zoo-revolution-why-pretrained-models-are-the-key-to-scalable-edge-ai/",
+    "https://www.forbes.com/councils/forbestechcouncil/2025/10/23/unlocking-the-value-of-enterprise-ai-with-small-language-models/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796713355.1146107,
+   "title": "Burj Khalifa quruvchisi AI agentlari va sud jarayonlari haqida ogohlantirdi",
+   "text": "Emaar asoschisi Mohamed Ali Alabbar ish suhbatlari va mehmonxona ta'mirlarini nazorat qilishda sun'iy intellekt agentlaridan foydalanmoqda.",
+   "orig_title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+   "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kompaniyalar ichki jarayonlarni avtomatlashtirishda sun'iy intellekt agentlaridan foydalanishni kengaytirishi mumkin, biroq xavfsizlik va kiberhujumlar xavfi tufayli yirik dasturchilar javobgarlikka tortilishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-Emaar-scaled.jpg",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+    "https://www.businessinsider.com/walmart-al-slop-bans-stores-policy-2026-9",
+    "https://www.wired.com/author/ali-winston/"
+   ],
+   "videos": []
   }
  ]
 }
