@@ -328,45 +328,14 @@
   "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/": 1796698985.2075157,
   "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/": 1796698985.2075157,
   "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal": 1796702486.538891,
-  "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/": 1796702486.538891
+  "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/": 1796702486.538891,
+  "https://www.msn.com/en-us/technology/tech-companies/alibaba-s-happywan-generates-45-second-ai-videos-in-a-single-pass/ar-AA2j3jKU": 1796706163.5025153,
+  "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization": 1796706163.5025153,
+  "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html": 1796706163.5025153,
+  "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/": 1796706163.5025153
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796356889.6519144,
-   "title": "T. Rowe Price raises $880M for late-stage startups",
-   "soha": "AI"
-  },
-  {
-   "t": 1796356889.6519144,
-   "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-   "soha": "AI"
-  },
-  {
-   "t": 1796356889.6519144,
-   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-   "soha": "AI"
-  },
-  {
-   "t": 1796356889.6519144,
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "soha": "AI"
-  },
-  {
-   "t": 1796356889.6519144,
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "soha": "AI"
-  },
-  {
-   "t": 1796360549.253503,
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "soha": "AI"
-  },
-  {
-   "t": 1796360549.253503,
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "soha": "AI"
-  },
   {
    "t": 1796371280.4369075,
    "title": "Uzbekistan to introduce new tax incentives for IT Park residents and expand AI education",
@@ -931,6 +900,26 @@
    "t": 1796702486.538891,
    "title": "Suno CEO Agrees With YouTube’s Call to Cut Pay for Fully AI-Generated Songs: ‘Demonetizing Low-Intent Music Is Good’",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "Alibaba’s HappyWan generates 45-second AI videos in a single pass",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "AI music company Suno is introducing “principles” about “AI, human creativity, and monetization.”",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "fal Launches Alibaba's HappyWan AI Video Model",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "AI employee startup Viktor bags $100M in fresh funding",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -938,71 +927,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796533336.5270545,
-   "title": "Musiqachi Kenny Beats Suno bosh direktorini jangga chorladi",
-   "text": "Produser Kennet Blum (Kenny Beats) o‘z asarlaridan ruxsatsiz foydalanganlikda ayblab, AI musiqa startapi Suno rahbarini mushtlashuvga chaqirdi.",
-   "orig_title": "Kenny Beats Challenges Suno CEO to a Fight",
-   "link": "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html",
-   "source": "yahoo.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Musiqa sanoati bilan ziddiyatlar va davom etayotgan sud jarayonlari Suno kabi AI platformalarini litsenziyalash modellarini qayta ko‘rib chiqishga hamda yirik leybllar bilan daromad taqsimotini kuchaytirishga majbur qilishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/9a89d855f957450b2607ccc382d644322e178d9c818e602b4f62a48425aac1d2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fccf557ac8ef7312a90c5e41a39fae90b.jpg_up.jpg",
-   "domains": [
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html",
-    "https://finance.yahoo.com/news/ai-song-generator-startups-suno-014901548.html",
-    "https://finance.yahoo.com/news/pushpay-announces-leadership-transition-appointment-170000842.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=kT8a8iGiEK4",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796533336.5270545,
-   "title": "San’at maskani Palantir bayramini o‘tkazgani uchun e’tirozlarga uchradi",
-   "text": "Bruklinning Pioneer Works markazi harbiy AI tahliliy giganti Palantir korporativ bazmini qabul qilgani ortidan san’atkorlar noroziligiga uchradi.",
-   "orig_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Madaniy va san’at maydonchalari jamoatchilik va ijodkorlar bilan munosabatlarni saqlash maqsadida korporativ ijara siyosatini keskin kuchaytirishi, bu esa mudofaa va kuzatuv texnologiyalari kompaniyalarining tadbirlar o‘tkazishini qiyinlashtirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0%2C10.782006784713%2C100%2C78.435986430574&w=1200",
-   "domains": [
-    "theverge.com",
-    "businessinsider.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "https://www.businessinsider.com/palantir-holiday-party-art-world-backlash-pioneer-works-2026-12",
-    "https://www.theguardian.com/us-news/2026/dec/05/palantir-security-guard-brooklyn-party-assault"
-   ],
-   "videos": [
-    [
-     "https://x.com/hellgateny/status/2129284970925424967",
-     "X"
-    ],
-    [
-     "https://x.com/HellGateNY/status/2129284970925424967",
-     "X"
-    ],
-    [
-     "https://www.instagram.com/reel/Dgi6ioVGqT9/",
-     "Instagram"
-    ]
-   ]
-  },
   {
    "t": 1796547847.8762934,
    "title": "Kotib AI startapi o‘zbek tilidagi ovozli agentlar platformasiga aylandi",
@@ -2201,6 +2125,100 @@
     "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
     "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
     "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "Alibaba HappyWan AI video modeli taqdim etildi",
+   "text": "Alibaba kompaniyasi 45 soniyagacha bo'lgan videolarni bir urinishda yaratish imkonini beruvchi yangi HappyWan AI video modelini e'lon qildi.",
+   "orig_title": "Alibaba’s HappyWan generates 45-second AI videos in a single pass",
+   "link": "https://www.msn.com/en-us/technology/tech-companies/alibaba-s-happywan-generates-45-second-ai-videos-in-a-single-pass/ar-AA2j3jKU",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt orqali to'liq metrajli video va roliklar yaratish vaqti sezilarli darajada qisqarishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+    "https://www.wired.com/tag/model-behavior/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "Suno yangi ijodiy tamoyillar va nishonlarni joriy qilmoqda",
+   "text": "AI musiqa platformasi Suno inson ishtirokini ko'rsatuvchi maxsus nishonlar va shaxsiy qo'shiq izohlarini ishga tushirishini bildirdi.",
+   "orig_title": "AI music company Suno is introducing “principles” about “AI, human creativity, and monetization.”",
+   "link": "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
+   "source": "theverge.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa bozorida inson ijodi va sun'iy intellekt mahsullari o'rtasidagi raqobat kuchayishi hamda mualliflik huquqi masalalari keskinlashishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+   "domains": [
+    "theverge.com",
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
+    "https://www.yahoo.com/entertainment/music/articles/suno-bonanza-making-ai-generated-052932187.html",
+    "https://www.theguardian.com/music/2026/jan/19/ai-music-company-mikey-shulman-suna"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "Fal platformasida Alibaba HappyWan modeli ishga tushirildi",
+   "text": "Fal.ai platformasi foydalanuvchilar uchun Alibaba kompaniyasining eng yangi HappyWan video generatsiya modelini taqdim etdi.",
+   "orig_title": "fal Launches Alibaba's HappyWan AI Video Model",
+   "link": "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kontent yaratuvchilar uchun video tayyorlash xarajatlari kamayib, yuqori sifatli vizual mahsulotlar oqimi ko'payishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/88ad55a0fb910948b9203ab828a799b5fc2488c236abcaf169a9af4f5b7874b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F5767c29ffd31f3e25ac43313555524b8.jpg",
+   "domains": [
+    "finance.yahoo.com",
+    "wired.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+    "https://www.wired.com/tag/model-behavior/",
+    "https://www.theverge.com/news/655230/adobe-ai-firefly-image-model-4-availability"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796706163.5025153,
+   "title": "Viktor startapi 100 million dollar investitsiya jalb qildi",
+   "text": "Sun'iy intellekt xodimlarini yaratuvchi Viktor startapi 2 milliard dollarlik bahokorlik bilan 100 million dollarlik Series B investitsiyasini yopdi.",
+   "orig_title": "AI employee startup Viktor bags $100M in fresh funding",
+   "link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+   "source": "siliconangle.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyalarning kundalik operatsion jarayonlarini avtomatlashtirish darajasi oshib, ishchi kuchi va xodimlar tuzilmasiga bo'lgan talab o'zgarishi mumkin.",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-08-06-14-34.png",
+   "domains": [
+    "siliconangle.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
+    "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
+    "https://finance.yahoo.com/personal-finance/banking/article/equifaxs-100m-settlement-over-credit-score-errors-claims-are-due-dec-28-204632541.html"
    ],
    "videos": []
   }
