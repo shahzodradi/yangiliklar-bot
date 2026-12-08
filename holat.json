@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.gazeta.uz/oz/2026/11/27/infinbank-uz/": 1795849501.6107714,
-  "https://www.24-7pressrelease.com/press-release/540874/magi-2co-announces-online-availability-of-its-1080p-ai-video-generator": 1795852865.5676074,
   "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/": 1795864037.4923882,
   "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": 1795867268.789745,
   "https://gcn.com/developers-open-source-tools-google-flow/23585/": 1795874470.4300895,
@@ -339,7 +337,10 @@
   "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/": 1796709693.5404356,
   "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": 1796713355.1146107,
   "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/": 1796713355.1146107,
-  "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": 1796713355.1146107
+  "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": 1796713355.1146107,
+  "https://ru.apa.az/ikt/uzbekistan-predlozil-sozdat-edinuyu-model-ii-dlya-audita-v-tyurkskix-gosudarstvax-688635": 1796716872.7155917,
+  "https://www.jsonline.com/press-release/story/277388/magicshot-offers-free-ai-video-photo-and-voice-tools-with-no-card-required/": 1796716872.7155917,
+  "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/": 1796716872.7155917
  },
  "fails": 0,
  "sent": [
@@ -971,6 +972,21 @@
   {
    "t": 1796713355.1146107,
    "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+   "soha": "AI"
+  },
+  {
+   "t": 1796716872.7155917,
+   "title": "Узбекистан предложил создать единую модель ИИ для аудита в тюркских государствах",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796716872.7155917,
+   "title": "MagicShot Offers Free AI Video, Photo, and Voice Tools With No Card Required",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796716872.7155917,
+   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
    "soha": "AI"
   }
  ],
@@ -2493,6 +2509,75 @@
     "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
     "https://www.businessinsider.com/walmart-al-slop-bans-stores-policy-2026-9",
     "https://www.wired.com/author/ali-winston/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796716872.7155917,
+   "title": "O‘zbekiston tirk davlatlari uchun yagona sun’iy intellekt audit modelini taklif qildi",
+   "text": "O‘zbekiston TURKSAI a’zo davlatlari uchun davlat auditida foydalanishga mo‘ljallangan yagona sun’iy intellekt modelini yaratish tashabbusi bilan chiqdi.",
+   "orig_title": "Узбекистан предложил создать единую модель ИИ для аудита в тюркских государствах",
+   "link": "https://ru.apa.az/ikt/uzbekistan-predlozil-sozdat-edinuyu-model-ii-dlya-audita-v-tyurkskix-gosudarstvax-688635",
+   "source": "ru.apa.az",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Tirik va strategik minerallarni qayta ishlash hamda yashil energiya sohasida qo‘shma loyihalarning amalga oshirilishi iqtisodiy hamkorlikni kuchaytirishi, shuningdek mintaqaviy savdo hajmini oshirishi mumkin.",
+   "image": "https://ru.apa.az/storage/news/2026/december/07/big/6b167c9bb9ebe6b167c9bb9ebf17966358036b167c9bb9eba6b167c9bb9ebc.jpeg",
+   "domains": [
+    "ru.apa.az",
+    "yahoo.com",
+    "sg.news.yahoo.com"
+   ],
+   "urls": [
+    "https://ru.apa.az/ikt/uzbekistan-predlozil-sozdat-edinuyu-model-ii-dlya-audita-v-tyurkskix-gosudarstvax-688635",
+    "https://www.yahoo.com/news/articles/turkic-states-press-asia-europe-164416470.html",
+    "https://sg.news.yahoo.com/turkic-states-press-asia-europe-164416319.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796716872.7155917,
+   "title": "MagicShot bepul AI video, rasm va ovoz vositalarini taqdim etdi",
+   "text": "MagicShot platformasi foydalanuvchilarga karta talab qilmagan holda bepul video generator, rasm generator va matnni ovozga o'tkazish vositalarini taqdim etdi.",
+   "orig_title": "MagicShot Offers Free AI Video, Photo, and Voice Tools With No Card Required",
+   "link": "https://www.jsonline.com/press-release/story/277388/magicshot-offers-free-ai-video-photo-and-voice-tools-with-no-card-required/",
+   "source": "jsonline.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Bank va moliya xizmatlari bozorida oylik xizmat haqisiz hisobvaraqlarni taklif qiluvchi muassasalar o‘rtasida raqobat kuchayishi va foydalanuvchilar uchun xarajatlar qisqarishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/quote/IGPT/",
+    "https://www.cnbc.com/select/best-no-fee-checking-accounts/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796716872.7155917,
+   "title": "AQSh kompaniyalari ishdan bo'shatishlarda sun'iy intellektni ko'proq ayblamoqda",
+   "text": "Challenger, Gray & Christmas ma'lumotlariga ko'ra, AQSh ish beruvchilari noyabr oyida sun'iy intellekt sababli 21 000 ga yaqin ish o'rni qisqarganini bildirdi.",
+   "orig_title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+   "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyalarning ish o‘rinlarini qisqartirishda sun’iy intellektni asos qilib ko‘rsatishi oqibatida oq yoqa xodimlarining bandlik imkoniyatlari qisqarishi va ishga joylashish jarayoni yanada qiyinlashishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+    "https://finance.yahoo.com/technology/ai/articles/canva-layoffs-show-leaders-narrate-115513803.html",
+    "https://finance.yahoo.com/economy/articles/report-reveals-1-5-million-171500834.html"
    ],
    "videos": []
   }
