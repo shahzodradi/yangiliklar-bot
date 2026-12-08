@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": 1795867268.789745,
   "https://gcn.com/developers-open-source-tools-google-flow/23585/": 1795874470.4300895,
   "https://www.msn.com/en-in/news/other/from-kerala-to-goa-malayali-creators-make-their-mark-at-iffi-s-first-ai-filmathon/ar-AA2iqXiY": 1795888868.5369606,
   "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/": 1795888868.5369606,
@@ -347,30 +346,13 @@
   "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/": 1796724082.3121626,
   "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535": 1796724082.3121626,
   "https://www.uzdaily.uz/en/uzbekistan-studies-japans-use-of-ai-in-tax-administration/": 1796728255.5191932,
-  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": 1796728255.5191932
+  "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/": 1796728255.5191932,
+  "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": 1796731294.5878675,
+  "https://www.musicbusinessworldwide.com/china-mobiles-migu-music-launches-ai-model-for-chinese-guofeng-music-says-it-beats-googles-lyria/": 1796731294.5878675,
+  "https://www.tokenpost.com/news/technology/71113": 1796731294.5878675
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796385684.571794,
-   "title": "Mirziyoyev Seeks $20 Billion for Uzbekistan’s Tech Sector",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796385684.571794,
-   "title": "Universal Music Group stock faces new Suno subpoena fight",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796385684.571794,
-   "title": "Reframing reality",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796385684.571794,
-   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-   "soha": "AI"
-  },
   {
    "t": 1796389763.570417,
    "title": "iPhone’ning noodatiy sun’iy intellekt funksiyalaridan biri Samsung Galaxy smartfonlarida ham paydo bo‘lishi mumkin",
@@ -985,6 +967,21 @@
    "t": 1796728255.5191932,
    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
    "soha": "AI"
+  },
+  {
+   "t": 1796731294.5878675,
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "soha": "AI"
+  },
+  {
+   "t": 1796731294.5878675,
+   "title": "China Mobile’s Migu Music launches AI model for Chinese ‘Guofeng’ music, says it beats Google’s Lyria",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796731294.5878675,
+   "title": "Google Cloud Lists Nano Banana 3 Before an Official Announcement",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -2604,6 +2601,75 @@
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796731294.5878675,
+   "title": "New York Times sues SpaceX over Grok copyright",
+   "text": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
+   "orig_title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mulk huquqi va mualliflik huquqini buzish bo'yicha bunday yirik da'volar sun'iy intellekt kompaniyalarining xarajatlarini keskin oshirishi hamda ularni nashriyotlar bilan litsenziyalash shartnomalarini tuzishga majbur qilishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0%2C10.726602525648%2C100%2C78.546794948703&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "https://www.yahoo.com/news/us/articles/york-times-sues-elon-musk-100016444.html",
+    "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796731294.5878675,
+   "title": "China Mobile Migu Music launches Guofeng AI model",
+   "text": "China Mobile's Migu Music has launched a new AI model for Chinese Guofeng music, claiming it outperforms Google's Lyria.",
+   "orig_title": "China Mobile’s Migu Music launches AI model for Chinese ‘Guofeng’ music, says it beats Google’s Lyria",
+   "link": "https://www.musicbusinessworldwide.com/china-mobiles-migu-music-launches-ai-model-for-chinese-guofeng-music-says-it-beats-googles-lyria/",
+   "source": "musicbusinessworldwide.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqiy sun'iy intellekt modellarining o'zaro raqobatlashuvi foydalanuvchilarga sifatliroq va uzoqroq treklar yaratish imkonini berib, sun'iy intellekt orqali yaratilgan kontentni aniqlash vositalariga talabni kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2025/05/20/google-brings-a-music-generating-ai-model-to-its-api-with-lyria-realtime/",
+    "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796731294.5878675,
+   "title": "Google Cloud lists unannounced Nano Banana 3 model",
+   "text": "Google Cloud quota and SKU pages listed the unannounced Nano Banana 3 image model ahead of any official release or pricing confirmation.",
+   "orig_title": "Google Cloud Lists Nano Banana 3 Before an Official Announcement",
+   "link": "https://www.tokenpost.com/news/technology/71113",
+   "source": "tokenpost.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Modelning rasmiy e'londan oldin bulutli platformalarda paydo bo'lishi dasturchilar va foydalanuvchilar orasida tezkor qiziqish uyg'otib, tez orada yangi tasvir yaratish imkoniyatlarining taqdim etilishiga olib kelishi mumkin.",
+   "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/936c7a5a92f83dcd3f0d3c2640524c2df5828225f973c1f9407adc9ef0665fbc.webp",
+   "domains": [
+    "tokenpost.com",
+    "markets.businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.tokenpost.com/news/technology/71113",
+    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889",
+    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/"
+   ],
    "videos": []
   }
  ]
