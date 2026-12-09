@@ -363,60 +363,18 @@
   "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": 1796756783.8251207,
   "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": 1796756783.8251207,
   "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": 1796756783.8251207,
-  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": 1796756783.8251207
+  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": 1796756783.8251207,
+  "https://menafn.com/1112082146/Uzbekistans-Fergana-Bulgaria-Discuss-Cooperation-In-AI-And-IT": 1796785376.2724185,
+  "https://english.mathrubhumi.com/technology/google-launches-nano-banana-3-ai-image-model-layer-editing-8k-upscaling-svg-ji5z7ru1": 1796785376.2724185,
+  "https://www.forbes.com/sites/jonmarkman/2026/12/08/first-fully-ai-feature-film-hits-us-theaters-with-a-team-of-31-people/": 1796785376.2724185,
+  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": 1796785376.2724185,
+  "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/": 1796785376.2724185,
+  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": 1796785376.2724185,
+  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": 1796785376.2724185,
+  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": 1796785376.2724185
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796411255.7738044,
-   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-   "soha": "AI"
-  },
-  {
-   "t": 1796411255.7738044,
-   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-   "soha": "AI"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "AI Song Contest selects 2026 winner",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "Alibaba’s Wan 4.0 reportedly tops Higgsfield Arena under ‘Black Falcon’ codename",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "YouTube Plans to Demonetize AI Music Across Platform",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "AI Video Can Show You a Shot No Camera Took",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "soha": "AI"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "soha": "AI"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "soha": "AI"
-  },
-  {
-   "t": 1796439736.1141949,
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "soha": "AI"
-  },
   {
    "t": 1796443289.3840697,
    "title": "\"Научить ИИ мыслить по-узбекски\": журналист о том, как страна входит в эпоху ИИ",
@@ -1050,6 +1008,46 @@
   {
    "t": 1796756783.8251207,
    "title": "Nori launches an AI agent to help families manage their everyday lives",
+   "soha": "AI"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Uzbekistan's Fergana, Bulgaria Discuss Cooperation In AI And IT",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Google launches Nano Banana 3: New features, layer editing, 8K upscaling, and how to try it",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "First Fully AI Feature Film Hits U.S. Theaters With A Team Of 31 People",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "soha": "AI"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "soha": "AI"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "soha": "AI"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "soha": "AI"
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
    "soha": "AI"
   }
  ],
@@ -3048,6 +3046,212 @@
     "https://www.businessinsider.com/biggest-ai-deals-acquisitions-of-the-year-2025-12"
    ],
    "videos": []
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Farg‘ona viloyati va Bolgariya AI sohasida hamkorlikni muhokama qildi",
+   "text": "Farg‘ona viloyati hokimi Xayrullo Bozorov va Bolgariya vakillari IT hamda sun’iy intellekt sohalarida o‘zaro hamkorlik qilish masalalarini ko‘rib chiqdi.",
+   "orig_title": "Uzbekistan's Fergana, Bulgaria Discuss Cooperation In AI And IT",
+   "link": "https://menafn.com/1112082146/Uzbekistans-Fergana-Bulgaria-Discuss-Cooperation-In-AI-And-IT",
+   "source": "menafn.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "O‘zbekiston va Bolgariya o‘rtasidagi hamkorlik sun’iy intellekt va raqamli iqtisodiyot sohalarida yangi loyihalarni amalga oshirishga hamda IT xizmatlari eksportini oshirishga xizmat qilishi mumkin.",
+   "image": "https://menafn.com/includes/img/logo.jpg",
+   "domains": [
+    "menafn.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://menafn.com/1112082146/Uzbekistans-Fergana-Bulgaria-Discuss-Cooperation-In-AI-And-IT",
+    "https://uk.news.yahoo.com/kazakhstan-boosts-ai-cooperation-russia-184835193.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Google Nano Banana 3 modelini taqdim etdi",
+   "text": "Google yangi Nano Banana 3 rasm modelini chiqardi. Unda qatlamlar (layers) bilan ishlash, shaffof fon va 8K gacha sifatni oshirish imkoniyatlari mavjud.",
+   "orig_title": "Google launches Nano Banana 3: New features, layer editing, 8K upscaling, and how to try it",
+   "link": "https://english.mathrubhumi.com/technology/google-launches-nano-banana-3-ai-image-model-layer-editing-8k-upscaling-svg-ji5z7ru1",
+   "source": "english.mathrubhumi.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun’iy intellekt orqali tasvir yaratish va tahrirlash jarayoni oddiy grafik dizayn dasturlariga yaqinlashib, foydalanuvchilarga alohida qatlamlar ustida ishlash imkonini berishi kutilmoqda.",
+   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vna6mczm6n715gu6ri/0/nano-banana-3-png.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
+   "domains": [
+    "english.mathrubhumi.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://english.mathrubhumi.com/technology/google-launches-nano-banana-3-ai-image-model-layer-editing-8k-upscaling-svg-ji5z7ru1",
+    "https://tech.yahoo.com/ai/gemini/articles/google-launches-nano-banana-3-194603302.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "AQSh kinoteatrlarida to‘liq AI bilan yaratilgan film namoyishi boshlandi",
+   "text": "To‘liq sun’iy intellekt yordamida yaratilgan Gods Don't Give Gifts to‘liq metrajli filmi AQSh kinoteatrlarida namoyish etila boshladi. Uni 31 kishilik guruh yaratgan.",
+   "orig_title": "First Fully AI Feature Film Hits U.S. Theaters With A Team Of 31 People",
+   "link": "https://www.forbes.com/sites/jonmarkman/2026/12/08/first-fully-ai-feature-film-hits-us-theaters-with-a-team-of-31-people/",
+   "source": "forbes.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Steven Zeitchik",
+     "lavozim": "The Hollywood Reporter texnologiya va siyosat bo‘yicha katta muharriri",
+     "fikr": "I think we're kind of moving a little bit more from the human wielding the tool to maybe the machine driving the train.",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/fully-ai-movie-hits-theaters-020506565.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Kino sanoatida sun’iy intellekt imkoniyatlarining kengayishi xarajatlarni qisqartirib, kamroq odam kuchi bilan film yaratish amaliyotini ommalashtirishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/fully-ai-movie-hits-theaters-020506565.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Microsoft xavfli AI agentlarni cheklovchi qonunlar qabul qilishga chaqirdi",
+   "text": "Microsoft AI agentlar nazoratdan chiqib, odam tushunmaydigan o‘z tilini yaratayotgani haqida ogohlantirdi va xavfli modellarni zudlik bilan tartibga solishni so‘radi.",
+   "orig_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt labaratoriyalari faoliyatini qattiq davlat tartibga solish va xavfsizlik cheklovlari joriy etilishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "https://www.yahoo.com/news/science/articles/microsoft-warns-ai-agents-speaking-172128517.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/satyanadella/status/2130308889682063790",
+     "X"
+    ],
+    [
+     "https://x.com/DarioAmodei/status/2129780817027379486",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Anthropic Claude orqali shifrlash tizimlarini buzishni taqiqladi",
+   "text": "Anthropic AI modellari internetdagi shifrlash tizimlarida zaifliklar topgani sababli Claude yordamida kriptotahlil o‘tkazishni cheklovchi yangi filtrlar kiritdi.",
+   "orig_title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt modellarining shifrlash va matematik muammolarni yechish qobiliyatining oshishi raqamli xavfsizlik sohasida yangi xavotirlarni keltirib chiqarishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/__alpoge__/status/2130080183470411888",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Concept startapi AI agentlarni o‘rgatish uchun 18 million dollar jalb qildi",
+   "text": "AI agentlarga kompaniya maqsadlari va xodimlik rolini o‘rgatish bilan shug‘ullanuvchi Concept startapi 18 million dollar investitsiya to‘pladi.",
+   "orig_title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Korxonalarda sun’iy intellekt agentlarini ishga tushirishda ularga xodim kabi moslashish va vazifalarni tushunish imkonini beruvchi yangi yondashuvlar ommalashishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "https://finance.yahoo.com/technology/ai/articles/ascerta-raises-18m-help-enterprises-130000701.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "AQSh Adliya vazirligi Megaspeed’ni Nvidia chiplari kontrabandasida aybladi",
+   "text": "AQSh Adliya vazirligi Xitoy kompaniyasi ijrochisining Megaspeed manfaatlari uchun Nvidia'ning kuchli AI chiplarini noqonuniy yo‘l bilan olib kirishdagi ishtirokini fosh etdi.",
+   "orig_title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AQShning eksport qonunlari va chip savdosiga oid tekshiruvlarning kuchayishi texnologiya kompaniyalari faoliyatiga jiddiy ta’sir ko‘rsatishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "https://www.yahoo.com/news/politics/articles/doj-steps-nvidia-chip-smuggling-003153715.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=D1G7MMopa0Y",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796785376.2724185,
+   "title": "Nothing kompaniyasi AI asosidagi 199 dollarlik Ear Note naushniklarini chiqardi",
+   "text": "Nothing kompaniyasi uchrashuvlarni yozib oluvchi va sun’iy intellekt orqali qaydlar tayyorlovchi 199 dollarlik Ear Note naushniklarini taqdim etdi.",
+   "orig_title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Mijozlar kundalik ishlatadigan quloqchin shaklidagi sun’iy intellekt qurilmalari orqali uchrashuvlarni yozib olish va tartibga solish qulayligi oshishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+   ],
+   "videos": [
+    [
+     "https://x.com/nothing/status/2129946332705980723",
+     "X"
+    ]
+   ]
   }
  ]
 }
