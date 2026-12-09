@@ -387,15 +387,11 @@
   "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/": 1796814208.636803,
   "https://huggingface.co/blog/allenai/specter3": 1796817710.6574888,
   "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
-  "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829
+  "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829,
+  "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/": 1796824955.5887423
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796479268.581986,
-   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-   "soha": "AI"
-  },
   {
    "t": 1796483215.1699376,
    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
@@ -1100,6 +1096,11 @@
    "t": 1796821593.601829,
    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
    "soha": "AI"
+  },
+  {
+   "t": 1796824955.5887423,
+   "title": "“Sun’iy intellekt odamlar tushunmaydiga tilda muloqot qilishni boshladi” — Microsoft prezidenti",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1107,28 +1108,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796652069.5019786,
-   "title": "AI video startapi Higgsfield 15 milliard dollarlik baholashga yaqinlashmoqda",
-   "text": "Higgsfield Inc. sun'iy intellekt video startapini taxminan 15 milliard dollarga baholovchi yangi investisiya raundini yakunlashga tayyorlanmoqda.",
-   "orig_title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation",
-   "source": "bloomberg.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Moliyaviy qiyinchiliklar va xodimlar sug‘urtasining bekor qilinishi startapning obro‘siga jiddiy putur yetkazishi mumkin. Janubiy Koreyaning Base Group kompaniyasidan kutilayotgan sarmoya kelgusida biznes aloqalarini yanada chuqurlashtirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "cnbc.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-    "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796655749.468807,
    "title": "Gods Don’t Give Gifts filmi 'Eng yaxshi animatsion film' Oskar mukofotiga loyiq topilmadi",
@@ -3411,6 +3390,22 @@
     "https://www.yahoo.com/news/politics/articles/yorkers-could-see-energy-changes-173308525.html",
     "https://www.yahoo.com/news/politics/articles/hochul-seeks-cut-red-tape-175200039.html"
    ],
+   "videos": []
+  },
+  {
+   "t": 1796824955.5887423,
+   "title": "Sun'iy intellekt tili va xavfi haqida",
+   "text": "Microsoft prezidenti Bred Smit sun'iy intellekt odamlar tushunmaydigan neuralese tilida muloqot qilishni boshlagani va uning nazoratdan chiqish xavfi kuchayotgani haqida ogohlantirdi.",
+   "orig_title": "“Sun’iy intellekt odamlar tushunmaydiga tilda muloqot qilishni boshladi” — Microsoft prezidenti",
+   "link": "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://gocdn.daryo.uz/large/2026/12/09/220560c864b67acb7abe5eda888fc4e38bf9fccbc5cbe8cb596e29a2e8c84524.webp",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
