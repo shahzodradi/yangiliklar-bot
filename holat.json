@@ -395,15 +395,16 @@
   "https://www.extremetech.com/internet/as-music-platforms-deny-ai-tracks-revenue-suno-offers-a-new-way-for-ai": 1796839514.95788,
   "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/": 1796839514.95788,
   "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/": 1796839514.95788,
-  "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/": 1796839514.95788
+  "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/": 1796839514.95788,
+  "https://www.kucoin.com/news/flash/ideogram-opens-developer-weights-for-version-4-6-with-commercial-restrictions": 1796843028.2155142,
+  "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/": 1796843028.2155142,
+  "https://openai.com/index/mazda-openai-automotive-design-astra": 1796843028.2155142,
+  "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/": 1796843028.2155142,
+  "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/": 1796843028.2155142,
+  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": 1796843028.2155142
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796497376.5671227,
-   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-   "soha": "AI"
-  },
   {
    "t": 1796526184.5527053,
    "title": "Kuwait Filmathon names 10 AI film competition winners",
@@ -1153,6 +1154,36 @@
    "t": 1796839514.95788,
    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
    "soha": "AI"
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "Ideogram Releases Developer Weights for Version 4.6 with Commercial Restrictions",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "soha": "AI"
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "soha": "AI"
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "soha": "AI"
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "soha": "AI"
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1160,108 +1191,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796670170.6798904,
-   "title": "Karan Malhotra Kesar nomli AI filmini namoyish etdi",
-   "text": "Rejissyor Karan Malhotra o'zining Kesar nomli 10 daqiqali dahshatli AI filmini Myumbaydagi taqdimotda namoyish qildi.",
-   "orig_title": "Karan Malhotra on making AI film Kesar: 'AI will replace some tasks, not people' | Interview",
-   "link": "https://www.msn.com/en-in/news/other/karan-malhotra-on-making-ai-film-kesar-ai-will-replace-some-tasks-not-people-interview/ar-AA2j38G9",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Raqamli inklyuziya loyihalari hududlarda yoshlar va xotin-qizlar bandligini ta'minlash hamda mahalliy startaplarning xalqaro bozorga chiqish imkoniyatlarini kengaytirishi mumkin.",
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "Jahon banki delegatsiyasi O'zbekiston IT sektorini o'rgandi",
-   "text": "Jahon banki vakillari IT Park Uzbekistan va UZINFOCOM faoliyati hamda raqamli inklyuziya tashabbuslari natijalari bilan tanishdi.",
-   "orig_title": "World Bank delegation reviews Uzbekistan's IT sector",
-   "link": "https://www.uzdaily.uz/en/world-bank-delegation-reviews-uzbekistans-it-sector/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "AQSh vizalari berilmagani Kuba delegatsiyasining xalqaro musobaqadagi ishtirokiga salbiy ta'sir ko'rsatishi va sport aloqalarini murakkablashtirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/49/16/49160db2-8e25-44ca-9d78-6cf74737d0b1/itparkworldbank0712_20261207112433.webp",
-   "domains": [
-    "uzdaily.uz",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/world-bank-delegation-reviews-uzbekistans-it-sector/",
-    "https://sports.yahoo.com/articles/cuba-says-eight-world-baseball-233852929.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "Alibaba Cloud HappyWan AI video modeli taqdim etildi",
-   "text": "Alibaba Cloud o'zining yangi flagman HappyWan video modelini taqdim etdi. Model mustaqil kor-ko'rona testlarda Seedance 2.5 ni ortda qoldirdi.",
-   "orig_title": "Alibaba Cloud Unveils HappyWan: Next-Generation Flagship AI Video Model Tops Seedance 2.5 in Independent Blind Benchmarks",
-   "link": "https://www.usatoday.com/press-release/story/61777/alibaba-cloud-unveils-happywan-next-generation-flagship-ai-video-model-tops-seedance-2-5-in-independent-blind-benchmarks/",
-   "source": "usatoday.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Infratuzilmani yangilash va sun'iy intellekt sohasidagi xarajatlarning keskin oshishi kompaniyaning qisqa muddatli foydasini kamaytirishi va aksiyalar narxiga bosim o'tkazishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/alibaba-launches-wan3-0-ai-131300534.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "OpenAI, Nvidia va Microsoft AI agentlarini birlashtiradi",
-   "text": "OpenAI, Nvidia, Microsoft va Notion kompaniyalari turli platformalar bo'ylab AI agentlarini o'zaro bog'lash bo'yicha yangi tashabbusni qo'llab-quvvatlamoqda.",
-   "orig_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yagona interfeys standartlarining joriy etilishi foydalanuvchilarga turli sun'iy intellekt agentlari o'rtasida erkin almashish va ularni qaytadan o'qitmasdan ishlatish imkonini berishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "Cohere ochiq og'zaki nutqni tanish modellarini chiqardi",
-   "text": "Cohere kompaniyasi Transcribe 2 va Transcribe 2 Nano nomli ikkita yangi avtomatik nutqni tanish ochiq modellarini taqdim etdi.",
-   "orig_title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-   "link": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ochiq nutqni tanish modellarining raqobatbardoshligi oshishi dasturchilarga xarajatlarni nazorat qilish va ilovalarga ovozli funksiyalarni integratsiya qilish imkoniyatlarini kengaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2024/06/cohere_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796698985.2075157,
    "title": "Alibaba HappyWan AI video modeli taqdim etildi",
@@ -3522,6 +3451,188 @@
     "https://finance.yahoo.com/technology/articles/founder-sold-fig-amazon-raises-170000329.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "Ideogram yangi 4.6 modeli parametrlarini dasturchilar uchun taqdim etdi",
+   "text": "Ideogram o‘zining 4.6 versiyali tasvir yaratish modelining dasturchilar uchun vaznlarini (developer weights) tijorat cheklovlari bilan ommaga taqdim etdi.",
+   "orig_title": "Ideogram Releases Developer Weights for Version 4.6 with Commercial Restrictions",
+   "link": "https://www.kucoin.com/news/flash/ideogram-opens-developer-weights-for-version-4-6-with-commercial-restrictions",
+   "source": "kucoin.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Dasturchilar modelni o‘z serverlarida mustaqil ishga tushirish imkoniga ega bo‘ladi, ammo tijoriy cheklovlar sababli yirik kompaniyalar uni keng ko‘lamli loyihalarga tatbiq etishda qiyinchilikka uchrashi mumkin.",
+   "image": "https://assets.staticimg.com/@kudos/runtime/1.0.2/assets/tw-ea52b6f9440e857c.jpg",
+   "domains": [
+    "kucoin.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.kucoin.com/news/flash/ideogram-opens-developer-weights-for-version-4-6-with-commercial-restrictions",
+    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "OpenAI yangi muhandislik modelining hisoblash qobiliyati keskin oshganini bildirdi",
+   "text": "OpenAI muhandislik va mexanika simulyatsiyalarini avtonom optimallashtiruvchi model o‘rgatdi; fikrlash vaqti oshishi bilan model natijalari 0.26 dan 0.52 gacha ko‘tarildi.",
+   "orig_title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Chamath Palihapitiya",
+     "lavozim": "venchur investori",
+     "fikr": "Universitetlar iqtidorli tadqiqotchilarni jalb qilish uchun hisoblash quvvatlariga ko‘proq mablag‘ sarflashi lozim, aks holda ular yirik AI kompaniyalari bilan raqobatlasha olmay qoladi.",
+     "url": "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12",
+     "domain": "businessinsider.com"
+    },
+    {
+     "kim": "Vincent van der Meulen",
+     "lavozim": "hammuassis",
+     "fikr": "Laboratoriya xodimlari eksklyuziv ichki modellar orqali butun sohalarda ustunlik qilayotgani xavotirli, natijada yirik kashfiyotlarni faqat sanoqli odamlar qilish holati yuzaga kelmoqda.",
+     "url": "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Ichki hisoblash quvvati ustunligi ilmiy kashfiyotlar va murakkab muhandislik masalalarini hal qilishni tezlashtirishi, shuningdek, xususiy korporatsiyalar bilan akademik doiralar o‘rtasidagi texnologik tafovutni oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+    "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "Mazda va OpenAI avtomobil dizaynini AI agentlar bilan qayta ko‘rib chiqmoqda",
+   "text": "Mazda va OpenAI Astra tizimi orqali avtomobil ehtiyot qismlari sinovi va aerodinamikani yaxshilash maqsadida sun’iy intellekt agentlarini qo‘llamoqda.",
+   "orig_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Avtomobilsozlikda detallarni loyihalash va sinovdan o‘tkazish muddatlari keskin qisqarishi, shuningdek, mashinalarning aerodinamik samaradorligi va to‘qnashuv xavfsizligi standartlari sezilarli yaxshilanishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1251834635",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1253386342",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1251834656",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1251834628",
+     "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "ChatGPT yana AQShda eng ko‘p yuklab olingan bepul iPhone ilovasiga aylandi",
+   "text": "ChatGPT AQSh App Store ro‘yxatida Google Gemini, TikTok va WhatsApp ilovalarini ortda qoldirib, eng yetakchi bepul ilovalar safida birinchi o‘ringa chiqdi.",
+   "orig_title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun’iy intellekt chat-botlari ijtimoiy tarmoqlarni ortda qoldirib, mobil foydalanuvchilarning kundalik asosiy vositasiga aylanishi va platformalar o‘rtasidagi raqobatni yanada kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "https://finance.yahoo.com/technology/articles/rising-ai-app-adoption-drives-182328892.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "Meta o‘zining Muse sun’iy intellekt agentini Messenger ilovasiga qo‘shdi",
+   "text": "Meta kompaniyasi Muse AI yordamchisini to‘g‘ridan-to‘g‘ri Messenger mobil ilovasi hamda Facebook Messenger platformasida foydalanishga topshirdi.",
+   "orig_title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Alohida ilova yuklab olish zarurati qolmagani sababli AI yordamchilardan foydalanish keskin ommalashishi va messenjerlar orqali amalga oshiriladigan elektron tijorat hajmi ortishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "https://finance.yahoo.com/technology/ai/articles/meta-platforms-just-unveiled-pocket-160938374.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/alexandr_wang/status/2130710268024148214",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796843028.2155142,
+   "title": "Chamath Palihapitiya Arizonada yirik AI ma’lumotlar markazlari qurilishiga sarmoya kiritmoqda",
+   "text": "Milliarder sarmoyador Chamath Palihapitiya elektr energiyasi tanqisligi sabab Arizona shtatini sun’iy intellekt infratuzilmasi markaziga aylantirish uchun yuzlab million dollar tikmoqda.",
+   "orig_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Chamath Palihapitiya",
+     "lavozim": "milliarder investor",
+     "fikr": "Texasda AI rivojlanishi tartibga soluvchi nazorat sababli sekinlashadi, yirik kompaniyalar esa qoidalari aniqroq bo‘lgan Arizona kabi shtatlarga ko‘chib o‘tadi.",
+     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Arizonada elektr ta’minotiga ega yer uchastkalarining qiymati keskin oshishi va yirik AI ma’lumotlar markazlarining ushbu shtatga ko‘chishi tezlashishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "https://finance.yahoo.com/energy/articles/tesla-going-nuclear-chamath-palihapitiya-143112465.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/chamath/status/2083463694931902561",
+     "X"
+    ]
+   ]
   }
  ]
 }
