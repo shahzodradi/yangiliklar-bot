@@ -374,30 +374,16 @@
   "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/": 1796788876.818593,
   "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development": 1796792539.5446644,
   "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 1796792539.5446644,
-  "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai": 1796796073.4890418
+  "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai": 1796796073.4890418,
+  "https://newsghana.com.gh/accra-ai-hackathon-winner-fawuzan/": 1796799932.2575822,
+  "https://www.msn.com/en-us/technology/artificial-intelligence/i-compared-gemini-omni-s-new-video-tools-against-runway-and-veo-only-one-won-me-over/ar-AA2ja7iS": 1796799932.2575822,
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": 1796799932.2575822,
+  "https://openai.com/index/vulnerability-response-with-ai": 1796799932.2575822,
+  "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/": 1796799932.2575822,
+  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": 1796799932.2575822
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796450481.4891412,
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "soha": "AI"
-  },
-  {
-   "t": 1796454200.557236,
-   "title": "How 'Light Box' explores Suno and the wrenching dilemma of AI music",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796454200.557236,
-   "title": "OpenAI Aborts Plan to Ditch Grok Build Following Cursor’s Acquisition",
-   "soha": "AI"
-  },
-  {
-   "t": 1796454200.557236,
-   "title": "Expanding AI access for California’s public servants",
-   "soha": "AI"
-  },
   {
    "t": 1796461368.5750353,
    "title": "ИИ стал главным инспектором: как алгоритмы Узбекистана учатся ловить скрытые условия в ...",
@@ -1052,6 +1038,36 @@
    "t": 1796796073.4890418,
    "title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI",
    "soha": "AI video"
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Accra AI hackathon winner beat 1,000 sign-ups without CV",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "I compared Gemini Omni's new video tools against Runway and Veo; only one won me over",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "soha": "AI"
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "soha": "AI"
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+   "soha": "AI"
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3208,6 +3224,141 @@
     "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai",
     "https://www.yahoo.com/news/weather-news/articles/king-tides-monster-waves-destroy-235027558.html",
     "https://www.theverge.com/a/transhumanism-2015"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Accra AI hakatonida 1000 nafar ishtirokchi orasidan g‘olib aniqlandi",
+   "text": "Ibrahim Fawuzan musiqachi Herman Suedening ijodiga bag‘ishlangan veb-sayt loyihasi bilan 1000 dan ortiq ishtirokchi qatnashgan AI hakatonida g‘olib bo‘ldi.",
+   "orig_title": "Accra AI hackathon winner beat 1,000 sign-ups without CV",
+   "link": "https://newsghana.com.gh/accra-ai-hackathon-winner-fawuzan/",
+   "source": "newsghana.com.gh",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yosh dasturchilar va kichik shahar yoshlarini qo‘llab-quvvatlash orqali hududlarda texnologik salohiyat va startaplar faolligi oshishi mumkin.",
+   "image": "https://newsghana.com.gh/wp-content/uploads/2026/12/1000-applicants-35-finalists-395000-views-the-ai-hackathon-that-lit-up.webp",
+   "domains": [
+    "newsghana.com.gh",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://newsghana.com.gh/accra-ai-hackathon-winner-fawuzan/",
+    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Gemini Omni video vositalari Runway va Veo bilan taqqoslandi",
+   "text": "Gemini Omni’ning yangi AI video imkoniyatlari real kadrlarda Runway va Veo modellari bilan solishtirilib, ularning ustunliklari va cheklovlari sinovdan o‘tkazildi.",
+   "orig_title": "I compared Gemini Omni's new video tools against Runway and Veo; only one won me over",
+   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/i-compared-gemini-omni-s-new-video-tools-against-runway-and-veo-only-one-won-me-over/ar-AA2ja7iS",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video generatorlar raqobatining kuchayishi kinoindustriya va internetda vizual kontent yaratish jarayonlarini tubdan o‘zgartirishi mumkin.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/articles/best-ai-video-generators-compare-143000276.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Perplexity AI qidiruvni Codex va GPT-6 modellari bilan kuchaytirmoqda",
+   "text": "Perplexity qidiruv tizimini takomillashtirish va dasturiy ta’minot ishlab chiqishda OpenAI’ning Codex, GPT-6 Astra hamda GPT-6 Sol modellaridan foydalanmoqda.",
+   "orig_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Agentlik platformalar va til modellarining rivojlanishi bilimlar bilan bog‘liq murakkab vazifalarni avtomatlashtirish hamda dasturiy ta'minot yaratish jarayonini tezlashtirishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1253648715",
+     "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "OpenAI zaifliklarni bartaraf etishda Codex tizimidan foydalanmoqda",
+   "text": "OpenAI xavfsizlik zaifliklariga tezkor javob berish, xatarlarni baholash va himoya choralarini sinovdan o‘tkazishda Codex modelidan foydalanish amaliyotini taqdim etdi.",
+   "orig_title": "Scaling a coordinated response to critical vulnerabilities",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kiberxavfsizlikda sun'iy intellekt vositalarining qo‘llanilishi zaifliklarni tezroq aniqlash va himoya choralarini samarali ishlab chiqish imkonini berishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/vulnerability-response-with-ai",
+    "https://finance.yahoo.com/news/openai-launches-gpt-6-cyber-084819971.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Xitoy tahlilchisi Yevropani ochiq kodli AI yordamida AQSh monopoliyasiga qarshi turishga chaqirdi",
+   "text": "Xitoylik tahlilchi Viktor Gao ochiq kodli AI texnologiyalarini AQSh texnologik ustunligiga qarshi yagona vosita deb atab, xorijiy modellarga tobelik xavfini bildirdi.",
+   "orig_title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+   "link": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kompaniyalarning o‘z chiplarini loyihalashda sun'iy intellektdan foydalanishi yarimo‘tkazgichlar bozorida raqobatni keskinlashtirib, Nvidia hukmronligiga ta'sir ko‘rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/ai_empires-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+    "https://www.businessinsider.com/openai-google-anthropic-use-ai-challenge-nvidia-chip-dominance-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796799932.2575822,
+   "title": "Quiver yangiliklarni saralovchi lokal AI tasmali ilovani taqdim etdi",
+   "text": "Quiver qurilmaning o‘zida ishlovchi sun’iy intellekt yordamida yangiliklar, podkastlar va postlarni mavzular bo‘yicha avtomatik ajratib beruvchi ilovani ishga tushirdi.",
+   "orig_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Qurilmaning o‘zida ishlaydigan sun'iy intellekt filtrlariga ega yangi ilovalarning paydo bo‘lishi foydalanuvchilarga axborot oqimini shaxsiy ehtiyojlarga mos ravishda boshqarishni qulaylashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "https://tech.yahoo.com/apps/articles/quiver-debuts-newsreader-uses-ai-180402120.html"
    ],
    "videos": []
   }
