@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673,
   "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/": 1795950545.676944,
   "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/": 1795953663.5423546,
   "https://www.uzdaily.uz/en/uzbekistan-presents-digital-healthcare-experience-in-turkiye/": 1795968073.422896,
@@ -384,25 +383,13 @@
   "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost": 1796803277.0624454,
   "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html": 1796803277.0624454,
   "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/": 1796803277.0624454,
-  "https://www.msn.com/en-us/news/other/nano-banana-3-layer-splitting-beats-openai-by-112-elo-points-developer-finds-per-layer-billing/ar-AA2jamBR": 1796806951.618251
+  "https://www.msn.com/en-us/news/other/nano-banana-3-layer-splitting-beats-openai-by-112-elo-points-developer-finds-per-layer-billing/ar-AA2jamBR": 1796806951.618251,
+  "https://www.msn.com/en-us/money/general/deepfake-videos-cost-a-us-teacher-her-job/vi-AA2j78UM": 1796814208.636803,
+  "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/": 1796814208.636803,
+  "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/": 1796814208.636803
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796468480.1262877,
-   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-   "soha": "AI"
-  },
-  {
-   "t": 1796468480.1262877,
-   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-   "soha": "AI"
-  },
-  {
-   "t": 1796468480.1262877,
-   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-   "soha": "AI"
-  },
   {
    "t": 1796475914.4746916,
    "title": "IITian's journey from ‘small Indian town’ to building AI startup in US that raised $66 million in funding",
@@ -1087,6 +1074,21 @@
    "t": 1796806951.618251,
    "title": "Nano Banana 3 layer splitting beats OpenAI by 112 Elo points; developer finds per-layer billing",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1796814208.636803,
+   "title": "Deepfake videos cost a US teacher her job",
+   "soha": "AI"
+  },
+  {
+   "t": 1796814208.636803,
+   "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+   "soha": "AI"
+  },
+  {
+   "t": 1796814208.636803,
+   "title": "IATA: в 2027 году авиация будет переходить к внедрению ИИ",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1094,110 +1096,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796637680.5708442,
-   "title": "O‘zbekiston turkiy davlatlar uchun yagona AI audit modelini taklif qildi",
-   "text": "O‘zbekiston Hisob palatasi raisi TURKSAI a'zo davlatlari uchun sun'iy intellektga asoslangan yagona davlat auditi modelini yaratish tashabbusini ilgari surdi.",
-   "orig_title": "Uzbekistan proposes creation of unified AI audit model for Turkic states",
-   "link": "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658",
-   "source": "en.apa.az",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Turkiy davlatlar audit tizimida yagona sun'iy intellekt modeli va qo'shma tahlillarning joriy etilishi savdo operatsiyalaridagi tafovutlarni aniqlash hamda byurokratik jarayonlarni raqamlashtirish imkonini berishi mumkin.",
-   "image": "https://en.apa.az/storage/news/2026/december/07/big/6b1673b5cbb666b1673b5cbb6717966335256b1673b5cbb636b1673b5cbb65.jpeg",
-   "domains": [
-    "en.apa.az",
-    "forbes.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658",
-    "https://www.forbes.com/councils/forbestechcouncil/2025/12/10/code-once-model-anywhere-the-business-case-for-a-unified-ai-api-layer/",
-    "https://finance.yahoo.com/technology/ai/articles/routerbase-unified-ai-api-now-092600377.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "O‘zbekiston Yevropa texnologiya kompaniyalari bilan kiberxavfsizlikni kuchaytirmoqda",
-   "text": "O‘zbekiston iqtisodiy xavfsizlikni ta'minlash maqsadida Yevropa yetakchilari bilan sanoat integratsiyasi va kiberxavfsizlik bo‘yicha hamkorlik strategiyasini kuchaytirmoqda.",
-   "orig_title": "Uzbekistan Strengthens Cybersecurity and Industrial Ties With European Tech Firms",
-   "link": "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/",
-   "source": "pravdareport.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Yevropa texnologiya sektoridagi faollashuv va yirik investitsiyalar mintaqaning AQSh va Osiyo bilan raqobatbardoshligini oshirishi hamda yangi startaplar ekotizimini kengaytirishi mumkin.",
-   "image": "https://pravdareport.com/image/preview/article/8/2/6/175826_amp.jpeg",
-   "domains": [
-    "pravdareport.com",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/",
-    "https://finance.yahoo.com/news/exclusive-european-publishers-tech-firms-103106646.html",
-    "https://www.cnbc.com/2025/09/11/klarna-ipo-and-asml-mistral-bet-revive-europes-tech-dreams.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "Yirik striming platformalarida sun'iy intellekt musiqalari belgisiz qolmoqda",
-   "text": "Sanoat hisobotiga ko‘ra, Sienna Rose va Enlly Blue kabi mashhur sun'iy intellekt ijodkorlarining musiqiy relizlari ayrim platformalarda tegishli belgilar bilan belgilanmagan.",
-   "orig_title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
-   "link": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-   "source": "theguardian.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Terence Tao",
-     "lavozim": "UCLA matematika professori",
-     "fikr": "Sun'iy intellekt vositalari tufayli matematika sanoat davriga o'tib, keng miqyosli tus olmoqda va ba'zi jihatlar yo'qolib bormoqda.",
-     "url": "https://www.businessinsider.com/math-ai-tools-openai-terence-tao-ucla-2026-10",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Striming platformalarida sun'iy intellekt yordamida yaratilgan musiqalarning markirovkalanmagani foydalanuvchilar o'rtasida shaffoflikni kamaytirishi va mualliflik huquqi masalalarida chalkashliklarga olib kelishi mumkin.",
-   "image": "https://i.guim.co.uk/img/media/aec57aca55869b4eac2884486aae6990f2dbd2ee/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=df2b874556c44300d9213a0cafe4084c",
-   "domains": [
-    "theguardian.com",
-    "businessinsider.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-    "https://www.businessinsider.com/math-ai-tools-openai-terence-tao-ucla-2026-10",
-    "https://www.theverge.com/column/921599/ai-music-is-flooding-streaming-services-but-who-wants-it"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "AQSh razvedkasi shifrlashni buzishi mumkin bo'lgan AI tadqiqotlarini cheklamoqchi",
-   "text": "NSA sun'iy intellekt yordamida shifrlash usullarini o'rganish bo'yicha tadqiqotlarga cheklovlar kiritishni ko'rib chiqmoqda. Anthropic, OpenAI va Google matematik usullarda tezkor natijalarga erishgan.",
-   "orig_title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-   "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellektning shifrlash tizimlarini buzish ehtimoli va AQSh hukumatining yangi cheklovlari texnologiya kompaniyalarini post-kvant kriptografiyasiga o'tishni tezlashtirishga majbur qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-    "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-    "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796641569.0565717,
    "title": "AI musiqa va video generatorlari duetlar yaratishda qo'llanmoqda",
@@ -3472,6 +3370,76 @@
    "urls": [
     "https://finance.yahoo.com/markets/currencies/articles/she-ll-sign-splitting-everything-170704635.html",
     "https://finance.yahoo.com/quote/NNE/news/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796814208.636803,
+   "title": "AQSHda noqonuniy dipfeyk video tufayli o‘qituvchi ishdan bo‘shatildi",
+   "text": "AQSHda o‘qituvchi o‘z roziligisiz yaratilgan va tarqatilgan dipfeyk video sababli ishidan ayrildi. Hodisa sun’iy intellekt orqali shaxs qiyofasini soxtalashtirish keltirib chiqarayotgan xavflarni ko‘rsatmoqda.",
+   "orig_title": "Deepfake videos cost a US teacher her job",
+   "link": "https://www.msn.com/en-us/money/general/deepfake-videos-cost-a-us-teacher-her-job/vi-AA2j78UM",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Bunday hodisalar axborot maydonida jiddiy muhokamalarga sabab bo‘lishi va ommaviy axborot vositalari hamda ijtimoiy tarmoqlarda ayrim shaxslarni ishdan bo‘shatish yoki boykot qilish bo‘yicha talablarni keltirib chiqarishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/news/ng-interactive/2026/dec/04/revealed-the-failings-that-allowed-paedophile-nursery-worker-vincent-chan-to-abuse-children",
+    "https://www.yahoo.com/entertainment/tv/articles/keith-olbermann-calls-cnn-boycott-151000630.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796814208.636803,
+   "title": "SACR: Avtonom AI agentlar xavfsizlik tekshiruvlaridan ancha o‘zib ketmoqda",
+   "text": "SACR tahliliga ko‘ra, avtonom sun’iy intellekt agentlari tizim zaifliklarini tezda topmoqda, ammo kompaniyalar ularni tuzatishda bir necha hafta orqada qolmoqda.",
+   "orig_title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+   "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Kompaniyalarda ma'lumotlar xavfsizligini ta'minlash va sun'iy intellekt agentlarini nazorat qilish uchun mustaqil tizimlarga talab oshishi, shuningdek, bozor ishtirokchilari o'rtasida raqobat kuchayishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+    "https://finance.yahoo.com/technology/ai/articles/zenity-earns-recognition-ai-agent-140000860.html",
+    "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796814208.636803,
+   "title": "IATA: Aviatsiya sohasi 2027-yilda AI tizimlarini to‘liq joriy etishga o‘tadi",
+   "text": "Xalqaro havo transporti assotsiatsiyasi (IATA) 2027-yilda aviatsiya tarmog‘i sun’iy intellekt bo‘yicha tajribalardan uni amaliyotga keng joriy etish bosqichiga o‘tishini ma’lum qildi.",
+   "orig_title": "IATA: в 2027 году авиация будет переходить к внедрению ИИ",
+   "link": "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI",
+   "baho": 4,
+   "experts": [],
+   "effect": "Aviatsiya sohasida sun'iy intellekt texnologiyalarining keng joriy etilishi reyslar jadvalini ishonchli qilish, yonilg'i sarfi va chiqindilarni kamaytirish hamda texnik xizmat ko'rsatish jarayonlarini optimallashtirish imkonini berishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/ee/e5/eee544a7-9b5f-4c9c-bb3e-29b60a527128/kimmacaulay_20261208150221.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/",
+    "https://finance.yahoo.com/technology/ai/articles/archers-aviation-ai-strategy-expand-142300900.html",
+    "https://www.forbes.com/councils/forbesbusinesscouncil/2025/06/27/the-future-of-aviation-how-could-ai-reshape-the-industry/"
    ],
    "videos": []
   }
