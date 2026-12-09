@@ -383,7 +383,8 @@
   "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html": 1796803277.0624454,
   "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost": 1796803277.0624454,
   "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html": 1796803277.0624454,
-  "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/": 1796803277.0624454
+  "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/": 1796803277.0624454,
+  "https://www.msn.com/en-us/news/other/nano-banana-3-layer-splitting-beats-openai-by-112-elo-points-developer-finds-per-layer-billing/ar-AA2jamBR": 1796806951.618251
  },
  "fails": 0,
  "sent": [
@@ -1090,6 +1091,11 @@
   {
    "t": 1796803277.0624454,
    "title": "Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796806951.618251,
+   "title": "Nano Banana 3 layer splitting beats OpenAI by 112 Elo points; developer finds per-layer billing",
    "soha": "AI rasm"
   }
  ],
@@ -3488,6 +3494,27 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796806951.618251,
+   "title": "Nano Banana 3 qatlamlarga bo'lishda OpenAI'dan o'zib ketdi",
+   "text": "Nano Banana 3 qatlamlarni ajratish funksiyasi bo'yicha OpenAI modelidan 112 Elo ochko yuqori natija ko'rsatdi.",
+   "orig_title": "Nano Banana 3 layer splitting beats OpenAI by 112 Elo points; developer finds per-layer billing",
+   "link": "https://www.msn.com/en-us/news/other/nano-banana-3-layer-splitting-beats-openai-by-112-elo-points-developer-finds-per-layer-billing/ar-AA2jamBR",
+   "source": "msn.com",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mazkur texnologik yangilik sun'iy intellekt bozoridagi raqobatni kuchaytirishi va foydalanuvchilar uchun yangi imkoniyatlar ochishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/markets/currencies/articles/she-ll-sign-splitting-everything-170704635.html",
+    "https://finance.yahoo.com/quote/NNE/news/"
+   ],
+   "videos": []
   }
  ]
 }
