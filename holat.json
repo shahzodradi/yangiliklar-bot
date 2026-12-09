@@ -373,7 +373,8 @@
   "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": 1796785376.2724185,
   "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/": 1796788876.818593,
   "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development": 1796792539.5446644,
-  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 1796792539.5446644
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 1796792539.5446644,
+  "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai": 1796796073.4890418
  },
  "fails": 0,
  "sent": [
@@ -1046,6 +1047,11 @@
    "t": 1796792539.5446644,
    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
    "soha": "AI"
+  },
+  {
+   "t": 1796796073.4890418,
+   "title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1053,35 +1059,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796619944.5444248,
-   "title": "Interlatent sun’iy intellekt startapi Y Combinator dasturiga qabul qilindi",
-   "text": "Madhuri Dixitning 21 yoshli o‘g‘li Ryan Nene asos solgan Interlatent startapi va uning Ivy platformasi Y Combinator akseleratoridan sarmoya oldi.",
-   "orig_title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
-   "link": "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms",
-   "source": "economictimes.indiatimes.com",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun'iy intellekt va yuridik texnologiyalar bozorida kichikroq jamoalar ham yirik ishlarni bajarish imkoniga ega bo'lishi va raqobat muhiti o'zgarishi mumkin.",
-   "image": "https://img.etimg.com/thumb/msid-136514218,width-1200,height-900,imgsize-1210328,overlay-economictimes/articleshow.jpg",
-   "domains": [
-    "economictimes.indiatimes.com",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms",
-    "https://www.businessinsider.com/fluxcap-seed-round-funding-combinator-legal-ai-newsletter-2026-11",
-    "https://techcrunch.com/2022/08/02/y-combinator-narrows-current-cohort-size-by-40-citing-downturn-and-funding-environment/"
-   ],
-   "videos": [
-    [
-     "https://x.com/MadhuriDixit/status/2128820719547248946",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796630472.5475366,
    "title": "YouTube AI musiqalarni daromad taqsimotidan chiqarib tashlaydi",
@@ -3207,6 +3184,30 @@
     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
     "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html",
     "https://uk.news.yahoo.com/anthropic-prohibits-claude-break-encryption-210241132.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796796073.4890418,
+   "title": "Born of the Tide animatsion filmi Kling AI yordamida yaratildi",
+   "text": "Singapore shahrida Kling AI eksklyuziv strategik texnologik hamkor sifatida qo‘llanilgan 105 daqiqalik Born of the Tide animatsion filmining debyuti bo‘lib o‘tdi.",
+   "orig_title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI",
+   "link": "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai",
+   "source": "bastillepost.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining animatsiya ishlab chiqarish jarayoniga joriy etilishi an'anaviy usulda oylab bajariladigan murakkab kadrlar tayyorlash muddatini sezilarli darajada qisqartirishi va kelgusida animatsion filmlar yaratish tannarxini pasaytirishi mumkin.",
+   "image": "https://image.bastillepost.com/640x/wp-content/uploads/global/2026/12/release.php_Thumb_1600x924_850985_850985-born-of-the-tide5-jpeg-16_FB.jpeg",
+   "domains": [
+    "bastillepost.com",
+    "yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai",
+    "https://www.yahoo.com/news/weather-news/articles/king-tides-monster-waves-destroy-235027558.html",
+    "https://www.theverge.com/a/transhumanism-2015"
    ],
    "videos": []
   }
