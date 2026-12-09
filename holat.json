@@ -385,15 +385,12 @@
   "https://www.msn.com/en-us/money/general/deepfake-videos-cost-a-us-teacher-her-job/vi-AA2j78UM": 1796814208.636803,
   "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/": 1796814208.636803,
   "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/": 1796814208.636803,
-  "https://huggingface.co/blog/allenai/specter3": 1796817710.6574888
+  "https://huggingface.co/blog/allenai/specter3": 1796817710.6574888,
+  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
+  "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796475914.4746916,
-   "title": "IITian's journey from ‘small Indian town’ to building AI startup in US that raised $66 million in funding",
-   "soha": "AI"
-  },
   {
    "t": 1796479268.581986,
    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
@@ -1093,6 +1090,16 @@
    "t": 1796817710.6574888,
    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
    "soha": "AI"
+  },
+  {
+   "t": 1796821593.601829,
+   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "soha": "AI"
+  },
+  {
+   "t": 1796821593.601829,
+   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1100,55 +1107,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796644997.3344731,
-   "title": "Qayta tiklanadigan energiya va ma'lumotlar markazlari muammosi",
-   "text": "DigitalBridge bosh direktori Mark Ganzi sun'iy intellekt infratuzilmasi bozori 42 trillion dollarga baholanishini va AQSh 2027 yilgacha qariyb 20 gigavatt elektr energiyasidan tanqislikka duch kelishini bildirdi.",
-   "orig_title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-   "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-DigitalBridge.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796644997.3344731,
-   "title": "OpenAI bosh olimi sun'iy intellekt poygasidan xavotirda",
-   "text": "OpenAI bosh olimi Yakub Pachocki nazoratsiz sun'iy intellekt rivojlanishi xavfli qurollanish poygasiga olib kelishi mumkinligidan ogohlantirdi.",
-   "orig_title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "source": "MIT Tech Review",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/sama/status/2099352016988614852",
-     "X"
-    ],
-    [
-     "https://x.com/demishassabis/status/2098909516582490602",
-     "X"
-    ],
-    [
-     "https://x.com/BrianRoemmele/status/2127546959267549642",
-     "X"
-    ],
-    [
-     "https://x.com/sama/status/2124558713646428663",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796652069.5019786,
    "title": "AI video startapi Higgsfield 15 milliard dollarlik baholashga yaqinlashmoqda",
@@ -3405,6 +3363,53 @@
     "https://huggingface.co/blog/allenai/specter3",
     "https://techcrunch.com/2024/05/31/hugging-face-says-it-detected-unauthorized-access-to-its-ai-model-hosting-platform/",
     "https://techcrunch.com/2025/04/14/hugging-face-buys-a-humanoid-robotics-startup/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796821593.601829,
+   "title": "Reflection Robotics fizika yo'nalishidagi yangi modeli uchun mablag' yig'di",
+   "text": "Reflection Robotics kompaniyasi aniq vazifalarni bajarishga o'rgatiladigan chuqur ta'lim modelini yaratish uchun 12 million dollar investitsiya jalb qildi.",
+   "orig_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mavjud sanoat robotlariga tez moslashuvchi RM-1 modeli elektronika ishlab chiqarishda avtomatlashtirish xarajatlarini keskin kamaytirib, yig‘uv jarayonlarini tezlashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
+   "domains": [
+    "techcrunch.com",
+    "markets.businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "https://markets.businessinsider.com/etfs/roundhill-humanoid-robotics-etf-us77926x6500",
+    "https://www.wired.com/story/darpa-challenge-robot-olympics-underdog/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796821593.601829,
+   "title": "Nyu-York gubernatori sun'iy intellekt yordamida yuzlab islohotlarni amalga oshirdi",
+   "text": "Nyu-York gubernatori Keti Hochul sun'iy intellekt yordamida davlat idoralarida 500 dan ortiq ma'muriy o'zgarishlar va islohotlar qilinganini e'lon qildi.",
+   "orig_title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "AI yordamida eskirgan byurokratik talablar va to‘lovlarning bekor qilinishi shtatda biznes yuritish xarajatlarini kamaytirib, davlat xizmatlari samaradorligini oshirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "https://www.yahoo.com/news/politics/articles/yorkers-could-see-energy-changes-173308525.html",
+    "https://www.yahoo.com/news/politics/articles/hochul-seeks-cut-red-tape-175200039.html"
    ],
    "videos": []
   }
