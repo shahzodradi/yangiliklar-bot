@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-presents-digital-healthcare-experience-in-turkiye/": 1795968073.422896,
-  "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/": 1795968073.422896,
-  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/": 1795968073.422896,
-  "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/": 1795968073.422896,
-  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": 1795968073.422896,
   "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html": 1795971956.489895,
   "https://ca.news.yahoo.com/backlash-against-ai-generated-music-150035888.html": 1795971956.489895,
   "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495,
@@ -389,25 +384,16 @@
   "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
   "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829,
   "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/": 1796824955.5887423,
-  "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/": 1796828801.9604583
+  "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/": 1796828801.9604583,
+  "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7": 1796832490.4716647,
+  "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/": 1796832490.4716647,
+  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/": 1796832490.4716647,
+  "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": 1796832490.4716647,
+  "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/": 1796832490.4716647,
+  "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/": 1796832490.4716647
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796483215.1699376,
-   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796483215.1699376,
-   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-   "soha": "AI"
-  },
-  {
-   "t": 1796483215.1699376,
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "soha": "AI"
-  },
   {
    "t": 1796490251.488262,
    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
@@ -1107,6 +1093,36 @@
    "t": 1796828801.9604583,
    "title": "Yuqori baholar, sayoz bilimlar va “fosh qiluvchi” imtihon. Sun’iy intellekt o‘quvchilarni savodsiz qiladimi?",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "Team from China Wins First International AIGC Hackathon Finals @ ATF 2026",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "soha": "AI"
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "soha": "AI"
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "soha": "AI"
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "soha": "AI"
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1114,70 +1130,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796659406.6759076,
-   "title": "Mustaqil artist Udio ustidan sudga murojaat qildi",
-   "text": "Iowa shtatidan bo'lgan artist Zanther Udio generatori uning qo'shig'i naqoratini faqat o'zining ismi ko'rsatilgan prompt asosida qayta yaratganini da'vo qilib sudga berdi.",
-   "orig_title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
-   "link": "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/",
-   "source": "musicbusinessworldwide.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796659406.6759076,
-   "title": "Higgsfield va Luma videolarni yangi burchaklardan qayta suratga olishga imkon beradi",
-   "text": "Higgsfield va Luma kabi AI video muharrirlari bitta telefonda olingan haqiqiy kadrlar asosida yangi kamera burchaklarini yaratishga yordam beradi.",
-   "orig_title": "AI Can Reshoot Your Video From New Angles",
-   "link": "https://www.eweek.com/newsletter/daily-tech-insider/2026-12-07/",
-   "source": "eweek.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796659406.6759076,
-   "title": "Spotify va YouTube platformalarida markirovkalanmagan AI treklar aniqlandi",
-   "text": "Sienna Rose va Enlly Blue kabi mashhur ijrochilar nomidan foydalangan holda sun'iy intellekt yordamida yaratilgan musiqiy treklar yirik platformalarda tegishli belgisiz efirga uzatilmoqda.",
-   "orig_title": "Spotify, YouTube, and Apple Music hosting unlabeled AI tracks: Report",
-   "link": "https://www.newsbytesapp.com/news/science/ai-music-found-on-streaming-platforms-without-any-labeling/story",
-   "source": "newsbytesapp.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796659406.6759076,
-   "title": "OpenAI maktabdagi otishma ishi bo'yicha da'volarni rad etishni talab qilmoqda",
-   "text": "OpenAI Tumbler Ridge maktabidagi otishma bo'yicha berilgan da'volarni rad etishni so'ramoqda va ChatGPT suhbatlarini yashirin saqlash bo'yicha iltimosi sud tomonidan rad etilganidan keyin mas'uliyatni rad etmoqda.",
-   "orig_title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1796663045.5560653,
    "title": "APIXO AI introduces Alibaba’s HappyWan video model",
@@ -3333,6 +3285,138 @@
    "image": "https://gocdn.daryo.uz/large/2026/12/09/f15aeec228036e7876dab98462e60ad7293abd84cec136c84567dac26bacaf40.webp",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "Xitoy jamoasi ATF 2026 xalqaro AIGC xakatonida g‘olib bo‘ldi",
+   "text": "CMXNeverSleep jamoasi o‘zining CAPTURED nomli AI filmi bilan birinchi xalqaro AIGC xakatoni finalida 20 dan ortiq raqobatchi jamoani ortda qoldirib, bosh sovrinni qo‘lga kiritdi.",
+   "orig_title": "Team from China Wins First International AIGC Hackathon Finals @ ATF 2026",
+   "link": "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7",
+   "source": "markets.businessinsider.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun’iy intellekt yordamida to‘liq metrajli filmlar ishlab chiqarish xarajatlari keskin kamayishi va Osiyo media bozorida kontent yaratish jarayoni sezilarli darajada tezlashishi mumkin.",
+   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+   "domains": [
+    "markets.businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7",
+    "https://finance.yahoo.com/media-advertising/articles/goshort-ahha-media-unveil-project-165000515.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "Google ish jarayonlari uchun Gemini minis AI yordamchilarini taqdim etdi",
+   "text": "Google ish faoliyatida ko‘maklashishga mo‘ljallangan Dots va Muse kabi yangi ixcham AI assistentlar to‘plamini ishga tushirdi.",
+   "orig_title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Korporativ mijozlar uchun AI-yordamchilari bozorida raqobat kuchayishi, Google Cloud daromadlari o‘sishi va xodimlarning ko‘plab kundalik vazifalari avtomatlashtirilishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "AgentPhone AI agentlarga telefon raqami berish uchun 4,5 mln dollar jalb qildi",
+   "text": "Y Combinator tomonidan qo‘llab-quvvatlangan AgentPhone startapi AI agentlarga mustaqil telefon raqamlari olish va xabar almashish imkonini yaratish loyihasi uchun 4,5 million dollar investitsiya oldi.",
+   "orig_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun’iy intellekt agentlarining mustaqil qo‘ng‘iroq qilishi va SMS yuborishi osonlashishi, bu esa mijozlarga xizmat ko‘rsatish va bron qilish jarayonlarini to‘liq avtomatlashtirishga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "https://finance.yahoo.com/technology/ai/articles/dialmcp-launches-letting-ai-agents-094700241.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "AI Futures Project’ning 2030-yilgi sun’iy intellekt prognozi tekshirildi",
+   "text": "Sobiq OpenAI tadqiqotchisi Deniel Kokotaylo boshchiligida tayyorlangan 'AI 2027' tahliliy hisobotidagi AI xavflari va rivojlanish bashoratlari hozirgi holat bilan solishtirib chiqildi.",
+   "orig_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Yetakchi AI laboratoriyalarining tez sur’atlarda rivojlanishi ularning kapitallashuvini oshirishi, shu bilan birga kiberxavfsizlik va xavfsiz boshqaruv bo‘yicha xavotirlarni kuchaytirishi mumkin.",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+   "domains": [
+    "technologyreview.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "https://finance.yahoo.com/technology/ai/articles/ai-2027-author-predicted-top-110918061.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "Amazon doimiy tinglovchi Bee Eclipse AI gadjetini namoyish qildi",
+   "text": "Amazon foydalanuvchilar suhbatlarini to‘xtovsiz yozib oluvchi Bee Eclipse nomli doimiy faol sun’iy intellekt qurilmasini chiqardi.",
+   "orig_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Atrofdagi tovushlarni doimiy yozib oluvchi aqlli gadjetlar ommalashishi shaxsiy hayot daxlsizligi borasidagi xavotirlarni kuchaytirib, yangi qonuniy cheklovlarga sabab bo‘lishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "https://tech.yahoo.com/wearables/articles/tiny-pink-gadget-amazon-listened-140000459.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796832490.4716647,
+   "title": "AQSh suv ta’minotiga qilingan kiberhujumda AI yozgan zararli dastur aniqlandi",
+   "text": "Dragos xavfsizlik kompaniyasi AQShdagi 100 dan ortiq suv inshootlariga qilingan Eron hakerlik kampaniyasida AI yordamida yaratilgani taxmin qilinayotgan Turntag zararli dasturini fosh etdi.",
+   "orig_title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+   "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Sun’iy intellekt vositasida yaratilgan sodda zararli dasturlar ko‘payishi oqibatida muhim sanoat va suv ta’minoti tizimlariga kiberhujumlar xavfi yanada ortishi mumkin.",
+   "image": "https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/191:100/w_1280,c_limit/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+    "https://www.yahoo.com/news/articles/exclusive-hackers-breached-tank-readers-191518330.html"
+   ],
    "videos": []
   }
  ]
