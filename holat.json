@@ -389,16 +389,6 @@
  "fails": 0,
  "sent": [
   {
-   "t": 1796461368.5750353,
-   "title": "ИИ стал главным инспектором: как алгоритмы Узбекистана учатся ловить скрытые условия в ...",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796464863.285875,
-   "title": "Президент Узбекистана Мирзиёев запустил проект ИИ развития языка",
-   "soha": "AI O'zbekiston"
-  },
-  {
    "t": 1796468480.1262877,
    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
    "soha": "AI"
@@ -1104,37 +1094,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796634311.57075,
-   "title": "Berlin kinofestivali sun'iy intellekt elementiga ega film bilan ochiladi",
-   "text": "Alireza Golafshanning «Zoma» nomli sud dramasi 77-Berlin kinofestivalining ochilish filmi bo'ladi. Nemis tilidagi kartina sun'iy intellekt elementi bilan birga suratga olingan.",
-   "orig_title": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
-   "link": "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
-   "source": "yahoo.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Tricia Tuttle",
-     "lavozim": "Festival direktori",
-     "fikr": "Zoma film texnologiyalar insoniyatning uzoq yillik qarashlarini so‘roq ostiga qo‘shayotgan bir paytda noyob inson bo‘lish nimani anglatishini o‘ylashga undashini aytdi.",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Sun'iy intellektning mustaqil harakat qilish masalasini ko'taruvchi ushbu film tomoshabinlar va kinoijodkorlar orasida texnologiyaning huquqiy hamda axloqiy chegaralari bo'yicha muhokamalarni yanada kuchaytirishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/e7766513da5c7ffed6c4a5182f93ecdb7c44a2047bb11d797305b2e56faf39ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fb5a6b358e9d9cc210a384012c00e7174.jpg_up.jpg",
-   "domains": [
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html",
-    "https://www.theguardian.com/film/2026/sep/15/naza-directors-yuval-abraham-rachel-szor-film-industry-support",
-    "https://www.theguardian.com/film/2026/sep/11/naza-directors-film-israeli-intelligence-rachel-szor-yuval-abraham-"
-   ],
-   "videos": []
-  },
   {
    "t": 1796637680.5708442,
    "title": "O‘zbekiston turkiy davlatlar uchun yagona AI audit modelini taklif qildi",
