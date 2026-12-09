@@ -371,30 +371,12 @@
   "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": 1796785376.2724185,
   "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": 1796785376.2724185,
   "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": 1796785376.2724185,
-  "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/": 1796788876.818593
+  "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/": 1796788876.818593,
+  "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development": 1796792539.5446644,
+  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 1796792539.5446644
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796443289.3840697,
-   "title": "\"Научить ИИ мыслить по-узбекски\": журналист о том, как страна входит в эпоху ИИ",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796443289.3840697,
-   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-   "soha": "AI"
-  },
-  {
-   "t": 1796443289.3840697,
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "soha": "AI"
-  },
-  {
-   "t": 1796446937.5033944,
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "soha": "AI"
-  },
   {
    "t": 1796450481.4891412,
    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -1054,6 +1036,16 @@
    "t": 1796788876.818593,
    "title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1796792539.5446644,
+   "title": "ByteDance reshuffles leadership to quicken AI development",
+   "soha": "AI"
+  },
+  {
+   "t": 1796792539.5446644,
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3167,6 +3159,54 @@
     "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
     "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
     "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796792539.5446644,
+   "title": "ByteDance sun'iy intellekt ishlanmalarini tezlashtirish uchun rahbarlarni almashtirdi",
+   "text": "ByteDance kompaniyasi sun'iy intellekt texnologiyalarini rivojlantirishni tezlashtirish va yetakchi kompaniyalarga yetib olish maqsadida rahbariyat tarkibini qayta tuzdi.",
+   "orig_title": "ByteDance reshuffles leadership to quicken AI development",
+   "link": "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development",
+   "source": "straitstimes.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun’iy intellekt sohasidagi raqobat kuchayishi va texnologik boshqaruvning o‘zgarishi kompaniyalarning bozor pozitsiyasiga ta’sir ko‘rsatishi hamda foydalanuvchilar uchun yanada takomillashgan mahsulotlar yaratilishiga olib kelishi mumkin.",
+   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/8ff83d7c4296dd6589f402cc9dd09b5f276f300f958786476b75acbf9d08c6f5?t=og",
+   "domains": [
+    "straitstimes.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development",
+    "https://www.businessinsider.com/sc/ai-era-requires-leaders-to-prioritize-human-cognition",
+    "https://finance.yahoo.com/technology/ai/articles/publicis-groupe-enxtpa-pub-reshuffles-071640443.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796792539.5446644,
+   "title": "Anthropic Claude dasturiga shifrlash zaifliklarini o'rganishni taqiqladi",
+   "text": "Anthropic kompaniyasi foydalanuvchilarga mashhur shifrlash algoritmlarini buzish usullarini qidirishda yordam berishining oldini olish uchun Claude modeliga yangi cheklovlar kiritdi.",
+   "orig_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Shifrlash zaifliklarini o‘rganish bo‘yicha cheklovlarning joriy etilishi kiberxavfsizlik protokollarini kuchaytirishni tezlashtirishi hamda kriptovalyuta va raqamli xizmatlar bozorida xavfsizlik borasidagi xavotirlarni kamaytirish ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html",
+    "https://uk.news.yahoo.com/anthropic-prohibits-claude-break-encryption-210241132.html"
    ],
    "videos": []
   }
