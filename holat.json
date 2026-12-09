@@ -388,7 +388,8 @@
   "https://huggingface.co/blog/allenai/specter3": 1796817710.6574888,
   "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
   "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829,
-  "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/": 1796824955.5887423
+  "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/": 1796824955.5887423,
+  "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/": 1796828801.9604583
  },
  "fails": 0,
  "sent": [
@@ -1101,6 +1102,11 @@
    "t": 1796824955.5887423,
    "title": "“Sun’iy intellekt odamlar tushunmaydiga tilda muloqot qilishni boshladi” — Microsoft prezidenti",
    "soha": "AI"
+  },
+  {
+   "t": 1796828801.9604583,
+   "title": "Yuqori baholar, sayoz bilimlar va “fosh qiluvchi” imtihon. Sun’iy intellekt o‘quvchilarni savodsiz qiladimi?",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1108,101 +1114,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796655749.468807,
-   "title": "Gods Don’t Give Gifts filmi 'Eng yaxshi animatsion film' Oskar mukofotiga loyiq topilmadi",
-   "text": "Kino akademiyasi sun'iy intellekt yordamida yaratilgan Gods Don’t Give Gifts animatsion filmini Oskar mukofotiga nomzod sifatida qabul qilmadi.",
-   "orig_title": "AI Film Gods Don’t Give Gifts Ruled Ineligible for Best Animated Feature Oscar",
-   "link": "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/",
-   "source": "25yearslatersite.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan kinofilmlarning nufuzli mukofotlarga da'vogar bo'lishi qiyinlashishi va kelgusida sun'iy intellekt filmlari uchun alohida taqdirlash toifalari joriy etilishiga olib kelishi mumkin.",
-   "image": "https://25yearslatersite.com/wp-content/uploads/2026/12/image_b5d03f3b.webp",
-   "domains": [
-    "25yearslatersite.com",
-    "yahoo.com",
-    "uk.movies.yahoo.com"
-   ],
-   "urls": [
-    "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/",
-    "https://www.yahoo.com/entertainment/movies/articles/ai-film-gods-don-t-214226223.html",
-    "https://uk.movies.yahoo.com/gods-don-t-gifts-producer-211300792.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796655749.468807,
-   "title": "Meta'ning Muse shaxsiy sun'iy intellekt agenti Yevropa Ittifoqida ishga tushirildi",
-   "text": "Meta kompaniyasi o'zining shaxsiy AI agenti Muse'ni Yevropa Ittifoqi bozorida taqdim etdi va foydalanuvchilarga turli xizmatlarni bajarishda yordam berishni boshladi.",
-   "orig_title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-   "link": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-   "source": "Meta Newsroom",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Shaxsiy sun'iy intellekt agentlarining bozorga kirib kelishi iste'molchilarning xarid qilish odatlarini o'zgartirib, chakana savdo va elektron tijorat sohasida yangi raqobat muhitini yaratishi mumkin.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?w=1200",
-   "domains": [
-    "about.fb.com",
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
-    "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "https://finance.yahoo.com/technology/ai/articles/dxl-expands-customer-reach-metas-120100773.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796655749.468807,
-   "title": "Cohere ochiq kodli transkripsiya modelini yangilab, nano versiyasini chiqardi",
-   "text": "Cohere kompaniyasi o'zining transkripsiya modeliga nutqni tozalash rejimini qo'shdi va kichikroq nano versiyasini taqdim etdi.",
-   "orig_title": "Cohere updates its open-source transcription model, launches a nano version",
-   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ochiq kodli transkripsiya modellarining takomillashishi dasturchilarga xarajatlarni kamaytirish va ovozli tanib olish texnologiyalarini ilovalarga integratsiya qilishda keng imkoniyatlar yaratishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "https://finance.yahoo.com/quote/NNOX/",
-    "https://finance.yahoo.com/quote/NNDM/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796655749.468807,
-   "title": "InsMelo o'zining AI ijodiy platformasiga matndan video va rasmdan video yaratish imkoniyatlarini qo'shdi",
-   "text": "Asosan musiqa yaratish vositalari bilan tanilgan InsMelo platformasi foydalanuvchilarga oddiy matn va rasmlar yordamida AI video yaratish imkonini beruvchi yangi funksiyalarni joriy qildi.",
-   "orig_title": "InsMelo Expands Its AI Creative Platform with New Text-to-Video and Image-to-Video Capabilities",
-   "link": "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Matn va tasvirlardan tezkor video yaratish imkoniyatlarining kengayishi qisqa metrajli kontent yaratish jarayonini soddalashtirib, raqamli marketing va ijtimoiy tarmoqlar bozoriga ta'sir ko'rsatishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/c8a40821fbbad74c161b3a0149e0dee8265f6e4088f62d174effd6badc2ada07/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F15970cf02ed73a674dc7feee289e5558.jpg",
-   "domains": [
-    "finance.yahoo.com",
-    "businessinsider.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html",
-    "https://www.businessinsider.com/video-cover-letters-how-make-mistakes-avoid-career-experts-2025-4",
-    "https://www.forbes.com/creator-economy/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796659406.6759076,
    "title": "Mustaqil artist Udio ustidan sudga murojaat qildi",
@@ -3404,6 +3315,22 @@
    "experts": [],
    "effect": null,
    "image": "https://gocdn.daryo.uz/large/2026/12/09/220560c864b67acb7abe5eda888fc4e38bf9fccbc5cbe8cb596e29a2e8c84524.webp",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796828801.9604583,
+   "title": "Sun'iy intellekt ta'lim tizimi va o'quvchilar bilimiga ta'sir qilmoqda",
+   "text": "Sun'iy intellekt o'quvchilarga murakkab topshiriqlarni tez bajarish va yuqori bahol olish imkonini bermoqda, biroq mutaxassislar bu bilimlar saviyasiga salbiy ta'sir ko'rsatayotganini muhokama qilmoqda.",
+   "orig_title": "Yuqori baholar, sayoz bilimlar va “fosh qiluvchi” imtihon. Sun’iy intellekt o‘quvchilarni savodsiz qiladimi?",
+   "link": "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://gocdn.daryo.uz/large/2026/12/09/f15aeec228036e7876dab98462e60ad7293abd84cec136c84567dac26bacaf40.webp",
    "domains": [],
    "urls": [],
    "videos": []
