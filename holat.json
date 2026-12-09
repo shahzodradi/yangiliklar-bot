@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795935946.5680819,
   "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": 1795946470.544673,
   "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/": 1795950545.676944,
   "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/": 1795953663.5423546,
@@ -380,7 +379,11 @@
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": 1796799932.2575822,
   "https://openai.com/index/vulnerability-response-with-ai": 1796799932.2575822,
   "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/": 1796799932.2575822,
-  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": 1796799932.2575822
+  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": 1796799932.2575822,
+  "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html": 1796803277.0624454,
+  "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost": 1796803277.0624454,
+  "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html": 1796803277.0624454,
+  "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/": 1796803277.0624454
  },
  "fails": 0,
  "sent": [
@@ -1068,6 +1071,26 @@
    "t": 1796799932.2575822,
    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
    "soha": "AI"
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "HappyWan AI Video Generator Tops Seedance 2.5 in Blind Tests: 45-Second Scenes, 70 References, 33% Lower Cost",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "Musk: “Grok Imagine Gains Traction” as It Tops Google’s Veo on Vercel’s Leaderboard. Good News for SpaceX",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1075,28 +1098,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796630472.5475366,
-   "title": "YouTube AI musiqalarni daromad taqsimotidan chiqarib tashlaydi",
-   "text": "YouTube platformasi mualliflik huquqini himoya qilish maqsadida to'liq sun'iy intellekt yordamida yaratilgan musiqalarni obuna daromadidan mahrum qilmoqda.",
-   "orig_title": "YouTube stands by original artists, stops paying subscription revenue for AI-generated music",
-   "link": "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan musiqalarni monetizatsiyadan chiqarish firibgarlarning platformaga past sifatli kontent yuklashdan manfaatdorligini kamaytirishi mumkin. Bu o'zgarish obuna tushumlarini haqiqiy san'atkorlarga yo'naltirib, musiqa sanoatidagi mualliflik huquqi va adolatli to'lovlar bilan bog'liq xavotirlarni yumshatish ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/youtube-add-voice-likeness-detection-215039870.html",
-    "https://tech.yahoo.com/social-media/articles/youtube-demonetizes-ai-generated-music-211542751.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796634311.57075,
    "title": "Berlin kinofestivali sun'iy intellekt elementiga ega film bilan ochiladi",
@@ -3361,6 +3362,132 @@
     "https://tech.yahoo.com/apps/articles/quiver-debuts-newsreader-uses-ai-180402120.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "Google Nano Banana 3 rasm modeli",
+   "text": "Google rasm va tahrirlash imkoniyatiga ega yangi Nano Banana 3 modelini taqdim etdi.",
+   "orig_title": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
+   "link": "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html",
+   "source": "tweaktown.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida tasvirlarni qatlamlarga ajratish va tahrirlash imkoniyatlari kengayishi professional dizayn bozorida raqobatni kuchaytirishi va an'anaviy tahrirlash dasturlariga bo'lgan talabni o'zgartirishi mumkin.",
+   "image": "https://static.tweaktown.com/news/1/1/115183_500_googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop_full.png?v=1796799325",
+   "domains": [
+    "tweaktown.com",
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+   ],
+   "videos": [
+    [
+     "https://x.com/1/status/2130347348953845824",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "HappyWan AI video generatori reytingi",
+   "text": "HappyWan video modeli blind testlarda Seedance 2.5 ni ortda qoldirib, yuqori natija ko'rsatdi.",
+   "orig_title": "HappyWan AI Video Generator Tops Seedance 2.5 in Blind Tests: 45-Second Scenes, 70 References, 33% Lower Cost",
+   "link": "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost",
+   "source": "financialcontent.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Uzoqroq sahnalarni yaratish va xarajatlarni qisqartirish imkonini beruvchi yangi video generatorlar video ishlab chiqarish bozorida narxlarning pasayishiga va ijodiy jamoalar o'rtasida raqobat kuchayishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "financialcontent.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost",
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+    "https://finance.yahoo.com/news/pollo-ai-launches-wan-2-095900617.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "Grok Imagine yetakchilikni qo'lga kiritdi",
+   "text": "Grok Imagine videolarni yaratish va so'rovlar bo'yicha Veo hamda Wan modellaridan o'zib ketdi.",
+   "orig_title": "Musk: “Grok Imagine Gains Traction” as It Tops Google’s Veo on Vercel’s Leaderboard. Good News for SpaceX",
+   "link": "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining yetakchilikni qo'lga kiritishi kompaniyalarning moliyaviy daromadlarini oshirishi hamda huquqiy da'volar fonida bozor raqobatiga ta'sir ko'rsatishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/37669285f5b794f2d12e22d539148cc24e314b3b6a2d0265864728ba49744757/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F274ecf5e24fc0d4ab72e64d3589eb53b",
+   "domains": [
+    "finance.yahoo.com",
+    "bbc.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html",
+    "https://www.bbc.com/sport/golf/uspga-tour/leaderboard",
+    "https://techcrunch.com/2025/08/04/grok-imagine-xais-new-ai-image-and-video-generator-lets-you-make-nsfw-content/"
+   ],
+   "videos": [
+    [
+     "https://x.com/cb_doge/status/2130296549888729148",
+     "X"
+    ],
+    [
+     "https://x.com/elonmusk/status/2130335523961233497",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796803277.0624454,
+   "title": "Nano Banana 3 yangi funksiyalari",
+   "text": "Gemini ortidagi yangi Nano Banana 3 modeli aniq tahrirlar va shaffof fonlarni taqdim etadi.",
+   "orig_title": "Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds",
+   "link": "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/",
+   "source": "digitaltrends.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Tasvirlarni aniq tahrirlash va qatlamlarga bo'lish funksiyalarining ommalashishi foydalanuvchilarning kundalik dizayn jarayonlarini tezlashtirishi va kichik tahrirlar uchun maxsus dasturlarga ehtiyojni kamaytirishi mumkin.",
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=1200%2C630&ssl=1",
+   "domains": [
+    "digitaltrends.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=Np09kWcQXzU",
+     "YouTube"
+    ],
+    [
+     "https://x.com/GoogleAI/status/2130347339936088108",
+     "X"
+    ],
+    [
+     "https://x.com/GeminiApp/status/2130354931924148633",
+     "X"
+    ],
+    [
+     "https://x.com/canva/status/2130361865909977525",
+     "X"
+    ]
+   ]
   }
  ]
 }
