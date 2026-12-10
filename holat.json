@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.metronews.ru/partners/press/reviews/konkurs-ai-challenge-2026-obedinil-esche-bolshe-molodyh-ii-talantov-so-vsego-mira-2194222/": 1796047275.1920884,
-  "https://www.msn.com/en-ph/news/other/kim-jaejoong-questions-ai-songs-winning-south-korean-music-shows/ar-AA2ivl4R": 1796047275.1920884,
-  "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/": 1796047275.1920884,
-  "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": 1796047275.1920884,
-  "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/": 1796047275.1920884,
-  "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/": 1796047275.1920884,
   "https://spb.mk.ru/social/2026/11/30/student-iz-peterburga-pobedil-v-nominacii-sbera-v-mezhdunarodnom-konkurse-po-ii.html": 1796050992.7078335,
   "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/": 1796050992.7078335,
   "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/": 1796050992.7078335,
@@ -424,18 +418,8 @@
   "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/": 1796907774.6815016,
   "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/": 1796907774.6815016
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
-  {
-   "t": 1796562345.0612688,
-   "title": "AI models may be building Plato's vision of one shared factual world",
-   "soha": "AI"
-  },
-  {
-   "t": 1796562345.0612688,
-   "title": "Pangram's own CEO says people trust the AI detector more than they should",
-   "soha": "AI"
-  },
   {
    "t": 1796569405.5984163,
    "title": "Less news coverage pushed Claude users to seek more voting guidance",
@@ -1282,99 +1266,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796738520.2578995,
-   "title": "Anthropic AI agentlarni ishlab chiqarishga joriy etish bo'yicha qo'llanma chiqardi",
-   "text": "Anthropic kompaniyasi foydalanuvchilar bilan ishlash tajribasiga asoslanib, AI agentlarni amalda qo'llash bo'yicha amaliy qo'llanma chop etdi. Kompaniya tizim xavfsizligi va ruxsatnomalarga e'tibor qaratgan holda besh bosqichli jarayonni tavsiya qilmoqda.",
-   "orig_title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-   "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kompaniyalar sun'iy intellekt agentlarini ishlab chiqishda murakkab loyihalarga kirishishdan oldin oddiy kodlar yordamida natijaga erishish mumkinligini tekshirishni boshlaydi. Bu xavfsizlik va huquqiy talablarga rioya qilish xarajatlarini kamaytirishi, shuningdek, loyihalarni ishga tushirish muddatlarini qisqartirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-    "https://finance.yahoo.com/technology/ai/articles/netrio-launches-ai-quick-starts-143000482.html",
-    "https://finance.yahoo.com/technology/ai/articles/talent500-publishes-developer-guide-agentic-163700006.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796738520.2578995,
-   "title": "Google Nano Banana 3 rasm yaratish modelini e'lon qilmoqda",
-   "text": "Google rahbari rasm yaratish bo'yicha yangi Nano Banana 3 modeli tez orada taqdim etilishini ishora qiluvchi sirli xabar e'lon qildi.",
-   "orig_title": "‘Three glowing bananas’: Google executive drops cryptic post teasing Nano Banana 3",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/three-glowing-bananas-google-executive-drops-cryptic-post-teasing-nano-banana-3/articleshow/136556788.cms",
-   "source": "timesofindia.indiatimes.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Gen Z yosh xaridorlar orasida qidiruvlar va xarid qilish jarayonida Google'dan foydalanish ulushi ortib, Amazon o'z pozitsiyalarini yo'qotishi mumkin. Google'ning generativ sun'iy intellekt vositalari va yangi tasvir yaratish modellari e-kommertsiya sohasida raqobatni yanada kuchaytirishi ehtimoli bor.",
-   "image": "https://static.toiimg.com/thumb/msid-136561191,width-1280,height-720,imgsize-369188,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "domains": [
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/gen-z-shoppers-google-amazon-2025-6",
-    "https://techcrunch.com/2025/11/20/google-releases-nano-banana-pro-its-latest-image-generation-model/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796738520.2578995,
-   "title": "Millennium OpenAI modellaridan foydalanishni kengaytirmoqda",
-   "text": "Millennium investitsiya firmasi OpenAI bilan ko'p yillik shartnoma tuzib, ChatGPT va Codex imkoniyatlaridan foydalanish ko'lamini kengaytirmoqda.",
-   "orig_title": "Millennium expands access to OpenAI models and expertise",
-   "link": "https://openai.com/index/millennium-expands-openai-access",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Moliyaviy institutlar va investitsiya firmalarining sun'iy intellekt modellaridan foydalanishi kengayib, murakkab tahliliy jarayonlar va shartnomalarni boshqarish avtomatlashadi. Matematika va fan sohasida esa sun'iy intellekt yordamida yaratilgan yechimlar yangi yo'nalishlarni ochishi va ularni inson uchun tushunarli formatga keltirish zaruriyatini yuzaga keltirishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/millennium-expands-openai-access",
-    "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-    "https://finance.yahoo.com/sectors/technology/articles/docusign-brings-trusted-agreement-intelligence-183000571.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796738520.2578995,
-   "title": "AI tizimlari so'rovnomalarda professional mutaxassislardan ustun keldi",
-   "text": "Buyuk Britaniyaning sun'iy intellekt xavfsizligi instituti o'tkazgan tahlilga ko'ra, til modellari bahslarda va mablag' yig'ishda jahon chempionlarini ortda qoldirgan.",
-   "orig_title": "AI systems raise more money and collect more signatures than seasoned pros",
-   "link": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt tizimlarining odamlar qarorlariga ta'sir o'tkaza olish qobiliyati oshgani sari, hukumatlar va parlamentlar xavfsizlikni ta'minlash uchun qattiqroq qonunlar va cheklovlarni joriy etishga majbur bo'lishi mumkin. Texnologiyaning nazoratdan chiqish xavfi siyosiy munozaralar va yangi tartibga solish mexanizmlarining paydo bo'lishiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_humans-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "wired.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
-    "https://www.wired.com/story/uk-lawmakers-are-scrambling-in-response-to-ai-summer-of-chaos/",
-    "https://www.theguardian.com/technology/2026/sep/18/a-critical-moment-concern-uk-is-not-up-to-speed-in-acting-on-ai-risks"
-   ],
-   "videos": []
-  },
   {
    "t": 1796745683.7069242,
    "title": "Google Gemini foydalanuvchilariga Nano Banana 3 taqdim etilmoqda",
