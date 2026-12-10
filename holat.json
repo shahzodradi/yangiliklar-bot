@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/news/other/the-chicks-say-an-ai-song-generator-is-illegally-using-their-likeness/ar-AA2iokHM": 1796008158.875495,
-  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": 1796011265.709504,
   "https://www.msn.com/en-ph/technology/tech-companies/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/ar-AA2ivL1M": 1796025676.3125818,
   "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": 1796029577.547046,
   "https://www.msn.com/en-in/news/other/anthropic-doesnt-like-hiring-chinese-half-of-openai-and-anthropic-employees-dating-each-other-researcher/ar-AA2iw3RU": 1796032863.9612157,
@@ -401,35 +399,12 @@
   "https://openai.com/index/mazda-openai-automotive-design-astra": 1796843028.2155142,
   "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/": 1796843028.2155142,
   "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/": 1796843028.2155142,
-  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": 1796843028.2155142
+  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": 1796843028.2155142,
+  "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/": 1796875274.474143,
+  "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": 1796875274.474143
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796526184.5527053,
-   "title": "Kuwait Filmathon names 10 AI film competition winners",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "Protoface Announces Cheapest Seedance 2.5 API Pricing Among Major Providers, From 480p to Native 4K",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "soha": "AI"
-  },
-  {
-   "t": 1796526184.5527053,
-   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-   "soha": "AI"
-  },
-  {
-   "t": 1796529662.4869766,
-   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "soha": "AI"
-  },
   {
    "t": 1796533336.5270545,
    "title": "Kenny Beats Challenges Suno CEO to a Fight",
@@ -1184,6 +1159,16 @@
    "t": 1796843028.2155142,
    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
    "soha": "AI"
+  },
+  {
+   "t": 1796875274.474143,
+   "title": "Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796875274.474143,
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1191,74 +1176,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796698985.2075157,
-   "title": "Alibaba HappyWan AI video modeli taqdim etildi",
-   "text": "Alibaba kompaniyasi fal platformasida yangi HappyWan AI video modelini chiqardi. Model bitta urinishda 45 sekundgacha video yaratish imkonini beradi.",
-   "orig_title": "fal releases Happy Wan on API & MCP to unlock the future of AI video",
-   "link": "https://www.cincinnati.com/press-release/story/159339/fal-releases-happy-wan-on-api-mcp-to-unlock-the-future-of-ai-video/",
-   "source": "cincinnati.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish tezligi va sifati oshishi, animatsiya va kino sanoatida xarajatlar kamayishi mumkin. Shuningdek, kontent yaratuvchilar uchun raqobat kuchayishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
-    "https://finance.yahoo.com/sectors/technology/articles/fal-launches-happyhorse-1-0-021800135.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796698985.2075157,
-   "title": "Suno inson muallifligini bildiruvchi nishonlarni joriy qilmoqda",
-   "text": "Suno platformasi ijodkorlarga musiqa yaratishdagi inson mehnatini hujjatlashtirish va ko'rsatish uchun maxsus 'Liner Notes' hamda inson nishonlarini qo'shishini e'lon qildi.",
-   "orig_title": "Suno Plans Human-Authored Badges and Private Song Liner Notes",
-   "link": "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/",
-   "source": "unite.ai",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqa sanoatida mualliflik huquqini himoya qilish kuchayishi va litsenziyalangan ma'lumotlar asosida ishlaydigan sun'iy intellekt modellarining ulushi oshishi mumkin.",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/suno-plans-human-authored-badges-and-private-song-liner-notes.jpg",
-   "domains": [
-    "unite.ai",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/",
-    "https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/",
-    "https://techcrunch.com/2025/06/26/suno-snaps-up-wavtool-for-its-ai-music-editing-tools-amid-ongoing-dispute-with-music-labels/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796698985.2075157,
-   "title": "Suno YouTube'ning sun'iy intellekt qo'shiqlarini monetizatsiyadan chiqarish qarorini qo'llab-quvvatladi",
-   "text": "Suno rahbariyati YouTube'ning to'liq sun'iy intellekt yordamida yaratilgan qo'shiqlarni monetizatsiyadan mahrum qilish qarorini ma'qullab, inson san'atini ustuvor qo'yishini bildirdi.",
-   "orig_title": "Suno Endorses YouTube’s Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music",
-   "link": "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
-   "source": "variety.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Platformalarda to'liq sun'iy intellekt yordamida yaratilgan past sifatli qo'shiqlar kamayishi va inson mehnati bilan qilingan ijodiy ishlar ko'proq qadrlanishi mumkin.",
-   "image": "https://variety.com/wp-content/uploads/2026/06/Suno_1-1.png?w=1000&h=563&crop=1",
-   "domains": [
-    "variety.com",
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/",
-    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
-    "https://www.theguardian.com/us-news/live/2026/nov/01/trump-midterm-rallies-iowa-kansas"
-   ],
-   "videos": []
-  },
   {
    "t": 1796702486.538891,
    "title": "Alibaba’dan yangi HappyWan video modeli",
@@ -3633,6 +3550,53 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796875274.474143,
+   "title": "Tenstorrent Ideogram 4.6 Dev modelini taqdim etdi",
+   "text": "Tenstorrent o'zining Blackhole Galaxy tizimlarida Ideogram 4.6 open-weight modelini ishga tushirdi, unda foydalanuvchilar rasm generatsiya qilishlari va tahrirlashlari mumkin.",
+   "orig_title": "Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy",
+   "link": "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/",
+   "source": "unite.ai",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining shiddat bilan yangilanishi va kod yozish hamda kompyuterni boshqarish qobiliyatlarining oshishi dasturiy ta'minot bozoridagi raqobatni yanada kuchaytirishi mumkin. Shuningdek, bu tendentsiya texnologik kompaniyalar aksiyalariga bosim o'tkazib, investorlarning xavotirlarini yanada kuchaytirishi ehtimoli bor.",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy.jpg",
+   "domains": [
+    "unite.ai",
+    "cnbc.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/",
+    "https://www.cnbc.com/2026/02/17/anthropic-ai-claude-sonnet-4-6-default-free-pro.html",
+    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796875274.474143,
+   "title": "Valkai startapi 1.5 milliard dollar qiymatga baholandi",
+   "text": "AI yordamida dorilarni kashf qiluvchi Valkai kompaniyasi Sequoia, Index va a16z ishtirokida Series B raundida sarmoya jalb qilib, o'z qiymatini 1.5 milliard dollarga yetkazdi.",
+   "orig_title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Farmatsevtika sohasida sun'iy intellekt va robotlashtirilgan ishlab chiqarish texnologiyalarining joriy etilishi dori vositalarini yaratish va sinovdan o'tkazish muddatlarini sezilarli darajada qisqartirishi mumkin. Bu esa biotexnologiya va farmatsevtika bozorida yangi davolash usullarini bozorga chiqarish tezligini oshirib, xarajatlarni kamaytirishga olib kelishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "https://finance.yahoo.com/healthcare/articles/multiply-labs-raises-75-million-182600943.html",
+    "https://finance.yahoo.com/healthcare/articles/novo-nordisk-cpse-novo-b-210847390.html"
+   ],
+   "videos": []
   }
  ]
 }
