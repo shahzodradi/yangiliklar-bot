@@ -407,7 +407,9 @@
   "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796879016.6523564,
   "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/": 1796879016.6523564,
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": 1796879016.6523564,
-  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": 1796879016.6523564
+  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": 1796879016.6523564,
+  "https://www.desmoinesregister.com/press-release/story/162720/taiwans-mobileheroes-global-competition-winners-announced-seizing-ai-and-next-generation-communications-opportunities/": 1796882469.4996257,
+  "https://www.caixinglobal.com/2026-12-09/alibaba-takes-aim-at-bytedance-with-new-ai-video-model-102513669.html": 1796882469.4996257
  },
  "fails": 0,
  "sent": [
@@ -1195,6 +1197,16 @@
    "t": 1796879016.6523564,
    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
    "soha": "AI"
+  },
+  {
+   "t": 1796882469.4996257,
+   "title": "Taiwan’s Mobileheroes Global Competition Winners Announced: Seizing AI and Next-Generation Communications Opportunities",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796882469.4996257,
+   "title": "Alibaba Takes Aim at ByteDance With New AI Video Model",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -3578,6 +3590,51 @@
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796882469.4996257,
+   "title": "Taiwan’s Mobileheroes Global tanlovi g'oliblari e'lon qilindi",
+   "text": "Tayvanning Mobileheroes global tanlovida sun'iy intellekt va keyingi avlod kommunikatsiyalari yo'nalishidagi eng yaxshi loyihalar g'olib deb topildi va mukofotlandi.",
+   "orig_title": "Taiwan’s Mobileheroes Global Competition Winners Announced: Seizing AI and Next-Generation Communications Opportunities",
+   "link": "https://www.desmoinesregister.com/press-release/story/162720/taiwans-mobileheroes-global-competition-winners-announced-seizing-ai-and-next-generation-communications-opportunities/",
+   "source": "desmoinesregister.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt va keyingi avlod aloqa texnologiyalari sohasidagi musobaqalar yangi startaplar uchun e'tibor qozonish hamda bozorda o'z o'rnini topish imkoniyatini kengaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html",
+    "https://sports.yahoo.com/mlb/article/who-is-ray-kerr-get-to-know-the-lefty-starting-for-braves-in-winner-take-all-wild-card-game-3-vs-phillies-220139991.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796882469.4996257,
+   "title": "Alibaba yangi HappyWan video modelini taqdim etdi",
+   "text": "Xitoyning Alibaba kompaniyasi ByteDance kompaniyasiga raqobat sifatida 45 soniyagacha bo'lgan videolarni yaratish imkonini beruvchi HappyWan sun'iy intellekt modelini chiqardi.",
+   "orig_title": "Alibaba Takes Aim at ByteDance With New AI Video Model",
+   "link": "https://www.caixinglobal.com/2026-12-09/alibaba-takes-aim-at-bytedance-with-new-ai-video-model-102513669.html",
+   "source": "caixinglobal.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Arzonroq va uzunroq videolarni yaratish imkonini beruvchi sun'iy intellekt modeli Xitoydagi video generatsiya bozorida raqobatni kuchaytirib, bulutli xizmatlarga bo'lgan talabni oshirishi hamda narxlarning pasayishiga olib kelishi mumkin.",
+   "image": "https://img.caixin.com/2026-12-09/179680655320644_560_373.jpg",
+   "domains": [
+    "caixinglobal.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.caixinglobal.com/2026-12-09/alibaba-takes-aim-at-bytedance-with-new-ai-video-model-102513669.html",
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+    "https://finance.yahoo.com/quote/BABA/"
+   ],
    "videos": []
   }
  ]
