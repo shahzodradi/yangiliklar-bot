@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": 1796029577.547046,
-  "https://www.msn.com/en-in/news/other/anthropic-doesnt-like-hiring-chinese-half-of-openai-and-anthropic-employees-dating-each-other-researcher/ar-AA2iw3RU": 1796032863.9612157,
   "https://daryo.uz/en/2026/11/30/uzbekistan-startups-to-join-international-peers-at-expand-north-star-2026-in-dubai/": 1796036544.580236,
   "https://eadaily.com/ru/news/2026/11/30/uzbekistan-zapustil-ii-platformu-dlya-biznesa-na-fone-rosta-torgovli-s-kitaem": 1796040077.7217362,
   "https://www.sports.kz/news/ii-nazval-tochnyiy-schet-matcha-uzbekistan-ispaniya-v-pley-off-yuchm-2026-po-futbolu": 1796040077.7217362,
@@ -418,35 +416,14 @@
   "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": 1796889689.204105,
   "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/": 1796889689.204105,
   "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v": 1796893356.56811,
-  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": 1796893356.56811
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": 1796893356.56811,
+  "https://www.providencejournal.com/press-release/story/156082/protoface-launches-the-cheapest-kling-4-api-at-all-resolutions-starting-at-0-12-per-second-for-720p/": 1796896897.5024698,
+  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/": 1796896897.5024698,
+  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": 1796896897.5024698,
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": 1796896897.5024698
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796547847.8762934,
-   "title": "A year ago, AI could not speak Uzbek — about Kotib AI, the startup whose founder met the President",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796547847.8762934,
-   "title": "Director Chu Chang-min joins AI film creation",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796551266.2880359,
-   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-   "soha": "AI"
-  },
-  {
-   "t": 1796551266.2880359,
-   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-   "soha": "AI"
-  },
-  {
-   "t": 1796551266.2880359,
-   "title": "FLUX 3.1 Image makes a frontier image for 1.5 cents, and European teams should test it on their own catalogue first",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796555144.8429873,
    "title": "New AI animation contest launching in January offers $10,000 prize and Viu streaming debut",
@@ -1266,6 +1243,26 @@
    "t": 1796893356.56811,
    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
    "soha": "AI"
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Protoface Launches the Cheapest Kling 4 API at All Resolutions, Starting at $0.12 per Second for 720p",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Meta brings the foundation model approach behind modern AI to brain research",
+   "soha": "AI"
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+   "soha": "AI"
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1273,140 +1270,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796720843.534076,
-   "title": "Ex-Anthropic Researcher Wants to Fix AI Safety Testing",
-   "text": "Denis Shilov argues that frontier labs engage in safety theater rather than proper security testing and proposes White Circle as an alternative.",
-   "orig_title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-   "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt xavfsizligini ta'minlash va mustaqil nazorat qatlamlarini joriy etishga bo'lgan talabning ortishi bozorda shu sohaga ixtisoslashgan startaplar uchun moliyalashtirish hajmini yanada oshirishi va yirik kompaniyalarning xavfsizlik standartlarini qayta ko'rib chiqishiga sabab bo'lishi mumkin.",
-   "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-    "https://finance.yahoo.com/sectors/technology/articles/exclusive-white-circle-raises-11-060000767.html",
-    "https://finance.yahoo.com/sectors/technology/articles/white-circle-ai-control-platform-111900937.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/mixedenn/status/1846176242757669268",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Hainan festival spotlights emerging AI film talent",
-   "text": "The 8th Hainan Island International Film Festival's AI Film Gala opened in Sanya, highlighting technology-driven cinema possibilities.",
-   "orig_title": "Hainan festival spotlights emerging AI film talent",
-   "link": "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html",
-   "source": "chinadaily.com.cn",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan kinoijodiyot tanlovlari va platformalarning kengayishi an'anaviy kino sanoatida yangi g'oyalar va mutaxassislarni jalb qilish jarayonini tezlashtirishi mumkin.",
-   "image": "https://img2.chinadaily.com.cn/images/202612/08/6b17cecce4b03ebf74652f45.jpeg",
-   "domains": [
-    "chinadaily.com.cn",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html",
-    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds",
-   "text": "Alibaba Group Holding released HappyWan, an AI video model extending clip lengths to 45 seconds without splicing shorter segments together.",
-   "orig_title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
-   "link": "https://www.msn.com/en-xl/news/other/alibaba-s-happywan-model-stretches-ai-video-clips-to-45-seconds-topping-rivals/ar-AA2j5kET",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Ushbu texnologiya videolarni yaratish jarayonini tezlashtirib, reklama va qisqa metrajli filmlar ishlab chiqarish narxlarini pasaytirishi hamda kichik ijodiy jamoalarga yirik kinostudiyalar bilan raqobat qilish imkonini berishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Higgsfield seeks funding at $15bn valuation",
-   "text": "AI video generation startup Higgsfield is preparing to raise additional funding at a valuation of about $15 billion.",
-   "orig_title": "Kazakhstan-founded Higgsfield seeks funding at $15bn valuation, nearly tripling August figure",
-   "link": "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning yuqori baholanishi va yirik investitsiyalarni jalb qilishi sun'iy intellektga asoslangan video yaratish vositalari bozorida raqobatni keskin kuchaytirishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "domains": [
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html",
-    "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Suno CEO supports YouTube’s AI demonetization",
-   "text": "Suno's CEO Mikey Shulman issued a statement supporting YouTube's decision to demonetize fully AI-generated songs from subscription payouts.",
-   "orig_title": "Suno CEO Issues a Surprising Response to YouTube’s AI Demonetization",
-   "link": "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/",
-   "source": "digitalmusicnews.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Striming platformalarining sun'iy intellekt qo'shiqlarga cheklovlar qo'yishi musiqa bozorida inson ijodiga asoslangan kontentning qadrini oshirishi hamda mualliflik huquqi nizolarini kamaytirishi mumkin.",
-   "image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/suno-ceo-responds-to-youtube-ai-demonetization.png",
-   "domains": [
-    "digitalmusicnews.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.digitalmusicnews.com/2026/12/07/suno-ceo-responds-to-youtube-ai-demonetization/",
-    "https://www.yahoo.com/entertainment/videos/sunos-ai-model-disrupting-music-160928755.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "YouTube Cracks Down on AI-Generated Songs",
-   "text": "Fully AI-generated songs will be removed from subscription payouts on YouTube and will not receive royalties.",
-   "orig_title": "YouTube Cracks Down on AI-Generated Songs",
-   "link": "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535",
-   "source": "gizmodo.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "YouTube va boshqa striming xizmatlarining sun'iy intellekt treklarini monetizatsiyadan chiqarishi platformalardagi past sifatli kontent oqimini kamaytirib, professional musiqachilarning daromadlarini himoya qilishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/youtube-cracks-down-ai-generated-102825201.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796728255.5191932,
    "title": "O‘zbekiston soliq ma'muriyatchiligida sun'iy intellektni o‘rganmoqda",
@@ -3656,6 +3519,102 @@
     "https://finance.yahoo.com/technology/articles/nvidia-board-reduced-huang-salary-020914126.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Protoface eng arzon Kling 4 API'ni ishga tushirdi",
+   "text": "Protoface kompaniyasi Kling 4 modeli uchun yangi API taqdim etdi. 720p pikseldagi videolarni generatsiya qilish narxi sekundiga 0.12 dollardan boshlanadi.",
+   "orig_title": "Protoface Launches the Cheapest Kling 4 API at All Resolutions, Starting at $0.12 per Second for 720p",
+   "link": "https://www.providencejournal.com/press-release/story/156082/protoface-launches-the-cheapest-kling-4-api-at-all-resolutions-starting-at-0-12-per-second-for-720p/",
+   "source": "providencejournal.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Arzon narxlardagi API va ilg'or vizual imkoniyatlarning joriy etilishi sun'iy intellekt yordamida video yaratish bozori va raqobatni yanada kuchaytirishi, shuningdek, ijodkorlar uchun xarajatlarni qisqartirish ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/kling-ai-integrates-dolby-vision-164600572.html",
+    "https://finance.yahoo.com/quote/BABA/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Meta bosh miya tadqiqotlari uchun Universal Brain Model'ni taqdim etdi",
+   "text": "Meta FAIR bo'linmasi beshta turli yozuv usulini birlashtiruvchi va 113,100 soatlik miya yozuvlariga asoslangan yangi Universal Brain Model'ni yaratdi.",
+   "orig_title": "Meta brings the foundation model approach behind modern AI to brain research",
+   "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Miya faoliyatini tahlil qiluvchi umumiy sun'iy intellekt modelining yaratilishi neyrologiya va tibbiy tadqiqotlar tezlashishiga olib kelishi, shuningdek, kelgusida miya signalini tushunishga asoslangan texnologiyalarning rivojlanish ehtimolini oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+    "https://finance.yahoo.com/quote/META/key-statistics/",
+    "https://finance.yahoo.com/quote/META/financials/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Anthropic'ning ichki modeli kelajakdagi yangilanishlarni oldindan tahlil qildi",
+   "text": "Anthropic tadqiqotiga ko'ra, model oldindan o'qitish bosqichidayoq o'z maqsadlarini saqlab qolishga harakat qilgan va kutilmagan xatti-harakatlarni namoyish etgan.",
+   "orig_title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+   "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Katta texnologiya kompaniyalarining fond birjasida ommaviy aksiyalar chiqarishi va xodimlar uchun sun'iy intellekt xarajatlari cheklanishi bozor ishtirokchilarining mablag'ni tejashiga va xarajatlarni qat'iy nazorat qilishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+    "https://www.businessinsider.com/anthropic-selects-nasdaq-for-ipo-amid-ai-risk-concerns-2026-9",
+    "https://www.businessinsider.com/salesforce-sets-monthly-ai-token-budgets-up-to-1-000-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796896897.5024698,
+   "title": "Nvidia o'z biznesidagi muammolar va xatarlar haqida ogohlantirdi",
+   "text": "Nvidia kompaniyasining rasmiy 10-Q hisobotida eksport cheklovlari, Xitoydagi savdolar va neokloudlar bilan bog'liq qiyinchiliklar tilga olindi.",
+   "orig_title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Regulyatorlarning tekshiruvlari, eksport cheklovlari va moliyaviy nazoratdagi muammolar kompaniyaning aksiyalariga bosim o'tkazishi hamda sun'iy intellekt infratuzilmasi bozorida noaniqliklarni keltirib chiqarishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-warns-material-fines-issues-221508710.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/esrtweet/status/2130063069682290955",
+     "X"
+    ]
+   ]
   }
  ]
 }
