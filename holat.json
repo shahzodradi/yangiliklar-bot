@@ -416,7 +416,7 @@
   "https://www.wired.com/story/flora-ai-ivy-agent/": 1796918515.2167997,
   "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": 1796918515.2167997
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
   {
    "t": 1796583720.5778008,
