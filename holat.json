@@ -401,20 +401,16 @@
   "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/": 1796843028.2155142,
   "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": 1796843028.2155142,
   "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/": 1796875274.474143,
-  "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": 1796875274.474143
+  "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": 1796875274.474143,
+  "https://daryo.uz/2026/12/10/tashabbusli-byudjetga-2027-yildan-suniy-intellekt-joriy-etilishi-rejalashtirilmoqda/": 1796879016.6523564,
+  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": 1796879016.6523564,
+  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796879016.6523564,
+  "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/": 1796879016.6523564,
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": 1796879016.6523564,
+  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": 1796879016.6523564
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796533336.5270545,
-   "title": "Kenny Beats Challenges Suno CEO to a Fight",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796533336.5270545,
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "soha": "AI"
-  },
   {
    "t": 1796547847.8762934,
    "title": "A year ago, AI could not speak Uzbek — about Kotib AI, the startup whose founder met the President",
@@ -1169,6 +1165,36 @@
    "t": 1796875274.474143,
    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
    "soha": "AI"
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Tashabbusli byudjetga 2027-yildan sun’iy intellekt joriy etilishi rejalashtirilmoqda",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "soha": "AI"
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "soha": "AI"
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "soha": "AI"
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "soha": "AI"
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1176,146 +1202,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796702486.538891,
-   "title": "Alibaba’dan yangi HappyWan video modeli",
-   "text": "Alibaba kompaniyasi Wan 4.0 nomi bilan ham tanilgan HappyWan AI video modelini taqdim etdi, u bir urinishda ovoz bilan 45 soniyagacha video yaratadi.",
-   "orig_title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
-   "link": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
-   "source": "thenextweb.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish bozorida raqobat yanada kuchayishi va Xitoy kompaniyalarining mavqei mustahkamlanishi mumkin. Foydalanuvchilar uchun esa uzoqroq va yuqori sifatli videolarni qulay shartlarda yaratish imkoniyati kengayishi ehtimoli bor.",
-   "image": "https://media.thenextweb.com/2026/10/alibaba-logo-screen.jpg",
-   "domains": [
-    "thenextweb.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
-    "https://techcrunch.com/2025/04/03/teen-with-4-0-gpa-who-built-the-viral-cal-ai-app-was-rejected-by-15-top-universities/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796702486.538891,
-   "title": "Suno CEO YouTube ning AI qo'shiqlar siyosatini qo'llab-quvvatladi",
-   "text": "Suno rahbari Mikey Shulman YouTube va Tidal platformalarining to'liq sun'iy intellekt tomonidan yaratilgan qo'shiqlarni monetizatsiyadan chiqarish qarorini ma'qulladi.",
-   "orig_title": "Suno CEO Agrees With YouTube’s Call to Cut Pay for Fully AI-Generated Songs: ‘Demonetizing Low-Intent Music Is Good’",
-   "link": "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
-   "source": "billboard.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "To'liq sun'iy intellekt yordamida yaratilgan past sifatli musiqa kontenti kamayishi va musiqiy platformalarda inson ijodiga asoslangan asarlar ustuvor bo'lishi mumkin. Bu holat ijodkorlar huquqlarini himoya qilish va striming xizmatlarida monetizatsiya qoidalarining o'zgarishiga olib kelishi ehtimoli bor.",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/01/feature-mikey-shulman-suno-billboard-2026-bb1-simon-simard-1-1800_2ecee0.jpg?w=1024",
-   "domains": [
-    "billboard.com",
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.billboard.com/pro/suno-ceo-agrees-with-youtube-cutting-pay-for-fully-ai-songs/",
-    "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
-    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "Alibaba HappyWan AI video modeli taqdim etildi",
-   "text": "Alibaba kompaniyasi 45 soniyagacha bo'lgan videolarni bir urinishda yaratish imkonini beruvchi yangi HappyWan AI video modelini e'lon qildi.",
-   "orig_title": "Alibaba’s HappyWan generates 45-second AI videos in a single pass",
-   "link": "https://www.msn.com/en-us/technology/tech-companies/alibaba-s-happywan-generates-45-second-ai-videos-in-a-single-pass/ar-AA2j3jKU",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt orqali to'liq metrajli video va roliklar yaratish vaqti sezilarli darajada qisqarishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
-    "https://www.wired.com/tag/model-behavior/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "Suno yangi ijodiy tamoyillar va nishonlarni joriy qilmoqda",
-   "text": "AI musiqa platformasi Suno inson ishtirokini ko'rsatuvchi maxsus nishonlar va shaxsiy qo'shiq izohlarini ishga tushirishini bildirdi.",
-   "orig_title": "AI music company Suno is introducing “principles” about “AI, human creativity, and monetization.”",
-   "link": "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
-   "source": "theverge.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqa bozorida inson ijodi va sun'iy intellekt mahsullari o'rtasidagi raqobat kuchayishi hamda mualliflik huquqi masalalari keskinlashishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-   "domains": [
-    "theverge.com",
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization",
-    "https://www.yahoo.com/entertainment/music/articles/suno-bonanza-making-ai-generated-052932187.html",
-    "https://www.theguardian.com/music/2026/jan/19/ai-music-company-mikey-shulman-suna"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "Fal platformasida Alibaba HappyWan modeli ishga tushirildi",
-   "text": "Fal.ai platformasi foydalanuvchilar uchun Alibaba kompaniyasining eng yangi HappyWan video generatsiya modelini taqdim etdi.",
-   "orig_title": "fal Launches Alibaba's HappyWan AI Video Model",
-   "link": "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kontent yaratuvchilar uchun video tayyorlash xarajatlari kamayib, yuqori sifatli vizual mahsulotlar oqimi ko'payishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/88ad55a0fb910948b9203ab828a799b5fc2488c236abcaf169a9af4f5b7874b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F5767c29ffd31f3e25ac43313555524b8.jpg",
-   "domains": [
-    "finance.yahoo.com",
-    "wired.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
-    "https://www.wired.com/tag/model-behavior/",
-    "https://www.theverge.com/news/655230/adobe-ai-firefly-image-model-4-availability"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "Viktor startapi 100 million dollar investitsiya jalb qildi",
-   "text": "Sun'iy intellekt xodimlarini yaratuvchi Viktor startapi 2 milliard dollarlik bahokorlik bilan 100 million dollarlik Series B investitsiyasini yopdi.",
-   "orig_title": "AI employee startup Viktor bags $100M in fresh funding",
-   "link": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
-   "source": "siliconangle.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyalarning kundalik operatsion jarayonlarini avtomatlashtirish darajasi oshib, ishchi kuchi va xodimlar tuzilmasiga bo'lgan talab o'zgarishi mumkin.",
-   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-08-06-14-34.png",
-   "domains": [
-    "siliconangle.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/",
-    "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
-    "https://finance.yahoo.com/personal-finance/banking/article/equifaxs-100m-settlement-over-credit-score-errors-claims-are-due-dec-28-204632541.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796709693.5404356,
    "title": "Suno yangi maxsus nishonlar yordamida inson ishtirokini ko'rsatishga ruxsat beradi",
@@ -3596,6 +3482,102 @@
     "https://finance.yahoo.com/healthcare/articles/multiply-labs-raises-75-million-182600943.html",
     "https://finance.yahoo.com/healthcare/articles/novo-nordisk-cpse-novo-b-210847390.html"
    ],
+   "videos": []
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Tashabbusli budjetga 2027-yildan sun’iy intellekt joriy etiladi",
+   "text": "Iqtisodiyot va moliya vazirligi e’lon qilgan “Fuqarolar uchun budjet” loyihasiga ko‘ra, 2027-yildan boshlab Tashabbusli budjet jarayonlariga sun’iy intellekt texnologiyalari tatbiq etilishi rejalashtirilmoqda.",
+   "orig_title": "Tashabbusli byudjetga 2027-yildan sun’iy intellekt joriy etilishi rejalashtirilmoqda",
+   "link": "https://daryo.uz/2026/12/10/tashabbusli-byudjetga-2027-yildan-suniy-intellekt-joriy-etilishi-rejalashtirilmoqda/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://gocdn.daryo.uz/large/2026/12/10/ff14d8eb0c311165f7fb3ede2dcdadac1637c5512954d002fbe7a360c330e007.webp",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Markaziy razvedka boshqarmasi AI kompaniyalariga maxfiy ma’lumotlarni taqdim etmoqda",
+   "text": "AQSH Markaziy razvedka boshqarmasi (CIA) o‘z tarixida ilk bor Xitoyning AI sohasidagi tadqiqotlariga oid maxfiy razvedka ma’lumotlarini OpenAI, Anthropic va Google kabi yetakchi xususiy kompaniyalar bilan bo‘lishmoqda.",
+   "orig_title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "OpenAI zo‘ravonlik xavfi bo‘lgan suhbatlarni to‘xtatish choralarini kiritdi",
+   "text": "OpenAI Moonshot bilan hamkorlikda ChatGPT'da zo‘ravonlik xavfi aniqlanganda avtomatik ogohlantirish berish, muloqotni yakunlash va hisobni vaqtincha muzlatish kabi xavfsizlik cheklovlarini joriy etdi.",
+   "orig_title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Anthropic Claude uchun ommaviy va jamoaviy Artifacts sahifasini ochdi",
+   "text": "Anthropic Claude platformasida yangi qidiruv sahifasini ishga tushirdi. Bu orqali foydalanuvchilar hamkasblari yaratgan yoki saralangan ommaviy Artifacts ishlanmalarini ko‘rishlari va o‘rganishlari mumkin bo‘ladi.",
+   "orig_title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "Google AI Ultra obunachilari uchun dasturlash agentlarini uladi",
+   "text": "Google AI Ultra foydalanuvchilari Gemini 4 modelidan to‘g‘ridan to‘g‘ri Vercel fx, Hermes Agent, OpenCode kabi hamkor kod yozish agentlarida foydalanish imkoniyatini taqdim etdi.",
+   "orig_title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": null,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1796879016.6523564,
+   "title": "World Mechanics robotlar sun’iy intellektini o‘rganish uchun 30 mln dollar jalb qildi",
+   "text": "World Mechanics neolaboratoriyasi 30 million dollar investitsiya jalb qildi. Startap generativ sun’iy intellekt va neyrotarmoqlar jismoniy olamni qanday idrok etishini chuqur tahlil qilish bilan shug‘ullanadi.",
+   "orig_title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
