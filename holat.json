@@ -418,20 +418,14 @@
   "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/": 1796896897.5024698,
   "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": 1796896897.5024698,
   "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": 1796896897.5024698,
-  "https://www.devdiscourse.com/article/business/4019366-escape-velocity-20-evocs-engages-250-builders-in-agentic-ai-hackathon-at-abes-engineering-college": 1796904090.5175936
+  "https://www.devdiscourse.com/article/business/4019366-escape-velocity-20-evocs-engages-250-builders-in-agentic-ai-hackathon-at-abes-engineering-college": 1796904090.5175936,
+  "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/": 1796907774.6815016,
+  "https://www.detroitnews.com/press-release/story/209653/microters-llc-releases-movids-an-ai-motion-graphics-video-generator-on-web-android-and-windows/": 1796907774.6815016,
+  "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/": 1796907774.6815016,
+  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/": 1796907774.6815016
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796558504.175552,
-   "title": "Uzbekistan integrates mandatory AI training into national school curriculum starting next term",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796558504.175552,
-   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796562345.0612688,
    "title": "AI models may be building Plato's vision of one shared factual world",
@@ -1261,6 +1255,26 @@
    "t": 1796904090.5175936,
    "title": "Escape Velocity 2.0: EVOCS Engages 250+ Builders in Agentic AI Hackathon at ABES Engineering College",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Bryus Lining qizi otasining obrazini sun’iy intelekt yordamida qayta yaratmoqchi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Microters LLC Releases MoVids, an AI Motion Graphics Video Generator, on Web, Android, and Windows",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+   "soha": "AI"
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1268,75 +1282,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796731294.5878675,
-   "title": "New York Times sues SpaceX over Grok copyright",
-   "text": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
-   "orig_title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mulk huquqi va mualliflik huquqini buzish bo'yicha bunday yirik da'volar sun'iy intellekt kompaniyalarining xarajatlarini keskin oshirishi hamda ularni nashriyotlar bilan litsenziyalash shartnomalarini tuzishga majbur qilishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0%2C10.726602525648%2C100%2C78.546794948703&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "https://www.yahoo.com/news/us/articles/york-times-sues-elon-musk-100016444.html",
-    "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796731294.5878675,
-   "title": "China Mobile Migu Music launches Guofeng AI model",
-   "text": "China Mobile's Migu Music has launched a new AI model for Chinese Guofeng music, claiming it outperforms Google's Lyria.",
-   "orig_title": "China Mobile’s Migu Music launches AI model for Chinese ‘Guofeng’ music, says it beats Google’s Lyria",
-   "link": "https://www.musicbusinessworldwide.com/china-mobiles-migu-music-launches-ai-model-for-chinese-guofeng-music-says-it-beats-googles-lyria/",
-   "source": "musicbusinessworldwide.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqiy sun'iy intellekt modellarining o'zaro raqobatlashuvi foydalanuvchilarga sifatliroq va uzoqroq treklar yaratish imkonini berib, sun'iy intellekt orqali yaratilgan kontentni aniqlash vositalariga talabni kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2025/05/20/google-brings-a-music-generating-ai-model-to-its-api-with-lyria-realtime/",
-    "https://techcrunch.com/2026/03/25/google-launches-lyria-3-pro-music-generation-model/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796731294.5878675,
-   "title": "Google Cloud lists unannounced Nano Banana 3 model",
-   "text": "Google Cloud quota and SKU pages listed the unannounced Nano Banana 3 image model ahead of any official release or pricing confirmation.",
-   "orig_title": "Google Cloud Lists Nano Banana 3 Before an Official Announcement",
-   "link": "https://www.tokenpost.com/news/technology/71113",
-   "source": "tokenpost.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Modelning rasmiy e'londan oldin bulutli platformalarda paydo bo'lishi dasturchilar va foydalanuvchilar orasida tezkor qiziqish uyg'otib, tez orada yangi tasvir yaratish imkoniyatlarining taqdim etilishiga olib kelishi mumkin.",
-   "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/936c7a5a92f83dcd3f0d3c2640524c2df5828225f973c1f9407adc9ef0665fbc.webp",
-   "domains": [
-    "tokenpost.com",
-    "markets.businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.tokenpost.com/news/technology/71113",
-    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889",
-    "https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796738520.2578995,
    "title": "Anthropic AI agentlarni ishlab chiqarishga joriy etish bo'yicha qo'llanma chiqardi",
@@ -3602,6 +3547,98 @@
     "https://www.devdiscourse.com/article/business/4019366-escape-velocity-20-evocs-engages-250-builders-in-agentic-ai-hackathon-at-abes-engineering-college",
     "https://finance.yahoo.com/news/google-gemini-2-0-agentic-221700008.html",
     "https://finance.yahoo.com/news/anytime-ai-launches-2-0-124700364.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Bryus Lining qizi otasining obrazini sun’iy intellekt yordamida qayta yaratmoqchi",
+   "text": "Xitoylik rejissyor U Bay ham ishtirok etayotgan ushbu loyihaning syujeti odatiy qoliplardan farq qilishi aytilmoqda.",
+   "orig_title": "Bryus Lining qizi otasining obrazini sun’iy intelekt yordamida qayta yaratmoqchi",
+   "link": "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Marhum san’atkorlarning obrazini sun’iy intellekt yordamida qayta yaratish amaliyoti kengayishi va intellektual mulk hamda merosni huquqiy himoya qilish masalalari yanada keskinlashishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/10/6f881035622eec9cd5c5adcef1744b59109cf71e7511b7e3ee7593b5639e50fb.webp",
+   "domains": [
+    "daryo.uz",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/",
+    "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Microters MoVids nomli AI video generatorini taqdim etdi",
+   "text": "Yangi vosita mavzu, ssenariy yoki veb-havolani 1080p animatsion video, ovoz va subtitrlarga aylantiradi.",
+   "orig_title": "Microters LLC Releases MoVids, an AI Motion Graphics Video Generator, on Web, Android, and Windows",
+   "link": "https://www.detroitnews.com/press-release/story/209653/microters-llc-releases-movids-an-ai-motion-graphics-video-generator-on-web-android-and-windows/",
+   "source": "detroitnews.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Strinming platformalarida kontent almashinuvi tezlashishi va raqamli video xizmatlar bozorida raqobat yanada kuchayishi mumkin.",
+   "image": null,
+   "domains": [
+    "cnbc.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.cnbc.com/news-videos/",
+    "https://www.yahoo.com/entertainment/movies/articles/5-best-prime-video-movies-080000656.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Shveytsariyalik startap 50 ming neyrotarmoq asosida yagona AI model yaratdi",
+   "text": "Weight Space Labs kompaniyasi model hajmini ikki baravar qisqartiruvchi va o‘qitishni tezlashtiruvchi Theta modelini taqdim etdi.",
+   "orig_title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+   "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt modellarini o‘qitish tezligi keskin oshib, hisoblash resurslariga bo‘lgan talab kamayishi va kosmik ma’lumotlar markazlari bozori rivojlanishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+    "https://www.yahoo.com/news/science/articles/released-lab-hatched-turtle-weighing-154300233.html",
+    "https://finance.yahoo.com/news/nvidia-debuts-supercomputer-space-data-100353907.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796907774.6815016,
+   "title": "Conduct kompaniyasining qiymati 1.35 milliard dollarga yetdi",
+   "text": "Korxonalar uchun AI dasturiy ta'minotini modernizatsiya qilishga investitsiyalar oshishi natijasida kompaniya qiymati keskin o'sdi.",
+   "orig_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Korxonalarning eskirgan dasturiy ta’minotini yangilash jarayonlari tezlashishi va sun’iy intellektga asoslangan tahliliy vositalar bozori sezilarli darajada kengayishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "markets.businessinsider.com",
+    "markets.ft.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "https://markets.businessinsider.com/news-release/2026/12/08/3417394/28124/en/wealth-management-ai-market-forecast-to-grow-from-5-38-billion-2026-to-14-12-billion-by-2030-profiling-j-p-morgan-bnp-paribas-ibm-morgan-stanley-21-other-key-players-kry94b",
+    "https://markets.ft.com/data/announce/full?dockey=600-202612070850DGAP____CORPNEWS_corporate_2448422_en-1"
    ],
    "videos": []
   }
