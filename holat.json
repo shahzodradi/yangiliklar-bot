@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/": 1796061693.1229384,
-  "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": 1796061693.1229384,
-  "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": 1796061693.1229384,
-  "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/": 1796061693.1229384,
-  "https://www.msn.com/en-us/money/general/startup-founded-by-music-biz-veterans-proposes-new-ai-licensing-model/ar-AA2iyE8t": 1796061693.1229384,
-  "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-discuss-digitalisation-of-consular-services/": 1796065387.5494828,
-  "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/": 1796065387.5494828,
-  "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/": 1796065387.5494828,
-  "https://openai.com/business/customer-stories/netomi-2026": 1796065387.5494828,
   "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/": 1796094284.5835202,
   "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/": 1796094284.5835202,
   "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/": 1796094284.5835202,
@@ -412,15 +403,15 @@
   "https://www.i-scoop.eu/ideogram-4-6-dev/": 1796925675.1601858,
   "https://www.msn.com/en-us/money/general/michael-burry-defends-adobe-even-as-he-admits-to-creating-ai-images-with-ease/ar-AA2jhNhC": 1796925675.1601858,
   "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/": 1796925675.1601858,
-  "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794": 1796925675.1601858
+  "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794": 1796925675.1601858,
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": 1796929582.9457648,
+  "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": 1796929582.9457648,
+  "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/": 1796929582.9457648,
+  "https://openai.com/index/investing-in-san-francisco-housing": 1796929582.9457648,
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/": 1796929582.9457648
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796583720.5778008,
-   "title": "“AI bilan biznes: ishonch chegarasi qayerda?” ma’ruzasi",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796612743.9803507,
    "title": "Apple could build an App Store for AI agents",
@@ -1290,6 +1281,31 @@
    "t": 1796925675.1601858,
    "title": "Getty Images loses UK appeal in copyright dispute with Stability AI",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "New updates to SynthID Detector",
+   "soha": "AI"
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "soha": "AI"
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "soha": "AI"
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Investing in San Francisco",
+   "soha": "AI"
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1297,114 +1313,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796752926.7499077,
-   "title": "O'zbekiston soliq idorasi Yaponiya tajribasini o'rganmoqda",
-   "text": "O'zbekiston Soliq qo'mitasi delegatsiyasi raqamlashtirish va soliq ma'muriyatchiligida sun'iy intellektni qo'llash tajribasini o'rganish uchun Yaponiyaga tashrif buyurdi.",
-   "orig_title": "Налоговый комитет Узбекистана изучает применение ИИ в Японии",
-   "link": "https://www.uzdaily.uz/ru/nalogovyi-komitet-uzbekistana-izuchaet-primenenie-ii-v-iaponii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu tashrif soliq ma'muriyatchiligini raqamlashtirish jarayonini tezlashtirishi, sun'iy intellekt texnologiyalarini amaliyotga joriy etish orqali idora xodimlarining salohiyatini oshirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/a8/7c/a87caf5e-4114-4bb1-bc45-dd177f863605/nalogjapanai0812_20261208080319.webp",
-   "domains": [
-    "uzdaily.uz",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/nalogovyi-komitet-uzbekistana-izuchaet-primenenie-ii-v-iaponii/",
-    "https://www.cnbc.com/select/best-tax-relief/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Google Nano Banana 3 AI rasm generatori taqdim etildi",
-   "text": "Google o'zining yangi Nano Banana 3 rasm modelini e'lon qildi. Model qatlamli tahrirlash, shaffof fonlar va maxsus uslublarni qo'llab-quvvatlaydi.",
-   "orig_title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "source": "The Verge AI",
-   "soha": "AI rasm",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bozorda sifatli vizual kontent yaratish imkoniyatlari kengayishi, sun'iy intellektga asoslangan tasvir generatorlari orasidagi raqobat yanada kuchayishi va reklama beruvchilar uchun xarajatlar qisqarishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&strip=all&crop=0%2C2.5648728292278%2C100%2C94.870254341544&w=1200",
-   "domains": [
-    "theverge.com",
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Canva platformasi uchun yangi Cora AI agentini chiqardi",
-   "text": "Canva o'zining butun platformasi bo'ylab dizayn yaratishga qodir bo'lgan Cora nomli yangi sun'iy intellekt agentini taqdim etdi.",
-   "orig_title": "Canva’s new AI agent can design across its entire platform",
-   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt vositalarining imkoniyatlari kengayib, foydalanuvchilarga bir nechta bosqichli murakkab dizayn vazifalarini avtomatlashtirish va platformalararo samarali ishlash imkonini berishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "domains": [
-    "theverge.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "https://www.businessinsider.com/biggest-ai-deals-acquisitions-of-the-year-2025-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Pokémon Go yaratuvchilari Vega 3D xaritalash modelini yaratdi",
-   "text": "Niantic Spatial fotosuratlar va sensor ma'lumotlarini 3D xaritaga aylantiruvchi Vega sun'iy intellekt modelini taqdim etdi.",
-   "orig_title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "source": "MIT Tech Review",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sanoat infratuzilmasi, qurilish maydonchalari va ma'lumotlar markazlarini uch o'lchamli xaritaga tushirish jarayoni sezilarli darajada tezlashib, robototexnika va navigatsiya tizimlari rivojlanishiga ijobiy ta'sir ko'rsatishi mumkin.",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
-   "domains": [
-    "technologyreview.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "https://www.yahoo.com/news/us/articles/las-vegas-man-gets-12-102851618.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Suno foydalanuvchilari kompaniyaning qaroridan norozi bo'ldi",
-   "text": "Suno rahbariyati YouTube'ning sun'iy intellekt musiqa taqiqini qo'llab-quvvatlagach, foydalanuvchilar tomonidan keskin tanqidlarga uchradi.",
-   "orig_title": "Suno sparks user backlash after app says it supports YouTube’s AI music ban",
-   "link": "https://www.msn.com/en-us/entertainment/music/suno-sparks-user-backlash-after-app-says-it-supports-youtube-s-ai-music-ban/ar-AA2j71iS",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Striming platformalarining sun'iy intellekt musiqasiga qarshi keskin choralari kontent yaratuvchilar va platformalar o'rtasidagi munosabatlarga ta'sir ko'rsatib, mualliflik huquqini himoya qilish siyosatini kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
-   ],
-   "videos": []
-  },
   {
    "t": 1796756783.8251207,
    "title": "Google Nano Banana 3 rasm modelini rasman taqdim etdi",
@@ -3620,6 +3528,121 @@
     "https://sports.yahoo.com/articles/f1-officials-increase-punishment-appeal-111332622.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Google SynthID Detector yangilandi va Verify AI API taqdim etildi",
+   "text": "Google sun'iy intellekt kontentini aniqlovchi SynthID tizimini yangiladi: u C2PA Content Credentials standartini tekshirishni boshladi va yangi Verify AI API ishga tushirildi.",
+   "orig_title": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Foydalanuvchilar brauzer va qidiruv tizimining o‘zidayoq deepfeyklarni tezkor aniqlash imkoniga ega bo‘ladi. Bu kontent ishonchliligini oshirib, sun’iy intellekt vositalaridan suiiste’molliklarni kamaytirishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+   "domains": [
+    "blog.google",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "https://www.theverge.com/tech/933424/google-synthid-c2pa-content-credentials-expansion"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Chrome brauzeridagi Gemini avtomatik ko‘nikmalarni qo‘llash imkoniyatiga ega bo‘ldi",
+   "text": "Chrome brauzeridagi Gemini foydalanuvchi ko‘rsatmalari va fayllari asosida avtomatik ravishda saqlangan AI ko‘nikmalarini ishlatish funksiyasini qo‘shdi.",
+   "orig_title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Chrome foydalanuvchilarining kundalik ish jarayonlari va takrorlanuvchi vazifalari sezilarli darajada avtomatlashadi. Bu brauzerlararo raqobatni kuchaytirib, boshqa kompaniyalarni ham agent funksiyalarini kiritishga undashi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "https://www.wired.com/story/how-to-use-google-chrome-ai-powered-skills/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "Meta Muse AI agenti Adobe va HubSpot bilan integratsiyalandi",
+   "text": "Meta o‘zining Muse AI agentini Adobe, Airtable, HubSpot, Xero va Zendesk kabi ommabop biznes platformalari bilan integratsiya qildi.",
+   "orig_title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kichik bizneslar bir nechta xizmatlardagi ma’lumotlarni bitta AI orqali boshqarish imkoniga ega bo‘ladi. Bu Meta One obunalarining jozibadorligini oshirib, korporativ AI bozorida raqobatni kuchaytirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "OpenAI San-Fransisko uy-joy fondiga 100 million dollar ajratmoqda",
+   "text": "OpenAI San-Fransiskodagi to‘xtab qolgan uy-joy loyihalarini qo‘llab-quvvatlash uchun Housing Accelerator Fund fondiga 100 million dollargacha qarz ajratishini ma'lum qildi.",
+   "orig_title": "Investing in San Francisco",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Mablag‘ yetishmovchiligi sabab to‘xtab qolgan 2 500 tagacha uy-joy qurilishi qayta tiklanishi mumkin. Bu San-Fransiskoda yuqori ijara narxlari va uy-joy tanqisligi bosimini qisman yengillashtirishga yordam beradi.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://finance.yahoo.com/real-estate/articles/openai-anthropic-seed-240m-san-171618012.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796929582.9457648,
+   "title": "AQShda AI ma'lumot markazlari qurilishiga moratoriy qo‘yish taklif qilindi",
+   "text": "AQSh senatori Josh Hawley sun'iy intellekt ma'lumotlar markazlari qurilishiga vaqtinchalik moratoriy joriy etish to‘g‘risidagi qonun loyihasini taqdim etdi.",
+   "orig_title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Qonun loyihasi qabul qilinsa, yangi data-markazlar qurilishi to‘xtab, AI infratuzilmasini kengaytirish sekinlashishi mumkin. Bu texnologiya gigantlarining energiya va yer uchun xarajatlarini keskin oshirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "https://www.yahoo.com/news/politics/articles/gop-senator-proposes-1-data-194422230.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/DarioAmodei/status/2130409054237298715",
+     "X"
+    ]
+   ]
   }
  ]
 }
