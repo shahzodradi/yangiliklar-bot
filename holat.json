@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/": 1796058172.715093,
-  "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/": 1796058172.715093,
-  "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/": 1796058172.715093,
-  "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/": 1796058172.715093,
-  "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/": 1796058172.715093,
-  "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html": 1796058172.715093,
   "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/": 1796061693.1229384,
   "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": 1796061693.1229384,
   "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": 1796061693.1229384,
@@ -414,9 +408,13 @@
   "https://nuz.uz/2026/12/10/v-uzbekistane-iskusstvennyj-intellekt-budet-opredelyat-kakie-semi-nuzhdayutsya-v-soczialnoj-pomoshhi/": 1796918515.2167997,
   "https://daryo.uz/2026/12/10/ozbekistonda-talim-dasturlariga-suniy-intellekt-boyicha-mavzular-kiritilishi-rejalashtirilmoqda/": 1796918515.2167997,
   "https://www.wired.com/story/flora-ai-ivy-agent/": 1796918515.2167997,
-  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": 1796918515.2167997
+  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": 1796918515.2167997,
+  "https://www.i-scoop.eu/ideogram-4-6-dev/": 1796925675.1601858,
+  "https://www.msn.com/en-us/money/general/michael-burry-defends-adobe-even-as-he-admits-to-creating-ai-images-with-ease/ar-AA2jhNhC": 1796925675.1601858,
+  "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/": 1796925675.1601858,
+  "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794": 1796925675.1601858
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
   {
    "t": 1796583720.5778008,
@@ -1272,6 +1270,26 @@
    "t": 1796918515.2167997,
    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
    "soha": "AI"
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Ideogram 4.6 Dev runs a precise image editor on one GPU, but the free licence counts your clients’ revenue too",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Michael Burry defends Adobe — even as he admits to creating AI images with ease",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+   "soha": "AI"
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Getty Images loses UK appeal in copyright dispute with Stability AI",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1279,122 +1297,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796749441.5497694,
-   "title": "O‘zbekiston TURKSAI a'zolariga sun'iy intellekt modeli tashabbusini taklif qildi",
-   "text": "O‘zbekiston Hisob palatasi TURKSAI tashkiloti a'zolariga umumiy sun'iy intellekt modeli, parallel ma'lumotlarni tahlil qilish va raqamli audit laboratoriyasini o‘z ichiga olgan to‘rtta tashabbusni ilgari surdi.",
-   "orig_title": "Uzbekistan proposes four audit initiatives to TURKSAI members",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-proposes-four-audit-initiatives-to-turksai-members/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Raqamli audit va sun'iy intellekt texnologiyalarining joriy etilishi davlat mablag'laridan foydalanish ustidan nazoratni kuchaytirib, huquqbuzarliklarning oldini olish samaradorligini oshirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/3f/8b/3f8bae7b-3526-4faa-a16d-89241a0ef543/hisobpalataturksai0812_20261208115438.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistan-proposes-four-audit-initiatives-to-turksai-members/",
-    "https://finance.yahoo.com/sectors/technology/articles/ai-pioneers-unite-launch-shared-123000500.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "InsMelo AI matn va rasmdan video yaratish funksiyalarini qo‘shdi",
-   "text": "InsMelo AI platformasi foydalanuvchilarga oddiy matnli so‘rovlar va suratlardan qisqa vaqt ichida tayyor videolar yaratish imkonini beruvchi yangi funksiyalarni taqdim etdi.",
-   "orig_title": "InsMelo Adds Text-to-Video and Image-to-Video Features, Turning Simple Prompts and Still Photos into Catchy Videos",
-   "link": "https://www.jsonline.com/press-release/story/277524/insmelo-adds-text-to-video-and-image-to-video-features-turning-simple-prompts-and-still-photos-into-catchy-videos/",
-   "source": "jsonline.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Matn va suratlarni tezda sifatli videoga aylantiruvchi vositalarning paydo bo'lishi kontent yaratish jarayonini soddalashtirib, ijtimoiy tarmoqlar va raqamli marketing bozorida raqobatni yanada kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/news-videos/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "Roblox o‘zining Build sun'iy intellekt o‘yin yaratish vositasini AQShda ishga tushirdi",
-   "text": "Roblox kompaniyasining Build vositasi yordamida 1,3 milliondan ortiq o‘yinchi 300 mingdan ziyod o‘yin yaratishga muvaffaq bo‘ldi va bu xizmat endi AQSh foydalanuvchilari uchun ochildi.",
-   "orig_title": "Roblox brings its AI game creation tool Build to the US",
-   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "O'yin yaratish jarayonining sun'iy intellekt yordamida osonlashishi yangi mualliflar sonini keskin oshirib, platformada raqobatni kuchaytirishi va past sifatli o'yinlar ko'payishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-    "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "Bites sun'iy intellekt yordamida ovqat buyurtma qilish ilovasi uchun 6 million dollar mablag‘ yig‘di",
-   "text": "Grubhub asoschilaridan biri tomonidan tashkil etilgan Bites startapi ChatGPT kabi sun'iy intellekt yordamchilari orqali foydalanuvchilarni to‘g‘ridan-to‘g‘ri restoranlar bilan bog‘lash orqali yetkazib berish bozorini o‘zgartirishni maqsad qilgan.",
-   "orig_title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Vositachilarsiz ishlaydigan sun'iy intellektga asoslangan buyurtma platformalarining kengayishi yetkazib berish xizmatlari komissiyalarini pasaytirib, an'anaviy agregatorlar bozoridagi monopoliyaga putur yetkazishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
-   "domains": [
-    "techcrunch.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-    "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "Genuar tadqiqotchilari sun'iy intellekt yordamida qarishga qarshi dori qidirish jarayonini tezlashtirmoqda",
-   "text": "Garvard genetik olimi David Sinclair laboratoriyasi sun'iy intellekt yordamida bir necha hafta ichida 65 milliard virtual molekulani tekshirib chiqdi, bu esa avvallari o‘nlab yillarni talab qilgan edi.",
-   "orig_title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-   "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "David Sinclair",
-     "lavozim": "genetik",
-     "fikr": "Sun'iy intellekt hujayralarni yoshartiruvchi birikmalarni topish vaqtini keskin qisqartirishi mumkin.",
-     "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt texnologiyalarining tadqiqotlarga tatbiq etilishi qarishga qarshi dorilarni izlash jarayonini tezlashtirib, biotexnologiya bozorida yangi mahsulotlar paydo bo'lishini va investitsiyalar oqimini oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-David-Sinclair-scaled.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-    "https://finance.yahoo.com/quote/DINO/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796752926.7499077,
    "title": "O'zbekiston soliq idorasi Yaponiya tajribasini o'rganmoqda",
@@ -3615,6 +3517,107 @@
     "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
     "https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html",
     "https://www.businessinsider.com/nscale-pauses-anthropic-project-elon-musk-neocloud-financing-warning-2026-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Ideogram 4.6 Dev aniq tasvir muharririni taqdim etdi",
+   "text": "Ideogram 4.6 Dev bitta 24 GB GPU da ishlaydigan va 1 million dollargacha daromadga ega jamoalar uchun bepul bo'lgan aniq tasvir muharririni chiqardi.",
+   "orig_title": "Ideogram 4.6 Dev runs a precise image editor on one GPU, but the free licence counts your clients’ revenue too",
+   "link": "https://www.i-scoop.eu/ideogram-4-6-dev/",
+   "source": "i-scoop.eu",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt va tasvir yaratish bozorida raqobat yanada kuchayishi, yangi modellarning imkoniyatlari kengayishi mumkin.",
+   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/ideogram-4-6-dev-vram-weights.webp",
+   "domains": [
+    "i-scoop.eu",
+    "cnbc.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.i-scoop.eu/ideogram-4-6-dev/",
+    "https://www.cnbc.com/2026/02/17/anthropic-ai-claude-sonnet-4-6-default-free-pro.html",
+    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Maykl Berri Midjourney yordamida rasm yaratishini aytdi",
+   "text": "Taniqli investor Maykl Berri Adobe kompaniyasini qo'llab-quvvatlab, o'zi ham barcha vizual san'at asarlarini Midjourney'da osonlikcha yaratishini tan oldi.",
+   "orig_title": "Michael Burry defends Adobe — even as he admits to creating AI images with ease",
+   "link": "https://www.msn.com/en-us/money/general/michael-burry-defends-adobe-even-as-he-admits-to-creating-ai-images-with-ease/ar-AA2jhNhC",
+   "source": "msn.com",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Michael Burry",
+     "lavozim": "Investor",
+     "fikr": "Nvidia aksiyalarini yaqin orada sotib olmayman, chunki kompaniyada hali yuzaga chiqadigan real muammolar borligidan qo'rqaman.",
+     "url": "https://www.businessinsider.com/michael-burry-nvidia-stock-price-jensen-huang-elon-musk-ai-2026-11",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Nvidia kompaniyasining aksiyalari tushib ketishi va rahbariyatdagi o'zgarishlar sun'iy intellekt bozoriga salbiy ta'sir ko'rsatib, aksiyadorlar xavotirini oshirishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/michael-burry-nvidia-stock-price-jensen-huang-elon-musk-ai-2026-11",
+    "https://www.businessinsider.com/stock-market-plunge-tech-ai-michael-burry-nvda-ant-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Claude yordamida yangi mitti sayyora topildi",
+   "text": "Tadqiqotchi Anthropic kompaniyasining Claude modelidan foydalanib, besh soatdan kamroq vaqt ichida ommaviy astronomiya arxivlaridan mitti sayyora nomzodini aniqladi.",
+   "orig_title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining ilmiy tadqiqotlardagi o'rni ortib, astronomiya sohasida yangi kashfiyotlar qilinishini tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_dwarf_planet.jpg",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+    "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+    "https://www.businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796925675.1601858,
+   "title": "Getty Images Stability AI ustidan shikoyatda yutqazdi",
+   "text": "Sud Getty Images kompaniyasining StableDiffusion rasm generatoriga qarshi ikkilamchi mualliflik huquqi buzilishi da'vosini rad etgan avvalgi qarorini o'z kuchida qoldirdi.",
+   "orig_title": "Getty Images loses UK appeal in copyright dispute with Stability AI",
+   "link": "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
+   "source": "Rasm: AI rasm generator",
+   "soha": "AI rasm",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sud qarori generativ sun'iy intellekt va mualliflik huquqi bo'yicha kelgusidagi bahslarda muhim qonuniy asos bo'lib xizmat qilishi mumkin.",
+   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_f0e44c340147429521ca6594c3a35064.jpg",
+   "domains": [
+    "aa.com.tr",
+    "uk.news.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
+    "https://uk.news.yahoo.com/getty-images-loses-appeal-uk-114548161.html",
+    "https://sports.yahoo.com/articles/f1-officials-increase-punishment-appeal-111332622.html"
    ],
    "videos": []
   }
