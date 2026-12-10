@@ -416,7 +416,9 @@
   "https://daryo.uz/2026/12/09/sherzod-asadov-ozbekiston-mahallalari-uyushmasining-media-markazi-faoliyati-bilan-tanishdi/": 1796889689.204105,
   "https://www.wired.com/story/openai-power-users-water-and-energy-use/": 1796889689.204105,
   "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": 1796889689.204105,
-  "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/": 1796889689.204105
+  "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/": 1796889689.204105,
+  "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v": 1796893356.56811,
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": 1796893356.56811
  },
  "fails": 0,
  "sent": [
@@ -1253,6 +1255,16 @@
   {
    "t": 1796889689.204105,
    "title": "TruthScan Detects AI-generated Images at Scale",
+   "soha": "AI"
+  },
+  {
+   "t": 1796893356.56811,
+   "title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
+   "soha": "AI"
+  },
+  {
+   "t": 1796893356.56811,
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
    "soha": "AI"
   }
  ],
@@ -3580,6 +3592,68 @@
    "urls": [
     "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/",
     "https://www.businessinsider.com/scale-ai-department-of-defense-lawsuit-court-meta-2026-2"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796893356.56811,
+   "title": "Black Forest Labs acquire mimic robotics",
+   "text": "Black Forest Labs acquired mimic robotics to unite frontier AI research and real-world robot deployment, building on their previous collaboration.",
+   "orig_title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
+   "link": "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v",
+   "source": "markets.businessinsider.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mazkur xarid sun'iy intellekt va robototexnika sohalarini o'zaro yaqinlashtirib, umumiy maqsadli robotlarni sanoatda qo'llash imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+   "domains": [
+    "markets.businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v",
+    "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-acquires-mimic-080000529.html",
+    "https://finance.yahoo.com/quote/RKLB/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796893356.56811,
+   "title": "Nvidia reduces CEO Jensen Huang's salary",
+   "text": "Nvidia announced in an 8-K notice that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "orig_title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Daphne W. Yiu",
+     "lavozim": "Lee Kong Chian biznes maktabi professori",
+     "fikr": "Bu qadam inqirozdan keyin ramziy qonuniylikni ta'minlash hamda ishonchni qayta tiklash yo'lidagi dastlabki konstruktiv qadam bo'lishi mumkin.",
+     "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
+     "domain": "bbc.com"
+    },
+    {
+     "kim": "Mak Yuen Teen",
+     "lavozim": "biznes professori",
+     "fikr": "Bunday chora tanqidchilarni tinchlantirishga mo'ljallangan bo'lib, uning boyligiga ega shaxs uchun shaxsiy xatti-harakatiga ta'siri kam bo'lishi mumkin.",
+     "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
+     "domain": "bbc.com"
+    }
+   ],
+   "effect": "Kompaniya rahbariyatining maosh qisqarishi va yuzaga kelgan mojarolar investorlar o'rtasida ishonchsizlikni keltirib chiqarishi hamda kelgusida moliyaviy jarimalarga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "bbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "https://www.bbc.com/news/articles/cw62pd2vdv0go",
+    "https://finance.yahoo.com/technology/articles/nvidia-board-reduced-huang-salary-020914126.html"
    ],
    "videos": []
   }
