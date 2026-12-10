@@ -409,7 +409,10 @@
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": 1796879016.6523564,
   "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": 1796879016.6523564,
   "https://www.desmoinesregister.com/press-release/story/162720/taiwans-mobileheroes-global-competition-winners-announced-seizing-ai-and-next-generation-communications-opportunities/": 1796882469.4996257,
-  "https://www.caixinglobal.com/2026-12-09/alibaba-takes-aim-at-bytedance-with-new-ai-video-model-102513669.html": 1796882469.4996257
+  "https://www.caixinglobal.com/2026-12-09/alibaba-takes-aim-at-bytedance-with-new-ai-video-model-102513669.html": 1796882469.4996257,
+  "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/": 1796886158.1362805,
+  "https://openai.com/index/violence-interventions-in-chatgpt": 1796886158.1362805,
+  "https://openai.com/index/how-much-water-and-electricity-does-ai-use": 1796886158.1362805
  },
  "fails": 0,
  "sent": [
@@ -1207,6 +1210,21 @@
    "t": 1796882469.4996257,
    "title": "Alibaba Takes Aim at ByteDance With New AI Video Model",
    "soha": "AI video"
+  },
+  {
+   "t": 1796886158.1362805,
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "soha": "AI"
+  },
+  {
+   "t": 1796886158.1362805,
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "soha": "AI"
+  },
+  {
+   "t": 1796886158.1362805,
+   "title": "How much water and electricity does AI use?",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1214,228 +1232,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796709693.5404356,
-   "title": "Suno yangi maxsus nishonlar yordamida inson ishtirokini ko'rsatishga ruxsat beradi",
-   "text": "Suno platformasi inson ijodiy ishtirokini tasdiqlovchi maxsus nishonlar va shaxsiy trek izohlarini joriy etishini e'lon qildi.",
-   "orig_title": "AI music platform Suno will let creators show badges to flaunt the human input",
-   "link": "https://www.digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/",
-   "source": "digitaltrends.com",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Musiqa platformalarida inson mehnati va litsenziyalangan ma'lumotlarga ustuvorlik berilishi mualliflik huquqi nizolarini kamaytirishi va ijodkorlar uchun qo'shimcha daromad manbalarini ochishi mumkin.",
-   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/suno-music.jpg?resize=1200%2C630&ssl=1",
-   "domains": [
-    "digitaltrends.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/",
-    "https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyright-suits-pile-up/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796709693.5404356,
-   "title": "YouTube sun’iy intellekt qo‘shiqlariga to‘lov tartibini o‘zgartirmoqda",
-   "text": "Platforma sun’iy intellekt yaratgan musiqalarni cheklash va haqiqiy ijodkorlarning manfaatlarini himoya qilish choralarini kuchaytirmoqda.",
-   "orig_title": "YouTube sun’iy intellekt yordamida yaratilgan qo‘shiqlar uchun to‘lov tartibini o‘zgartirmoqda",
-   "link": "https://daryo.uz/2026/12/08/youtube-suniy-intellekt-yordamida-yaratilgan-qoshiqlar-uchun-tolov-tartibini-ozgartirmoqda/",
-   "source": "daryo.uz",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan musiqalarning obuna daromadidan chetlatilishi va ovozni aniqlash vositalarining joriy etilishi platformalarda mualliflik huquqini buzuvchi kontent ulushini kamaytirishi va haqiqiy ijodkorlarning daromadini oshirishi mumkin.",
-   "image": "https://gocdn.daryo.uz/og/2026/12/08/2f346a873dfc89d888f3eb7bcca554f614f39cbe85c988defc9869931df8654d.webp",
-   "domains": [
-    "daryo.uz",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/08/youtube-suniy-intellekt-yordamida-yaratilgan-qoshiqlar-uchun-tolov-tartibini-ozgartirmoqda/",
-    "https://tech.yahoo.com/ai/articles/youtube-cuts-subscription-royalties-ai-132137703.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796709693.5404356,
-   "title": "Fal platformasida Alibaba kompaniyasining HappyWan modeli chiqdi",
-   "text": "Fal platformasi Alibaba kompaniyasining yangi avlod flagman AI video modeli bo'lgan HappyWan'ni o'z xizmatiga qo'shdi.",
-   "orig_title": "Fal Announces Availability of Alibaba Happywan Ai Video Model",
-   "link": "https://www.marketscreener.com/news/fal-announces-availability-of-alibaba-happywan-ai-video-model-ce7851d3df8df222",
-   "source": "marketscreener.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt video modellarining keng joriy etilishi va infratuzilmaning kengaytirilishi korxonalarning raqamli kontent yaratish xarajatlarini qisqartirishi va bulutli xizmatlar bozorida raqobatni kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/alibaba-launches-wan3-0-ai-131300534.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796709693.5404356,
-   "title": "Suno sun'iy intellekt musiqalari uchun yangi yorliq joriy qilmoqda",
-   "text": "Suno platformasi to'liq sun'iy intellekt yordamida yaratilgan va inson ko'magida yasalgan musiqalarni ajratib turuvchi yangi yorliqni taqdim etadi.",
-   "orig_title": "Suno to introduce new label for AI-generated music to distinguish human-assisted tracks",
-   "link": "https://www.msn.com/en-in/entertainment/music/suno-to-introduce-new-label-for-ai-generated-music-to-distinguish-human-assisted-tracks/ar-AA2j4xFr",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan qo'shiqlarning musiqa chartlarida g'olib chiqishi va mukofot olishi an'anaviy ijodkorlar bilan raqobatda qoidalar va cheklovlarning yanada qat'iylashishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/ai-generated-song-reignites-ai-092430925.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796709693.5404356,
-   "title": "Nvidia va Pekin regulyatorlari o'rtasidagi kelishuv",
-   "text": "DeepSeek ma'lum qilishicha, 2024 yilda ilg'or til modelini o'qitishda Nvidia va Xitoy hukumati o'rtasidagi maxfiy kelishuvdagi texnologiyalardan foydalanilgan.",
-   "orig_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Chiqib ketayotgan kapital va xorijiy soliq qoidalarining o'zgarishi badavlat xitoylik investorlarning mablag'larini AQSh banklariga yo'naltirishi hamda xalqaro soliq va eksport nazorati tizimlariga bosimni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "https://www.cnbc.com/2026/10/23/wealthy-chinese-tax-offshore-trusts-capital-control-.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/karpathy/status/1872362712958906460",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796709693.5404356,
-   "title": "Sans AI shrifti veb-matnlarni AI botlari uchun tushunarsiz qiladi",
-   "text": "RMIT universiteti matnlarni odamlar o'qiy olishi, lekin AI botlari uchun ma'nosiz qilib qo'yadigan Sans AI shriftini ishlab chiqdi.",
-   "orig_title": "Sans AI font turns scraped web text into gibberish for AI bots",
-   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Matnlarni o'qib bo'lmaydigan kodlarga aylantiruvchi shriftlar va vositalarning paydo bo'lishi veb-sahifalarni avtomatlashtirilgan botlar tomonidan yirik miqyosda yig'ilishidan himoya qilishni kuchaytirishi va ma'lumotlar bazalarini shakllantirishda yangi to'siqlarni keltirib chiqarishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
-    "https://finance.yahoo.com/technology/articles/scrape-ly-launches-scraping-platform-172400899.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=Zg4Y4iAKcc4",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796713355.1146107,
-   "title": "Instinct va DoorDash agentlar yordamida yetkazib berish xizmatini boshladi",
-   "text": "Instinct va DoorDash kompaniyalari ovqat buyurtma qilish jarayonini avtomatlashtirish uchun yangi hamkorlikni yo'lga qo'ydi.",
-   "orig_title": "Instinct and DoorDash team up for agent-led deliveries",
-   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Agentlar orqali buyurtma berish xizmatlari foydalanuvchilarning ilovalarni ochish vaqtini qisqartirishi mumkin, biroq hozircha bunday yechimlarga talab yuqori bo'lmasligi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-    "https://finance.yahoo.com/news/amazon-same-day-grocery-delivery-171420562.html",
-    "https://sports.yahoo.com/articles/jameis-winstons-doordash-ad-hilariously-114500466.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/noahrshinn/status/2130037682730590613",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796713355.1146107,
-   "title": "Tadqiqotchilar oldindan o'qitilgan modellarda rasm tahrirlash imkoniyatini ochdi",
-   "text": "Mutaxassislar qo'shimcha sakkiz soatlik mashg'ulot yordamida mavjud AI rasm generatorlariga yangi funksiyalar qo'shishdi.",
-   "orig_title": "Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training",
-   "link": "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/",
-   "source": "unite.ai",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Amrit Jassal",
-     "lavozim": "Bosh texnologiya direktori va hammuassis",
-     "fikr": "Katta tillar modellarining yuqori xarajatlari sababli sun'iy intellekt sanoati ixtisoslashgan kichik modellarga o'tishi kutilmoqda.",
-     "url": "https://www.forbes.com/councils/forbestechcouncil/2025/10/23/unlocking-the-value-of-enterprise-ai-with-small-language-models/",
-     "domain": "forbes.com"
-    }
-   ],
-   "effect": "Oldindan o'qitilgan modellarni qisqa qo'shimcha o'qitish orqali moslashtirish kompaniyalarga noldan model yaratish xarajatlarini sezilarli darajada kamaytirish va sun'iy intellektni joriy etishni tezlashtirish imkonini berishi mumkin.",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/11/any-order-image-generation-hero.png",
-   "domains": [
-    "unite.ai",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/",
-    "https://www.forbes.com/councils/forbestechcouncil/2025/04/28/the-zoo-revolution-why-pretrained-models-are-the-key-to-scalable-edge-ai/",
-    "https://www.forbes.com/councils/forbestechcouncil/2025/10/23/unlocking-the-value-of-enterprise-ai-with-small-language-models/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796713355.1146107,
-   "title": "Burj Khalifa quruvchisi AI agentlari va sud jarayonlari haqida ogohlantirdi",
-   "text": "Emaar asoschisi Mohamed Ali Alabbar ish suhbatlari va mehmonxona ta'mirlarini nazorat qilishda sun'iy intellekt agentlaridan foydalanmoqda.",
-   "orig_title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-   "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kompaniyalar ichki jarayonlarni avtomatlashtirishda sun'iy intellekt agentlaridan foydalanishni kengaytirishi mumkin, biroq xavfsizlik va kiberhujumlar xavfi tufayli yirik dasturchilar javobgarlikka tortilishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-Emaar-scaled.jpg",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-    "https://www.businessinsider.com/walmart-al-slop-bans-stores-policy-2026-9",
-    "https://www.wired.com/author/ali-winston/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796716872.7155917,
    "title": "O‘zbekiston tirk davlatlari uchun yagona sun’iy intellekt audit modelini taklif qildi",
@@ -3634,6 +3430,78 @@
     "https://www.caixinglobal.com/2026-12-09/alibaba-takes-aim-at-bytedance-with-new-ai-video-model-102513669.html",
     "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
     "https://finance.yahoo.com/quote/BABA/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796886158.1362805,
+   "title": "OpenAI's ChatGPT text watermark reliability tested",
+   "text": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited GPT-5.4 samples, but editing words drops the detection rate significantly.",
+   "orig_title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi suv belgilari texnologiyasining mukammal emasligi va uni matnni tahrirlash orqali chetlab o‘tish mumkinligi sun’iy intellekt orqali yaratilgan kontentni aniqlash jarayonini qiyinlashtirishi mumkin. Bu holat ayniqsa Yevropa Ittifoqining qat’iy shartlarini bajarishga intilayotgan kompaniyalar uchun qo‘shimcha qiyinchiliklar tug‘dirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+    "https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/",
+    "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796886158.1362805,
+   "title": "OpenAI and Moonshot partner for violence prevention",
+   "text": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "orig_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yosh foydalanuvchilar va o‘smirlarning qurol-yarog‘ hamda zo‘ravonlikka oid ma’lumotlardan foydalanishini cheklash real hayotdagi xavfsizlik xavflarini kamaytirishga yordam berishi mumkin. Shuningdek, ilg‘or xavfsizlik kalitlarining joriy etilishi foydalanuvchilarning shaxsiy va korporativ ma'lumotlarini ruxsatsiz kirish hamda fisthing hujumlaridan himoya qilish darajasini oshirishi kutilmoqda.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://www.yahoo.com/news/us/articles/openai-limit-weapons-information-teens-173008704.html",
+    "https://techcrunch.com/2026/04/30/openai-announces-new-advanced-security-for-chatgpt-accounts-including-a-partnership-with-yubico/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796886158.1362805,
+   "title": "Research estimates energy and water use of AI queries",
+   "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries, exploring findings and limits.",
+   "orig_title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt so‘rovlarining suv va elektr energiyasi sarfi bo‘yicha batafsil ma’lumotlarning e’lon qilinishi tarmoqdagi energiya taqchilligi va ekologik xavotirlar fonida jamoatchilik va regulyatorlar e’tiborini yanada kuchaytirishi mumkin. Bu esa yirik texnologiya kompaniyalarini energiya samaradorligini oshirish va resurslar sarfini kamaytirish bo‘yicha yangi choralar ko‘rishga undashi ehtimoli bor.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "wired.com",
+    "malaysia.news.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "https://malaysia.news.yahoo.com/openai-reveals-extent-chatgpts-water-013739438.html"
    ],
    "videos": []
   }
