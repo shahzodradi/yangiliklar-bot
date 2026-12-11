@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R": 1796130181.635356,
-  "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/": 1796130181.635356,
-  "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": 1796130181.635356,
   "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/": 1796133712.3403814,
   "https://www.godubai.com/citylife/press_release_page.asp?pr=195338": 1796137362.5589159,
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 1796137362.5589159,
@@ -422,20 +419,16 @@
   "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415": 1796986971.814992,
   "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/": 1796986971.814992,
   "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi": 1796986971.814992,
-  "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial": 1796990479.9761872
+  "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial": 1796990479.9761872,
+  "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/": 1796994272.8398354,
+  "https://www.msn.com/en-xl/entertainment/general/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796994272.8398354,
+  "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/": 1796994272.8398354,
+  "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": 1796994272.8398354,
+  "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": 1796994272.8398354,
+  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": 1796994272.8398354
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796644997.3344731,
-   "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-   "soha": "AI"
-  },
-  {
-   "t": 1796644997.3344731,
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "soha": "AI"
-  },
   {
    "t": 1796652069.5019786,
    "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
@@ -1445,6 +1438,36 @@
    "t": 1796990479.9761872,
    "title": "Call for nominations: 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Nano Banana 3 Reusable Styles Lets You Save Exact Brand Colors",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Director Chu Chang-min joins AI film creation",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "soha": "AI"
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Elizabeth Warren is sharpening her knives for AI industry",
+   "soha": "AI"
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "soha": "AI"
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Nvidia’s stock gives back its Huang bump entirely",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1452,29 +1475,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796817710.6574888,
-   "title": "SPECTER3: Ilmiy qidiruv va patentlar uchun embeddinglar",
-   "text": "Hugging Face ilmiy qidiruv va patentlarni topish jarayonini tezlashtiruvchi SPECTER3 embedding modellarini taqdim etdi.",
-   "orig_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "link": "https://huggingface.co/blog/allenai/specter3",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Ilmiy qidiruv va patentlarni qidirish jarayonlari tezlashishi va yangi modellarning ommalashishi kutilmoqda. Shu bilan birga, sun’iy intellekt platformalarida xavfsizlik choralarini kuchaytirish zarurati ortishi mumkin.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
-   "domains": [
-    "huggingface.co",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/allenai/specter3",
-    "https://techcrunch.com/2024/05/31/hugging-face-says-it-detected-unauthorized-access-to-its-ai-model-hosting-platform/",
-    "https://techcrunch.com/2025/04/14/hugging-face-buys-a-humanoid-robotics-startup/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796821593.601829,
    "title": "Reflection Robotics fizika yo'nalishidagi yangi modeli uchun mablag' yig'di",
@@ -3930,6 +3930,150 @@
     "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial",
     "https://finance.yahoo.com/quote/AIQ/",
     "https://www.yahoo.com/news/us/articles/yale-student-bradenton-wins-prestigious-113023344.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Nano Banana 3 brend ranglarini saqlash imkonini taqdim etdi",
+   "text": "Nano Banana 3 vositasida mos yozuvlar va HEX kodlarini saqlab, bir xil uslubdagi rasmlar yaratish imkoni paydo bo‘ldi.",
+   "orig_title": "Nano Banana 3 Reusable Styles Lets You Save Exact Brand Colors",
+   "link": "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/",
+   "source": "geeky-gadgets.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Brendlar vizual kontent yaratish jarayonini tezlashtirishi, dizaynerlar esa qatlamli SVG va alohida elementlar bilan ishlash orqali marketing kampaniyalarida vaqt va xarajatlarni sezilarli darajada tejashi mumkin.",
+   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/google-gemini-brand-styles.jpg",
+   "domains": [
+    "geeky-gadgets.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/",
+    "https://finance.yahoo.com/news/google-releases-nano-banana-3-092605747.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=RUnmuAvYsqM",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Taniqli rejissyor Chu Chang-min AI film yaratishni o‘rganmoqda",
+   "text": "Koreyalik taniqli rejissyor Chu Chang-min K-Arts universitetida sun’iy intellekt orqali film yaratish kursini tamomladi.",
+   "orig_title": "Director Chu Chang-min joins AI film creation",
+   "link": "https://www.msn.com/en-xl/entertainment/general/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kino sanoatida sun’iy intellekt texnologiyalarining jadal kirib kelishi an’anaviy ijodiy jarayonlarni o‘zgartirishi, ammo tomoshabinlar va soha vakillari orasida inson omiliga bo‘lgan talabni kuchaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/tv/articles/best-bl-dramas-2026-ticket-120000931.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Anthropic ichki Model 7 sababli xavf darajasini oshirdi",
+   "text": "Anthropic kompaniyasi yangi Model 7 xavfsizlik chegarasidan o‘tgani sababli avtonom AI tadqiqotlari xavfini noaniq deb baholadi.",
+   "orig_title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AI modellari o‘zini o‘zi takomillashtira boshlashi xavfsizlik va kiberxavflarni keskin oshirishi, bu esa yetakchi kompaniyalarni keyingi avlod modellarini chiqarishni kechiktirishga majbur qilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png",
+   "domains": [
+    "the-decoder.com",
+    "au.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+    "https://au.finance.yahoo.com/news/anthropic-upgrades-catastrophic-risk-assessment-082913309.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "AQSh senatori AI rahbarlarini jinoiy javobgarlikka tortishni taklif qildi",
+   "text": "Senator Elizabet Uorren AI modellari keltirgan zararlar uchun kompaniya rahbarlari qamoq jazosidan qochib qutulmasligini ta’kidladi.",
+   "orig_title": "Elizabeth Warren is sharpening her knives for AI industry",
+   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AQShda AI sohasini nazorat qiluvchi yangi regulyator paydo bo‘lishi, Nvidia kabi kompaniyalarning eksport amaliyotlari tergov qilinishi va texnologiya rahbarlariga nisbatan qat’iy jazo choralari joriy etilishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "https://finance.yahoo.com/news/elizabeth-warren-alleges-jensen-huangs-223150747.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=qqMsBpEarEA",
+     "YouTube"
+    ],
+    [
+     "https://x.com/mychaelschnell/status/2128586732287205627",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Chamberlain foydalanuvchilar ma’lumotlarida AI o‘qitish qaroridan qaytdi",
+   "text": "Garaj eshiklari ishlab chiqaruvchi Chamberlain kompaniyasi noroziliklardan so‘ng yangi litsenziya shartlarini bekor qildi.",
+   "orig_title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Aqlli uy qurilmalari bozorida foydalanuvchilar maxfiyligi bo‘yicha talablar oshishi, kompaniyalar esa ommaviy noroziliklar sababli AI o‘qitish uchun mijozlar ma’lumotlaridan roziliksiz foydalanishdan tiyilishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "https://tech.yahoo.com/home/articles/chamberlains-terms-claim-permanent-license-043000346.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796994272.8398354,
+   "title": "Nvidia aksiyalari Huang nutqidan keyingi o‘sishni yo‘qotdi",
+   "text": "Jensun Huangning chiqishidan keyingi uch hafta ichida Nvidia aksiyalari avvalgi o‘sish sur’atini butunlay boy berdi.",
+   "orig_title": "Nvidia’s stock gives back its Huang bump entirely",
+   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Siyosiy bosimlar, eksport jarimalari xavfi va sheriklarning moliyaviy muammolari Nvidia aksiyalari beqarorligini kuchaytirishi hamda sun’iy intellekt bozoridagi umumiy investitsion ishtiyoqni susaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-goes-washington-high-stakes-105001014.html"
    ],
    "videos": []
   }
