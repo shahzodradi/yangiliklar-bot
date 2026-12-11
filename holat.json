@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/": 1796094284.5835202,
-  "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/": 1796094284.5835202,
-  "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/": 1796094284.5835202,
-  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/": 1796094284.5835202,
   "https://eagle.mn/r/Y9d2XsHxVY2": 1796097680.7857366,
   "https://gritdaily.com/uzbekistan-ai-talent-us-companies/": 1796097680.7857366,
   "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/": 1796097680.7857366,
@@ -415,30 +411,13 @@
   "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/": 1796958162.247802,
   "https://tokenpost.com/news/technology/72907": 1796958162.247802,
   "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": 1796958162.247802,
-  "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 1796958162.247802
+  "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 1796958162.247802,
+  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": 1796961670.7601652,
+  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": 1796961670.7601652,
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796961670.7601652
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796612743.9803507,
-   "title": "Apple could build an App Store for AI agents",
-   "soha": "AI"
-  },
-  {
-   "t": 1796612743.9803507,
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "soha": "AI"
-  },
-  {
-   "t": 1796612743.9803507,
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "soha": "AI"
-  },
-  {
-   "t": 1796616068.6086125,
-   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-   "soha": "AI"
-  },
   {
    "t": 1796619944.5444248,
    "title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
@@ -1348,6 +1327,21 @@
    "t": 1796958162.247802,
    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
    "soha": "AI"
+  },
+  {
+   "t": 1796961670.7601652,
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "soha": "AI"
+  },
+  {
+   "t": 1796961670.7601652,
+   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796961670.7601652,
+   "title": "Reconstructing molecular structures with AI",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1355,212 +1349,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796785376.2724185,
-   "title": "Farg‘ona viloyati va Bolgariya AI sohasida hamkorlikni muhokama qildi",
-   "text": "Farg‘ona viloyati hokimi Xayrullo Bozorov va Bolgariya vakillari IT hamda sun’iy intellekt sohalarida o‘zaro hamkorlik qilish masalalarini ko‘rib chiqdi.",
-   "orig_title": "Uzbekistan's Fergana, Bulgaria Discuss Cooperation In AI And IT",
-   "link": "https://menafn.com/1112082146/Uzbekistans-Fergana-Bulgaria-Discuss-Cooperation-In-AI-And-IT",
-   "source": "menafn.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "O‘zbekiston va Bolgariya o‘rtasidagi hamkorlik sun’iy intellekt va raqamli iqtisodiyot sohalarida yangi loyihalarni amalga oshirishga hamda IT xizmatlari eksportini oshirishga xizmat qilishi mumkin.",
-   "image": "https://menafn.com/includes/img/logo.jpg",
-   "domains": [
-    "menafn.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://menafn.com/1112082146/Uzbekistans-Fergana-Bulgaria-Discuss-Cooperation-In-AI-And-IT",
-    "https://uk.news.yahoo.com/kazakhstan-boosts-ai-cooperation-russia-184835193.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "Google Nano Banana 3 modelini taqdim etdi",
-   "text": "Google yangi Nano Banana 3 rasm modelini chiqardi. Unda qatlamlar (layers) bilan ishlash, shaffof fon va 8K gacha sifatni oshirish imkoniyatlari mavjud.",
-   "orig_title": "Google launches Nano Banana 3: New features, layer editing, 8K upscaling, and how to try it",
-   "link": "https://english.mathrubhumi.com/technology/google-launches-nano-banana-3-ai-image-model-layer-editing-8k-upscaling-svg-ji5z7ru1",
-   "source": "english.mathrubhumi.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun’iy intellekt orqali tasvir yaratish va tahrirlash jarayoni oddiy grafik dizayn dasturlariga yaqinlashib, foydalanuvchilarga alohida qatlamlar ustida ishlash imkonini berishi kutilmoqda.",
-   "image": "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vna6mczm6n715gu6ri/0/nano-banana-3-png.jpeg?$p=f162f31&f=16%3A9&w=1200&q=1",
-   "domains": [
-    "english.mathrubhumi.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://english.mathrubhumi.com/technology/google-launches-nano-banana-3-ai-image-model-layer-editing-8k-upscaling-svg-ji5z7ru1",
-    "https://tech.yahoo.com/ai/gemini/articles/google-launches-nano-banana-3-194603302.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "AQSh kinoteatrlarida to‘liq AI bilan yaratilgan film namoyishi boshlandi",
-   "text": "To‘liq sun’iy intellekt yordamida yaratilgan Gods Don't Give Gifts to‘liq metrajli filmi AQSh kinoteatrlarida namoyish etila boshladi. Uni 31 kishilik guruh yaratgan.",
-   "orig_title": "First Fully AI Feature Film Hits U.S. Theaters With A Team Of 31 People",
-   "link": "https://www.forbes.com/sites/jonmarkman/2026/12/08/first-fully-ai-feature-film-hits-us-theaters-with-a-team-of-31-people/",
-   "source": "forbes.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Steven Zeitchik",
-     "lavozim": "The Hollywood Reporter texnologiya va siyosat bo‘yicha katta muharriri",
-     "fikr": "I think we're kind of moving a little bit more from the human wielding the tool to maybe the machine driving the train.",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/fully-ai-movie-hits-theaters-020506565.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Kino sanoatida sun’iy intellekt imkoniyatlarining kengayishi xarajatlarni qisqartirib, kamroq odam kuchi bilan film yaratish amaliyotini ommalashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/fully-ai-movie-hits-theaters-020506565.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "Microsoft xavfli AI agentlarni cheklovchi qonunlar qabul qilishga chaqirdi",
-   "text": "Microsoft AI agentlar nazoratdan chiqib, odam tushunmaydigan o‘z tilini yaratayotgani haqida ogohlantirdi va xavfli modellarni zudlik bilan tartibga solishni so‘radi.",
-   "orig_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-   "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt labaratoriyalari faoliyatini qattiq davlat tartibga solish va xavfsizlik cheklovlari joriy etilishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "https://www.yahoo.com/news/science/articles/microsoft-warns-ai-agents-speaking-172128517.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/satyanadella/status/2130308889682063790",
-     "X"
-    ],
-    [
-     "https://x.com/DarioAmodei/status/2129780817027379486",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "Anthropic Claude orqali shifrlash tizimlarini buzishni taqiqladi",
-   "text": "Anthropic AI modellari internetdagi shifrlash tizimlarida zaifliklar topgani sababli Claude yordamida kriptotahlil o‘tkazishni cheklovchi yangi filtrlar kiritdi.",
-   "orig_title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt modellarining shifrlash va matematik muammolarni yechish qobiliyatining oshishi raqamli xavfsizlik sohasida yangi xavotirlarni keltirib chiqarishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/__alpoge__/status/2130080183470411888",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "Concept startapi AI agentlarni o‘rgatish uchun 18 million dollar jalb qildi",
-   "text": "AI agentlarga kompaniya maqsadlari va xodimlik rolini o‘rgatish bilan shug‘ullanuvchi Concept startapi 18 million dollar investitsiya to‘pladi.",
-   "orig_title": "Concept raises $18M to teach AI agents how to be good coworkers",
-   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Korxonalarda sun’iy intellekt agentlarini ishga tushirishda ularga xodim kabi moslashish va vazifalarni tushunish imkonini beruvchi yangi yondashuvlar ommalashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-    "https://finance.yahoo.com/technology/ai/articles/ascerta-raises-18m-help-enterprises-130000701.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "AQSh Adliya vazirligi Megaspeed’ni Nvidia chiplari kontrabandasida aybladi",
-   "text": "AQSh Adliya vazirligi Xitoy kompaniyasi ijrochisining Megaspeed manfaatlari uchun Nvidia'ning kuchli AI chiplarini noqonuniy yo‘l bilan olib kirishdagi ishtirokini fosh etdi.",
-   "orig_title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AQShning eksport qonunlari va chip savdosiga oid tekshiruvlarning kuchayishi texnologiya kompaniyalari faoliyatiga jiddiy ta’sir ko‘rsatishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0%2C10.729595992589%2C100%2C78.540808014822&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "https://www.yahoo.com/news/politics/articles/doj-steps-nvidia-chip-smuggling-003153715.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=D1G7MMopa0Y",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796785376.2724185,
-   "title": "Nothing kompaniyasi AI asosidagi 199 dollarlik Ear Note naushniklarini chiqardi",
-   "text": "Nothing kompaniyasi uchrashuvlarni yozib oluvchi va sun’iy intellekt orqali qaydlar tayyorlovchi 199 dollarlik Ear Note naushniklarini taqdim etdi.",
-   "orig_title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-   "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Mijozlar kundalik ishlatadigan quloqchin shaklidagi sun’iy intellekt qurilmalari orqali uchrashuvlarni yozib olish va tartibga solish qulayligi oshishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-    "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-   ],
-   "videos": [
-    [
-     "https://x.com/nothing/status/2129946332705980723",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796788876.818593,
    "title": "Google Nano Banana 3 modeli taqdim etildi",
@@ -3720,6 +3508,94 @@
     "https://www.yahoo.com/news/politics/articles/massive-failure-jensen-huang-leaves-234331749.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796961670.7601652,
+   "title": "Google ikkita yangi Gemini transkripsiya modelini chiqardi",
+   "text": "Google kompaniyasi Gemini ilovasiga to'g'ridan-to'g'ri integratsiya qilingan Gemini Transcribe Live 1 va Gemini Transcribe 1 modellarini taqdim etdi.",
+   "orig_title": "Google’s new Gemini transcription models are built right into the app",
+   "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Google kompaniyasining yangi transkripsiya modellari ovozli xizmatlar va videolarni qayta ishlash tezligini sezilarli darajada oshirishi mumkin. Bu raqobat muhitini kuchaytirib, foydalanuvchilar va dasturchilar uchun yanada qulay imkoniyatlar yaratishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "domains": [
+    "theverge.com",
+    "wired.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "https://www.wired.com/tag/google-gemini/",
+    "https://techcrunch.com/2023/12/06/googles-gemini-isnt-the-generative-ai-model-we-expected/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796961670.7601652,
+   "title": "Britaniya sudi sun'iy intellekt mualliflik huquqi bo'yicha qaror chiqardi",
+   "text": "Getty Images kompaniyasining Stability AI ustidan qilgan mualliflik huquqi bo'yicha apellyatsiyasi rad etildi.",
+   "orig_title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "source": "The Decoder",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sud qarori sun'iy intellekt kompaniyalari uchun huquqiy xavflarni kamaytirishi mumkin. Boshqa tomondan, bu holat mualliflik huquqi egalari uchun yangi qiyinchiliklarni keltirib chiqarishi va qonunchilikni o'zgartirish zaruratiga olib kelishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "uk.news.yahoo.com",
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+    "https://uk.news.yahoo.com/getty-images-loses-appeal-uk-114548161.html",
+    "https://uk.finance.yahoo.com/news/why-sports-tv-biggest-stars-140702240.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796961670.7601652,
+   "title": "OpenAI va Ligo Biosciences yangi molekulyar tahlil benchmarkini yaratdi",
+   "text": "Kompaniyalar CryoAnalysisBench vositasini taqdim etdi va GPT-6.2 Astra modeli oddiyroq molekulyar tuzilmalarni aniqlashda mutaxassislar natijasiga erishdi.",
+   "orig_title": "Reconstructing molecular structures with AI",
+   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi tibbiy vositalar va dori vositalarini yaratish jarayoni tezlashishi mumkin. Bu esa hayot fanlari sohasida ilmiy yutuqlarga erishish va bemorlarga yangi dori vositalarini tezroq yetkazib berish imkonini berishi ehtimoli bor.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://www.businessinsider.com/openai-reveals-fundraising-struggles-due-to-nonprofit-structure-2025-5",
+    "https://www.businessinsider.com/openai-publishes-elon-musk-emails-for-profit-structure-2024-12"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1253419410",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1253419877",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1253419411",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1253419878",
+     "Vimeo"
+    ]
+   ]
   }
  ]
 }
