@@ -428,7 +428,9 @@
   "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": 1797008657.3799932,
   "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": 1797008657.3799932,
   "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": 1797008657.3799932,
-  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": 1797008657.3799932
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": 1797008657.3799932,
+  "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/": 1797012072.6173356,
+  "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/": 1797012072.6173356
  },
  "fails": 0,
  "sent": [
@@ -1466,6 +1468,16 @@
    "t": 1797008657.3799932,
    "title": "Jensen Huang had another bad day in Congress",
    "soha": "AI"
+  },
+  {
+   "t": 1797012072.6173356,
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "soha": "AI"
+  },
+  {
+   "t": 1797012072.6173356,
+   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1473,28 +1485,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796836189.0452,
-   "title": "AI to‘liq metrajli filmlari modellarning barqarorligini sinovdan o‘tkazmoqda",
-   "text": "Hatto eng yaxshi video modellari ham 90 daqiqa davomida izchillikni saqlashda qiyinchiliklarga duch kelmoqda.",
-   "orig_title": "AI feature films test the limits of model consistency",
-   "link": "https://www.msn.com/en-us/news/other/ai-feature-films-test-the-limits-of-model-consistency/ar-AA2jd0tx",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida to'liq metrajli filmlar va musiqiy asarlar yaratish jarayonlari modellarning izchilligini saqlash borasida yangi sinovlarga sabab bo'lishi mumkin. Bu holat kelgusida ijodiy sanoatda mualliflik huquqi va kontent sifati bo'yicha bahs-munozaralarni yanada kuchaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/tag/generative-ai/",
-    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/wild-sperm-scandal-erupts-around-201914426.html?bcmt=1"
-   ],
-   "videos": []
-  },
   {
    "t": 1796839514.95788,
    "title": "AI Kaushal Hackathon g'oliblari e'lon qilindi",
@@ -4170,6 +4160,54 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797012072.6173356,
+   "title": "Alibaba Qwen jamoasi Qwen-SVG modelini taqdim etdi",
+   "text": "Alibaba kompaniyasining Qwen jamoasi kod yordamida vizual tasvir, animatsiya, subtitr va tovush yaratuvchi Qwen-SVG sun'iy intellekt modelini namoyish etdi.",
+   "orig_title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bunday yangi multimodal modellar dasturlash va kontent yaratish jarayonlarini soddalashtirib, sun'iy intellekt bozorida raqobatni yanada kuchaytirishi mumkin. Xitoylik kompaniyalarning AQSh ilg'or ishlanmalarini qisqa muddatlarda o'zlashtirishi texnologik tafovutni qisqartirishi kutilmoqda.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+    "https://www.cnbc.com/2026/08/03/alibaba-ai-model-qwen-rival-anthropic.html",
+    "https://finance.yahoo.com/technology/ai/articles/alibaba-ban-claude-code-workplace-065029852.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797012072.6173356,
+   "title": "OpenAI sun'iy intellekt so'rovlarining resurs sarfi bo'laklarini e'lon qildi",
+   "text": "OpenAI ma'lumotlariga ko'ra, odatiy ChatGPT so'rovi 0.33 vatt-soat elektr energiyasini sarflasa, eng og'ir 10 foiz so'rovlar bu ko'rsatkichni 2.9 vatt-soatgacha oshiradi.",
+   "orig_title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt so'rovlarining energiya va suv sarfi bo'yicha shaffoflikning oshishi resurslarni tejovchi yangi texnologiyalar yaratilishiga turtki bo'lishi mumkin. Katta quvvat talab qiluvchi markazlarning energiyatarmoqlari bilan tuzadigan moslashuvchan shartnomalari kelgusida aholi uchun elektr narxlarini pasaytirish ehtimolini oshiradi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+    "https://www.yahoo.com/news/science/articles/much-energy-water-does-chatgpt-202233328.html",
+    "https://finance.yahoo.com/energy/articles/georgia-power-supply-contract-openai-105148966.html"
+   ],
+   "videos": []
   }
  ]
 }
