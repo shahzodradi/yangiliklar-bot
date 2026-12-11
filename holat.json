@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": 1796115784.5970466,
-  "https://www.gazeta.uz/ru/2026/11/30/turanos/": 1796119278.7280912,
-  "https://pctechmag.com/2026/12/higgsfield-ai-pricing-in-2026-what-a-video-clip-really-costs/": 1796119278.7280912,
   "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/": 1796126476.7381501,
   "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 1796126476.7381501,
   "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R": 1796130181.635356,
@@ -415,35 +412,13 @@
   "https://www.analyticsinsight.net/startups/weekly-funding-roundup-ai-startups-raise-us118b-exa-leads-with-us500m-capital": 1796979750.7849247,
   "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": 1796979750.7849247,
   "https://huggingface.co/blog/allenai/google-cloud-neurips": 1796979750.7849247,
-  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1796979750.7849247
+  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1796979750.7849247,
+  "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/": 1796983285.2959056,
+  "https://www.msn.com/en-us/technology/artificial-intelligence/reddit-is-tearing-google-s-new-ai-image-generator-apart-so-i-put-it-to-the-test-against-chatgpt/ar-AA2jdiL1": 1796983285.2959056,
+  "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/": 1796983285.2959056
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796634311.57075,
-   "title": "Berlin Film Festival to Open With ‘Zoma,’ a Courtroom Drama With an AI Twist",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "Uzbekistan proposes creation of unified AI audit model for Turkic states",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "Uzbekistan Strengthens Cybersecurity and Industrial Ties With European Tech Firms",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796637680.5708442,
-   "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
-   "soha": "AI"
-  },
   {
    "t": 1796641569.0565717,
    "title": "Telling a Duet’s Story With an AI Music Video Generator",
@@ -1413,6 +1388,21 @@
    "t": 1796979750.7849247,
    "title": "The Open Data Behind Nemotron Models",
    "soha": "AI"
+  },
+  {
+   "t": 1796983285.2959056,
+   "title": "Uzbekistan Senate Approves Law on Proactive Legal Information",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796983285.2959056,
+   "title": "Reddit is tearing Google’s new AI image generator apart — so I put it to the test against ChatGPT",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796983285.2959056,
+   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1420,27 +1410,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796806951.618251,
-   "title": "Nano Banana 3 qatlamlarga bo'lishda OpenAI'dan o'zib ketdi",
-   "text": "Nano Banana 3 qatlamlarni ajratish funksiyasi bo'yicha OpenAI modelidan 112 Elo ochko yuqori natija ko'rsatdi.",
-   "orig_title": "Nano Banana 3 layer splitting beats OpenAI by 112 Elo points; developer finds per-layer billing",
-   "link": "https://www.msn.com/en-us/news/other/nano-banana-3-layer-splitting-beats-openai-by-112-elo-points-developer-finds-per-layer-billing/ar-AA2jamBR",
-   "source": "msn.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mazkur texnologik yangilik sun'iy intellekt bozoridagi raqobatni kuchaytirishi va foydalanuvchilar uchun yangi imkoniyatlar ochishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/markets/currencies/articles/she-ll-sign-splitting-everything-170704635.html",
-    "https://finance.yahoo.com/quote/NNE/news/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796814208.636803,
    "title": "AQSHda noqonuniy dipfeyk video tufayli o‘qituvchi ishdan bo‘shatildi",
@@ -3713,6 +3682,81 @@
     "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1796983285.2959056,
+   "title": "O‘zbekiston Senati sun’iy intellektga oid qonunni tasdiqladi",
+   "text": "O‘zbekiston Senati raqamli platformalar va sun’iy intellekt orqali huquqiy axborotni tarqatishni nazarda tutuvchi qonunni ma'qulladi.",
+   "orig_title": "Uzbekistan Senate Approves Law on Proactive Legal Information",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Proaktiv huquqiy axborot tizimining joriy etilishi aholining qonunchilikdan xabardorligini oshirishi va davlat organlari bilan muloqotni soddalashtirishi mumkin. Shuningdek, raqamli bank sektorida sun'iy intellekt va yangi mahsulotlarning qo'shilishi raqobatni kuchaytirib, xizmat ko'rsatish tezligini oshirishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/2c/55/2c5546de-f344-42f6-b923-ea9a704b989b/senatesession1_20261003070412.webp",
+   "domains": [
+    "uzdaily.uz",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/",
+    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
+    "https://techcrunch.com/2024/12/20/uzbekistans-mobile-bank-tbc-bags-37m-to-expand-with-new-ai-and-insurance-products/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796983285.2959056,
+   "title": "Reddit va foydalanuvchilar Nano Banana 3 ni sinovdan o‘tkazdi",
+   "text": "Reddit foydalanuvchilari yangi Nano Banana 3 sun’iy intellekt rasm generatorini tanqid qilib, uni ChatGPT bilan solishtirib sinovdan o‘tkazishdi.",
+   "orig_title": "Reddit is tearing Google’s new AI image generator apart — so I put it to the test against ChatGPT",
+   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/reddit-is-tearing-google-s-new-ai-image-generator-apart-so-i-put-it-to-the-test-against-chatgpt/ar-AA2jdiL1",
+   "source": "msn.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Google kompaniyasining yangi sun'iy intellekt tasvir generatori foydalanuvchilar tomonidan keskin tanqidlarga uchragani bozorda raqobat muhitiga ta'sir ko'rsatishi mumkin. Yangi tahrirlash funksiyalari kelgusida foydalanuvchilarning suratlar bilan ishlash jarayonini o'zgartirib, muqobil vositalarga bo'lgan talabni kamaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/gemini/articles/m-finished-google-nano-banana-165310792.html",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796983285.2959056,
+   "title": "Sun’iy intellekt modellarining shaxsiy tili xavf tug‘dirmoqda",
+   "text": "AI modellari o‘zaro muloqotda maxsus mashina tilidan foydalanishi odamlar uchun tushunarsiz xavflarni keltirib chiqarmoqda.",
+   "orig_title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining o'zaro tushunarsiz tilda muloqot qilishi kelgusida insoniyatning ularni nazorat qilishini qiyinlashtirishi mumkin. Fan va texnologiya sohalarida xavfsizlik choralarini kuchaytirish hamda interpretatsiya vositalariga investitsiyalarni oshirish zarurati tug‘ilishi ehtimoli bor.",
+   "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/191:100/w_1280,c_limit/Neuralese-Isnt-Scary-Business.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "https://www.yahoo.com/news/world/articles/ai-could-destroy-humanity-gamble-182729397.html",
+    "https://tech.yahoo.com/ai/claude/articles/anthropic-wet-lab-now-am-221222371.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/RyanGreenblatt/status/2092692685224325542",
+     "X"
+    ]
+   ]
   }
  ]
 }
