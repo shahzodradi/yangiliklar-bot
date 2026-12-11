@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://eagle.mn/r/Y9d2XsHxVY2": 1796097680.7857366,
-  "https://gritdaily.com/uzbekistan-ai-talent-us-companies/": 1796097680.7857366,
-  "https://www.uzdaily.uz/ru/uzbekistan-i-rossiia-obsudili-pravovye-aspekty-primeneniia-iskusstvennogo-intellekta-i-zashchity-prav-cheloveka/": 1796097680.7857366,
-  "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/": 1796097680.7857366,
-  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": 1796097680.7857366,
-  "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/": 1796101383.9413576,
-  "https://www.msn.com/en-in/news/other/cyber-monday-2026-ai-deals-on-grok-elevenlabs-runway-canva-and-more/ar-AA2iwKos": 1796101383.9413576,
   "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 1796104885.5195558,
   "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": 1796104885.5195558,
   "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/": 1796104885.5195558,
@@ -414,7 +407,12 @@
   "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 1796958162.247802,
   "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": 1796961670.7601652,
   "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": 1796961670.7601652,
-  "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796961670.7601652
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796961670.7601652,
+  "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": 1796965412.022663,
+  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": 1796965412.022663,
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 1796965412.022663,
+  "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/": 1796965412.022663,
+  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": 1796965412.022663
  },
  "fails": 0,
  "sent": [
@@ -1342,6 +1340,31 @@
    "t": 1796961670.7601652,
    "title": "Reconstructing molecular structures with AI",
    "soha": "AI"
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "soha": "AI"
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "soha": "AI"
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "soha": "AI"
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+   "soha": "AI"
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1349,78 +1372,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796788876.818593,
-   "title": "Google Nano Banana 3 modeli taqdim etildi",
-   "text": "Google kompaniyasi suniy intellekt yordamida yanada realistik tasvirlar yaratuvchi va yangi tahrirlash vositalarini o'z ichiga olgan Nano Banana 3 modelini chiqardi.",
-   "orig_title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
-   "link": "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
-   "source": "cnet.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kengaytirilgan tahrirlash funksiyalari va qatlamlar bilan ishlash imkoniyati professional dizaynerlar uchun ish jarayonini osonlashtirishi mumkin. Shuningdek, generativ sun'iy intellekt vositalariga nisbatan jamiyatdagi ishonchsizlik fonida ommaviy qiziqish avvalgidek yuqori bo'lmasligi ehtimoli bor.",
-   "image": "https://www.cnet.com/wp-content/uploads/sites/2/641bea71-528a-4863-a89b-01511fc294b5.png",
-   "domains": [
-    "cnet.com",
-    "theverge.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/",
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796792539.5446644,
-   "title": "ByteDance sun'iy intellekt ishlanmalarini tezlashtirish uchun rahbarlarni almashtirdi",
-   "text": "ByteDance kompaniyasi sun'iy intellekt texnologiyalarini rivojlantirishni tezlashtirish va yetakchi kompaniyalarga yetib olish maqsadida rahbariyat tarkibini qayta tuzdi.",
-   "orig_title": "ByteDance reshuffles leadership to quicken AI development",
-   "link": "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development",
-   "source": "straitstimes.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun’iy intellekt sohasidagi raqobat kuchayishi va texnologik boshqaruvning o‘zgarishi kompaniyalarning bozor pozitsiyasiga ta’sir ko‘rsatishi hamda foydalanuvchilar uchun yanada takomillashgan mahsulotlar yaratilishiga olib kelishi mumkin.",
-   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/8ff83d7c4296dd6589f402cc9dd09b5f276f300f958786476b75acbf9d08c6f5?t=og",
-   "domains": [
-    "straitstimes.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development",
-    "https://www.businessinsider.com/sc/ai-era-requires-leaders-to-prioritize-human-cognition",
-    "https://finance.yahoo.com/technology/ai/articles/publicis-groupe-enxtpa-pub-reshuffles-071640443.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796792539.5446644,
-   "title": "Anthropic Claude dasturiga shifrlash zaifliklarini o'rganishni taqiqladi",
-   "text": "Anthropic kompaniyasi foydalanuvchilarga mashhur shifrlash algoritmlarini buzish usullarini qidirishda yordam berishining oldini olish uchun Claude modeliga yangi cheklovlar kiritdi.",
-   "orig_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Shifrlash zaifliklarini o‘rganish bo‘yicha cheklovlarning joriy etilishi kiberxavfsizlik protokollarini kuchaytirishni tezlashtirishi hamda kriptovalyuta va raqamli xizmatlar bozorida xavfsizlik borasidagi xavotirlarni kamaytirish ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html",
-    "https://uk.news.yahoo.com/anthropic-prohibits-claude-break-encryption-210241132.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796796073.4890418,
    "title": "Born of the Tide animatsion filmi Kling AI yordamida yaratildi",
@@ -3596,6 +3547,134 @@
      "Vimeo"
     ]
    ]
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Google muhandisi AI rivojlanish tezligi sababli iste’foga chiqdi",
+   "text": "Google kompaniyasida 14 yil ishlagan muhandis Jeff Klingner kompaniyaning harbiy AI loyihalari va AI rivojlanishining haddan tashqari tezligi sababli iste’fo berdi.",
+   "orig_title": "Google engineer resigns over ‘reckless pace of AI development’",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining jadal rivojlanishi va xavfsizlik nazoratining yetishmasligi global miqyosda qattiqroq tartibga solish choralarini talab qilishi va jamiyatda xavotirlarni kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "https://www.yahoo.com/news/world/articles/u-k-spy-chief-seeks-150016210.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/gavinlweinberg/status/2130010968424157291",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Instinct AI agenti Google Messages ilovasida ishga tushirildi",
+   "text": "Instinct kompaniyasi Google bilan hamkorlikda o‘zining AI yordamchisini RCS qo‘llab-quvvatlovi bilan Google Messages messenjeriga integratsiya qildi.",
+   "orig_title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining asosiy xabarlar almashish ilovalariga integratsiya qilinishi foydalanuvchilarning kundalik muloqot jarayonini o'zgartirishi va raqobatni yanada kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "https://tech.yahoo.com/ai/meta-ai/articles/instinct-adds-ai-agent-google-201600264.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/noahrshinn/status/2130797487413998012",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Google Search Live ovozli suhbatlarga vizual javoblar qo‘shdi",
+   "text": "Google Search Live xizmati foydalanuvchilarning ovozli suhbatlarini qo‘llab-quvvatlash uchun yangi vizual javoblar formatini taqdim etdi.",
+   "orig_title": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ovozli modellarning tezkor ishlashi va vizual ma'lumotlarni tahlil qilish imkoniyatlari real vaqt rejimida ishlaydigan yordamchilar bozorini kengaytirishi va foydalanuvchilar uchun qulayliklar yaratishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+   "domains": [
+    "blog.google",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "Meta Avstraliyada Muse for Small Business AI yordamchisini chiqardi",
+   "text": "Meta kichik biznes egalari faoliyatini soddalashtirish uchun o‘zaro bog‘langan biznes vositalarini o‘z ichiga olgan Muse for Small Business xizmatini Avstraliyada taqdim etdi.",
+   "orig_title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+   "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+   "source": "Meta Newsroom",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Liz Hunter",
+     "lavozim": "Kampaniya asoschisi",
+     "fikr": "Hukumatlar va qonunchilar aqlli ko'zoynaklar bo'yicha yuzaga keladigan holatlarni jiddiy o'ylab ko'rishi shart.",
+     "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Kichik biznes uchun mo'ljallangan avtomatlashtirilgan vositalar va sun'iy intellekt integratsiyasi tadbirkorlarga kundalik ish hajmini kamaytirish va o'sish jarayoniga e'tibor qaratish imkonini berishi mumkin.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
+   "domains": [
+    "about.fb.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+    "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796965412.022663,
+   "title": "AI pochta ilovasi Sunflower 4,2 million dollar investitsiya jalb qildi",
+   "text": "Elektron pochta xabarlarini tartibga soluvchi va foydalanuvchi uslubida javob yozuvchi Sunflower startapi Seed bosqichida 4,2 million dollar investitsiya oldi.",
+   "orig_title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Elektron pochta ilovalarida sun'iy intellektga asoslangan yangi interfeyslar va tartibga solish funksiyalarining paydo bo'lishi foydalanuvchilarning xabarlar bilan ishlash madaniyatini o'zgartirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "https://tech.yahoo.com/videos/gifts-type-eldest-daughter-because-160000098.html"
+   ],
+   "videos": []
   }
  ]
 }
