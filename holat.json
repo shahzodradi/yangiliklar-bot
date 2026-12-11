@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/openai-aws-reinvent-2026": 1796144548.7153637,
-  "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": 1796144548.7153637,
   "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 1796148077.2801542,
   "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/": 1796148077.2801542,
   "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/": 1796148077.2801542,
@@ -424,55 +422,16 @@
   "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": 1797001390.4956772,
   "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/": 1797001390.4956772,
   "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/": 1797004941.144997,
-  "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/": 1797004941.144997
+  "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/": 1797004941.144997,
+  "https://biz.heraldcorp.com/article/10966418": 1797008657.3799932,
+  "https://www.msn.com/en-xl/entertainment/general/5060-generation-jumps-into-ai-drama-and-music-creation/ar-AA2iLaCU": 1797008657.3799932,
+  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": 1797008657.3799932,
+  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": 1797008657.3799932,
+  "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": 1797008657.3799932,
+  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": 1797008657.3799932
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796659406.6759076,
-   "title": "Indie artist Zanther sues Udio, alleging AI generator recreated his song’s chorus from a prompt naming only him",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796659406.6759076,
-   "title": "AI Can Reshoot Your Video From New Angles",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796659406.6759076,
-   "title": "Spotify, YouTube, and Apple Music hosting unlabeled AI tracks: Report",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796659406.6759076,
-   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-   "soha": "AI"
-  },
-  {
-   "t": 1796663045.5560653,
-   "title": "APIXO AI Introduces Alibaba’s HappyWan Video Model on Its Website",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796663045.5560653,
-   "title": "Which AI Video Generator Should You Use in 2027? Plans and Models Checked",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796663045.5560653,
-   "title": "Biggest AI music stories 2026: Suno lawsuits, Spotify remix tool, more",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796663045.5560653,
-   "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-   "soha": "AI"
-  },
-  {
-   "t": 1796663045.5560653,
-   "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-   "soha": "AI"
-  },
   {
    "t": 1796670170.6798904,
    "title": "Karan Malhotra on making AI film Kesar: 'AI will replace some tasks, not people' | Interview",
@@ -1477,6 +1436,36 @@
    "t": 1797004941.144997,
    "title": "InsMelo Introduces AI-Powered Text-to-Video and Image-to-Video Generation Capabilities",
    "soha": "AI video"
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "5 million join national AI festival at Seoul's DDP",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "5060 generation jumps into AI drama and music creation",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "soha": "AI"
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Meta’s Muse Charm is a little too cute",
+   "soha": "AI"
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Jensen Huang had another bad day in Congress",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1484,138 +1473,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796832490.4716647,
-   "title": "Xitoy jamoasi ATF 2026 xalqaro AIGC xakatonida g‘olib bo‘ldi",
-   "text": "CMXNeverSleep jamoasi o‘zining CAPTURED nomli AI filmi bilan birinchi xalqaro AIGC xakatoni finalida 20 dan ortiq raqobatchi jamoani ortda qoldirib, bosh sovrinni qo‘lga kiritdi.",
-   "orig_title": "Team from China Wins First International AIGC Hackathon Finals @ ATF 2026",
-   "link": "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7",
-   "source": "markets.businessinsider.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun’iy intellekt yordamida to‘liq metrajli filmlar ishlab chiqarish xarajatlari keskin kamayishi va Osiyo media bozorida kontent yaratish jarayoni sezilarli darajada tezlashishi mumkin.",
-   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-   "domains": [
-    "markets.businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7",
-    "https://finance.yahoo.com/media-advertising/articles/goshort-ahha-media-unveil-project-165000515.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "Google ish jarayonlari uchun Gemini minis AI yordamchilarini taqdim etdi",
-   "text": "Google ish faoliyatida ko‘maklashishga mo‘ljallangan Dots va Muse kabi yangi ixcham AI assistentlar to‘plamini ishga tushirdi.",
-   "orig_title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Korporativ mijozlar uchun AI-yordamchilari bozorida raqobat kuchayishi, Google Cloud daromadlari o‘sishi va xodimlarning ko‘plab kundalik vazifalari avtomatlashtirilishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "AgentPhone AI agentlarga telefon raqami berish uchun 4,5 mln dollar jalb qildi",
-   "text": "Y Combinator tomonidan qo‘llab-quvvatlangan AgentPhone startapi AI agentlarga mustaqil telefon raqamlari olish va xabar almashish imkonini yaratish loyihasi uchun 4,5 million dollar investitsiya oldi.",
-   "orig_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun’iy intellekt agentlarining mustaqil qo‘ng‘iroq qilishi va SMS yuborishi osonlashishi, bu esa mijozlarga xizmat ko‘rsatish va bron qilish jarayonlarini to‘liq avtomatlashtirishga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "https://finance.yahoo.com/technology/ai/articles/dialmcp-launches-letting-ai-agents-094700241.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "AI Futures Project’ning 2030-yilgi sun’iy intellekt prognozi tekshirildi",
-   "text": "Sobiq OpenAI tadqiqotchisi Deniel Kokotaylo boshchiligida tayyorlangan 'AI 2027' tahliliy hisobotidagi AI xavflari va rivojlanish bashoratlari hozirgi holat bilan solishtirib chiqildi.",
-   "orig_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "source": "MIT Tech Review",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Yetakchi AI laboratoriyalarining tez sur’atlarda rivojlanishi ularning kapitallashuvini oshirishi, shu bilan birga kiberxavfsizlik va xavfsiz boshqaruv bo‘yicha xavotirlarni kuchaytirishi mumkin.",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
-   "domains": [
-    "technologyreview.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-    "https://finance.yahoo.com/technology/ai/articles/ai-2027-author-predicted-top-110918061.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "Amazon doimiy tinglovchi Bee Eclipse AI gadjetini namoyish qildi",
-   "text": "Amazon foydalanuvchilar suhbatlarini to‘xtovsiz yozib oluvchi Bee Eclipse nomli doimiy faol sun’iy intellekt qurilmasini chiqardi.",
-   "orig_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Atrofdagi tovushlarni doimiy yozib oluvchi aqlli gadjetlar ommalashishi shaxsiy hayot daxlsizligi borasidagi xavotirlarni kuchaytirib, yangi qonuniy cheklovlarga sabab bo‘lishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "https://tech.yahoo.com/wearables/articles/tiny-pink-gadget-amazon-listened-140000459.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "AQSh suv ta’minotiga qilingan kiberhujumda AI yozgan zararli dastur aniqlandi",
-   "text": "Dragos xavfsizlik kompaniyasi AQShdagi 100 dan ortiq suv inshootlariga qilingan Eron hakerlik kampaniyasida AI yordamida yaratilgani taxmin qilinayotgan Turntag zararli dasturini fosh etdi.",
-   "orig_title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-   "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Sun’iy intellekt vositasida yaratilgan sodda zararli dasturlar ko‘payishi oqibatida muhim sanoat va suv ta’minoti tizimlariga kiberhujumlar xavfi yanada ortishi mumkin.",
-   "image": "https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/191:100/w_1280,c_limit/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-    "https://www.yahoo.com/news/articles/exclusive-hackers-breached-tank-readers-191518330.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796836189.0452,
    "title": "AI to‘liq metrajli filmlari modellarning barqarorligini sinovdan o‘tkazmoqda",
@@ -4174,6 +4031,145 @@
     "https://www.cnbc.com/news-videos/"
    ],
    "videos": []
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Seulda 5 million ishtirokchi qatnashgan milliy AI festivali bo‘lib o‘tmoqda",
+   "text": "Janubiy Koreya Fan va AKT vazirligi Seul shahridagi Dongdaemun Design Plaza markazida milliy AI festivalini tashkil etdi.",
+   "orig_title": "5 million join national AI festival at Seoul's DDP",
+   "link": "https://biz.heraldcorp.com/article/10966418",
+   "source": "biz.heraldcorp.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Aholi va yoshlarning amaliy sun’iy intellekt ko‘nikmalari oshib, mahalliy korxonalar o‘z texnologiyalarini ommalashtirishi va Janubiy Koreya bozorida AI xizmatlarining keng joriy etilishi tezlashishi mumkin.",
+   "image": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.f9c89e9177444b62b2d169d5f4776436_P1.jpg",
+   "domains": [
+    "biz.heraldcorp.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://biz.heraldcorp.com/article/10966418",
+    "https://finance.yahoo.com/technology/article/sen-bernie-sanders-declares-ai-a-national-emergency-191928806.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Koreyada katta yoshlilar sun’iy intellekt yordamida drama va musiqa yaratmoqda",
+   "text": "Seul shahridagi raqamli markazda 50 va 60 yoshdagi fuqarolar AI vositalari orqali drama va musiqalar yaratishni o‘rganmoqda.",
+   "orig_title": "5060 generation jumps into AI drama and music creation",
+   "link": "https://www.msn.com/en-xl/entertainment/general/5060-generation-jumps-into-ai-drama-and-music-creation/ar-AA2iLaCU",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "AI asosidagi video ishlab chiqarishda xarajatlar qisqarishi, kadrlarni qayta yaratish kamayishi va kontent yaratish jarayoni tezlashishi tufayli an’anaviy kino hamda media studiyalarida samaradorlik oshishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/xconda-developed-cubeberry-lets-producers-120000773.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "AQShda sun’iy intellektni milliylashtirish g‘oyasi qiyinchiliklarga duch kelmoqda",
+   "text": "Rasmiylar AI sohasini qisman davlat nazoratiga olishni ko‘rib chiqmoqda, biroq yetakchi tadqiqotchilarning xorij fuqaroligi va turmush tarzi bunga to‘sqinlik qilishi mumkin.",
+   "orig_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Davlat nazorati va xavfsizlik talablarining kuchayishi sun’iy intellekt hamda kriptografiya sohasidagi ilg‘or ilmiy tadqiqotlarni sekinlashtirishi, shuningdek xorijiy mutaxassislarni jalb qilishni murakkablashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "https://www.yahoo.com/news/politics/articles/anthropic-openai-google-pause-ai-044324037.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Ma’lumot markazlarini sovutuvchi Karman Industries startapi 320 mln dollar jalb qildi",
+   "text": "AI ma’lumot markazlarini sovutish texnologiyalariga ixtisoslashgan Karman Industries startapi B seriyasida 320 million dollar investitsiya oldi.",
+   "orig_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Ma’lumotlar markazlarida energiya va suv sarfi kamayishi, an’anaviy sovutish tizimlariga talab pasayishi hamda ekologik toza va ixcham sovutish texnologiyalari bozorida raqobat kuchayishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "https://finance.yahoo.com/technology/articles/data-center-cooling-startup-karman-140358689.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Meta sun’iy intellektga ega Muse Charm qurilmasini sinovdan o‘tkazmoqda",
+   "text": "Meta kompaniyasi foydalanuvchilar uchun mo‘ljallangan Muse Charm nomli yangi AI apparat vositasini taqdim etdi.",
+   "orig_title": "Meta’s Muse Charm is a little too cute",
+   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Foydalanuvchilar smartfon va aqlli ko‘zoynaklardan foydalanishda davom etishi tufayli alohida AI qurilmalari bozorida talab past bo‘lib qolishi va kompaniyaning gadjet savdosida kutilgan natijaga erishmaslik xavfi bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+    "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797008657.3799932,
+   "title": "Nvidia rahbari Jensen Huang AQSh Kongressida keskin tanqidlarga uchradi",
+   "text": "Kongress vakillari Nvidia bosh direktori Jensen Huangning hisobotini qattiq tanqid qilib, faoliyatdagi ehtimoliy qonunbuzarliklarga to‘xtaldi.",
+   "orig_title": "Jensen Huang had another bad day in Congress",
+   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Nvidia mahsulotlarining eksporti ustidan AQSH hukumati tekshiruvlari va cheklovlari yanada kuchayishi, bu esa kompaniya obro‘siga hamda yarimo‘tkazgichlar yetkazib berish zanjiriga salbiy ta’sir ko‘rsatishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-gets-bipartisan-criticism-031953954.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/liquidtrading/status/2131145372722454733",
+     "X"
+    ],
+    [
+     "https://x.com/CBSNews/status/2131203712651768210",
+     "X"
+    ]
+   ]
   }
  ]
 }
