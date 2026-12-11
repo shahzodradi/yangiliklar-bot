@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-ph/technology/artificial-intelligence/myclaw-highlights-ai-powered-creative-workflows-through-the-challenge-of-designing-rotational-ambigrams/ar-AA2iDpNX": 1796140884.64332,
-  "https://mashable.com/entertainment/ai-kpop-song-inkigayo-win-txt-illit": 1796140884.64332,
-  "https://www.vice.com/en/article/hip-hop-producer-kenny-beats-challenges-ai-music-ceo-to-a-fight-i-hate-what-you-stand-for/": 1796140884.64332,
   "https://openai.com/index/openai-aws-reinvent-2026": 1796144548.7153637,
   "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": 1796144548.7153637,
   "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 1796148077.2801542,
@@ -425,7 +422,9 @@
   "https://www.msn.com/en-us/news/other/higgsfield-is-nearing-a-15-billion-valuation-its-next-bet-isn-t-just-on-video/ar-AA2jjfnw": 1797001390.4956772,
   "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/": 1797001390.4956772,
   "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": 1797001390.4956772,
-  "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/": 1797001390.4956772
+  "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/": 1797001390.4956772,
+  "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/": 1797004941.144997,
+  "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/": 1797004941.144997
  },
  "fails": 0,
  "sent": [
@@ -1468,6 +1467,16 @@
    "t": 1797001390.4956772,
    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
    "soha": "AI"
+  },
+  {
+   "t": 1797004941.144997,
+   "title": "OpenAI Ends Self-Serve Fine-Tuning Dec. 15: What Developers Should Save Now",
+   "soha": "AI"
+  },
+  {
+   "t": 1797004941.144997,
+   "title": "InsMelo Introduces AI-Powered Text-to-Video and Image-to-Video Generation Capabilities",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1475,22 +1484,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796828801.9604583,
-   "title": "Sun'iy intellekt ta'lim tizimi va o'quvchilar bilimiga ta'sir qilmoqda",
-   "text": "Sun'iy intellekt o'quvchilarga murakkab topshiriqlarni tez bajarish va yuqori bahol olish imkonini bermoqda, biroq mutaxassislar bu bilimlar saviyasiga salbiy ta'sir ko'rsatayotganini muhokama qilmoqda.",
-   "orig_title": "Yuqori baholar, sayoz bilimlar va “fosh qiluvchi” imtihon. Sun’iy intellekt o‘quvchilarni savodsiz qiladimi?",
-   "link": "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://gocdn.daryo.uz/large/2026/12/09/f15aeec228036e7876dab98462e60ad7293abd84cec136c84567dac26bacaf40.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1796832490.4716647,
    "title": "Xitoy jamoasi ATF 2026 xalqaro AIGC xakatonida g‘olib bo‘ldi",
@@ -4133,6 +4126,52 @@
     "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
     "https://www.yahoo.com/news/politics/articles/chinas-military-shouldn-t-able-130009836.html",
     "https://www.yahoo.com/news/us/articles/man-pleads-guilty-4-million-224055988.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797004941.144997,
+   "title": "OpenAI o'z-o'zidan sozlash funksiyasini to'xtatmoqda",
+   "text": "OpenAI 2026-yil 15-dekabrda foydalanuvchilar uchun o'z-o'zidan nozik sozlash (fine-tuning) imkoniyatini yopishini e'lon qildi.",
+   "orig_title": "OpenAI Ends Self-Serve Fine-Tuning Dec. 15: What Developers Should Save Now",
+   "link": "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
+   "source": "eweek.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Dasturchilar va kichik jamoalar o'z loyihalarini sozlashda qo'shimcha qiyinchiliklarga duch kelishi va muqobil xizmatlarga o'tish ehtimoli bor.",
+   "image": "https://cdn.eweek.com/openai-self-serve-fine-tuning-shutdown.png",
+   "domains": [
+    "eweek.com",
+    "finance.yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
+    "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
+    "https://tech.yahoo.com/gaming/articles/30-first-person-shooter-masterpieces-163000933.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797004941.144997,
+   "title": "InsMelo sun'iy intellektga asoslangan video yaratish funksiyalarini taqdim etdi",
+   "text": "InsMelo ijodiy platformasi matn va rasmlardan sun'iy intellekt yordamida video generatsiya qilish imkoniyatlarini ishga tushirdi.",
+   "orig_title": "InsMelo Introduces AI-Powered Text-to-Video and Image-to-Video Generation Capabilities",
+   "link": "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/",
+   "source": "usatoday.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kontent yaratuvchilar uchun video ishlab chiqarish jarayoni osonlashishi va sun'iy intellekt vositalari o'rtasidagi raqobat yanada kuchayishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html",
+    "https://www.cnbc.com/news-videos/"
    ],
    "videos": []
   }
