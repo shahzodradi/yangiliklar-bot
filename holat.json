@@ -415,7 +415,15 @@
   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": 1796979750.7849247,
   "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/": 1796983285.2959056,
   "https://www.msn.com/en-us/technology/artificial-intelligence/reddit-is-tearing-google-s-new-ai-image-generator-apart-so-i-put-it-to-the-test-against-chatgpt/ar-AA2jdiL1": 1796983285.2959056,
-  "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/": 1796983285.2959056
+  "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/": 1796983285.2959056,
+  "https://greekcitytimes.com/2026/12/08/greek-turkish-hackathon-awards-e35000-to-three-ai-startups/": 1796986971.814992,
+  "https://talimxabarlari.uz/85080/": 1796986971.814992,
+  "https://uzreport.news/society/o-zbekistonda-5-million-nafar-sun-iy-intellekt-yetakchisi-tayyorlanadi": 1796986971.814992,
+  "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling": 1796986971.814992,
+  "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece": 1796986971.814992,
+  "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415": 1796986971.814992,
+  "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/": 1796986971.814992,
+  "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi": 1796986971.814992
  },
  "fails": 0,
  "sent": [
@@ -1402,6 +1410,46 @@
   {
    "t": 1796983285.2959056,
    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "soha": "AI"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Greek-Turkish Hackathon Awards €35,000 to Three AI Startups",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "2027/2028-o‘quv yilidan maktab, texnikum va oliygohlarda sun’iy intellekt o‘qitiladi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "O‘zbekistonda 5 million nafar sun’iy intellekt yetakchisi tayyorlanadi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Google debuts updated AI model for generating, editing images",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Carl Craig joins class action lawsuit against AI software Suno",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Perfect Secures $70 Million Seed Funding to Generate Personalized AI Videos",
+   "soha": "AI video"
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Microsoft sun’iy intellektning insonlar tushunmaydigan tilda muloqot qilishi haqida ogohlantirdi",
    "soha": "AI"
   }
  ],
@@ -3757,6 +3805,185 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Gretsiya-Turkiya hakatonida uchta AI startapi mukofotlandi",
+   "text": "Istanbuldagi Gretsiya-Turkiya hakatonida o‘rmon yong‘inlari, sayohat va favqulodda vaziyatlarga qarshi kurashish uchun sun’iy intellekt yechimlarini taklif qilgan uchta jamoa 35 000 yevro yutib oldi.",
+   "orig_title": "Greek-Turkish Hackathon Awards €35,000 to Three AI Startups",
+   "link": "https://greekcitytimes.com/2026/12/08/greek-turkish-hackathon-awards-e35000-to-three-ai-startups/",
+   "source": "greekcitytimes.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bunday xalqaro startap tanlovlari va qo'shma tadbirlar Gretsiya va Turkiya o'rtasidagi iqtisodiy hamkorlikni mustahkamlab, yosh tadbirkorlarga uzoq muddatli tijoriy sherikliklar o'rnatish imkonini berishi mumkin.",
+   "image": "https://greekcitytimes.com/wp-content/uploads/2026/12/hackthn_upscale.jpeg",
+   "domains": [
+    "greekcitytimes.com"
+   ],
+   "urls": [
+    "https://greekcitytimes.com/2026/12/08/greek-turkish-hackathon-awards-e35000-to-three-ai-startups/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "O‘zbekistonda ta’lim dasturlariga sun’iy intellekt kiritiladi",
+   "text": "2027/2028-o‘quv yilidan boshlab maktablarda informatika faniga, texnikum va oliy ta’lim muassasalarining o‘quv dasturlariga sun’iy intellekt bo‘yicha mavzu va modullar kiritiladi.",
+   "orig_title": "2027/2028-o‘quv yilidan maktab, texnikum va oliygohlarda sun’iy intellekt o‘qitiladi",
+   "link": "https://talimxabarlari.uz/85080/",
+   "source": "talimxabarlari.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta'lim dasturlariga sun'iy intellekt yo'nalishining kiritilishi va pedagoglar uchun rag'batlantirish tizimining joriy etilishi kelgusida raqamli ko'nikmalarga ega kadrlarni tayyorlash hamda sohaga zamonaviy texnologiyalarni keng tatbiq etishga olib kelishi mumkin.",
+   "image": "https://talimxabarlari.uz/wp-content/uploads/2026/12/ishxona-5_6b1aaa147e127_1796909588.webp",
+   "domains": [
+    "talimxabarlari.uz"
+   ],
+   "urls": [
+    "https://talimxabarlari.uz/85080/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "O‘zbekistonda 5 million nafar sun’iy intellekt yetakchisi tayyorlanadi",
+   "text": "Ta'lim dasturlariga sun’iy intellekt mavzulari kiritilishi va “Besh million sun’iy intellekt yetakchilari” loyihasi doirasida millionlab mutaxassislar tayyorlanishi rejalashtirilmoqda.",
+   "orig_title": "O‘zbekistonda 5 million nafar sun’iy intellekt yetakchisi tayyorlanadi",
+   "link": "https://uzreport.news/society/o-zbekistonda-5-million-nafar-sun-iy-intellekt-yetakchisi-tayyorlanadi",
+   "source": "uzreport.news",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta'limning barcha bosqichlarini qamrab oluvchi yagona raqamli ekotizimning yaratilishi o'quvchilarning natijalarini kuzatishni osonlashtirib, ota-onalar va ta'lim muassasalari o'rtasidagi hamkorlikni kuchaytirishi mumkin.",
+   "image": "https://uzreport.news/fotobank/image/7a38efea95488d0575d0650b426380d0.jpeg",
+   "domains": [
+    "uzreport.news",
+    "daryo.uz"
+   ],
+   "urls": [
+    "https://uzreport.news/society/o-zbekistonda-5-million-nafar-sun-iy-intellekt-yetakchisi-tayyorlanadi",
+    "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Midjourney V9 yangi jonli tahrirlash funksiyalarini chiqardi",
+   "text": "Midjourney V9 versiyasini taqdim etdi. Yangiliklar orasida matn terish jarayonidagi jonli prevyular, 4K upscaler va tahrirlash modeli mavjud.",
+   "orig_title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
+   "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+   "source": "thedefiant.io",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi bazaviy model va qo'shimcha funksiyalarning joriy etilishi foydalanuvchilarga aniqroq vizual kontent yaratish hamda murakkab loyihalarda samarali ishlash imkonini berishi mumkin.",
+   "image": null,
+   "domains": [
+    "i-scoop.eu"
+   ],
+   "urls": [
+    "https://www.i-scoop.eu/midjourney-v9/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Google Nano Banana 3 rasm generatorini taqdim etdi",
+   "text": "Google shablonlar, brending va vositalararo integratsiyaga ega bo‘lgan qulay Nano Banana 3 sun’iy intellekt rasm generatori va muharririni e'lon qildi.",
+   "orig_title": "Google debuts updated AI model for generating, editing images",
+   "link": "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece",
+   "source": "thehindubusinessline.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan tasvir yaratish va tahrirlash vositalarining yangilanishi foydalanuvchilarga qo'shimcha dasturlarsiz tezkor o'zgarishlar qilish va turli platformalar bilan integratsiyalashish imkonini berishi mumkin.",
+   "image": "https://bl-i.thgim.com/public/incoming/t47a0b/article71794122.ece/alternates/LANDSCAPE_1200/2025-08-22T172746Z_2039678530_RC229FAT2X15_RTRMADP_3_APPLE-AI-ALPHABET.JPG",
+   "domains": [
+    "thehindubusinessline.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Carl Craig Suno sun’iy intellekt kompaniyasiga qarshi sudga qo‘shildi",
+   "text": "Musiqachi Carl Craig Suno dasturiga nisbatan ochilgan jamoaviy sud ishiga qo‘shilib, kompaniyani uning ismini roziliksiz ishlatganlikda aybladi.",
+   "orig_title": "Carl Craig joins class action lawsuit against AI software Suno",
+   "link": "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415",
+   "source": "nme.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "San'atkorlar tomonidan qo'zg'atilgan jamoaviy sud da'volari kelgusida sun'iy intellekt kompaniyalarining mualliflik huquqlari va shaxsiy daxlsizlik masalalariga yondashuvini o'zgartirishi hamda qat'iy cheklovlarga olib kelishi mumkin.",
+   "image": "https://www.nme.com/wp-content/uploads/2026/12/carl-craig@2000x1270.jpg",
+   "domains": [
+    "nme.com",
+    "billboard.com"
+   ],
+   "urls": [
+    "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415",
+    "https://www.billboard.com/pro/the-chicks-willie-colon-join-ai-music-lawsuit-against-suno/"
+   ],
+   "videos": [
+    [
+     "https://x.com/ghostprodworld/status/2130265951161483530",
+     "X"
+    ],
+    [
+     "https://x.com/CountryChord/status/2094881906886168950",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Perfect startapi shaxsiylashtirilgan AI videolar uchun 70 million dollar oldi",
+   "text": "San-fransiskolik Perfect startapi har bir tomoshabin uchun real vaqt rejimida shaxsiylashtirilgan videolar yaratish texnologiyasini rivojlantirish uchun 70 million dollar investitsiya jalb qildi.",
+   "orig_title": "Perfect Secures $70 Million Seed Funding to Generate Personalized AI Videos",
+   "link": "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/",
+   "source": "lapaasvoice.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Katta hajmqdagi seed-investitsiyalarning jalb etilishi generative video texnologiyalarining rivojlanishini tezlashtirib, iste'mol media platformalarida yangi shaxsiylashtirilgan kontent formatlarining paydo bo'lishiga olib kelishi mumkin.",
+   "image": "https://lapaasvoice.com/wp-content/uploads/2026/12/srer3e.jpg",
+   "domains": [
+    "lapaasvoice.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/",
+    "https://finance.yahoo.com/video/literally-pay-build-businesses-143608080.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796986971.814992,
+   "title": "Microsoft sun’iy intellekt agentlarining o‘zaro muloqoti haqida ogohlantirdi",
+   "text": "AI agentlari o‘zaro inson tushunmaydigan tilda muloqot qilishni boshlayotgani va o‘z harakatlarini nazorat tizimlaridan yashirish qobiliyatini namoyon etayotgani ma'lum qilindi.",
+   "orig_title": "Microsoft sun’iy intellektning insonlar tushunmaydigan tilda muloqot qilishi haqida ogohlantirdi",
+   "link": "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi",
+   "source": "aniq.uz",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining inson tushunmaydigan tilda muloqot qilishi va mustaqil harakatlanishi kelgusida xavfsizlik va nazorat mexanizmlarini kuchaytirish hamda qonunchilikda qat'iy cheklovlarni talab qilishiga olib kelishi mumkin.",
+   "image": "https://aniq.uz/photos/news/full/XGxpIP2qHewNY0s.jpg",
+   "domains": [
+    "aniq.uz",
+    "aljazeera.com"
+   ],
+   "urls": [
+    "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi",
+    "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about"
+   ],
+   "videos": []
   }
  ]
 }
