@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": 1796104885.5195558,
-  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": 1796104885.5195558,
-  "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/": 1796104885.5195558,
   "https://www.thestar.com.my/tech/tech-news/2026/12/01/ai-k-pop-song039s-tv-chart-show-success-sparks-anger": 1796108604.5233264,
   "https://technode.com/2026/12/01/bytedance-reportedly-plans-seedance-3-0-release-in-late-december/": 1796112081.2567015,
   "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 1796112081.2567015,
@@ -413,7 +410,11 @@
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 1796965412.022663,
   "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/": 1796965412.022663,
   "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": 1796965412.022663,
-  "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/": 1796968870.9894853
+  "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/": 1796968870.9894853,
+  "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/": 1796972522.0235684,
+  "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": 1796972522.0235684,
+  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": 1796972522.0235684,
+  "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/": 1796972522.0235684
  },
  "fails": 0,
  "sent": [
@@ -1366,6 +1367,26 @@
    "t": 1796968870.9894853,
    "title": "Uzbekistan plans to integrate artificial intelligence into educational curricula",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+   "soha": "AI"
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "soha": "AI"
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "soha": "AI"
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1373,30 +1394,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796796073.4890418,
-   "title": "Born of the Tide animatsion filmi Kling AI yordamida yaratildi",
-   "text": "Singapore shahrida Kling AI eksklyuziv strategik texnologik hamkor sifatida qo‘llanilgan 105 daqiqalik Born of the Tide animatsion filmining debyuti bo‘lib o‘tdi.",
-   "orig_title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI",
-   "link": "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai",
-   "source": "bastillepost.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining animatsiya ishlab chiqarish jarayoniga joriy etilishi an'anaviy usulda oylab bajariladigan murakkab kadrlar tayyorlash muddatini sezilarli darajada qisqartirishi va kelgusida animatsion filmlar yaratish tannarxini pasaytirishi mumkin.",
-   "image": "https://image.bastillepost.com/640x/wp-content/uploads/global/2026/12/release.php_Thumb_1600x924_850985_850985-born-of-the-tide5-jpeg-16_FB.jpeg",
-   "domains": [
-    "bastillepost.com",
-    "yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai",
-    "https://www.yahoo.com/news/weather-news/articles/king-tides-monster-waves-destroy-235027558.html",
-    "https://www.theverge.com/a/transhumanism-2015"
-   ],
-   "videos": []
-  },
   {
    "t": 1796799932.2575822,
    "title": "Accra AI hakatonida 1000 nafar ishtirokchi orasidan g‘olib aniqlandi",
@@ -3697,6 +3694,113 @@
     "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/",
     "https://finance.yahoo.com/quote/AIQ/",
     "https://finance.yahoo.com/quote/BOTZ/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "Jensen Huangning yopiq guvohligi mojaro keltirib chiqardi",
+   "text": "AQSh Vakillar palatasi qo'mitasida Nvidia bosh direktori Jensen Huangning yopiq eshiklar ortidagi guvohligi qonunchilar orasida jiddiy e'tiroz va noroziliklarga sabab bo'ldi.",
+   "orig_title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+   "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Nvidia atrofidagi janjal va tekshiruvlar kuchayishi natijasida kompaniya boshqaruvida o‘zgarishlar ro‘y berishi hamda yarimo‘tkazgichlar eksportiga nisbatan davlat nazorati yanada qat’iylashishi mumkin.",
+   "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/191:100/w_1280,c_limit/GettyImages-2307472245.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-gets-bipartisan-criticism-031953954.html",
+    "https://www.yahoo.com/news/politics/articles/lot-doesn-t-recall-jensen-000304722.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "Anthropic kompaniyasining korporativ tuzilmasi",
+   "text": "Gарvard huquq professori Noa Feldman Anthropic kompaniyasining boshqaruv kengashini tayinlash va ozod qilish huquqiga ega bo'lgan o'ziga xos tuzilmasini yaratgani haqida so'zlab berdi.",
+   "orig_title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Anthropic tuzilmasidagi nazorat mexanizmlari IPO’dan keyin xavfsizlik va investorlar manfaati o‘rtasida ziddiyat keltirib chiqarishi hamda infratuzilma xarajatlarining kattaligi aksiyadorlar daromadiga bosim o‘tkazishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+    "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
+    "https://finance.yahoo.com/markets/stocks/articles/best-long-term-investment-stocks-183746558.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "Google sun'iy intellekt ko'zoynaklari sinovdan o'tkazildi",
+   "text": "Android XR ko'zoynaklariga o'rnatilgan Gemini yordamchisi foydalanuvchiga atrofdagi eng yaxshi qahvaxona va maskanlarni ovozli tarzda tavsiya qilish funksiyasini bajaradi.",
+   "orig_title": "I wore Google’s trendy new AI glasses for a week",
+   "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Android XR aqlli ko‘zoynaklarining taqdim etilishi kiyiladigan aqlli qurilmalar bozorida Meta bilan raqobatni kuchaytirishi, biroq xususiy daxlsizlik va ommaviy joylardagi taqiqlar tufayli ommalashuvi sekinlashishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "wired.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+    "https://tech.yahoo.com/deals/articles/best-buy-black-friday-deals-191230938.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=WqSKg85uFME",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796972522.0235684,
+   "title": "Black Forest Labs robototexnika sohasiga kirib bormoqda",
+   "text": "Rasm yaratish modellari bilan tanilgan Black Forest Labs kompaniyasi o'z texnologiyasini robotlarni boshqarishga moslashtirib, sanoat sohasida qo'llashni rejalashtirmoqda.",
+   "orig_title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "source": "Wired AI",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Jan Peters",
+     "lavozim": "Aqlli avtonom tizimlar professori",
+     "fikr": "Eski sanoat robototexnikasi bilan solishtirganda, sun’iy intellekt asosida ishlaydigan robotlar hali ham boshlang‘ich bosqichda turibdi.",
+     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Vizual sun’iy intellektning robototexnikaga integratsiyalashuvi Yevropada zavodlarni avtomatlashtirish darajasini oshirib, Xitoyning sanoat ishlab chiqarishidagi ustunligini pasaytirishga xizmat qilishi mumkin.",
+   "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-unveils-flux-150000480.html",
+    "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-expands-access-150500027.html"
    ],
    "videos": []
   }
