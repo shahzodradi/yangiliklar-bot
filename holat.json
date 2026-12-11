@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 1796148077.2801542,
-  "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/": 1796148077.2801542,
-  "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/": 1796148077.2801542,
-  "https://en.softonic.com/articles/adobe-firefly-how-to-create-matching-image-video-and-audio-assets": 1796151767.5716784,
-  "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/": 1796151767.5716784,
-  "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/": 1796151767.5716784,
-  "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/": 1796151767.5716784,
   "https://www.kmib.co.kr/en/article/20261202500102": 1796180762.688555,
   "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok": 1796180762.688555,
   "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/": 1796180762.688555,
@@ -430,35 +423,15 @@
   "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": 1797008657.3799932,
   "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": 1797008657.3799932,
   "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/": 1797012072.6173356,
-  "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/": 1797012072.6173356
+  "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/": 1797012072.6173356,
+  "https://www.uzdaily.uz/en/uzbekistans-k-lab-project-trains-4000-people-in-digital-skills/": 1797015789.2316153,
+  "https://caspianpost.com/uzbekistan/uzbekistan-teams-up-with-abb-to-bring-ai-into-mining-and-energy": 1797015789.2316153,
+  "https://www.trend.az/casia/uzbekistan/4256563.html": 1797015789.2316153,
+  "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/": 1797015789.2316153,
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797015789.2316153
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796670170.6798904,
-   "title": "Karan Malhotra on making AI film Kesar: 'AI will replace some tasks, not people' | Interview",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "World Bank delegation reviews Uzbekistan's IT sector",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "Alibaba Cloud Unveils HappyWan: Next-Generation Flagship AI Video Model Tops Seedance 2.5 in Independent Blind Benchmarks",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "soha": "AI"
-  },
-  {
-   "t": 1796670170.6798904,
-   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-   "soha": "AI"
-  },
   {
    "t": 1796698985.2075157,
    "title": "fal releases Happy Wan on API & MCP to unlock the future of AI video",
@@ -1478,6 +1451,31 @@
    "t": 1797012072.6173356,
    "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
    "soha": "AI"
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "Uzbekistan's K-Lab project trains 4,000 people in digital skills",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "Uzbekistan's Uzmetkombinat explores AI, robotics solutions with Chinese firms",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1485,151 +1483,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796839514.95788,
-   "title": "AI Kaushal Hackathon g'oliblari e'lon qilindi",
-   "text": "InMobi va Uttar-Pradesh hukumati Lucknow shahridagi IIIT institutida bo'lib o'tgan AI Kaushal Hackathon 2026 dasturining beshta g'olibini e'lon qildi.",
-   "orig_title": "InMobi and UP Government’s AI Kaushal Hackathon Unveils Five Winning AI Solutions for Public Good",
-   "link": "https://cxotoday.com/media-coverage/inmobi-and-up-governments-ai-kaushal-hackathon-unveils-five-winning-ai-solutions-for-public-good/",
-   "source": "cxotoday.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Muvaffaqiyatli AI prototiplari davlat idoralarida joriy etilishi natijasida mintaqadagi davlat xizmatlari samaradorligi oshishi va yoshlar startaplarining amaliy biznesga aylanishi tezlashishi mumkin.",
-   "image": "https://cxotoday.com/wp-content/uploads/2026/12/i1-2.png",
-   "domains": [
-    "cxotoday.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cxotoday.com/media-coverage/inmobi-and-up-governments-ai-kaushal-hackathon-unveils-five-winning-ai-solutions-for-public-good/",
-    "https://finance.yahoo.com/technology/ai/articles/gloo-ai-hackathon-winners-announced-120000606.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=lln79Qt8vH8",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Black Forest Labs FLUX 3.1 Video taqdim etildi",
-   "text": "Black Forest Labs ishlab chiquvchilar va ijodiy jamoalarga rasmlar, videolar va audiolarni birlashtirib ovozli qisqa videolar yaratish imkonini beruvchi FLUX 3.1 Video modelini chiqardi.",
-   "orig_title": "Black Forest Labs Adds FLUX 3.1 Video for Multi-Input Clip Creation",
-   "link": "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/",
-   "source": "unite.ai",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kreativ guruhlar va marketologlar uchun personaj hamda mahsulotlar izchilligini saqlagan holda video kontent tayyorlash osonlashadi, bu esa AI-video ishlab chiqarish bozorida raqobatni kuchaytirishi mumkin.",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/black-forest-labs-launches-flux-3-1-video-with-multimodal-references.jpg",
-   "domains": [
-    "unite.ai",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/",
-    "https://techcrunch.com/2026/01/13/googles-update-for-veo-3-1-lets-users-create-vertical-videos-through-reference-images/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Suno sun'iy intellekt artistlari uchun yangi daromad yo'lini taklif qildi",
-   "text": "Musiqa platformalari AI treklari daromadini cheklayotgan bir paytda, Suno ijodkorlarga o'z mehnati va hissasi orqali pul topish imkonini beruvchi yangi yechimni taqdim etdi.",
-   "orig_title": "As Music Platforms Deny AI Tracks Revenue, Suno Offers a New Way for AI Artists to Get Paid",
-   "link": "https://www.extremetech.com/internet/as-music-platforms-deny-ai-tracks-revenue-suno-offers-a-new-way-for-ai",
-   "source": "Musiqa: Suno",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Jamie Njoku-Goodwin",
-     "lavozim": "UK Music sobiq bosh ijrochi direktori",
-     "fikr": "AI treklari oqimi sababli barcha zarar ko'rmoqda, foydalanuvchilar esa striming xizmatlariga to'lov qilib yutqazmoqda.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/parasitic-ai-firm-waging-war-110000827.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Suno yaratgan yangi yorliq tizimi sun’iy intellekt mualliflariga daromad olish imkonini berishi, ammo platformalar va ovoz yozish leybllari o‘rtasidagi mualliflik huquqi bo‘yicha nizolarni yanada keskinlashtirishi mumkin.",
-   "image": "https://i.extremetech.com/imagery/content-types/04qwNJLymf3t3WmxtIcYxGn/hero-image.fill.size_1200x675.jpg",
-   "domains": [
-    "extremetech.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.extremetech.com/internet/as-music-platforms-deny-ai-tracks-revenue-suno-offers-a-new-way-for-ai",
-    "https://finance.yahoo.com/technology/ai/articles/parasitic-ai-firm-waging-war-110000827.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Gemini 4 Carbon inson o'rganish darajasiga yaqinlashmoqda",
-   "text": "Epoch AI ma'lumotlariga ko'ra, Gemini 4 Carbon modeli Earthborne Rangers o'yinida amaliyot o'tash orqali inson o'rganish natijasining 80 foiziga erishdi.",
-   "orig_title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-   "link": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AI modellarining amaliy o‘yinlar orqali tez o‘rganish va ma’lumotlarni saqlash qobiliyati oshib, ularning murakkab real vazifalarni avtonom rejalashtirish imkoniyatlari yanada kengayishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
-   "domains": [
-    "the-decoder.com",
-    "bbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-    "https://www.bbc.com/sport/football/live/cn0jd8v5g10t"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Google biznes agentiga raqobatchi AI modellarini qo'shdi",
-   "text": "Google o'ning Gemini agentiga o'z modellari bilan bir qatorda Anthropic va OpenAI modellaridan foydalanish imkoniyatini taqdim etdi va yangi Mini yordamchilarni chiqardi.",
-   "orig_title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Google raqobatchi modellarni o‘z agentiga integratsiya qilishi korporativ mijozlarni jalb qilishni kuchaytirib, korporativ dasturlar bozorida Microsoft va boshqa raqobatchilarga jiddiy bosim o‘tkazishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Fig asoschisi biznes uchun dasturlar yaratishga 41 million dollar yig'di",
-   "text": "General Catalyst va a16z tomonidan qo'llab-quvvatlangan Hercules kompaniyasi bizneslarga tayyor dasturiy ta'minotni AI yordamida yaratilgan maxsus ilovalar bilan almashtirishga yordam beradi.",
-   "orig_title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "An’anaviy sohalar uchun dasturiy ta’minot yaratish jarayoni tezlashishi va Hercules platformasi SAP hamda Salesforce kabi gigantlar bilan korporativ ilovalar bozorida to‘g‘ridan-to‘g‘ri raqobatlasha boshlashi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "https://finance.yahoo.com/technology/articles/founder-sold-fig-amazon-raises-170000329.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796843028.2155142,
    "title": "Ideogram yangi 4.6 modeli parametrlarini dasturchilar uchun taqdim etdi",
@@ -4208,6 +4061,115 @@
     "https://finance.yahoo.com/energy/articles/georgia-power-supply-contract-openai-105148966.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "O‘zbekistonning K-Lab loyihasi 4 ming kishini raqamli ko‘nikmalarga o‘qitdi",
+   "text": "O‘zbekistondagi K-Lab loyihasi 18 oy ichida 4 000 ga yaqin fuqaroni dasturlash, sun’iy intellekt, robototexnika va raqamli ishlab chiqarish bo‘yicha o‘qitdi.",
+   "orig_title": "Uzbekistan's K-Lab project trains 4,000 people in digital skills",
+   "link": "https://www.uzdaily.uz/en/uzbekistans-k-lab-project-trains-4000-people-in-digital-skills/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kadrlar tayyorlash dasturlarining kengayishi O‘zbekistonda IT mutaxassislari yetishmovchiligini kamaytirib, mamlakatning raqamli xizmatlar eksportini oshirish maqsadiga erishishini tezlashtirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/be/0c/be0ccc1f-d4c6-4c4e-a119-a36d4a25c2cc/uenterklab1112_20261211150816.webp",
+   "domains": [
+    "uzdaily.uz"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistans-k-lab-project-trains-4000-people-in-digital-skills/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "O‘zbekiston ABB bilan tog‘-kon va energetikaga AI joriy etadi",
+   "text": "O‘zbekiston ABB kompaniyasi bilan tog‘-kon sanoati va energetika sohalarida sun’iy intellekt hamda ilg‘or avtomatlashtirish yechimlarini joriy etish bo‘yicha hamkorlikni kengaytirmoqda.",
+   "orig_title": "Uzbekistan Teams Up With ABB to Bring AI Into Mining and Energy",
+   "link": "https://caspianpost.com/uzbekistan/uzbekistan-teams-up-with-abb-to-bring-ai-into-mining-and-energy",
+   "source": "caspianpost.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Tog‘-kon va energetika sohalariga ilg‘or avtomatlashtirish texnologiyalarining tatbiq etilishi ishlab chiqarish samaradorligini oshirishi, energiya sarfini qisqartirishi va texnologik xatarlarni kamaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "qazinform.com"
+   ],
+   "urls": [
+    "https://qazinform.com/news/uzbekistan-strikes-major-tech-deal-with-swiss-giant-abb-64631c"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "Uzmetkombinat Xitoy kompaniyalari bilan AI va robototexnikani o‘rganmoqda",
+   "text": "Uzmetkombinat korxonasi Xitoy kompaniyalari bilan sun’iy intellekt, sanoat robotlari va avtomatlashtirish yechimlarini joriy etish imkoniyatlarini ko‘rib chiqdi.",
+   "orig_title": "Uzbekistan's Uzmetkombinat explores AI, robotics solutions with Chinese firms",
+   "link": "https://www.trend.az/casia/uzbekistan/4256563.html",
+   "source": "trend.az",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ishlab chiqarishga robototexnika va sun’iy intellektning joriy etilishi Uzmetkombinatda og‘ir qo‘l mehnatini qisqartirib, po‘lat mahsulotlari sifatini hamda zavodning mintaqadagi raqobatbardoshligini oshirishi mumkin.",
+   "image": "https://www.trend.az/media/2026/12/11/uzbekistan_china.jpg",
+   "domains": [
+    "trend.az",
+    "menafn.com"
+   ],
+   "urls": [
+    "https://www.trend.az/casia/uzbekistan/4256563.html",
+    "https://menafn.com/1112024578/Uzbek-Uzmetkombinat-Eyes-AI-Powered-Industrial-Transformation-With-Chinese-Firms"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "Yirik leybllar Suno va ElevenLabs bilan shartnoma tuzdi",
+   "text": "Yirik musiqa leybllari Suno va ElevenLabs bilan AI litsenziyalash bitimlarini imzoladi, mustaqil leybllar esa o‘z huquqlari uchun kurashmoqda.",
+   "orig_title": "As major labels bend the knee to Suno and ElevenLabs, indie labels fight for their rights",
+   "link": "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/",
+   "source": "musictech.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Mustaqil leybllarning qonunchilik va jamoaviy muzokaralardagi faolligi sun’iy intellekt modellarini o‘qitishda mualliflik huquqi bo‘yicha to‘lov mexanizmlarining mustahkamlanishiga olib kelishi mumkin.",
+   "image": "https://musictech.com/wp-content/uploads/2026/08/Suno@2000x1500-1068x801.jpg",
+   "domains": [
+    "musictech.com"
+   ],
+   "urls": [
+    "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797015789.2316153,
+   "title": "Mozilla GPT-6 Cyber orqali Firefox’da 146 ta xatolikni aniqladi",
+   "text": "Mozilla muhandislari uch haftalik sinov davomida GPT-6 Cyber modeli yordamida Firefox brauzerida 146 ta xatolikni aniqlab, tuzatishlarni ko‘rib chiqdi.",
+   "orig_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kiberxavfsizlikda avtonom SI agentlaridan foydalanish dasturiy ta’minotdagi jiddiy zaifliklarni topish jarayonini tezlashtirishi va xavfsizlik yangilanishlarini chiqarish vaqtini sezilarli darajada qisqartirishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "blockchain.news"
+   ],
+   "urls": [
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://blockchain.news/news/mozilla-finds-146-firefox-bugs-gpt6-cyber"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1254073452",
+     "Vimeo"
+    ]
+   ]
   }
  ]
 }
