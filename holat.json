@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/12/01/ozbekistonda-suniy-intellekt-yordamida-axborot-makonini-kuzatuvchi-platforma-ishlab-chiqildi/": 1796133712.3403814,
   "https://www.godubai.com/citylife/press_release_page.asp?pr=195338": 1796137362.5589159,
   "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 1796137362.5589159,
   "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/": 1796137362.5589159,
@@ -425,15 +424,11 @@
   "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/": 1796994272.8398354,
   "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": 1796994272.8398354,
   "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": 1796994272.8398354,
-  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": 1796994272.8398354
+  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": 1796994272.8398354,
+  "https://propakistani.pk/2026/12/09/pakistanis-can-now-use-googles-best-ai-image-generator-for-free/": 1796997717.556149
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796652069.5019786,
-   "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
-   "soha": "AI video"
-  },
   {
    "t": 1796655749.468807,
    "title": "AI Film Gods Don’t Give Gifts Ruled Ineligible for Best Animated Feature Oscar",
@@ -1468,6 +1463,11 @@
    "t": 1796994272.8398354,
    "title": "Nvidia’s stock gives back its Huang bump entirely",
    "soha": "AI"
+  },
+  {
+   "t": 1796997717.556149,
+   "title": "Pakistanis Can Now Use Google’s Best AI Image Generator for Free",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1475,53 +1475,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796821593.601829,
-   "title": "Reflection Robotics fizika yo'nalishidagi yangi modeli uchun mablag' yig'di",
-   "text": "Reflection Robotics kompaniyasi aniq vazifalarni bajarishga o'rgatiladigan chuqur ta'lim modelini yaratish uchun 12 million dollar investitsiya jalb qildi.",
-   "orig_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mavjud sanoat robotlariga tez moslashuvchi RM-1 modeli elektronika ishlab chiqarishda avtomatlashtirish xarajatlarini keskin kamaytirib, yig‘uv jarayonlarini tezlashtirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
-   "domains": [
-    "techcrunch.com",
-    "markets.businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "https://markets.businessinsider.com/etfs/roundhill-humanoid-robotics-etf-us77926x6500",
-    "https://www.wired.com/story/darpa-challenge-robot-olympics-underdog/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796821593.601829,
-   "title": "Nyu-York gubernatori sun'iy intellekt yordamida yuzlab islohotlarni amalga oshirdi",
-   "text": "Nyu-York gubernatori Keti Hochul sun'iy intellekt yordamida davlat idoralarida 500 dan ortiq ma'muriy o'zgarishlar va islohotlar qilinganini e'lon qildi.",
-   "orig_title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "AI yordamida eskirgan byurokratik talablar va to‘lovlarning bekor qilinishi shtatda biznes yuritish xarajatlarini kamaytirib, davlat xizmatlari samaradorligini oshirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-    "https://www.yahoo.com/news/politics/articles/yorkers-could-see-energy-changes-173308525.html",
-    "https://www.yahoo.com/news/politics/articles/hochul-seeks-cut-red-tape-175200039.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796824955.5887423,
    "title": "Sun'iy intellekt tili va xavfi haqida",
@@ -4074,6 +4027,30 @@
    "urls": [
     "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "https://finance.yahoo.com/markets/stocks/articles/nvidia-goes-washington-high-stakes-105001014.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796997717.556149,
+   "title": "Google Nano Banana 3 bepul taqdim etildi",
+   "text": "Google o'zining eng ilg'or AI rasm generatori Nano Banana 3 modelini ishga tushirdi va foydalanuvchilarga kuniga 20 tagacha rasm yaratish imkonini berdi.",
+   "orig_title": "Pakistanis Can Now Use Google’s Best AI Image Generator for Free",
+   "link": "https://propakistani.pk/2026/12/09/pakistanis-can-now-use-googles-best-ai-image-generator-for-free/",
+   "source": "propakistani.pk",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Bepul sun'iy intellekt vositalarining taqdim etilishi Pokistonda raqamli kontent yaratish va dizayn xizmatlari bozorida raqobatni kuchaytirishi mumkin. Foydalanuvchilar uchun qulay tahrirlash imkoniyatlarining kengayishi kundalik ish jarayonlarini sezilarli darajada tezlashtirishi ehtimoli bor.",
+   "image": "https://propakistani.pk/wp-content/uploads/2026/12/Nano-Banana-3.jpg",
+   "domains": [
+    "propakistani.pk",
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://propakistani.pk/2026/12/09/pakistanis-can-now-use-googles-best-ai-image-generator-for-free/",
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "https://tech.yahoo.com/ai/gemini/articles/google-nano-banana-3-turns-170000866.html"
    ],
    "videos": []
   }
