@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/": 1796126476.7381501,
-  "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 1796126476.7381501,
   "https://www.msn.com/en-xl/news/other/bytedance-s-capcut-lands-in-chatgpt-as-chinese-ai-firms-press-advantage-in-video/ar-AA2iCn8R": 1796130181.635356,
   "https://www.theglobeandmail.com/investing/markets/markets-news/newswire/9063406/insmelo-expands-its-ai-creative-platform-with-new-ai-video-generator/": 1796130181.635356,
   "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/": 1796130181.635356,
@@ -423,20 +421,11 @@
   "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece": 1796986971.814992,
   "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415": 1796986971.814992,
   "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/": 1796986971.814992,
-  "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi": 1796986971.814992
+  "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi": 1796986971.814992,
+  "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial": 1796990479.9761872
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796641569.0565717,
-   "title": "Telling a Duet’s Story With an AI Music Video Generator",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796641569.0565717,
-   "title": "Director Choo Chang-min turns to AI for new creative opportunity",
-   "soha": "AI video"
-  },
   {
    "t": 1796644997.3344731,
    "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
@@ -1451,6 +1440,11 @@
    "t": 1796986971.814992,
    "title": "Microsoft sun’iy intellektning insonlar tushunmaydigan tilda muloqot qilishi haqida ogohlantirdi",
    "soha": "AI"
+  },
+  {
+   "t": 1796990479.9761872,
+   "title": "Call for nominations: 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1458,76 +1452,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796814208.636803,
-   "title": "AQSHda noqonuniy dipfeyk video tufayli o‘qituvchi ishdan bo‘shatildi",
-   "text": "AQSHda o‘qituvchi o‘z roziligisiz yaratilgan va tarqatilgan dipfeyk video sababli ishidan ayrildi. Hodisa sun’iy intellekt orqali shaxs qiyofasini soxtalashtirish keltirib chiqarayotgan xavflarni ko‘rsatmoqda.",
-   "orig_title": "Deepfake videos cost a US teacher her job",
-   "link": "https://www.msn.com/en-us/money/general/deepfake-videos-cost-a-us-teacher-her-job/vi-AA2j78UM",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Bunday hodisalar axborot maydonida jiddiy muhokamalarga sabab bo‘lishi va ommaviy axborot vositalari hamda ijtimoiy tarmoqlarda ayrim shaxslarni ishdan bo‘shatish yoki boykot qilish bo‘yicha talablarni keltirib chiqarishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/news/ng-interactive/2026/dec/04/revealed-the-failings-that-allowed-paedophile-nursery-worker-vincent-chan-to-abuse-children",
-    "https://www.yahoo.com/entertainment/tv/articles/keith-olbermann-calls-cnn-boycott-151000630.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796814208.636803,
-   "title": "SACR: Avtonom AI agentlar xavfsizlik tekshiruvlaridan ancha o‘zib ketmoqda",
-   "text": "SACR tahliliga ko‘ra, avtonom sun’iy intellekt agentlari tizim zaifliklarini tezda topmoqda, ammo kompaniyalar ularni tuzatishda bir necha hafta orqada qolmoqda.",
-   "orig_title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-   "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Kompaniyalarda ma'lumotlar xavfsizligini ta'minlash va sun'iy intellekt agentlarini nazorat qilish uchun mustaqil tizimlarga talab oshishi, shuningdek, bozor ishtirokchilari o'rtasida raqobat kuchayishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-    "https://finance.yahoo.com/technology/ai/articles/zenity-earns-recognition-ai-agent-140000860.html",
-    "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796814208.636803,
-   "title": "IATA: Aviatsiya sohasi 2027-yilda AI tizimlarini to‘liq joriy etishga o‘tadi",
-   "text": "Xalqaro havo transporti assotsiatsiyasi (IATA) 2027-yilda aviatsiya tarmog‘i sun’iy intellekt bo‘yicha tajribalardan uni amaliyotga keng joriy etish bosqichiga o‘tishini ma’lum qildi.",
-   "orig_title": "IATA: в 2027 году авиация будет переходить к внедрению ИИ",
-   "link": "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI",
-   "baho": 4,
-   "experts": [],
-   "effect": "Aviatsiya sohasida sun'iy intellekt texnologiyalarining keng joriy etilishi reyslar jadvalini ishonchli qilish, yonilg'i sarfi va chiqindilarni kamaytirish hamda texnik xizmat ko'rsatish jarayonlarini optimallashtirish imkonini berishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/ee/e5/eee544a7-9b5f-4c9c-bb3e-29b60a527128/kimmacaulay_20261208150221.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/",
-    "https://finance.yahoo.com/technology/ai/articles/archers-aviation-ai-strategy-expand-142300900.html",
-    "https://www.forbes.com/councils/forbesbusinesscouncil/2025/06/27/the-future-of-aviation-how-could-ai-reshape-the-industry/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796817710.6574888,
    "title": "SPECTER3: Ilmiy qidiruv va patentlar uchun embeddinglar",
@@ -3982,6 +3906,30 @@
    "urls": [
     "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi",
     "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796990479.9761872,
+   "title": "UNESCO va O'zbekiston sun'iy intellekt etikasi bo'yicha mukofot e'lon qildi",
+   "text": "UNESCO va O'zbekiston sun'iy intellekt bo'yicha ilmiy tadqiqotlar uchun 2027 yilgi Beruniy mukofotiga nomzodlarni qabul qilishni boshladi.",
+   "orig_title": "Call for nominations: 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence",
+   "link": "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial",
+   "source": "unesco.org",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt etikasi bo'yicha mukofotning e'lon qilinishi sohada ilmiy tadqiqotlarni rag'batlantirishi va xalqaro ilmiy hamkorlikni yanada kengaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "unesco.org",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial",
+    "https://finance.yahoo.com/quote/AIQ/",
+    "https://www.yahoo.com/news/us/articles/yale-student-bradenton-wins-prestigious-113023344.html"
    ],
    "videos": []
   }
