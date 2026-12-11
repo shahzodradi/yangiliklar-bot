@@ -412,15 +412,11 @@
   "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": 1796965412.022663,
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 1796965412.022663,
   "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/": 1796965412.022663,
-  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": 1796965412.022663
+  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": 1796965412.022663,
+  "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/": 1796968870.9894853
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796619944.5444248,
-   "title": "Who is Ryan Nene? Meet Madhuri Dixit's 21-year-old son who secured Y Combinator funding; what is his AI startup Interlatent about and how does its Ivy platform work",
-   "soha": "AI"
-  },
   {
    "t": 1796630472.5475366,
    "title": "YouTube stands by original artists, stops paying subscription revenue for AI-generated music",
@@ -1365,6 +1361,11 @@
    "t": 1796965412.022663,
    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
    "soha": "AI"
+  },
+  {
+   "t": 1796968870.9894853,
+   "title": "Uzbekistan plans to integrate artificial intelligence into educational curricula",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -3673,6 +3674,29 @@
    "urls": [
     "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
     "https://tech.yahoo.com/videos/gifts-type-eldest-daughter-because-160000098.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796968870.9894853,
+   "title": "O‘zbekistonda sun’iy intellekt ta’lim dasturlariga kiritiladi",
+   "text": "O‘zbekistonda 2027–2029-yillarda sun’iy intellekt ta’limini kengaytirish va o‘qituvchilarga ustamalar to‘lash uchun 2,7 trillion so‘m ajratilishi rejalashtirilmoqda.",
+   "orig_title": "Uzbekistan plans to integrate artificial intelligence into educational curricula",
+   "link": "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yo'nalishidagi ta'lim dasturlarini kengaytirish va o'qituvchilarni moddiy qo'llab-quvvatlash mamlakatda raqamli ko'nikmalarga ega mutaxassislar soni oshishiga hamda ta'lim sifatining yaxshilanishiga olib kelishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/11/24/3ed0c05840b2ef368e184c9e3ba19ec0287de8766bef82047de2cec6ad75525b.webp",
+   "domains": [
+    "daryo.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/",
+    "https://finance.yahoo.com/quote/AIQ/",
+    "https://finance.yahoo.com/quote/BOTZ/"
    ],
    "videos": []
   }
