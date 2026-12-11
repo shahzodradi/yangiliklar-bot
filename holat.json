@@ -408,7 +408,14 @@
   "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": 1796929582.9457648,
   "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/": 1796929582.9457648,
   "https://openai.com/index/investing-in-san-francisco-housing": 1796929582.9457648,
-  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/": 1796929582.9457648
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/": 1796929582.9457648,
+  "https://www.msn.com/en-ph/entertainment/film-festivals/dost-stii-launches-cinemilenia-a-film-festival-on-ai-truth-and-identity/ar-AA2jiODm": 1796958162.247802,
+  "https://www.i-scoop.eu/midjourney-v9/": 1796958162.247802,
+  "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/": 1796958162.247802,
+  "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/": 1796958162.247802,
+  "https://tokenpost.com/news/technology/72907": 1796958162.247802,
+  "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": 1796958162.247802,
+  "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 1796958162.247802
  },
  "fails": 0,
  "sent": [
@@ -1306,6 +1313,41 @@
    "t": 1796929582.9457648,
    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
    "soha": "AI"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "DOST-STII launches CineMilenia, a film festival on AI, truth, and identity",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Midjourney V9 follows long briefs and spells the words right, and European teams still have to label what it makes",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+   "soha": "AI"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "soha": "AI"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Black Forest Labs Releases Flung 8B Language Model for Parallel Text",
+   "soha": "AI"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "soha": "AI"
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1313,138 +1355,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796756783.8251207,
-   "title": "Google Nano Banana 3 rasm modelini rasman taqdim etdi",
-   "text": "Google Search va Gemini uchun Nano Banana 3 modelini chiqardi. U shaffof fonlar, qatlamlar va 8K sifatgacha oshirish kabi aniq tahrirlash imkoniyatlarini taqdim etadi.",
-   "orig_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "source": "Google AI",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Tasvir yaratish va tahrirlash vositalarining yanada takomillashuvi raqobatni kuchaytirishi va foydalanuvchilarga professional darajadagi imkoniyatlarni taqdim etishi mumkin.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
-   "domains": [
-    "blog.google",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796756783.8251207,
-   "title": "Microsoft: Insoniyat sun’iy intellekt ustidan nazoratni yo‘qotdi",
-   "text": "Microsoft prezidenti Bred Smit Vashingtondagi nutqida insoniyat sun’iy intellekt ustidan nazoratni boy berganini aytib, Kongressni zudlik bilan qonuniy choralar ko‘rishga chaqirdi.",
-   "orig_title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt xavfsizligi bo'yicha qat'iy qonunchilik choralarining ko'rilishi va texnologiyalarga cheklovlar o'rnatilishi ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0%2C10.730404162061%2C100%2C78.539191675878&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-    "https://www.yahoo.com/news/science/articles/microsoft-warns-ai-agents-speaking-172128517.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796756783.8251207,
-   "title": "Canva platformasi Cora nomli yangi AI assistentini ishga tushirdi",
-   "text": "Canva o‘sish sur’ati sekinlashishi va qisqartirishlardan so‘ng platformada dizayn jarayonlarini osonlashtirish uchun yangi Cora AI assistentini taqdim etdi.",
-   "orig_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt xarajatlarining keskin kamayishi kompaniyaning bozor raqobatbardoshligini oshirishi va foydalanuvchilar sonining ko'payishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796756783.8251207,
-   "title": "AQShda Nvidia chiplarini noqonuniy sotgan uch kishi ayblandi",
-   "text": "AQSh rasmiylari eksport nazorati qoidalarini buzib, Nvidia grafik protsessorlarini chetlab o‘tish orqali Megaspeed kompaniyasiga noqonuniy yetkazib berishda ayblanuvchi 3 kishini hibsga oldi.",
-   "orig_title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Eksport nazorati qoidalarini buzish bilan bog'liq j jinoiy ishlar Nvidia kompaniyasining faoliyatiga nisbatan davlat tekshiruvlarini yanada kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
-   "domains": [
-    "techcrunch.com",
-    "straitstimes.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-    "https://www.straitstimes.com/world/united-states/us-indicts-three-on-smuggling-nvidia-chips-to-china"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796756783.8251207,
-   "title": "Google AI rasmlar uchun yangi interfeys ustida ishlamoqda",
-   "text": "Google DeepMind Apple kompaniyasining sobiq dizayneri Jonni Manzarini ishga oldi. Kompaniya matnli so‘rovlardan tashqari yuqori sifatli vizual yaratish interfeyslarini taqdim etmoqda.",
-   "orig_title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-   "source": "Wired AI",
-   "soha": "AI rasm",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kino sanoati va ijodiy yo'nalishlarda sun'iy intellekt vositalarining integratsiyasi tezlashishi hamda badiiy kontent yaratish jarayonlari o'zgarishi mumkin.",
-   "image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png",
-   "domains": [
-    "wired.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "https://techcrunch.com/2026/06/22/google-deepmind-bets-75m-on-ais-future-in-hollywood-with-a24-deal/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796756783.8251207,
-   "title": "Nori oilaviy vazifalarni boshqaruvchi SuperNori AI agentini taqdim etdi",
-   "text": "Nori kompaniyasi ovqat rejalashtirish, xaridlarni buyurtma qilish va oilaviy hujjatlarni tartibga solish qobiliyatiga ega SuperNori AI agentini e’lon qildi.",
-   "orig_title": "Nori launches an AI agent to help families manage their everyday lives",
-   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Oilaviy maishiy jarayonlarni avtomatlashtirishga qaratilgan shaxsiy yordamchilar bozorida raqobatning kuchayishi va foydalanuvchilar qiziqishi ortishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "https://www.businessinsider.com/biggest-ai-deals-acquisitions-of-the-year-2025-12"
-   ],
-   "videos": []
-  },
   {
    "t": 1796785376.2724185,
    "title": "Farg‘ona viloyati va Bolgariya AI sohasida hamkorlikni muhokama qildi",
@@ -3643,6 +3553,173 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Filipinda talabalar uchun CineMilenia sun’iy intellekt kinofestivali e’lon qilindi",
+   "text": "DOST-STII Filippindagi kollej talabalari uchun sun’iy intellekt, haqiqat va shaxsiyat mavzusiga bag‘ishlangan umummilliy CineMilenia kinofestivalini o‘tkazmoqda.",
+   "orig_title": "DOST-STII launches CineMilenia, a film festival on AI, truth, and identity",
+   "link": "https://www.msn.com/en-ph/entertainment/film-festivals/dost-stii-launches-cinemilenia-a-film-festival-on-ai-truth-and-identity/ar-AA2jiODm",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Keltirilgan matnda faqat G‘azodagi harbiy AI haqidagi hujjatli film yoritilgan bo‘lib, festival haqida ma’lumot berilmaganligi sababli aniq oqibatlarni baholash mushkul.",
+   "image": null,
+   "domains": [
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Midjourney V9 taqdim etildi: 4K upscaler va to‘g‘ri matn yozish imkoniyati",
+   "text": "Midjourney V9 yangi Thinking rejimi, 4K masshtablashtirish va rasmlarda so‘zlarni xatosiz yozish imkoniyatini taqdim etdi. Yevropa Ittifoqida AI belgilarini qo‘yish talab etiladi.",
+   "orig_title": "Midjourney V9 follows long briefs and spells the words right, and European teams still have to label what it makes",
+   "link": "https://www.i-scoop.eu/midjourney-v9/",
+   "source": "i-scoop.eu",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi model dizaynerlar va brendlar uchun matnli tasvirlarni aniqroq yaratishga yordam beradi, biroq huquqiy va ko‘p tilli kichik matnlarni tahrirlashda inson nazorati saqlanib qolishi ehtimoli bor.",
+   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/midjourney-v9-what-runs-where.webp",
+   "domains": [
+    "i-scoop.eu",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.i-scoop.eu/midjourney-v9/",
+    "https://techcrunch.com/2026/07/24/midjourney-acquired-the-astrology-app-co-star/"
+   ],
+   "videos": [
+    [
+     "https://x.com/midjourney/status/2130759354194518145",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Anthropic Claude Duet agentini 150 dan ortiq mamlakatda navbatsiz ishga tushirdi",
+   "text": "Claude Duet proaktiv AI agenti Claude Opus 5.5 asosida ishlaydi, shaxsiy bulut brauzeriga ega va 15 000 dan ziyod integratsiyani qo‘llab-quvvatlaydi.",
+   "orig_title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+   "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Avtonom AI agentining 150 dan ortiq davlatda ishga tushishi korxonalarda ish unumdorligini oshirishi hamda Meta va OpenAI bilan agentlar sohasidagi raqobatni yanada kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=EGV79NQS7O0",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Google nutqni aniqlovchi yangi Gemini Transcribe modellarini chiqardi",
+   "text": "Google Gemini Transcribe 1 va Transcribe Live 1 modellarini chiqardi; ular avvalgilardan 36 foizgacha arzonroq va xatolik darajasi 2.58 foizgacha kamaytirilgan.",
+   "orig_title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "link": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Nutqni matnga aylantirish narxining 36% gacha arzonlashishi va xatoliklar kamayishi dasturchilar hamda bizneslar orasida Google AI xizmatlarining kengroq ommalashishiga turtki berishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/google_gemini_optical_trick.png",
+   "domains": [
+    "the-decoder.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+    "https://tech.yahoo.com/ai/gemini/articles/qwen-guide-alibaba-ai-model-160102586.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ArtificialAnlys/status/2131096601599033634",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Black Forest Labs parallel matn generatsiyasi uchun Flung 8B modelini taqdim etdi",
+   "text": "Flux yaratuvchisi Black Forest Labs flow matching texnologiyasiga asoslangan, parallel ravishda 128 tokenni generatsiya qiluvchi 7.9 milliard parametrli modelni chiqardi.",
+   "orig_title": "Black Forest Labs Releases Flung 8B Language Model for Parallel Text",
+   "link": "https://tokenpost.com/news/technology/72907",
+   "source": "tokenpost.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Parallel matn yaratuvchi Flung 8B ochiq modeli til va tasvirni birlashtiruvchi yangi arxitekturalar rivojiga hamda multimodal modellar tadqiqotlarining tezlashishiga sabab bo‘lishi mumkin.",
+   "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/17357875d57e7598d5aa77e15cd33016942fdceaa2502934697fb9ac237a28bf.webp",
+   "domains": [
+    "tokenpost.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://tokenpost.com/news/technology/72907",
+    "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Apple HomeView yangilanishida ChatGPT, Gemini va Claude qo‘llab-quvvatlanadi",
+   "text": "HomeView Software 27.3 yangilanishi foydalanuvchilarga aqlli displey orqali ChatGPT, Gemini va Claude kabi uchinchi tomon AI yordamchilari bilan muloqot qilish imkonini berdi.",
+   "orig_title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "HomeView smart-displeylarida ChatGPT va Claude kabi uchinchi tomon yordamchilarining ochilishi Apple ekotizimida foydalanuvchilar qulayligini oshirib, Siri ustidagi raqobat bosimini kuchaytirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "https://tech.yahoo.com/ai/apple-intelligence/articles/chatgpt-claude-could-soon-join-050712802.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1796958162.247802,
+   "title": "Nvidia ayrim mijozlarga ilg‘or AI tizimlarini to‘liq sotishni to‘xtatadi",
+   "text": "Jensen Huang AQSh kongressmenlariga kompaniya ayrim mijozlarga AI tizimlarini to‘g‘ridan-to‘g‘ri sotmasligini va ularning faoliyati ustidan nazorat o‘rnatishini bildirdi.",
+   "orig_title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+   "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Nvidia chiplarni sotish o‘rniga ijara asosida taqdim etishga o‘tsa, mintaqaviy bulut provayderlari ustidan nazorat kuchayishi va ularning hisoblash quvvatlaridan foydalanish erkinligi cheklanishi ehtimoli bor.",
+   "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/191:100/w_1280,c_limit/GettyImages-2309233877.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+    "https://www.yahoo.com/news/politics/articles/massive-failure-jensen-huang-leaves-234331749.html"
+   ],
+   "videos": []
   }
  ]
 }
