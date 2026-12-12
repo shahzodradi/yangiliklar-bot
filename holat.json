@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm": 1796209584.5206847,
-  "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/": 1796209584.5206847,
-  "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 1796209584.5206847,
   "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/": 1796212865.6257184,
   "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/": 1796216614.713305,
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/": 1796216614.713305,
@@ -421,20 +418,11 @@
   "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/": 1797062460.592554,
   "https://memeburn.com/best-ai-video-generators-with-sound/": 1797069694.0649648,
   "https://businessmodelanalyst.com/black-forest-labs-mimic-robotics-factory-data/": 1797073316.505158,
-  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": 1797073316.505158
+  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": 1797073316.505158,
+  "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2": 1797076863.466962
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796728255.5191932,
-   "title": "Uzbekistan studies Japan's use of AI in tax administration",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796728255.5191932,
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "soha": "AI"
-  },
   {
    "t": 1796731294.5878675,
    "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
@@ -1418,6 +1406,11 @@
   {
    "t": 1797073316.505158,
    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+   "soha": "AI"
+  },
+  {
+   "t": 1797076863.466962,
+   "title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for forgiveness",
    "soha": "AI"
   }
  ],
@@ -3875,6 +3868,28 @@
    ],
    "urls": [
     "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797076863.466962,
+   "title": "OpenAI taqdim etgan GPT-6.3 Astra video va ovozni qayta ishlay oladi",
+   "text": "OpenAI kompaniyasi kod yozish va dizayn kabi kasbiy vazifalarga mo'ljallangan GPT-6.3 Astra modelini chiqardi. Yangi flagman model ovoz va video ma'lumotlarni bevosita tushunish imkoniyatiga ega.",
+   "orig_title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for forgiveness",
+   "link": "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi modelning chiqarilishi sun'iy intellekt bozorida raqobatni yanada kuchaytirishi va OpenAI'ning kelgusi yilga rejalashtirilgan IPO'siga tayyorgarlik ko'rishida muhim qadam bo'lishi mumkin.",
+   "image": null,
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
    ],
    "videos": []
   }
