@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/": 1796216614.713305,
-  "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/": 1796216614.713305,
-  "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/": 1796216614.713305,
-  "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/": 1796216614.713305,
   "https://markets.businessinsider.com/news/stocks/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1-1036816492": 1796220122.6615891,
   "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/": 1796220122.6615891,
   "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html": 1796223752.5170088,
@@ -424,7 +420,8 @@
   "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/": 1797080523.456341,
   "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/": 1797080523.456341,
   "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/": 1797080523.456341,
-  "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/": 1797080523.456341
+  "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/": 1797080523.456341,
+  "https://openai.com/index/introducing-gpt-6-3-astra": 1797084080.7488992
  },
  "fails": 0,
  "sent": [
@@ -1432,6 +1429,11 @@
    "t": 1797080523.456341,
    "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797084080.7488992,
+   "title": "Introducing GPT‑6.3 Astra",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1439,98 +1441,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796907774.6815016,
-   "title": "Bryus Lining qizi otasining obrazini sun’iy intellekt yordamida qayta yaratmoqchi",
-   "text": "Xitoylik rejissyor U Bay ham ishtirok etayotgan ushbu loyihaning syujeti odatiy qoliplardan farq qilishi aytilmoqda.",
-   "orig_title": "Bryus Lining qizi otasining obrazini sun’iy intelekt yordamida qayta yaratmoqchi",
-   "link": "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Marhum san’atkorlarning obrazini sun’iy intellekt yordamida qayta yaratish amaliyoti kengayishi va intellektual mulk hamda merosni huquqiy himoya qilish masalalari yanada keskinlashishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/10/6f881035622eec9cd5c5adcef1744b59109cf71e7511b7e3ee7593b5639e50fb.webp",
-   "domains": [
-    "daryo.uz",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/",
-    "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "Microters MoVids nomli AI video generatorini taqdim etdi",
-   "text": "Yangi vosita mavzu, ssenariy yoki veb-havolani 1080p animatsion video, ovoz va subtitrlarga aylantiradi.",
-   "orig_title": "Microters LLC Releases MoVids, an AI Motion Graphics Video Generator, on Web, Android, and Windows",
-   "link": "https://www.detroitnews.com/press-release/story/209653/microters-llc-releases-movids-an-ai-motion-graphics-video-generator-on-web-android-and-windows/",
-   "source": "detroitnews.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Strinming platformalarida kontent almashinuvi tezlashishi va raqamli video xizmatlar bozorida raqobat yanada kuchayishi mumkin.",
-   "image": null,
-   "domains": [
-    "cnbc.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/news-videos/",
-    "https://www.yahoo.com/entertainment/movies/articles/5-best-prime-video-movies-080000656.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "Shveytsariyalik startap 50 ming neyrotarmoq asosida yagona AI model yaratdi",
-   "text": "Weight Space Labs kompaniyasi model hajmini ikki baravar qisqartiruvchi va o‘qitishni tezlashtiruvchi Theta modelini taqdim etdi.",
-   "orig_title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-   "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt modellarini o‘qitish tezligi keskin oshib, hisoblash resurslariga bo‘lgan talab kamayishi va kosmik ma’lumotlar markazlari bozori rivojlanishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-    "https://www.yahoo.com/news/science/articles/released-lab-hatched-turtle-weighing-154300233.html",
-    "https://finance.yahoo.com/news/nvidia-debuts-supercomputer-space-data-100353907.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "Conduct kompaniyasining qiymati 1.35 milliard dollarga yetdi",
-   "text": "Korxonalar uchun AI dasturiy ta'minotini modernizatsiya qilishga investitsiyalar oshishi natijasida kompaniya qiymati keskin o'sdi.",
-   "orig_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Korxonalarning eskirgan dasturiy ta’minotini yangilash jarayonlari tezlashishi va sun’iy intellektga asoslangan tahliliy vositalar bozori sezilarli darajada kengayishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "markets.businessinsider.com",
-    "markets.ft.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "https://markets.businessinsider.com/news-release/2026/12/08/3417394/28124/en/wealth-management-ai-market-forecast-to-grow-from-5-38-billion-2026-to-14-12-billion-by-2030-profiling-j-p-morgan-bnp-paribas-ibm-morgan-stanley-21-other-key-players-kry94b",
-    "https://markets.ft.com/data/announce/full?dockey=600-202612070850DGAP____CORPNEWS_corporate_2448422_en-1"
-   ],
-   "videos": []
-  },
   {
    "t": 1796918515.2167997,
    "title": "O‘zbekistonda sun’iy intellekt yordamida ehtiyojmand oilalar aniqlanadi",
@@ -4034,6 +3944,35 @@
     "https://finance.yahoo.com/quote/BOTZ/"
    ],
    "videos": []
+  },
+  {
+   "t": 1797084080.7488992,
+   "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
+   "text": "OpenAI kompaniyasi ovoz va video bilan ishlash imkoniyatlarini kengaytiruvchi yangi flagman GPT-6.3 Astra modelini namoyish etdi.",
+   "orig_title": "Introducing GPT‑6.3 Astra",
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi modelning chiqarilishi sun'iy intellekt bozorida raqobatni yanada kuchaytirishi, korporativ foydalanuvchilar va dasturchilar uchun xarajatlarni kamaytirishi mumkin.",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+   "domains": [
+    "openai.com",
+    "cnbc.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1254602440",
+     "Vimeo"
+    ]
+   ]
   }
  ]
 }
