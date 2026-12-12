@@ -428,7 +428,11 @@
   "https://caspianpost.com/uzbekistan/uzbekistan-teams-up-with-abb-to-bring-ai-into-mining-and-energy": 1797015789.2316153,
   "https://www.trend.az/casia/uzbekistan/4256563.html": 1797015789.2316153,
   "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/": 1797015789.2316153,
-  "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797015789.2316153
+  "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797015789.2316153,
+  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/": 1797044568.290086,
+  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797044568.290086,
+  "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/": 1797044568.290086,
+  "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory": 1797044568.290086
  },
  "fails": 0,
  "sent": [
@@ -1476,6 +1480,26 @@
    "t": 1797015789.2316153,
    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
    "soha": "AI"
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "soha": "AI"
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "soha": "AI"
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "soha": "AI"
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "Meet the Hackathon Winner: PMB and the Quest to Give AI Coding Agents a Memory",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1483,188 +1507,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796843028.2155142,
-   "title": "Ideogram yangi 4.6 modeli parametrlarini dasturchilar uchun taqdim etdi",
-   "text": "Ideogram o‘zining 4.6 versiyali tasvir yaratish modelining dasturchilar uchun vaznlarini (developer weights) tijorat cheklovlari bilan ommaga taqdim etdi.",
-   "orig_title": "Ideogram Releases Developer Weights for Version 4.6 with Commercial Restrictions",
-   "link": "https://www.kucoin.com/news/flash/ideogram-opens-developer-weights-for-version-4-6-with-commercial-restrictions",
-   "source": "kucoin.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Dasturchilar modelni o‘z serverlarida mustaqil ishga tushirish imkoniga ega bo‘ladi, ammo tijoriy cheklovlar sababli yirik kompaniyalar uni keng ko‘lamli loyihalarga tatbiq etishda qiyinchilikka uchrashi mumkin.",
-   "image": "https://assets.staticimg.com/@kudos/runtime/1.0.2/assets/tw-ea52b6f9440e857c.jpg",
-   "domains": [
-    "kucoin.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.kucoin.com/news/flash/ideogram-opens-developer-weights-for-version-4-6-with-commercial-restrictions",
-    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796843028.2155142,
-   "title": "OpenAI yangi muhandislik modelining hisoblash qobiliyati keskin oshganini bildirdi",
-   "text": "OpenAI muhandislik va mexanika simulyatsiyalarini avtonom optimallashtiruvchi model o‘rgatdi; fikrlash vaqti oshishi bilan model natijalari 0.26 dan 0.52 gacha ko‘tarildi.",
-   "orig_title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Chamath Palihapitiya",
-     "lavozim": "venchur investori",
-     "fikr": "Universitetlar iqtidorli tadqiqotchilarni jalb qilish uchun hisoblash quvvatlariga ko‘proq mablag‘ sarflashi lozim, aks holda ular yirik AI kompaniyalari bilan raqobatlasha olmay qoladi.",
-     "url": "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12",
-     "domain": "businessinsider.com"
-    },
-    {
-     "kim": "Vincent van der Meulen",
-     "lavozim": "hammuassis",
-     "fikr": "Laboratoriya xodimlari eksklyuziv ichki modellar orqali butun sohalarda ustunlik qilayotgani xavotirli, natijada yirik kashfiyotlarni faqat sanoqli odamlar qilish holati yuzaga kelmoqda.",
-     "url": "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Ichki hisoblash quvvati ustunligi ilmiy kashfiyotlar va murakkab muhandislik masalalarini hal qilishni tezlashtirishi, shuningdek, xususiy korporatsiyalar bilan akademik doiralar o‘rtasidagi texnologik tafovutni oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-    "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796843028.2155142,
-   "title": "Mazda va OpenAI avtomobil dizaynini AI agentlar bilan qayta ko‘rib chiqmoqda",
-   "text": "Mazda va OpenAI Astra tizimi orqali avtomobil ehtiyot qismlari sinovi va aerodinamikani yaxshilash maqsadida sun’iy intellekt agentlarini qo‘llamoqda.",
-   "orig_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Avtomobilsozlikda detallarni loyihalash va sinovdan o‘tkazish muddatlari keskin qisqarishi, shuningdek, mashinalarning aerodinamik samaradorligi va to‘qnashuv xavfsizligi standartlari sezilarli yaxshilanishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1251834635",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1253386342",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1251834656",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1251834628",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1796843028.2155142,
-   "title": "ChatGPT yana AQShda eng ko‘p yuklab olingan bepul iPhone ilovasiga aylandi",
-   "text": "ChatGPT AQSh App Store ro‘yxatida Google Gemini, TikTok va WhatsApp ilovalarini ortda qoldirib, eng yetakchi bepul ilovalar safida birinchi o‘ringa chiqdi.",
-   "orig_title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun’iy intellekt chat-botlari ijtimoiy tarmoqlarni ortda qoldirib, mobil foydalanuvchilarning kundalik asosiy vositasiga aylanishi va platformalar o‘rtasidagi raqobatni yanada kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "https://finance.yahoo.com/technology/articles/rising-ai-app-adoption-drives-182328892.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796843028.2155142,
-   "title": "Meta o‘zining Muse sun’iy intellekt agentini Messenger ilovasiga qo‘shdi",
-   "text": "Meta kompaniyasi Muse AI yordamchisini to‘g‘ridan-to‘g‘ri Messenger mobil ilovasi hamda Facebook Messenger platformasida foydalanishga topshirdi.",
-   "orig_title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Alohida ilova yuklab olish zarurati qolmagani sababli AI yordamchilardan foydalanish keskin ommalashishi va messenjerlar orqali amalga oshiriladigan elektron tijorat hajmi ortishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "https://finance.yahoo.com/technology/ai/articles/meta-platforms-just-unveiled-pocket-160938374.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/alexandr_wang/status/2130710268024148214",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796843028.2155142,
-   "title": "Chamath Palihapitiya Arizonada yirik AI ma’lumotlar markazlari qurilishiga sarmoya kiritmoqda",
-   "text": "Milliarder sarmoyador Chamath Palihapitiya elektr energiyasi tanqisligi sabab Arizona shtatini sun’iy intellekt infratuzilmasi markaziga aylantirish uchun yuzlab million dollar tikmoqda.",
-   "orig_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Chamath Palihapitiya",
-     "lavozim": "milliarder investor",
-     "fikr": "Texasda AI rivojlanishi tartibga soluvchi nazorat sababli sekinlashadi, yirik kompaniyalar esa qoidalari aniqroq bo‘lgan Arizona kabi shtatlarga ko‘chib o‘tadi.",
-     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-     "domain": "techcrunch.com"
-    }
-   ],
-   "effect": "Arizonada elektr ta’minotiga ega yer uchastkalarining qiymati keskin oshishi va yirik AI ma’lumotlar markazlarining ushbu shtatga ko‘chishi tezlashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "https://finance.yahoo.com/energy/articles/tesla-going-nuclear-chamath-palihapitiya-143112465.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/chamath/status/2083463694931902561",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796875274.474143,
    "title": "Tenstorrent Ideogram 4.6 Dev modelini taqdim etdi",
@@ -4168,6 +4010,124 @@
     [
      "https://vimeo.com/1254073452",
      "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "OpenAI GPT-6.3 Astra modelini taqdim etdi",
+   "text": "OpenAI yangi GPT-6.3 Astra flagman modelini chiqardi. U audio va videoni to‘g‘ridan-to‘g‘ri tahlil qila oladi hamda 24 soatdan ortiq mustaqil ishlaydigan persistent rejimiga ega.",
+   "orig_title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "link": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Audio va videoni bevosita qayta ishlash hamda uzoq muddatli avtonom rejim multimedia va dasturlash sohalarida xarajatlarni qisqartirib, Anthropic bilan korporativ bozordagi raqobatni kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63-1200x707.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "sg.news.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "https://sg.news.yahoo.com/openai-launches-gpt-6-3-193219240.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=0WppbTW8nb4",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=i-dwTuumiPA",
+     "YouTube"
+    ],
+    [
+     "https://x.com/ArtificialAnlys/status/2131467789378683090",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "Google SynthID Detector endi C2PA metama’lumotlarini tekshiradi",
+   "text": "Google o‘zining SynthID Detector vositasiga C2PA standartidagi kontent ma’lumotlarini aniqlash imkoniyatini qo‘shdi. Bu AI orqali yaratilgan va tahrirlangan media fayllarni yaxshiroq aniqlashga xizmat qiladi.",
+   "orig_title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "C2PA metama’lumotlarini qo‘llab-quvvatlash orqali kontentning kelib chiqishini aniqlash osonlashadi va sun’iy intellekt vositasida yaratilgan soxta tasvirlarga qarshi kurashish samaradorligi oshishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "https://tech.yahoo.com/videos/big-walk-games-impact-acceptance-030038591.html",
+    "https://finance.yahoo.com/quote/META/latest-news/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "Anthropic tadqiqoti 2029-yilgacha AI portlashi yuz berishini ko‘rsatdi",
+   "text": "Anthropic va Stenford universiteti tahliliga ko‘ra, AI rivojlanishi sekinlashtirilmasa, modellar 2028-yil oxiriga kelib inson mutaxassislaridan sezilarli darajada o‘zib ketishi mumkin.",
+   "orig_title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "link": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun’iy intellektning o‘zini o‘zi mustaqil takomillashtirish darajasiga yetishi bo‘yicha ogohlantirishlar xavfsizlik talablarining kuchaytirilishi va global tartibga solish choralarining tezlashishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+    "https://www.cnbc.com/2026/10/13/anthropic-wants-court-in-dc-to-rehear-appeal-of-pentagon-blacklist-.html",
+    "https://www.businessinsider.com/anthropic-selects-nasdaq-for-ipo-amid-ai-risk-concerns-2026-9"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797044568.290086,
+   "title": "Xakaton g‘olibi PMB AI kodlash agentlariga xotira qo‘shdi",
+   "text": "Xakatonda g‘olib chiqqan Oleksii Bondar ishlab chiqqan PMB tizimi sun’iy intellekt dasturchi agentlariga lokal xotira berish orqali ularning samaradorligini oshiradi.",
+   "orig_title": "Meet the Hackathon Winner: PMB and the Quest to Give AI Coding Agents a Memory",
+   "link": "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory",
+   "source": "hackernoon.com",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Lokal xotira yechimlari dasturchilarni doimiy bir xil buyruqlarni berishdan xalos etib, dasturiy ta’minot ishlab chiqish jarayonini tezlashtirishi va bulut xizmatlariga bog‘liqlikni kamaytirishi mumkin.",
+   "image": "https://hackernoon.imgix.net/images/5wpKgV75aONqkTJlafw2yQmK9yd2-lf03b6z.jpeg",
+   "domains": [
+    "hackernoon.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory",
+    "https://www.businessinsider.com/ai-coding-agents-cursor-human-review-2026-6",
+    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/hackernoon/status/2131433851943575571",
+     "X"
     ]
    ]
   }
