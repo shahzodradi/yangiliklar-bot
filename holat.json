@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/": 1796198498.3476744,
-  "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/": 1796198498.3476744,
-  "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/": 1796198498.3476744,
-  "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/": 1796198498.3476744,
-  "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 1796198498.3476744,
   "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut": 1796202390.5323362,
   "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/": 1796205668.3382761,
   "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": 1796205668.3382761,
@@ -430,21 +425,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796716872.7155917,
-   "title": "Узбекистан предложил создать единую модель ИИ для аудита в тюркских государствах",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796716872.7155917,
-   "title": "MagicShot Offers Free AI Video, Photo, and Voice Tools With No Card Required",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796716872.7155917,
-   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-   "soha": "AI"
-  },
   {
    "t": 1796720843.534076,
    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
@@ -1461,124 +1441,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796889689.204105,
-   "title": "O‘zbekistonda huquqiy axborotni sun’iy intellekt orqali proaktiv yetkazish boshlanmoqda",
-   "text": "O‘zbekistonda aholiga huquqiy axborotni ijtimoiy tarmoqlar, mobil ilovalar va sun’iy intellekt tizimlari orqali proaktiv yetkazish yo‘lga qo‘yilmoqda.",
-   "orig_title": "O‘zbekistonda aholiga huquqiy axborotni proaktiv yetkazish tizimi joriy etilmoqda",
-   "link": "https://www.gazeta.uz/oz/2026/12/10/huquqiy-axborot/",
-   "source": "gazeta.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Aholiga huquqiy axborotni tezkor va qulay shaklda yetkazish, shuningdek davlat organlari o‘rtasidagi idoraviy iddao va muddatlardagi tushunmovchiliklarni bartaraf etish ehtimoli bor.",
-   "image": "https://www.gazeta.uz/media/img/2026/12/nmkemti751ducNeTHJv17968865776948_212801_og.webp?r=1796886617",
-   "domains": [
-    "gazeta.uz",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.gazeta.uz/oz/2026/12/10/huquqiy-axborot/",
-    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "Sherzod Asadov O‘zbekiston mahallalari uyushmasining media markazi faoliyati bilan tanishdi",
-   "text": "Markazda mahallalar hayoti, aholi bandligi, huquqiy savodxonlikka bag‘ishlangan medialoyihalar va sun’iy intellekt imkoniyatlari o‘rganildi.",
-   "orig_title": "Sherzod Asadov O‘zbekiston mahallalari uyushmasining media markazi faoliyati bilan tanishdi",
-   "link": "https://daryo.uz/2026/12/09/sherzod-asadov-ozbekiston-mahallalari-uyushmasining-media-markazi-faoliyati-bilan-tanishdi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Pervez Pir",
-     "lavozim": "Loop prezidenti",
-     "fikr": "LoopMedia Connect dasturi mijozlarga mos va qimmatli tajriba yaratish bilan birga hamkorlarga muhim aloqa o‘rnatish imkonini beradi.",
-     "url": "https://finance.yahoo.com/news/loop-neighborhood-market-launches-retail-140000088.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Mahallalar faoliyatini yoritish tizimining raqamlashuvi aholi bilan davlat organlari o‘rtasidagi aloqalarni yanada mustahkamlashi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/09/adaadd57c63ef3dab0a1f6437f7cbdd4339ba0b09778f4400909e4434660ae28.webp",
-   "domains": [
-    "daryo.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/09/sherzod-asadov-ozbekiston-mahallalari-uyushmasining-media-markazi-faoliyati-bilan-tanishdi/",
-    "https://finance.yahoo.com/news/loop-neighborhood-market-launches-retail-140000088.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "OpenAI Power Users Are Driving Up Water and Energy Use",
-   "text": "A new report reveals the significant resource cost of individual AI queries and data center power consumption.",
-   "orig_title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun’iy intellekt sohasidagi quvvat va resurs sarfining oshishi ma’lumotlar markazlariga bo‘lgan talabni yanada kuchaytirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/191:100/w_1280,c_limit/120826-OpenAI%20Water%20Usage.jpg",
-   "domains": [
-    "wired.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "https://uk.news.yahoo.com/4-ai-chatbots-gave-us-212600733.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "AI’s Jevons Paradox May Be Losing Steam",
-   "text": "New research from Citadel Securities and Ramp suggests the AI infrastructure spending boom is starting to show cracks.",
-   "orig_title": "AI’s Jevons paradox may be losing steam",
-   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bozordagi raqobat va narxlarning pasayishi kompaniyalarning sun’iy intellekt bo‘yicha daromadlarini kamaytirishi hamda infratuzilma xarajatlarini qayta ko‘rib chiqishga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "https://www.businessinsider.com/anthropic-efficiency-gains-doubt-ai-spending-boom-compute-multiplier-2026-11"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "TruthScan Detects AI-generated Images at Scale",
-   "text": "TruthScan software analyzes images, audio, video, and text to identify AI generation at scale.",
-   "orig_title": "TruthScan Detects AI-generated Images at Scale",
-   "link": "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/",
-   "source": "time.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt yordamida soxta dalillar va firibgarliklarni aniqlash texnologiyalarining rivojlanishi onlayn savdodagi yo‘qotishlarni kamaytirishga yordam berishi mumkin.",
-   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte088b3eb80dc520e/6b0f1e967031a723aceca393/Cobalt_Wireframe_Hand_with_Futuristic_Glasses.png?branch=production&width=1672&quality=75&auto=webp&crop=16:9",
-   "domains": [
-    "time.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/",
-    "https://www.businessinsider.com/scale-ai-department-of-defense-lawsuit-court-meta-2026-2"
-   ],
-   "videos": []
-  },
   {
    "t": 1796893356.56811,
    "title": "Black Forest Labs acquire mimic robotics",
