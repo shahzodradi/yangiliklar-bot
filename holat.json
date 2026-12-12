@@ -425,7 +425,8 @@
   "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html": 1797055267.572269,
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": 1797058956.745525,
   "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": 1797058956.745525,
-  "https://www.euronews.com/video/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work": 1797058956.745525
+  "https://www.euronews.com/video/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work": 1797058956.745525,
+  "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/": 1797062460.592554
  },
  "fails": 0,
  "sent": [
@@ -1448,6 +1449,11 @@
    "t": 1797058956.745525,
    "title": "Video. Baku innovation summit turns to AI, energy and the future of work",
    "soha": "AI"
+  },
+  {
+   "t": 1797062460.592554,
+   "title": "Узбекистан на карте мирового ИИ: новое исследование MIT показывает масштаб технологического ...",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1455,78 +1461,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796886158.1362805,
-   "title": "OpenAI's ChatGPT text watermark reliability tested",
-   "text": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited GPT-5.4 samples, but editing words drops the detection rate significantly.",
-   "orig_title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
-   "link": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi suv belgilari texnologiyasining mukammal emasligi va uni matnni tahrirlash orqali chetlab o‘tish mumkinligi sun’iy intellekt orqali yaratilgan kontentni aniqlash jarayonini qiyinlashtirishi mumkin. Bu holat ayniqsa Yevropa Ittifoqining qat’iy shartlarini bajarishga intilayotgan kompaniyalar uchun qo‘shimcha qiyinchiliklar tug‘dirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/gpt_lean_proof.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-    "https://techcrunch.com/2026/10/05/openai-will-start-watermarking-chatgpts-text-in-the-eu/",
-    "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796886158.1362805,
-   "title": "OpenAI and Moonshot partner for violence prevention",
-   "text": "OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "orig_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yosh foydalanuvchilar va o‘smirlarning qurol-yarog‘ hamda zo‘ravonlikka oid ma’lumotlardan foydalanishini cheklash real hayotdagi xavfsizlik xavflarini kamaytirishga yordam berishi mumkin. Shuningdek, ilg‘or xavfsizlik kalitlarining joriy etilishi foydalanuvchilarning shaxsiy va korporativ ma'lumotlarini ruxsatsiz kirish hamda fisthing hujumlaridan himoya qilish darajasini oshirishi kutilmoqda.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://openai.com/index/violence-interventions-in-chatgpt",
-    "https://www.yahoo.com/news/us/articles/openai-limit-weapons-information-teens-173008704.html",
-    "https://techcrunch.com/2026/04/30/openai-announces-new-advanced-security-for-chatgpt-accounts-including-a-partnership-with-yubico/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796886158.1362805,
-   "title": "Research estimates energy and water use of AI queries",
-   "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries, exploring findings and limits.",
-   "orig_title": "How much water and electricity does AI use?",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt so‘rovlarining suv va elektr energiyasi sarfi bo‘yicha batafsil ma’lumotlarning e’lon qilinishi tarmoqdagi energiya taqchilligi va ekologik xavotirlar fonida jamoatchilik va regulyatorlar e’tiborini yanada kuchaytirishi mumkin. Bu esa yirik texnologiya kompaniyalarini energiya samaradorligini oshirish va resurslar sarfini kamaytirish bo‘yicha yangi choralar ko‘rishga undashi ehtimoli bor.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "wired.com",
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-    "https://malaysia.news.yahoo.com/openai-reveals-extent-chatgpts-water-013739438.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796889689.204105,
    "title": "O‘zbekistonda huquqiy axborotni sun’iy intellekt orqali proaktiv yetkazish boshlanmoqda",
@@ -4148,6 +4082,45 @@
     "https://www.euronews.com/video/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work",
     "https://finance.yahoo.com/technology/ai/articles/baku-tech-innovation-summit-turns-113644654.html",
     "https://finance.yahoo.com/technology/articles/barrels-tokens-baku-bets-brains-170621860.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797062460.592554,
+   "title": "MIT hisoboti O'zbekistonda sun'iy intellekt rivojini baholadi",
+   "text": "MIT Kuo Sharper Center hisoboti O'zbekistonda sun'iy intellekt sohasi rivojlanayotganini, ilmiy nashrlar ko'paygani, Coursera orqali o'qish va AI startaplar o'sganini ko'rsatdi.",
+   "orig_title": "Узбекистан на карте мирового ИИ: новое исследование MIT показывает масштаб технологического ...",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Vivian Lee",
+     "lavozim": "managing director and partner",
+     "fikr": "Maydonchani bir yil oldinroq ishga tushirish ham sezilarli iqtisodiy ta'sir ko'rsatishi mumkin.",
+     "url": "https://www.businessinsider.com/ai-data-center-energy-natural-gas-renewables-environment-2026-4",
+     "domain": "businessinsider.com"
+    },
+    {
+     "kim": "Jamie Webster",
+     "lavozim": "senior director and partner",
+     "fikr": "Hozirgi paytdagi eng muhim ko'rsatkich - bu energiyaga tezlik bilan erishish va uning ko'pligidir.",
+     "url": "https://www.businessinsider.com/ai-data-center-energy-natural-gas-renewables-environment-2026-4",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt markazlari uchun tabiiy gaz infratuzilmasidan foydalanish energiya ta'minotidagi vaqtni qisqartirishi hamda ma'lumotlar markazlarini tezroq ishga tushirish imkonini berishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/81/0d/810d6c26-d9af-4ef8-a8e3-384f0a7a092a/itpark_20260908071622.webp",
+   "domains": [
+    "uzdaily.uz",
+    "businessinsider.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/",
+    "https://www.businessinsider.com/ai-data-center-energy-natural-gas-renewables-environment-2026-4",
+    "https://www.yahoo.com/news/us/articles/ai-complete-almost-written-assignments-161342646.html"
    ],
    "videos": []
   }
