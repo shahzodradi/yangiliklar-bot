@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.kmib.co.kr/en/article/20261202500102": 1796180762.688555,
-  "https://thethaiger.com/hot-news/technology/thai-ai-teams-win-sea-openai-codex-hackathon-bangkok": 1796180762.688555,
-  "https://www.digitalmusicnews.com/2026/12/01/judge-orders-udio-produce-prompt-output-logs/": 1796180762.688555,
-  "https://www.musicbusinessworldwide.com/germany-calls-on-eu-to-make-ai-companies-like-suno-pay-rightsholders-for-ai-generated-music-report/": 1796180762.688555,
-  "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/": 1796180762.688555,
-  "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": 1796180762.688555,
   "https://www.msn.com/en-us/money/general/the-chicks-join-jason-isbell-s-suno-lawsuit-as-amended-complaint-names-16-new-plaintiffs/ar-AA2iy9dI": 1796184082.5454113,
   "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history": 1796184082.5454113,
   "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date": 1796184082.5454113,
@@ -432,25 +426,13 @@
   "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/": 1797044568.290086,
   "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797044568.290086,
   "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/": 1797044568.290086,
-  "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory": 1797044568.290086
+  "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory": 1797044568.290086,
+  "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/": 1797048079.581249,
+  "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/": 1797048079.581249,
+  "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR": 1797048079.581249
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796698985.2075157,
-   "title": "fal releases Happy Wan on API & MCP to unlock the future of AI video",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796698985.2075157,
-   "title": "Suno Plans Human-Authored Badges and Private Song Liner Notes",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796698985.2075157,
-   "title": "Suno Endorses YouTube’s Move to Demonetize Fully AI-Generated Songs as It Advocates for ‘Rewarding Human Artistry’ in AI Music",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796702486.538891,
    "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
@@ -1500,6 +1482,21 @@
    "t": 1797044568.290086,
    "title": "Meet the Hackathon Winner: PMB and the Quest to Give AI Coding Agents a Memory",
    "soha": "AI"
+  },
+  {
+   "t": 1797048079.581249,
+   "title": "Midjourney is back with a major V9 update to its AI image generator",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797048079.581249,
+   "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+   "soha": "AI"
+  },
+  {
+   "t": 1797048079.581249,
+   "title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1507,53 +1504,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796875274.474143,
-   "title": "Tenstorrent Ideogram 4.6 Dev modelini taqdim etdi",
-   "text": "Tenstorrent o'zining Blackhole Galaxy tizimlarida Ideogram 4.6 open-weight modelini ishga tushirdi, unda foydalanuvchilar rasm generatsiya qilishlari va tahrirlashlari mumkin.",
-   "orig_title": "Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy",
-   "link": "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/",
-   "source": "unite.ai",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining shiddat bilan yangilanishi va kod yozish hamda kompyuterni boshqarish qobiliyatlarining oshishi dasturiy ta'minot bozoridagi raqobatni yanada kuchaytirishi mumkin. Shuningdek, bu tendentsiya texnologik kompaniyalar aksiyalariga bosim o'tkazib, investorlarning xavotirlarini yanada kuchaytirishi ehtimoli bor.",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy.jpg",
-   "domains": [
-    "unite.ai",
-    "cnbc.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/",
-    "https://www.cnbc.com/2026/02/17/anthropic-ai-claude-sonnet-4-6-default-free-pro.html",
-    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796875274.474143,
-   "title": "Valkai startapi 1.5 milliard dollar qiymatga baholandi",
-   "text": "AI yordamida dorilarni kashf qiluvchi Valkai kompaniyasi Sequoia, Index va a16z ishtirokida Series B raundida sarmoya jalb qilib, o'z qiymatini 1.5 milliard dollarga yetkazdi.",
-   "orig_title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Farmatsevtika sohasida sun'iy intellekt va robotlashtirilgan ishlab chiqarish texnologiyalarining joriy etilishi dori vositalarini yaratish va sinovdan o'tkazish muddatlarini sezilarli darajada qisqartirishi mumkin. Bu esa biotexnologiya va farmatsevtika bozorida yangi davolash usullarini bozorga chiqarish tezligini oshirib, xarajatlarni kamaytirishga olib kelishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "https://finance.yahoo.com/healthcare/articles/multiply-labs-raises-75-million-182600943.html",
-    "https://finance.yahoo.com/healthcare/articles/novo-nordisk-cpse-novo-b-210847390.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796879016.6523564,
    "title": "Tashabbusli budjetga 2027-yildan sun’iy intellekt joriy etiladi",
@@ -4130,6 +4080,93 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797048079.581249,
+   "title": "Midjourney V9 yangi imkoniyatlar bilan taqdim etildi",
+   "text": "Midjourney V9 modeli uzunroq promptlar, matn va diagrammalar yaratish hamda Thinking rejimini qo‘llab-quvvatlaydi. Yangilanish 4K upscaler va yuzlarni bir xil saqlaydigan tahrirlash modelini o‘z ichiga oladi.",
+   "orig_title": "Midjourney is back with a major V9 update to its AI image generator",
+   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "source": "The Decoder",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Raqamli tasvirlar yaratish sohasida sifat va aniqlik oshishi, shuningdek, kundalik foydalanuvchilar va ijodkorlar uchun yangi imkoniyatlar ochilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+    "https://www.theverge.com/2022/8/2/23287173/ai-image-generation-art-midjourney-multiverse-interview-david-holz",
+    "https://finance.yahoo.com/news/walt-disney-universal-sue-midjourney-174816849.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797048079.581249,
+   "title": "OpenAI yangi GPT-6.3 Astra flagman modelini e'lon qildi",
+   "text": "OpenAI ChatGPT va Codex uchun mo‘ljallangan GPT-6.3 Astra yangi flagman modelini taqdim etdi. Model kontekstni yaxshiroq tushunadi va aniqroq muloqot qiladi.",
+   "orig_title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+   "link": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+   "source": "macrumors.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt bozorida raqobat yanada kuchayishi va dasturchilar hamda korporativ mijozlar uchun xarajatlar optimallashishi ehtimoli bor.",
+   "image": "https://images.macrumors.com/t/GE_gTxuNWiKMndm-PcL3rVu6m58=/2000x/article-new/2026/12/gpt-6-3-astra.jpg",
+   "domains": [
+    "macrumors.com",
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=0ns7fB3G9_o",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=6PhDZIwS4J4",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=XA9pP2UUUSY",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=KrkSIIMoUY0",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797048079.581249,
+   "title": "GPT-6.3 Astra 24 soatdan ortiq ishlash rejimiga ega bo‘ldi",
+   "text": "OpenAI o‘zining so‘nggi Astra modeliga bitta vazifa ustida 24 soatdan ortiq ishlay oladigan yangi doimiy rejimni joriy qildi.",
+   "orig_title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2",
+   "link": "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyaning kutilayotgan aksiyalar chiqaruvi oldidan moliyaviy ko'rsatkichlari yaxshilanishi va xavfsizlik choralari kuchaytirilishi mumkin.",
+   "image": null,
+   "domains": [
+    "sg.news.yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://sg.news.yahoo.com/openai-launches-gpt-6-3-193219240.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   ],
+   "videos": []
   }
  ]
 }
