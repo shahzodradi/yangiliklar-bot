@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.expats.cz/czech-news/article/indian-short-manipulators-wins-top-prize-at-prague-s-new-ai-film-festival": 1796187799.4990814,
-  "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/": 1796187799.4990814,
-  "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/": 1796187799.4990814,
-  "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/": 1796187799.4990814,
   "https://www.thehypemagazine.com/2026/12/01/from-lyrics-to-the-big-screen-how-ai-is-redefining-music-video-creation-for-independent-artists/": 1796191273.556909,
   "https://www.zawya.com/en/press-release/events-conferences/1bfs-announces-jury-members-for-the-worlds-largest-prize-of-its-kind-worth-1-million-2620901": 1796194948.4992576,
   "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/": 1796198498.3476744,
@@ -425,30 +421,13 @@
   "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory": 1797044568.290086,
   "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/": 1797048079.581249,
   "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/": 1797048079.581249,
-  "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR": 1797048079.581249
+  "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR": 1797048079.581249,
+  "https://www.ndtv.com/video/india-canada-ties-jaishankar-at-ai-hackathon-ai-must-be-accessible-to-all-not-deepen-inequality-1207608": 1797055267.572269,
+  "https://www.freep.com/press-release/story/281659/trialnav-recognized-as-a-winner-at-the-women-in-tech-ai-global-awards-2026-impact-tech-startup-of-the-year/": 1797055267.572269,
+  "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html": 1797055267.572269
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796706163.5025153,
-   "title": "Alibaba’s HappyWan generates 45-second AI videos in a single pass",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "AI music company Suno is introducing “principles” about “AI, human creativity, and monetization.”",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "fal Launches Alibaba's HappyWan AI Video Model",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796706163.5025153,
-   "title": "AI employee startup Viktor bags $100M in fresh funding",
-   "soha": "AI"
-  },
   {
    "t": 1796709693.5404356,
    "title": "AI music platform Suno will let creators show badges to flaunt the human input",
@@ -1483,6 +1462,21 @@
    "t": 1797048079.581249,
    "title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2",
    "soha": "AI"
+  },
+  {
+   "t": 1797055267.572269,
+   "title": "India-Canada Ties | Jaishankar At AI Hackathon: AI Must Be Accessible To All, Not Deepen Inequality",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797055267.572269,
+   "title": "TRIALNAV recognized as a winner at the Women in Tech & AI Global Awards 2026 Impact Tech Startup of the Year",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797055267.572269,
+   "title": "OpenAI has launched GPT-6.3 Astra AI model.",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1490,102 +1484,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796879016.6523564,
-   "title": "Tashabbusli budjetga 2027-yildan sun’iy intellekt joriy etiladi",
-   "text": "Iqtisodiyot va moliya vazirligi e’lon qilgan “Fuqarolar uchun budjet” loyihasiga ko‘ra, 2027-yildan boshlab Tashabbusli budjet jarayonlariga sun’iy intellekt texnologiyalari tatbiq etilishi rejalashtirilmoqda.",
-   "orig_title": "Tashabbusli byudjetga 2027-yildan sun’iy intellekt joriy etilishi rejalashtirilmoqda",
-   "link": "https://daryo.uz/2026/12/10/tashabbusli-byudjetga-2027-yildan-suniy-intellekt-joriy-etilishi-rejalashtirilmoqda/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://gocdn.daryo.uz/large/2026/12/10/ff14d8eb0c311165f7fb3ede2dcdadac1637c5512954d002fbe7a360c330e007.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "Markaziy razvedka boshqarmasi AI kompaniyalariga maxfiy ma’lumotlarni taqdim etmoqda",
-   "text": "AQSH Markaziy razvedka boshqarmasi (CIA) o‘z tarixida ilk bor Xitoyning AI sohasidagi tadqiqotlariga oid maxfiy razvedka ma’lumotlarini OpenAI, Anthropic va Google kabi yetakchi xususiy kompaniyalar bilan bo‘lishmoqda.",
-   "orig_title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cia_ai_secrets.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "OpenAI zo‘ravonlik xavfi bo‘lgan suhbatlarni to‘xtatish choralarini kiritdi",
-   "text": "OpenAI Moonshot bilan hamkorlikda ChatGPT'da zo‘ravonlik xavfi aniqlanganda avtomatik ogohlantirish berish, muloqotni yakunlash va hisobni vaqtincha muzlatish kabi xavfsizlik cheklovlarini joriy etdi.",
-   "orig_title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "Anthropic Claude uchun ommaviy va jamoaviy Artifacts sahifasini ochdi",
-   "text": "Anthropic Claude platformasida yangi qidiruv sahifasini ishga tushirdi. Bu orqali foydalanuvchilar hamkasblari yaratgan yoki saralangan ommaviy Artifacts ishlanmalarini ko‘rishlari va o‘rganishlari mumkin bo‘ladi.",
-   "orig_title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "Google AI Ultra obunachilari uchun dasturlash agentlarini uladi",
-   "text": "Google AI Ultra foydalanuvchilari Gemini 4 modelidan to‘g‘ridan to‘g‘ri Vercel fx, Hermes Agent, OpenCode kabi hamkor kod yozish agentlarida foydalanish imkoniyatini taqdim etdi.",
-   "orig_title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "source": "Google AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": null,
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "World Mechanics robotlar sun’iy intellektini o‘rganish uchun 30 mln dollar jalb qildi",
-   "text": "World Mechanics neolaboratoriyasi 30 million dollar investitsiya jalb qildi. Startap generativ sun’iy intellekt va neyrotarmoqlar jismoniy olamni qanday idrok etishini chuqur tahlil qilish bilan shug‘ullanadi.",
-   "orig_title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1796882469.4996257,
    "title": "Taiwan’s Mobileheroes Global tanlovi g'oliblari e'lon qilindi",
@@ -4153,6 +4051,85 @@
     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
    ],
    "videos": []
+  },
+  {
+   "t": 1797055267.572269,
+   "title": "Tashqi ishlar vaziri Hindiston-Kanada AI xakatonida nutq so'zladi",
+   "text": "S. Jaishankar sun'iy intellekt tengsizlikni kuchaytirmasdan, tibbiy yordamni barcha uchun ochiq qilishi kerakligini ta'kidladi.",
+   "orig_title": "India-Canada Ties | Jaishankar At AI Hackathon: AI Must Be Accessible To All, Not Deepen Inequality",
+   "link": "https://www.ndtv.com/video/india-canada-ties-jaishankar-at-ai-hackathon-ai-must-be-accessible-to-all-not-deepen-inequality-1207608",
+   "source": "ndtv.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Hindiston va Kanada o'rtasidagi iqtisodiy hamkorlikning kengayishi va savdo bitimlarining imzolanishi ikki davlat o'rtasidagi eksport va investitsiya oqimlariga ijobiy ta'sir ko'rsatishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/canada-india-bring-together-students-011600189.html",
+    "https://finance.yahoo.com/news/modi-seek-trade-deal-canada-110452894.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797055267.572269,
+   "title": "Women in Tech & AI Global Awards 2026 g'oliblari e'lon qilindi",
+   "text": "WomenTech Network yilning eng yaxshi ta'sir ko'rsatgan texnologik startapi nominatsiyasida TRIALNAV loyihasini g'olib deb topdi.",
+   "orig_title": "TRIALNAV recognized as a winner at the Women in Tech & AI Global Awards 2026 Impact Tech Startup of the Year",
+   "link": "https://www.freep.com/press-release/story/281659/trialnav-recognized-as-a-winner-at-the-women-in-tech-ai-global-awards-2026-impact-tech-startup-of-the-year/",
+   "source": "freep.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Gavin Baker",
+     "lavozim": "Hedge-fond menejeri",
+     "fikr": "Sun'iy intellekt infratuzilmasiga qilingan xarajatlar bo'yicha daromadlilik savollariga javob beradigan tezlashuvni ko'rasiz va hisoblash shartnomalari past baholangan.",
+     "url": "https://www.businessinsider.com/gavin-baker-big-tech-ai-capex-spending-investing-2026-8",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Katta texnologiya kompaniyalarining sun'iy intellekt infratuzilmasiga kiritayotgan yuqori xarajatlari o'zini oqlashi va rentabellikning oshishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/gavin-baker-big-tech-ai-capex-spending-investing-2026-8",
+    "https://www.businessinsider.com/stock-market-plunge-tech-ai-michael-burry-nvda-ant-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797055267.572269,
+   "title": "OpenAI GPT-6.3 Astra modelini taqdim etdi",
+   "text": "OpenAI kompaniyasi dasturlash, vizual tahlil va ijodiy imkoniyatlari yaxshilangan yangi flagman GPT-6.3 Astra modelini e'lon qildi.",
+   "orig_title": "OpenAI has launched GPT-6.3 Astra AI model.",
+   "link": "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html",
+   "source": "digit.in",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi sun'iy intellekt modelining taqdim etilishi dasturlash, professional xizmatlar va multimedia kontentini yaratish bo'yicha raqobatni yanada kuchaytirishi mumkin.",
+   "image": "https://static.digit.in/OpenAI-GPT-6.3-Astra.png",
+   "domains": [
+    "digit.in",
+    "cnbc.com",
+    "sg.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "https://sg.news.yahoo.com/openai-launches-gpt-6-3-193219240.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/sama/status/2131470192236515461",
+     "X"
+    ]
+   ]
   }
  ]
 }
