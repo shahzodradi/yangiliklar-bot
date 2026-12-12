@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/": 1796212865.6257184,
   "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/": 1796216614.713305,
   "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/": 1796216614.713305,
   "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/": 1796216614.713305,
@@ -419,25 +418,16 @@
   "https://memeburn.com/best-ai-video-generators-with-sound/": 1797069694.0649648,
   "https://businessmodelanalyst.com/black-forest-labs-mimic-robotics-factory-data/": 1797073316.505158,
   "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": 1797073316.505158,
-  "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2": 1797076863.466962
+  "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2": 1797076863.466962,
+  "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/": 1797080523.456341,
+  "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/": 1797080523.456341,
+  "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/": 1797080523.456341,
+  "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/": 1797080523.456341,
+  "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/": 1797080523.456341,
+  "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/": 1797080523.456341
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796731294.5878675,
-   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-   "soha": "AI"
-  },
-  {
-   "t": 1796731294.5878675,
-   "title": "China Mobile’s Migu Music launches AI model for Chinese ‘Guofeng’ music, says it beats Google’s Lyria",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796731294.5878675,
-   "title": "Google Cloud Lists Nano Banana 3 Before an Official Announcement",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796738520.2578995,
    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
@@ -1412,6 +1402,36 @@
    "t": 1797076863.466962,
    "title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for forgiveness",
    "soha": "AI"
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "Samsung и Узбекистан запустят обучение молодёжи технологиям ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "soha": "AI"
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+   "soha": "AI"
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "soha": "AI"
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "soha": "AI"
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1419,29 +1439,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796904090.5175936,
-   "title": "Escape Velocity 2.0 Agentic AI Hackathon",
-   "text": "EVOCS hosted the Escape Velocity 2.0 agentic AI hackathon at ABES Engineering College with over 250 builders participating.",
-   "orig_title": "Escape Velocity 2.0: EVOCS Engages 250+ Builders in Agentic AI Hackathon at ABES Engineering College",
-   "link": "https://www.devdiscourse.com/article/business/4019366-escape-velocity-20-evocs-engages-250-builders-in-agentic-ai-hackathon-at-abes-engineering-college",
-   "source": "devdiscourse.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Hindistonda yosh dasturchilar uchun ishga joylashish imkoniyatlari kengayishi va sun'iy intellekt yo'nalishida yangi mahsulotlar yaratilishi mumkin.",
-   "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/10_12_2026_16_57_09_9577357.jpg&width=920&format=jpeg",
-   "domains": [
-    "devdiscourse.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.devdiscourse.com/article/business/4019366-escape-velocity-20-evocs-engages-250-builders-in-agentic-ai-hackathon-at-abes-engineering-college",
-    "https://finance.yahoo.com/news/google-gemini-2-0-agentic-221700008.html",
-    "https://finance.yahoo.com/news/anytime-ai-launches-2-0-124700364.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796907774.6815016,
    "title": "Bryus Lining qizi otasining obrazini sun’iy intellekt yordamida qayta yaratmoqchi",
@@ -3890,6 +3887,151 @@
    "urls": [
     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "Samsung va O‘zbekiston yoshlarni sun’iy intellektga o‘qitadi",
+   "text": "O‘zbekiston Bandlik vazirligi va Samsung yoshlarni dasturlash, ma’lumotlar tahlili va sun’iy intellekt bo‘yicha o‘qitish bo‘yicha memorandum imzoladi.",
+   "orig_title": "Samsung и Узбекистан запустят обучение молодёжи технологиям ИИ",
+   "link": "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ijtimoiy himoyaga muhtoj yoshlarning raqamli ko‘nikmalari oshib, mahalliy IT bozorida sun’iy intellekt bo‘yicha boshlang‘ich mutaxassislar soni ko‘payishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/40/e6/40e691e8-089a-4b19-bd30-b293338c52a5/samsungelectronicsuzbekistan_20261212122204.webp",
+   "domains": [
+    "uzdaily.uz",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/",
+    "https://www.businessinsider.com/silicon-valley-idolize-youth-ai-changing-tech-hiring-signalfire-genz-2025-5"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "Allen Institute 3D fazoviy tushunishga ega Molmo 3 modelini chiqardi",
+   "text": "Allen AI ochiq kodli Molmo 3 ko‘rish modelini taqdim etdi. U masofa va 3D obyektlarni aniqlashda GPT-6 Astra va Gemini 4 Argon modellaridan ustun natija ko‘rsatgan.",
+   "orig_title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ochiq kodli ixcham modellar robototexnika sohasida fazoviy tushunishni osonlashtirishi va yopiq tijoriy tizimlarga bo‘lgan bog‘liqlikni kamaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
+   "domains": [
+    "the-decoder.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+    "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-win-over-wizards-133216512.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "OpenAI noyabr rejalarini bajara olmadi, ammo 2027-yilgi IPOga tayyorlanmoqda",
+   "text": "GPT-6.2 Astra’ning sust starti sababli OpenAI korporativ rejalardan 42 foiz ortda qoldi, biroq kompaniya 2027-yil birinchi yarmida IPO o‘tkazish niyatida.",
+   "orig_title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+   "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Chris Beauchamp",
+     "lavozim": "IG bosh bozor tahlilchisi",
+     "fikr": "OpenAI’ning daromad bo‘yicha qiyinchiliklari haqidagi xabarlar ortidan texnologiya sohasida xavotir uyg‘onib, bozor kayfiyatiga salbiy ta’sir ko‘rsatmoqda.",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "domain": "theguardian.com"
+    }
+   ],
+   "effect": "Daromadning sekinlashishi OpenAI’ning bozor bahosini tushirishi, kutilayotgan IPO jarayonini qiyinlashtirishi va texnologiya aksiyalari sotuvini kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+    "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+   ],
+   "videos": [
+    [
+     "https://x.com/OpenRouter/status/2131456947669069896",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "OpenAI, Google va Anthropic bir xil ma’lumot yetkazib beruvchilarga tayanadi",
+   "text": "Tadqiqotga ko‘ra, yirik AI gigantlari ma’lumotlarni bir xil manbalardan oladi. Scale AI kabi ta’minotchilardagi uzilish bir nechta raqobatchilarga birdek ta’sir qilishi mumkin.",
+   "orig_title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Bir necha yetakchi AI kompaniyalari umumiy ma’lumot yetkazib beruvchilarga tayangani sababli, ma’lumotlardagi xatolar bir vaqtning o‘zida barcha modellarga tarqalishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "AI agentlar real biznes sinovida foyda keltira olmadi",
+   "text": "Andon Labs tomonidan GPT-6.2, Claude va Gemini modellariga real biznes boshlash uchun 1000 dollardan berildi. Sinovdagi 15 ta startapning hech biri foyda keltira olmadi.",
+   "orig_title": "Real-world business test shows leading AI agents still cannot turn a profit",
+   "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Avtonom AI agentlarining daromad keltira olmasligi ularning biznes jarayonlariga keng joriy etilishini kechiktirishi va xavfsizlik vositalariga talabni oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+    "https://finance.yahoo.com/technology/ai/articles/white-circle-raises-60-million-120000719.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797080523.456341,
+   "title": "AI remiks vositalari master yozuvlar bozorini o‘zgartirishi kutilmoqda",
+   "text": "Yaqin kelajakda AI remiks vositalari treklarning original master yozuvlarini o‘zgartirish imkonini beradi. Bu musiqachilar va huquq egalari oldiga yangi masalalarni qo‘ymoqda.",
+   "orig_title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
+   "link": "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
+   "source": "billboard.com",
+   "soha": "AI musiqa",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun’iy intellekt remiks vositalarining ommalashishi musiqachilarning mualliflik huquqlarini himoya qilishni murakkablashtirishi va litsenziyalash nizolarini keltirib chiqarishi mumkin.",
+   "image": "https://www.billboard.com/wp-content/uploads/2026/12/ai-pov-cr-petra-peterffy-billboard-2026-bb14-1800.jpg?w=1024",
+   "domains": [
+    "billboard.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
+    "https://finance.yahoo.com/quote/BOTZ/"
    ],
    "videos": []
   }
