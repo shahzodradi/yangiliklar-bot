@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/news/other/suno-tries-to-tie-christmas-to-ai-with-holiday-remixes/ar-AA2iIaMX": 1796227302.1770759,
-  "https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool": 1796227302.1770759,
-  "https://www.musicweek.com/digital/read/liberal-democrat-mp-tom-morrison-ai-generated-music-threatens-one-of-the-uk-s-crown-jewels/095642": 1796227302.1770759,
-  "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/": 1796227302.1770759,
-  "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/": 1796227302.1770759,
-  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": 1796227302.1770759,
-  "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/": 1796227302.1770759,
-  "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/": 1796227302.1770759,
-  "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked": 1796230950.5287251,
   "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": 1796234478.3306642,
   "https://huggingface.co/blog/allenai/molmoweb2": 1796234478.3306642,
   "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/": 1796234478.3306642,
@@ -419,40 +410,14 @@
   "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/": 1797080523.456341,
   "https://openai.com/index/introducing-gpt-6-3-astra": 1797084080.7488992,
   "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": 1797087736.5020375,
-  "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": 1797087736.5020375
+  "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": 1797087736.5020375,
+  "https://www.msn.com/en-us/news/other/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/ar-AA2jiMMG": 1797095132.5903587,
+  "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006": 1797095132.5903587,
+  "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html": 1797095132.5903587,
+  "https://www.forbes.com/sites/johnwerner/2026/12/12/suno-reinvents-music-whats-next/": 1797095132.5903587
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796745683.7069242,
-   "title": "Google begins rolling out Nano Banana 3 to some Gemini users",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "Uzbekistan proposes four audit initiatives to TURKSAI members",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "InsMelo Adds Text-to-Video and Image-to-Video Features, Turning Simple Prompts and Still Photos into Catchy Videos",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "Roblox brings its AI game creation tool Build to the US",
-   "soha": "AI"
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-   "soha": "AI"
-  },
-  {
-   "t": 1796749441.5497694,
-   "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-   "soha": "AI"
-  },
   {
    "t": 1796752926.7499077,
    "title": "Налоговый комитет Узбекистана изучает применение ИИ в Японии",
@@ -1422,6 +1387,26 @@
    "t": 1797087736.5020375,
    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
    "soha": "AI"
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "AI music platform Suno will let creators show badges to flaunt the human input",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Dreamina Adds Seedream 5.5 to Its Web Image Generator",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Hue.AI Launches a New Creative Studio Built Around Competing AI Models",
+   "soha": "AI"
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Suno Reinvents Music: What’s Next?",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1429,101 +1414,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796918515.2167997,
-   "title": "O‘zbekistonda sun’iy intellekt yordamida ehtiyojmand oilalar aniqlanadi",
-   "text": "O‘zbekistonda material holatni baholash va davlat yordamiga muhtoj oilalarni aniqlash uchun sun’iy intellekt texnologiyalarini joriy etish taklif etilmoqda.",
-   "orig_title": "В Узбекистане искусственный интеллект будет определять, какие семьи нуждаются в социальной ...",
-   "link": "https://nuz.uz/2026/12/10/v-uzbekistane-iskusstvennyj-intellekt-budet-opredelyat-kakie-semi-nuzhdayutsya-v-soczialnoj-pomoshhi/",
-   "source": "nuz.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ijtimoiy yordamni avtomatlashtirish va sun’iy intellektni joriy etish orqali byurokratik to‘siqlar kamayishi, yordamga muhtoj oilalarni aniqlash tezligi oshishi va mablag‘lar manzilli yetib borishi mumkin.",
-   "image": null,
-   "domains": [
-    "nuz.uz",
-    "businessinsider.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://nuz.uz/2026/12/10/v-uzbekistane-iskusstvennyj-intellekt-budet-opredelyat-kakie-semi-nuzhdayutsya-v-soczialnoj-pomoshhi/",
-    "https://www.businessinsider.com/series-yale-students-seed-pitch-deck-social-network-imessage-2026-5",
-    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796918515.2167997,
-   "title": "O‘zbekiston ta’lim dasturlariga sun’iy intellekt fanlari kiritiladi",
-   "text": "Kelgusi o‘quv yilidan boshlab maktab, texnikum va oliy ta’lim muassasalarining o‘quv dasturlariga sun’iy intellekt bo‘yicha maxsus mavzular kiritilishi rejalashtirilmoqda.",
-   "orig_title": "O‘zbekistonda ta’lim dasturlariga sun’iy intellekt bo‘yicha mavzular kiritilishi rejalashtirilmoqda",
-   "link": "https://daryo.uz/2026/12/10/ozbekistonda-talim-dasturlariga-suniy-intellekt-boyicha-mavzular-kiritilishi-rejalashtirilmoqda/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim dasturlariga sun'iy intellekt yo'nalishining kiritilishi kelgusida raqamli texnologiyalar sohasida malakali kadrlar yetishib chiqishiga va o'qituvchilarning kasbiy salohiyati oshishiga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/11/24/3ed0c05840b2ef368e184c9e3ba19ec0287de8766bef82047de2cec6ad75525b.webp",
-   "domains": [
-    "daryo.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/10/ozbekistonda-talim-dasturlariga-suniy-intellekt-boyicha-mavzular-kiritilishi-rejalashtirilmoqda/",
-    "https://finance.yahoo.com/media-advertising/articles/bukhara-biennial-2027-bring-together-164900546.html",
-    "https://finance.yahoo.com/media-advertising/articles/bukhara-biennial-2027-bring-together-123600831.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796918515.2167997,
-   "title": "Flora’s Ivy agent connects creative apps to a digital whiteboard",
-   "text": "Flora startups introduced Ivy, an AI agent that ditches traditional chatbots for a digital whiteboard connecting directly to Photoshop and Figma.",
-   "orig_title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-   "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlari va dizayn ilovalari o'rtasidagi integratsiyaning kuchayishi mutaxassislarning ish unumdorligini oshirib, ularga murakkab ko'p bosqichli vazifalarni tezroq bajarish imkonini berishi mumkin.",
-   "image": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/191:100/w_1280,c_limit/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/flora-ai-ivy-agent/",
-    "https://finance.yahoo.com/quote/FIG/",
-    "https://www.theverge.com/news/783828/figma-make-ai-app-coding-mcp-server-update"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796918515.2167997,
-   "title": "Nscale halts Anthropic data center construction amid Nvidia austerity",
-   "text": "Nvidia's tighter market conditions are impacting infrastructure projects, with Nscale pausing construction at a data center being built for Anthropic.",
-   "orig_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yirik ma'lumotlar markazlari qurilishining vaqtincha to'xtatilishi sun'iy intellekt infratuzilmasini moliyalashtirishdagi muammolarni yuzaga chiqarib, bozor ishtirokchilarining rejalari va qarz jalb qilish imkoniyatlariga salbiy ta'sir ko'rsatishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "https://finance.yahoo.com/technology/ai/articles/nscale-anthropic-data-center-hold-145802163.html",
-    "https://www.businessinsider.com/nscale-pauses-anthropic-project-elon-musk-neocloud-financing-warning-2026-12"
-   ],
-   "videos": []
-  },
   {
    "t": 1796925675.1601858,
    "title": "Ideogram 4.6 Dev aniq tasvir muharririni taqdim etdi",
@@ -4022,6 +3912,98 @@
     "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
     "https://www.cnbc.com/video/2026/12/10/we-need-to-wake-up-former-cisa-director-jen-easterly-calls-for-congress-to-act-on-ai-risks.html",
     "https://finance.yahoo.com/news/jen-easterly-keynote-2025-hybrid-052000746.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Suno platformasi inson hissasini ko‘rsatuvchi belgilarni joriy qilmoqda",
+   "text": "Suno AI musiqa platformasi ijodkorlarning insoniy hissasini ajratib ko‘rsatish va platformadagi sifatni oshirish maqsadida maxsus nishonlarni taqdim etadi.",
+   "orig_title": "AI music platform Suno will let creators show badges to flaunt the human input",
+   "link": "https://www.msn.com/en-us/news/other/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/ar-AA2jiMMG",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa striming platformalari Suno yorliqlarini qabul qilsa, sun'iy intellekt orqali yaratilgan treklarning monetizatsiyasi saqlanib qolishi va mualliflik huquqi bo'yicha nizolar kamayishi mumkin.",
+   "image": null,
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Dreamina o‘z veb-generatoriga yangi Seedream 5.5 modelini qo‘shdi",
+   "text": "Dreamina platformasiga Seedream 5.5 modeli qo‘shildi. U matndan rasm yaratish, referens asosida tahrirlash va shaffof fonli tasvirlar hosil qilish imkonini beradi.",
+   "orig_title": "Dreamina Adds Seedream 5.5 to Its Web Image Generator",
+   "link": "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006",
+   "source": "manilatimes.net",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Grafik dizaynerlar va ijodkorlar murakkab illyustratsiyalarni tezroq tahrirlashi, bir nechta alohida dasturlarga ehtiyoj qolmasligi va kontent yaratish jarayoni arzonlashishi mumkin.",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/12/1347184.jpg",
+   "domains": [
+    "manilatimes.net",
+    "techcrunch.com",
+    "tw.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006",
+    "https://techcrunch.com/2026/10/01/opus-5-5-loves-to-tell-you-this-matters-and-other-ai-writing-tells/",
+    "https://tw.news.yahoo.com/gpt-images-2-5%E5%AE%98%E6%96%B9%E7%94%9F%E5%9C%96%E6%8C%87%E5%8D%97-%E6%B5%81%E7%A8%8B%E5%9C%96-062941533.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Hue.AI turli generativ modellarni birlashtirgan yangi ijodiy studiyasini taqdim etdi",
+   "text": "Mustaqil Hue.AI platformasi bitta hisob orqali bir nechta raqobatdosh generativ AI modellaridan foydalangan holda vizual kontent yaratish imkonini beruvchi studiyani ishga tushirdi.",
+   "orig_title": "Hue.AI Launches a New Creative Studio Built Around Competing AI Models",
+   "link": "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyalar va ijodkorlar bir nechta neyrotarmoq xizmatlariga alohida obuna bo'lish xarajatlarini tejashi hamda bitta platformada video va tasvirlarni tezroq sintez qilishi mumkin bo'ladi.",
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "domains": [
+    "finance.yahoo.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html",
+    "https://techcrunch.com/2026/04/16/luma-launches-ai-powered-production-studio-with-faith-focused-wonder-project/",
+    "https://www.theverge.com/tech/956668/meta-facebook-creator-studio-ai-app-relaunch"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797095132.5903587,
+   "title": "Suno asoschisi AI musiqasi va inson ijodkorligi kelajagi haqida so‘zladi",
+   "text": "Suno vakili Martin Kamacho sun’iy intellekt yordamida musiqa yaratish, ijodiy o‘ziga xoslik, inson bilan hamkorlik va madaniy aloqalarni saqlash masalalarini muhokama qildi.",
+   "orig_title": "Suno Reinvents Music: What’s Next?",
+   "link": "https://www.forbes.com/sites/johnwerner/2026/12/12/suno-reinvents-music-whats-next/",
+   "source": "forbes.com",
+   "soha": "AI musiqa",
+   "baho": 7,
+   "experts": [],
+   "effect": "Striming xizmatlari to'liq avtomatlashtirilgan sun'iy intellekt musiqalarini taqiqlashni kuchaytirishi, bu esa ijodkorlarni trek yaratishda ko'proq insoniy mehnat va parametrlarni qo'llashga majbur qilishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
    ],
    "videos": []
   }
