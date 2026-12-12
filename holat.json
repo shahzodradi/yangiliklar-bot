@@ -414,35 +414,12 @@
   "https://www.forbes.com/sites/johnwerner/2026/12/12/suno-reinvents-music-whats-next/": 1797095132.5903587,
   "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/": 1797098493.5320642,
   "https://www.msn.com/en-us/technology/artificial-intelligence/openai-launches-gpt-6-3-astra-after-users-express-disappointment-with-previous-model/ar-AA2jnmwm": 1797098493.5320642,
-  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 1797098493.5320642
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 1797098493.5320642,
+  "https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim/": 1797102141.7412534,
+  "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/": 1797102141.7412534
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796752926.7499077,
-   "title": "Налоговый комитет Узбекистана изучает применение ИИ в Японии",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Canva’s new AI agent can design across its entire platform",
-   "soha": "AI"
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "soha": "AI"
-  },
-  {
-   "t": 1796752926.7499077,
-   "title": "Suno sparks user backlash after app says it supports YouTube’s AI music ban",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796756783.8251207,
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -1421,6 +1398,16 @@
   {
    "t": 1797098493.5320642,
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "soha": "AI"
+  },
+  {
+   "t": 1797102141.7412534,
+   "title": "Greg Brockman amplifies claim that GPT-6.3 Astra reaches top-radiologist level",
+   "soha": "AI"
+  },
+  {
+   "t": 1797102141.7412534,
+   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
    "soha": "AI"
   }
  ],
@@ -4003,6 +3990,59 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797102141.7412534,
+   "title": "GPT-6.3 Astra radiologiya bo‘yicha yuqori natija ko‘rsatdi",
+   "text": "Greg Brockman OpenAI'ning GPT-6.3 Astra modeli 230 nafar inson radiologi bilan bellashib, 20 ta murakkab holatda yetakchi mutaxassislar darajasini qayd etganini ma’lum qildi.",
+   "orig_title": "Greg Brockman amplifies claim that GPT-6.3 Astra reaches top-radiologist level",
+   "link": "https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim/",
+   "source": "cryptobriefing.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Tibbiy da’volar mustaqil tasdiqlanmagani va xavfsizlik muammolari sababli, sog‘liqni saqlash muassasalarida AI modellarini joriy etish kechikishi va regulyatorlar tomonidan nazorat kuchaytirilishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/12130045/library-greg-brockman-amplifies-claim-that-gpt-6-3-astra-reaches.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "businessinsider.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim/",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
+    "https://www.cnbc.com/select/6-percent-interest-savings-accounts/"
+   ],
+   "videos": [
+    [
+     "https://x.com/gdb/status/2131807422507581786",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797102141.7412534,
+   "title": "Buyuk Britaniya ilg‘or AI modellari uchun ilk qo‘llanmani chiqardi",
+   "text": "Britaniya AI xavfsizlik instituti ilg‘or modellar ishlab chiquvchilari uchun tizimlarni kuzatish va xatarlarni hujjatlashtirish bo‘yicha dastlabki uchta texnik ko‘rsatmasini taqdim etdi.",
+   "orig_title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+   "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Katta AI modellarini ishlab chiquvchilar uchun xavfsizlik talablari va hisobot berish majburiyatlari oshib, yangi ilg‘or modellarni bozorga chiqarish jarayoni sekinlashishi va qimmatlashishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+    "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+    "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/"
+   ],
+   "videos": []
   }
  ]
 }
