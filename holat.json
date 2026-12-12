@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.straitstimes.com/singapore/new-ai-animation-contest-launching-in-january-offers-10000-prize-and-viu-streaming-debut": 1796202390.5323362,
-  "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/": 1796205668.3382761,
-  "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop": 1796205668.3382761,
   "https://www.msn.com/en-us/entertainment/film-festivals/berlin-film-festival-to-open-with-ai-themed-courtroom-thriller-zoma/ar-AA2iHDMm": 1796209584.5206847,
   "https://daryo.uz/2026/12/02/ozbekistonda-har-yili-5-mingta-milliy-atama-yaratish-taklif-etildi/": 1796209584.5206847,
   "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 1796209584.5206847,
@@ -421,40 +418,11 @@
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": 1797058956.745525,
   "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": 1797058956.745525,
   "https://www.euronews.com/video/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work": 1797058956.745525,
-  "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/": 1797062460.592554
+  "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/": 1797062460.592554,
+  "https://memeburn.com/best-ai-video-generators-with-sound/": 1797069694.0649648
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796720843.534076,
-   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-   "soha": "AI"
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Hainan festival spotlights emerging AI film talent",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Kazakhstan-founded Higgsfield seeks funding at $15bn valuation, nearly tripling August figure",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "Suno CEO Issues a Surprising Response to YouTube’s AI Demonetization",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796724082.3121626,
-   "title": "YouTube Cracks Down on AI-Generated Songs",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796728255.5191932,
    "title": "Uzbekistan studies Japan's use of AI in tax administration",
@@ -1434,6 +1402,11 @@
    "t": 1797062460.592554,
    "title": "Узбекистан на карте мирового ИИ: новое исследование MIT показывает масштаб технологического ...",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797069694.0649648,
+   "title": "Best AI Video Generators With Sound: Dialogue, Effects and Music",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1441,68 +1414,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796893356.56811,
-   "title": "Black Forest Labs acquire mimic robotics",
-   "text": "Black Forest Labs acquired mimic robotics to unite frontier AI research and real-world robot deployment, building on their previous collaboration.",
-   "orig_title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
-   "link": "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v",
-   "source": "markets.businessinsider.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mazkur xarid sun'iy intellekt va robototexnika sohalarini o'zaro yaqinlashtirib, umumiy maqsadli robotlarni sanoatda qo'llash imkoniyatlarini kengaytirishi mumkin.",
-   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-   "domains": [
-    "markets.businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v",
-    "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-acquires-mimic-080000529.html",
-    "https://finance.yahoo.com/quote/RKLB/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796893356.56811,
-   "title": "Nvidia reduces CEO Jensen Huang's salary",
-   "text": "Nvidia announced in an 8-K notice that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-   "orig_title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Daphne W. Yiu",
-     "lavozim": "Lee Kong Chian biznes maktabi professori",
-     "fikr": "Bu qadam inqirozdan keyin ramziy qonuniylikni ta'minlash hamda ishonchni qayta tiklash yo'lidagi dastlabki konstruktiv qadam bo'lishi mumkin.",
-     "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-     "domain": "bbc.com"
-    },
-    {
-     "kim": "Mak Yuen Teen",
-     "lavozim": "biznes professori",
-     "fikr": "Bunday chora tanqidchilarni tinchlantirishga mo'ljallangan bo'lib, uning boyligiga ega shaxs uchun shaxsiy xatti-harakatiga ta'siri kam bo'lishi mumkin.",
-     "url": "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-     "domain": "bbc.com"
-    }
-   ],
-   "effect": "Kompaniya rahbariyatining maosh qisqarishi va yuzaga kelgan mojarolar investorlar o'rtasida ishonchsizlikni keltirib chiqarishi hamda kelgusida moliyaviy jarimalarga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "bbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-    "https://www.bbc.com/news/articles/cw62pd2vdv0go",
-    "https://finance.yahoo.com/technology/articles/nvidia-board-reduced-huang-salary-020914126.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796896897.5024698,
    "title": "Protoface eng arzon Kling 4 API'ni ishga tushirdi",
@@ -3983,6 +3894,27 @@
     "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/",
     "https://www.businessinsider.com/ai-data-center-energy-natural-gas-renewables-environment-2026-4",
     "https://www.yahoo.com/news/us/articles/ai-complete-almost-written-assignments-161342646.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797069694.0649648,
+   "title": "Higgsfield platformasida Happy Wan videolarni tovush bilan yaratadi",
+   "text": "Happy Wan on Higgsfield 45 soniyali videolarni va o'rnatilgan muloqotni qo'llab-quvvatlovchi eng yaxshi AI video generatoriga aylandi.",
+   "orig_title": "Best AI Video Generators With Sound: Dialogue, Effects and Music",
+   "link": "https://memeburn.com/best-ai-video-generators-with-sound/",
+   "source": "memeburn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Generativ video texnologiyalarining rivojlanishi reklama va qisqa metrajli qismlar ishlab chiqarish jarayonlarini sezilarli darajada tezlashtirishi va xarajatlarni kamaytirishi mumkin. Kontent yaratuvchilar va bozor mutaxassislari bir nechta versiyalarni tezda sinab ko'rish imkoniga ega bo'ladilar.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html",
+    "https://finance.yahoo.com/technology/ai/articles/higgsfield-genjutsu-changes-characters-products-140000561.html"
    ],
    "videos": []
   }
