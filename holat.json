@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/money/general/the-chicks-join-jason-isbell-s-suno-lawsuit-as-amended-complaint-names-16-new-plaintiffs/ar-AA2iy9dI": 1796184082.5454113,
-  "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history": 1796184082.5454113,
-  "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date": 1796184082.5454113,
-  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/": 1796184082.5454113,
   "https://www.expats.cz/czech-news/article/indian-short-manipulators-wins-top-prize-at-prague-s-new-ai-film-festival": 1796187799.4990814,
   "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/": 1796187799.4990814,
   "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/": 1796187799.4990814,
@@ -433,16 +429,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796702486.538891,
-   "title": "Alibaba’s Wan 4.0 makes 45-second AI videos, up from 30 seconds",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796702486.538891,
-   "title": "Suno CEO Agrees With YouTube’s Call to Cut Pay for Fully AI-Generated Songs: ‘Demonetizing Low-Intent Music Is Good’",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1796706163.5025153,
    "title": "Alibaba’s HappyWan generates 45-second AI videos in a single pass",
