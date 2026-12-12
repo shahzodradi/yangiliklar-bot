@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": 1796234478.3306642,
-  "https://huggingface.co/blog/allenai/molmoweb2": 1796234478.3306642,
-  "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/": 1796234478.3306642,
   "https://daryo.uz/2026/12/02/ozbekistonda-18-5-mingga-yaqin-informatika-oqituvchisining-suniy-intellekt-boyicha-malakasi-oshiriladi/": 1796238225.5898213,
   "https://daryo.uz/2026/12/02/nasa-saratonni-organuvchi-suniy-intellekt-yaratdi/": 1796238225.5898213,
   "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/": 1796238225.5898213,
@@ -414,7 +411,10 @@
   "https://www.msn.com/en-us/news/other/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/ar-AA2jiMMG": 1797095132.5903587,
   "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006": 1797095132.5903587,
   "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html": 1797095132.5903587,
-  "https://www.forbes.com/sites/johnwerner/2026/12/12/suno-reinvents-music-whats-next/": 1797095132.5903587
+  "https://www.forbes.com/sites/johnwerner/2026/12/12/suno-reinvents-music-whats-next/": 1797095132.5903587,
+  "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/": 1797098493.5320642,
+  "https://www.msn.com/en-us/technology/artificial-intelligence/openai-launches-gpt-6-3-astra-after-users-express-disappointment-with-previous-model/ar-AA2jnmwm": 1797098493.5320642,
+  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 1797098493.5320642
  },
  "fails": 0,
  "sent": [
@@ -1407,6 +1407,21 @@
    "t": 1797095132.5903587,
    "title": "Suno Reinvents Music: What’s Next?",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797098493.5320642,
+   "title": "Samsung and Uzbekistan launch AI training programme for youth",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797098493.5320642,
+   "title": "OpenAI launches GPT-6.3 Astra after users express disappointment with previous model",
+   "soha": "AI"
+  },
+  {
+   "t": 1797098493.5320642,
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1414,107 +1429,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796925675.1601858,
-   "title": "Ideogram 4.6 Dev aniq tasvir muharririni taqdim etdi",
-   "text": "Ideogram 4.6 Dev bitta 24 GB GPU da ishlaydigan va 1 million dollargacha daromadga ega jamoalar uchun bepul bo'lgan aniq tasvir muharririni chiqardi.",
-   "orig_title": "Ideogram 4.6 Dev runs a precise image editor on one GPU, but the free licence counts your clients’ revenue too",
-   "link": "https://www.i-scoop.eu/ideogram-4-6-dev/",
-   "source": "i-scoop.eu",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt va tasvir yaratish bozorida raqobat yanada kuchayishi, yangi modellarning imkoniyatlari kengayishi mumkin.",
-   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/ideogram-4-6-dev-vram-weights.webp",
-   "domains": [
-    "i-scoop.eu",
-    "cnbc.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.i-scoop.eu/ideogram-4-6-dev/",
-    "https://www.cnbc.com/2026/02/17/anthropic-ai-claude-sonnet-4-6-default-free-pro.html",
-    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796925675.1601858,
-   "title": "Maykl Berri Midjourney yordamida rasm yaratishini aytdi",
-   "text": "Taniqli investor Maykl Berri Adobe kompaniyasini qo'llab-quvvatlab, o'zi ham barcha vizual san'at asarlarini Midjourney'da osonlikcha yaratishini tan oldi.",
-   "orig_title": "Michael Burry defends Adobe — even as he admits to creating AI images with ease",
-   "link": "https://www.msn.com/en-us/money/general/michael-burry-defends-adobe-even-as-he-admits-to-creating-ai-images-with-ease/ar-AA2jhNhC",
-   "source": "msn.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Michael Burry",
-     "lavozim": "Investor",
-     "fikr": "Nvidia aksiyalarini yaqin orada sotib olmayman, chunki kompaniyada hali yuzaga chiqadigan real muammolar borligidan qo'rqaman.",
-     "url": "https://www.businessinsider.com/michael-burry-nvidia-stock-price-jensen-huang-elon-musk-ai-2026-11",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Nvidia kompaniyasining aksiyalari tushib ketishi va rahbariyatdagi o'zgarishlar sun'iy intellekt bozoriga salbiy ta'sir ko'rsatib, aksiyadorlar xavotirini oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/michael-burry-nvidia-stock-price-jensen-huang-elon-musk-ai-2026-11",
-    "https://www.businessinsider.com/stock-market-plunge-tech-ai-michael-burry-nvda-ant-2026-11"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796925675.1601858,
-   "title": "Claude yordamida yangi mitti sayyora topildi",
-   "text": "Tadqiqotchi Anthropic kompaniyasining Claude modelidan foydalanib, besh soatdan kamroq vaqt ichida ommaviy astronomiya arxivlaridan mitti sayyora nomzodini aniqladi.",
-   "orig_title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining ilmiy tadqiqotlardagi o'rni ortib, astronomiya sohasida yangi kashfiyotlar qilinishini tezlashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_dwarf_planet.jpg",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-    "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
-    "https://www.businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796925675.1601858,
-   "title": "Getty Images Stability AI ustidan shikoyatda yutqazdi",
-   "text": "Sud Getty Images kompaniyasining StableDiffusion rasm generatoriga qarshi ikkilamchi mualliflik huquqi buzilishi da'vosini rad etgan avvalgi qarorini o'z kuchida qoldirdi.",
-   "orig_title": "Getty Images loses UK appeal in copyright dispute with Stability AI",
-   "link": "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
-   "source": "Rasm: AI rasm generator",
-   "soha": "AI rasm",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sud qarori generativ sun'iy intellekt va mualliflik huquqi bo'yicha kelgusidagi bahslarda muhim qonuniy asos bo'lib xizmat qilishi mumkin.",
-   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/10/thumbs_b_c_f0e44c340147429521ca6594c3a35064.jpg",
-   "domains": [
-    "aa.com.tr",
-    "uk.news.yahoo.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://www.aa.com.tr/en/world/getty-images-loses-uk-appeal-in-copyright-dispute-with-stability-ai/4154794",
-    "https://uk.news.yahoo.com/getty-images-loses-appeal-uk-114548161.html",
-    "https://sports.yahoo.com/articles/f1-officials-increase-punishment-appeal-111332622.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796929582.9457648,
    "title": "Google SynthID Detector yangilandi va Verify AI API taqdim etildi",
@@ -4006,6 +3920,89 @@
     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
    ],
    "videos": []
+  },
+  {
+   "t": 1797098493.5320642,
+   "title": "Samsung va O'zbekiston yoshlar uchun sun'iy intellekt bo'yicha ta'lim dasturini boshladi",
+   "text": "O'zbekiston va Samsung Electronics Uzbekistan raqamli texnologiyalar va sun'iy intellekt yo'nalishida yosh mutaxassislarni o'qitish bo'yicha hamkorlik memorandumini imzoladi.",
+   "orig_title": "Samsung and Uzbekistan launch AI training programme for youth",
+   "link": "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yoshlar va ijtimoiy zaif qatlam vakillari raqamli texnologiyalar hamda sun’iy intellekt sohasida nou-xau va amaliy ko‘nikmalarga ega bo‘lishi mumkin. Bu esa mehnat bozorida mutaxassislarning bandligini ta’minlash va hududlarda malakali kadrlar zaxirasini kengaytirishga xizmat qilishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/40/e6/40e691e8-089a-4b19-bd30-b293338c52a5/samsungelectronicsuzbekistan_20261212122204.webp",
+   "domains": [
+    "uzdaily.uz",
+    "businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/",
+    "https://www.businessinsider.com/silicon-valley-idolize-youth-ai-changing-tech-hiring-signalfire-genz-2025-5",
+    "https://www.wired.com/category/artificial-intelligence/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797098493.5320642,
+   "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
+   "text": "OpenAI kompaniyasi avvalgi versiyaga bildirilgan e'tirozlardan so'ng, foydalanuvchilar ishonchini qaytarish va korporativ mijozlarni jalb qilish maqsadida yangi GPT-6.3 Astra modelini e'lon qildi.",
+   "orig_title": "OpenAI launches GPT-6.3 Astra after users express disappointment with previous model",
+   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/openai-launches-gpt-6-3-astra-after-users-express-disappointment-with-previous-model/ar-AA2jnmwm",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi sun’iy intellekt modelining taqdim etilishi va limitlarning uch barobar oshirilishi kompaniyaning korporativ bozor va biznes foydalanuvchilari uchun raqobatbardoshligini oshirishi mumkin. Bu holat kelgusi yilda kutilayotgan IPO oldidan foydalanuvchilarning ishonchini tiklashga va daromad ko‘rsatkichlarini yaxshilashga olib kelishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "cnbc.com",
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "https://uk.finance.yahoo.com/news/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797098493.5320642,
+   "title": "OpenAI va Anthropic xavfsizlik xodimlari qonunchilarga murojaat qilmoqda",
+   "text": "OpenAI va Anthropic kompaniyalarining sobiq xavfsizlik xodimlari sun'iy intellektni ishlab chiqishni tartibga solish bo'yicha qonun loyihalarini ilgari surmoqda.",
+   "orig_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Chloe Autio",
+     "lavozim": "sun’iy intellekt siyosati bo‘yicha maslahatchi",
+     "fikr": "Texnologiya rahbarlari nozik chiziq bo‘ylab yurishga majbur bo‘lmoqda va ular ayni paytda ikkita xo‘jayinga xizmat qilmoqda.",
+     "url": "https://www.yahoo.com/news/politics/articles/jensen-huangs-senate-grilling-may-010443211.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Qonunchilik va davlat darajasidagi qattiq nazorat choralari texnologiya kompaniyalarining rivojlanish sur'atiga cheklovlar kiritishi mumkin. Bu esa yirik IT-gigantlarning bozor strategiyasini o‘zgartirishga va kelgusida sun’iy intellekt tadqiqotlarini sekinlashtirish talablariga olib kelishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com",
+    "africa.businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "https://www.yahoo.com/news/politics/articles/jensen-huangs-senate-grilling-may-010443211.html",
+    "https://africa.businessinsider.com/news/gavin-newsom-is-expected-to-set-out-new-ai-safety-measures-today-heres-what-to-know/8zft2z0"
+   ],
+   "videos": [
+    [
+     "https://x.com/gavinlweinberg/status/2130010968424157291",
+     "X"
+    ]
+   ]
   }
  ]
 }
