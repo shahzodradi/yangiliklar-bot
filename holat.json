@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda": 1796306477.773582,
   "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi/": 1796310219.617923,
   "https://www.uzdaily.uz/uz/mirziyoyev-raqamli-sohaga-20-milliard-dollar-jalb-qili%C5%9F-maqsadini-q%C3%B6ydi/": 1796310219.617923,
   "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/": 1796310219.617923,
@@ -393,15 +392,13 @@
   "https://www.kmib.co.kr/en/article/20261213500944": 1797163269.5599961,
   "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": 1797163269.5599961,
   "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121": 1797166918.31237,
-  "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version": 1797170477.7637818
+  "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version": 1797170477.7637818,
+  "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918": 1797174207.1325731,
+  "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": 1797174207.1325731,
+  "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": 1797174207.1325731
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796824955.5887423,
-   "title": "“Sun’iy intellekt odamlar tushunmaydiga tilda muloqot qilishni boshladi” — Microsoft prezidenti",
-   "soha": "AI"
-  },
   {
    "t": 1796828801.9604583,
    "title": "Yuqori baholar, sayoz bilimlar va “fosh qiluvchi” imtihon. Sun’iy intellekt o‘quvchilarni savodsiz qiladimi?",
@@ -1276,6 +1273,21 @@
    "t": 1797170477.7637818,
    "title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
    "soha": "AI"
+  },
+  {
+   "t": 1797174207.1325731,
+   "title": "\"Sweet Marby\" Wins Award of Merit Special Mention in Animation and AI Film at the Accolade Global Film Competition",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797174207.1325731,
+   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+   "soha": "AI"
+  },
+  {
+   "t": 1797174207.1325731,
+   "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1283,128 +1295,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796997717.556149,
-   "title": "Google Nano Banana 3 bepul taqdim etildi",
-   "text": "Google o'zining eng ilg'or AI rasm generatori Nano Banana 3 modelini ishga tushirdi va foydalanuvchilarga kuniga 20 tagacha rasm yaratish imkonini berdi.",
-   "orig_title": "Pakistanis Can Now Use Google’s Best AI Image Generator for Free",
-   "link": "https://propakistani.pk/2026/12/09/pakistanis-can-now-use-googles-best-ai-image-generator-for-free/",
-   "source": "propakistani.pk",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Bepul sun'iy intellekt vositalarining taqdim etilishi Pokistonda raqamli kontent yaratish va dizayn xizmatlari bozorida raqobatni kuchaytirishi mumkin. Foydalanuvchilar uchun qulay tahrirlash imkoniyatlarining kengayishi kundalik ish jarayonlarini sezilarli darajada tezlashtirishi ehtimoli bor.",
-   "image": "https://propakistani.pk/wp-content/uploads/2026/12/Nano-Banana-3.jpg",
-   "domains": [
-    "propakistani.pk",
-    "theverge.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://propakistani.pk/2026/12/09/pakistanis-can-now-use-googles-best-ai-image-generator-for-free/",
-    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "https://tech.yahoo.com/ai/gemini/articles/google-nano-banana-3-turns-170000866.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797001390.4956772,
-   "title": "Higgsfield bahosi 15 milliard dollarga yetishi kutilmoqda",
-   "text": "AI video yaratish startapi Higgsfield yangi investitsiya raundini yakunlamoqda. Bu bitim orqali kompaniya bahosi to‘rt oy ichida deyarli uch barobarga oshib, 15 milliard dollarga yetadi.",
-   "orig_title": "Higgsfield is nearing a $15 billion valuation. Its next bet isn’t just on video",
-   "link": "https://www.msn.com/en-us/news/other/higgsfield-is-nearing-a-15-billion-valuation-its-next-bet-isn-t-just-on-video/ar-AA2jjfnw",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kompaniyalarning ommaviy auditoriyaga va oddiy foydalanuvchilarga mo'ljallangan strategiyalari dasturiy ta'minot bozorida raqobatni kuchaytirishi hamda an'anaviy narxlash modellariga bosimni oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html",
-    "https://finance.yahoo.com/technology/ai/articles/adweek-tech-advantage-ai-pushes-110000585.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797001390.4956772,
-   "title": "Striming platformalari to‘liq AI musiqalarga cheklovlar kiritmoqda",
-   "text": "Tidal va YouTube sun’iy intellekt yordamida yaratilgan musiqalarga ruxsat berishda davom etadi, ammo to‘liq AI tomonidan yaratilgan audio yozuvlarga cheklov va taqiqlar joriy qilmoqda.",
-   "orig_title": "Streaming Platforms Move to Protect Their Artists with Crack Down on AI Generated Music",
-   "link": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
-   "source": "goodnewsnetwork.org",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Striming platformalarining sun'iy intellekt yaratgan musiqalarga qarshi qat'iy choralari va musiqachilarning ovozini himoya qilish vositalari raqamli musiqiy kontent bozorida mualliflik huquqlarini kuchaytirishi mumkin.",
-   "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/unsplash.jpg",
-   "domains": [
-    "goodnewsnetwork.org",
-    "wired.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
-    "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797001390.4956772,
-   "title": "AQSh hukumati kriptografiyada AI aniqlagan zaifliklarni o‘rganmoqda",
-   "text": "AQSh rasmiylari AI kompaniyalari internet himoyasi uchun ishlatiladigan ayrim kriptografiya tizimlarida zaif nuqtalarni aniqlaganini ma’lum qildi.",
-   "orig_title": "Cryptography for normies",
-   "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kriptografik zaifliklar va davlat tomonidan kiritilishi mumkin bo'lgan cheklovlar texnologiya kompaniyalarining xalqaro tadqiqotlariga ta'sir ko'rsatishi va sun'iy intellekt xavfsizligi sohasida yangi standartlarga o'tishni tezlashtirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-    "https://www.yahoo.com/news/politics/articles/ai-found-weaknesses-encryption-protecting-153204799.html",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-openai-found-weaknesses-internet-133000818.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/eastdakota/status/2128333858798186982",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797001390.4956772,
-   "title": "AQSh va Xitoy o‘rtasidagi AI chiplari mojarosi kuchaymoqda",
-   "text": "Ilg‘or sun’iy intellekt chiplarining Xitoyga noqonuniy olib kirilishi AQSh hukumatida jiddiy xavotir va geosiyosiy bahslarni keltirib chiqarmoqda.",
-   "orig_title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-   "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "AQShning ilg'or chiplar eksportini cheklash choralari va chip savdosidagi qoidabuzarliklarga qarshi kurash texnologiya bozorida ta'minot zanjirlari va davlatlararo raqobatni o'zgartirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/191:100/w_1280,c_limit/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-    "https://www.yahoo.com/news/politics/articles/chinas-military-shouldn-t-able-130009836.html",
-    "https://www.yahoo.com/news/us/articles/man-pleads-guilty-4-million-224055988.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797004941.144997,
    "title": "OpenAI o'z-o'zidan sozlash funksiyasini to'xtatmoqda",
@@ -3069,6 +2959,89 @@
    "urls": [
     "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797174207.1325731,
+   "title": "“Sweet Marby” AI filmi Accolade kinotanlovida g‘olib bo‘ldi",
+   "text": "GLOBAL GOD kompaniyasining 5 qismli “Sweet Marby” animatsion seriali Accolade Global Film Competition tanlovida AI Film nominatsiyasida taqdirlandi.",
+   "orig_title": "\"Sweet Marby\" Wins Award of Merit Special Mention in Animation and AI Film at the Accolade Global Film Competition",
+   "link": "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918",
+   "source": "news.marketersmedia.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "AI va an’anaviy animatsiyani uyg‘unlashtirish mustaqil ijodkorlarga arzon xarajat bilan xalqaro e’tirofga erishish imkonini beradi hamda sohada sun’iy intellektga asoslangan loyihalar oqimini ko‘paytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "news.marketersmedia.com",
+    "atpress.ne.jp"
+   ],
+   "urls": [
+    "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918",
+    "https://www.atpress.ne.jp/news/4821705"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=LC_2ln1NxlA",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797174207.1325731,
+   "title": "GPT-6.3 Astra mikrofilm skanerini boshqarishni 20 daqiqada o‘rgandi",
+   "text": "Tarixchi Mark Humphries sinovida GPT-6.3 Astra robotlashtirilgan mikrofilm skanerini mustaqil boshqarib, har bir sahifani 3,7 soniyada qayta ishladi.",
+   "orig_title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+   "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Arxivlarni arzon va tez raqamlashtirish imkoniyati ortib, kutubxona va muzeylar xarajatlari keskin kamayishi mumkin; biroq kompyuterni bevosita boshqarish kibertaxdid va maxfiylik xavflarini keltirib chiqarishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+   "domains": [
+    "the-decoder.com",
+    "cryptobriefing.com",
+    "bleepingcomputer.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "https://cryptobriefing.com/gpt-6-3-astra-operates-microfilm-scanner/",
+    "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-gpt-6-astra-can-find-zero-days-but-is-also-harder-to-monitor/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797174207.1325731,
+   "title": "METR tadqiqoti: AI murakkab vazifalarni tez sur’atda o‘zlashtirmoqda",
+   "text": "METR ma’lumotlariga ko‘ra, AI tizimlari bajara oladigan murakkab vazifalar davomiyligi har 2-5 oyda ikki barobarga o‘sib bormoqda.",
+   "orig_title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+   "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Benjamin Todd",
+     "lavozim": "tahlilchi",
+     "fikr": "Baholash qiyin bo‘lgan murakkab vazifalar AI uchun yengib bo‘lmas to‘siq emas, ularga ko‘proq hisoblash quvvati va puxta qayta aloqa kerak. 2028-yil boshlariga kelib AI falsafiy fikrlashda ekspert darajasiga yetishi mumkin.",
+     "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "AI modellari noaniq va uzoq muddatli vazifalarni o‘zlashtirishi oqibatida intellektual kasblarda ko‘plab funksiyalar avtomatlashishi, korxonalarda AI nazorati va xavfsizligi bo‘yicha auditga talab keskin oshishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+    "https://www.yahoo.com/news/politics/articles/white-house-ai-task-force-001605126.html",
+    "https://techcrunch.com/2026/09/15/early-anthropic-hire-former-metr-coo-have-found-a-way-to-rein-in-rogue-ai-agents/"
    ],
    "videos": []
   }
