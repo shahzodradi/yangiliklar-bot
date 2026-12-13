@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/the-demand-for-frontier-intelligence": 1796274347.9323263,
-  "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796274347.9323263,
   "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": 1796277673.7103047,
   "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/": 1796277673.7103047,
   "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": 1796277673.7103047,
@@ -408,20 +406,11 @@
   "https://www.telesurenglish.net/ai-is-there-in-every-day-of-life-havana-film-festival-president-explains-this-years-thematic-focus/": 1797130943.1865144,
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797130943.1865144,
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": 1797130943.1865144,
-  "https://hackernoon.com/lang/uz/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you": 1797130943.1865144
+  "https://hackernoon.com/lang/uz/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you": 1797130943.1865144,
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 1797141668.770183
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796792539.5446644,
-   "title": "ByteDance reshuffles leadership to quicken AI development",
-   "soha": "AI"
-  },
-  {
-   "t": 1796792539.5446644,
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "soha": "AI"
-  },
   {
    "t": 1796796073.4890418,
    "title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI",
@@ -1346,6 +1335,11 @@
    "t": 1797130943.1865144,
    "title": "Xavfsizlik tadqiqotchilari 2 million sun'iy intellekt so'roviga sirlarni joylashtirdi: nima yuz bergani SIZNI xavotirga solishi kerak",
    "soha": "AI"
+  },
+  {
+   "t": 1797141668.770183,
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1353,134 +1347,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796965412.022663,
-   "title": "Google muhandisi AI rivojlanish tezligi sababli iste’foga chiqdi",
-   "text": "Google kompaniyasida 14 yil ishlagan muhandis Jeff Klingner kompaniyaning harbiy AI loyihalari va AI rivojlanishining haddan tashqari tezligi sababli iste’fo berdi.",
-   "orig_title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining jadal rivojlanishi va xavfsizlik nazoratining yetishmasligi global miqyosda qattiqroq tartibga solish choralarini talab qilishi va jamiyatda xavotirlarni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "https://www.yahoo.com/news/world/articles/u-k-spy-chief-seeks-150016210.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/gavinlweinberg/status/2130010968424157291",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Instinct AI agenti Google Messages ilovasida ishga tushirildi",
-   "text": "Instinct kompaniyasi Google bilan hamkorlikda o‘zining AI yordamchisini RCS qo‘llab-quvvatlovi bilan Google Messages messenjeriga integratsiya qildi.",
-   "orig_title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining asosiy xabarlar almashish ilovalariga integratsiya qilinishi foydalanuvchilarning kundalik muloqot jarayonini o'zgartirishi va raqobatni yanada kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "https://tech.yahoo.com/ai/meta-ai/articles/instinct-adds-ai-agent-google-201600264.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/noahrshinn/status/2130797487413998012",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Google Search Live ovozli suhbatlarga vizual javoblar qo‘shdi",
-   "text": "Google Search Live xizmati foydalanuvchilarning ovozli suhbatlarini qo‘llab-quvvatlash uchun yangi vizual javoblar formatini taqdim etdi.",
-   "orig_title": "Search Live adds new visual responses for your voice conversations.",
-   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "source": "Google AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ovozli modellarning tezkor ishlashi va vizual ma'lumotlarni tahlil qilish imkoniyatlari real vaqt rejimida ishlaydigan yordamchilar bozorini kengaytirishi va foydalanuvchilar uchun qulayliklar yaratishi mumkin.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
-   "domains": [
-    "blog.google",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Meta Avstraliyada Muse for Small Business AI yordamchisini chiqardi",
-   "text": "Meta kichik biznes egalari faoliyatini soddalashtirish uchun o‘zaro bog‘langan biznes vositalarini o‘z ichiga olgan Muse for Small Business xizmatini Avstraliyada taqdim etdi.",
-   "orig_title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-   "link": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-   "source": "Meta Newsroom",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Liz Hunter",
-     "lavozim": "Kampaniya asoschisi",
-     "fikr": "Hukumatlar va qonunchilar aqlli ko'zoynaklar bo'yicha yuzaga keladigan holatlarni jiddiy o'ylab ko'rishi shart.",
-     "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Kichik biznes uchun mo'ljallangan avtomatlashtirilgan vositalar va sun'iy intellekt integratsiyasi tadbirkorlarga kundalik ish hajmini kamaytirish va o'sish jarayoniga e'tibor qaratish imkonini berishi mumkin.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?w=1200",
-   "domains": [
-    "about.fb.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-    "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "AI pochta ilovasi Sunflower 4,2 million dollar investitsiya jalb qildi",
-   "text": "Elektron pochta xabarlarini tartibga soluvchi va foydalanuvchi uslubida javob yozuvchi Sunflower startapi Seed bosqichida 4,2 million dollar investitsiya oldi.",
-   "orig_title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Elektron pochta ilovalarida sun'iy intellektga asoslangan yangi interfeyslar va tartibga solish funksiyalarining paydo bo'lishi foydalanuvchilarning xabarlar bilan ishlash madaniyatini o'zgartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "https://tech.yahoo.com/videos/gifts-type-eldest-daughter-because-160000098.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796968870.9894853,
    "title": "O‘zbekistonda sun’iy intellekt ta’lim dasturlariga kiritiladi",
@@ -3729,6 +3595,37 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797141668.770183,
+   "title": "OpenAI daromad maqsadlariga erisha olmadi",
+   "text": "OpenAI kompaniyasi noyabr oyida rejalashtirilgan aksariyat daromad ko'rsatkichlariga erisha olmagani ma'lum bo'ldi.",
+   "orig_title": "OpenAI reportedly sees major revenue slowdown",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Dan Niles",
+     "lavozim": "Satori Fund portfolio manager va texnologiya investori",
+     "fikr": "OpenAI daromad rejasidan 20 foizga ortda qolishi va o'sishning to'xtashi asosiy muammo bo'lib, investorlar Nvidia yangiliklaridan ko'ra sun'iy intellektga bo'lgan real talabdan ko'proq tashvishlanishlari kerak.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dan-niles-openai-missing-revenue-133259793.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "OpenAI kompaniyasining daromadlari sekinlashishi va rejalardan ortda qolishi unga bog'liq bo'lgan Microsoft, Oracle va AMD kabi yirik hamkorlarning kelgusidagi o'sishiga xavf tug'dirishi mumkin. Shuningdek, ushbu holat sun'iy intellekt infratuzilmasiga talab pasayishidan xavotir bildirgan chip ishlab chiqaruvchilar va uskunalar yetkazib beruvchi kompaniyalar aksiyalari narxining tushishiga olib kelishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "https://finance.yahoo.com/technology/ai/articles/dan-niles-openai-missing-revenue-133259793.html",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+   ],
+   "videos": []
   }
  ]
 }
