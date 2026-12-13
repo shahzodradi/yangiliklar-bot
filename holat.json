@@ -394,15 +394,11 @@
   "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652": 1797159749.8447793,
   "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": 1797159749.8447793,
   "https://www.kmib.co.kr/en/article/20261213500944": 1797163269.5599961,
-  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": 1797163269.5599961
+  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": 1797163269.5599961,
+  "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121": 1797166918.31237
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796817710.6574888,
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "soha": "AI"
-  },
   {
    "t": 1796821593.601829,
    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -1282,6 +1278,11 @@
    "t": 1797163269.5599961,
    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
    "soha": "AI"
+  },
+  {
+   "t": 1797166918.31237,
+   "title": "'Canada & India Working On Talent & Innovation Strategy!': FM Anita Anand At AI Hackathon In Toronto",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -1289,30 +1290,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796990479.9761872,
-   "title": "UNESCO va O'zbekiston sun'iy intellekt etikasi bo'yicha mukofot e'lon qildi",
-   "text": "UNESCO va O'zbekiston sun'iy intellekt bo'yicha ilmiy tadqiqotlar uchun 2027 yilgi Beruniy mukofotiga nomzodlarni qabul qilishni boshladi.",
-   "orig_title": "Call for nominations: 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence",
-   "link": "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial",
-   "source": "unesco.org",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt etikasi bo'yicha mukofotning e'lon qilinishi sohada ilmiy tadqiqotlarni rag'batlantirishi va xalqaro ilmiy hamkorlikni yanada kengaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "unesco.org",
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial",
-    "https://finance.yahoo.com/quote/AIQ/",
-    "https://www.yahoo.com/news/us/articles/yale-student-bradenton-wins-prestigious-113023344.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796994272.8398354,
    "title": "Nano Banana 3 brend ranglarini saqlash imkonini taqdim etdi",
@@ -3202,6 +3179,27 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797166918.31237,
+   "title": "Toronto shahrida Hindiston–Kanada AI hakafoni taqdirlash marosimi o‘tkazildi",
+   "text": "Torontoda bo‘lib o‘tgan India–Canada AI Hackathon yakunlariga ko‘ra vazirlar Anita Anand va S. Jaishankar ishtirokida g‘oliblarni taqdirlash marosimi tashkil etildi.",
+   "orig_title": "'Canada & India Working On Talent & Innovation Strategy!': FM Anita Anand At AI Hackathon In Toronto",
+   "link": "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121",
+   "source": "republicworld.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ikkala davlat o‘rtasidagi texnologik va innovatsion hamkorlik kuchayishi, sog‘liqni saqlash sohasida sun’iy intellektga asoslangan yangi startaplar hamda raqamli tibbiyot yechimlari yaratilishini tezlashtirishi mumkin.",
+   "image": "https://img.republicworld.com/all_images/2026/12/india-canada-relations-1797064628914-1280x720.webp",
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/canada-india-bring-together-students-011600189.html",
+    "https://finance.yahoo.com/economy/policy/articles/joint-statement-prime-minister-carney-053900996.html"
+   ],
+   "videos": []
   }
  ]
 }
