@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi/": 1796310219.617923,
-  "https://www.uzdaily.uz/uz/mirziyoyev-raqamli-sohaga-20-milliard-dollar-jalb-qili%C5%9F-maqsadini-q%C3%B6ydi/": 1796310219.617923,
-  "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/": 1796310219.617923,
   "https://zamin.uz/ru/uzbekistan/228800-v-uzbekistane-iskusstvennyy-intellekt-budut-prepodavat-s-1-go-klassa-peredovym-uchitelyam-vruchat-premii.html": 1796313701.3176093,
   "https://www.uzdaily.uz/en/mirziyoyev-reviews-it-park-and-start-up-development/": 1796313701.3176093,
   "https://www.uzdaily.uz/en/uzbekistans-banks-to-conduct-cyberattack-drills-at-cyber-range/": 1796313701.3176093,
@@ -395,15 +392,11 @@
   "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version": 1797170477.7637818,
   "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918": 1797174207.1325731,
   "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": 1797174207.1325731,
-  "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": 1797174207.1325731
+  "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": 1797174207.1325731,
+  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": 1797177670.9388213
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796828801.9604583,
-   "title": "Yuqori baholar, sayoz bilimlar va “fosh qiluvchi” imtihon. Sun’iy intellekt o‘quvchilarni savodsiz qiladimi?",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796832490.4716647,
    "title": "Team from China Wins First International AIGC Hackathon Finals @ ATF 2026",
@@ -1287,6 +1280,11 @@
   {
    "t": 1797174207.1325731,
    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+   "soha": "AI"
+  },
+  {
+   "t": 1797177670.9388213,
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
    "soha": "AI"
   }
  ],
@@ -3042,6 +3040,45 @@
     "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
     "https://www.yahoo.com/news/politics/articles/white-house-ai-task-force-001605126.html",
     "https://techcrunch.com/2026/09/15/early-anthropic-hire-former-metr-coo-have-found-a-way-to-rein-in-rogue-ai-agents/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797177670.9388213,
+   "title": "Nvidia Nanolize AI agentlari yordamida kod bazalarini qayta tiklaydi",
+   "text": "Nvidia Research sun'iy intellekt agentlari yordamida ochiq kodli loyihalarni 45-59 foizga kam kod bilan qayta qurish imkonini beruvchi Nanolize usulini taqdim etdi.",
+   "orig_title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Winston Ma",
+     "lavozim": "AI investori va huquq professori",
+     "fikr": "Nvidia birorta chip yoki model o'zgarishisiz ham qimirlab ketdi. Kimki inson qatlamini qursa va saqlab qolsa, qolgan barcha bosqichlarni ushlab turadi.",
+     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+     "domain": "cnbc.com"
+    },
+    {
+     "kim": "Damien Ma",
+     "lavozim": "direktor va Maurice R. Greenberg direktori",
+     "fikr": "Iqtidor Huang tarafdorlari uchun argumentning muhim qismi bo'lgan edi.",
+     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Kompaniyalar dasturiy ta'minot kodlarini qayta yozish va optimallashtirish jarayonini sezilarli darajada tezlashtirishi, sun'iy intellekt agentlari esa dasturlash hajmini qisqartirishi mumkin. Shuningdek, AQSh va Xitoy o'rtasidagi texnologik raqobat sharoitida iqtidorli muhandislarni jalb qilish va saqlab qolish xarajatlari oshishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+    "https://www.businessinsider.com/bank-liable-ai-agents-mistakes-2026-11"
    ],
    "videos": []
   }
