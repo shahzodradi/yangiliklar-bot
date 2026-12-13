@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": 1796320879.1235495,
-  "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 1796320879.1235495,
   "https://www.ctvnews.ca/northern-ontario/video/2026/12/03/algoma-students-win-ai-hackathon-with-security-platform-sync/": 1796353367.5189562,
   "https://indiannewslink.co.nz/excitement-mounts-as-ai-film-festival-calls-for-global-entries": 1796353367.5189562,
   "https://www.pravda.ru/news/world/2453289-uzbekistan-ai-education-reform/": 1796353367.5189562,
@@ -391,36 +389,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796839514.95788,
-   "title": "InMobi and UP Government’s AI Kaushal Hackathon Unveils Five Winning AI Solutions for Public Good",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Black Forest Labs Adds FLUX 3.1 Video for Multi-Input Clip Creation",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "As Music Platforms Deny AI Tracks Revenue, Suno Offers a New Way for AI Artists to Get Paid",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-   "soha": "AI"
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "soha": "AI"
-  },
-  {
-   "t": 1796839514.95788,
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "soha": "AI"
-  },
   {
    "t": 1796843028.2155142,
    "title": "Ideogram Releases Developer Weights for Version 4.6 with Commercial Restrictions",
@@ -1257,54 +1225,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797012072.6173356,
-   "title": "Alibaba Qwen jamoasi Qwen-SVG modelini taqdim etdi",
-   "text": "Alibaba kompaniyasining Qwen jamoasi kod yordamida vizual tasvir, animatsiya, subtitr va tovush yaratuvchi Qwen-SVG sun'iy intellekt modelini namoyish etdi.",
-   "orig_title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-   "link": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bunday yangi multimodal modellar dasturlash va kontent yaratish jarayonlarini soddalashtirib, sun'iy intellekt bozorida raqobatni yanada kuchaytirishi mumkin. Xitoylik kompaniyalarning AQSh ilg'or ishlanmalarini qisqa muddatlarda o'zlashtirishi texnologik tafovutni qisqartirishi kutilmoqda.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-    "https://www.cnbc.com/2026/08/03/alibaba-ai-model-qwen-rival-anthropic.html",
-    "https://finance.yahoo.com/technology/ai/articles/alibaba-ban-claude-code-workplace-065029852.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797012072.6173356,
-   "title": "OpenAI sun'iy intellekt so'rovlarining resurs sarfi bo'laklarini e'lon qildi",
-   "text": "OpenAI ma'lumotlariga ko'ra, odatiy ChatGPT so'rovi 0.33 vatt-soat elektr energiyasini sarflasa, eng og'ir 10 foiz so'rovlar bu ko'rsatkichni 2.9 vatt-soatgacha oshiradi.",
-   "orig_title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-   "link": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt so'rovlarining energiya va suv sarfi bo'yicha shaffoflikning oshishi resurslarni tejovchi yangi texnologiyalar yaratilishiga turtki bo'lishi mumkin. Katta quvvat talab qiluvchi markazlarning energiyatarmoqlari bilan tuzadigan moslashuvchan shartnomalari kelgusida aholi uchun elektr narxlarini pasaytirish ehtimolini oshiradi.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-    "https://www.yahoo.com/news/science/articles/much-energy-water-does-chatgpt-202233328.html",
-    "https://finance.yahoo.com/energy/articles/georgia-power-supply-contract-openai-105148966.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797015789.2316153,
    "title": "O‘zbekistonning K-Lab loyihasi 4 ming kishini raqamli ko‘nikmalarga o‘qitdi",
