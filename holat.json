@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/music/ai-generated-track-wins-south-korean-tv-music-competition-beating-new-singles-from-illit-and-txt/ar-AA2iJRNS": 1796270473.3192384,
-  "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/": 1796270473.3192384,
-  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": 1796270473.3192384,
   "https://openai.com/index/the-demand-for-frontier-intelligence": 1796274347.9323263,
   "https://openai.com/index/joint-statement-post-quantum-cryptography": 1796274347.9323263,
   "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": 1796277673.7103047,
@@ -415,11 +412,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796788876.818593,
-   "title": "Google’s Nano Banana 3 Is Here to Make AI Images Even More Realistic, for Better or Worse",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796792539.5446644,
    "title": "ByteDance reshuffles leadership to quicken AI development",
@@ -1361,94 +1353,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796961670.7601652,
-   "title": "Google ikkita yangi Gemini transkripsiya modelini chiqardi",
-   "text": "Google kompaniyasi Gemini ilovasiga to'g'ridan-to'g'ri integratsiya qilingan Gemini Transcribe Live 1 va Gemini Transcribe 1 modellarini taqdim etdi.",
-   "orig_title": "Google’s new Gemini transcription models are built right into the app",
-   "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Google kompaniyasining yangi transkripsiya modellari ovozli xizmatlar va videolarni qayta ishlash tezligini sezilarli darajada oshirishi mumkin. Bu raqobat muhitini kuchaytirib, foydalanuvchilar va dasturchilar uchun yanada qulay imkoniyatlar yaratishi ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "domains": [
-    "theverge.com",
-    "wired.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "https://www.wired.com/tag/google-gemini/",
-    "https://techcrunch.com/2023/12/06/googles-gemini-isnt-the-generative-ai-model-we-expected/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796961670.7601652,
-   "title": "Britaniya sudi sun'iy intellekt mualliflik huquqi bo'yicha qaror chiqardi",
-   "text": "Getty Images kompaniyasining Stability AI ustidan qilgan mualliflik huquqi bo'yicha apellyatsiyasi rad etildi.",
-   "orig_title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-   "source": "The Decoder",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sud qarori sun'iy intellekt kompaniyalari uchun huquqiy xavflarni kamaytirishi mumkin. Boshqa tomondan, bu holat mualliflik huquqi egalari uchun yangi qiyinchiliklarni keltirib chiqarishi va qonunchilikni o'zgartirish zaruratiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "uk.news.yahoo.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-    "https://uk.news.yahoo.com/getty-images-loses-appeal-uk-114548161.html",
-    "https://uk.finance.yahoo.com/news/why-sports-tv-biggest-stars-140702240.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796961670.7601652,
-   "title": "OpenAI va Ligo Biosciences yangi molekulyar tahlil benchmarkini yaratdi",
-   "text": "Kompaniyalar CryoAnalysisBench vositasini taqdim etdi va GPT-6.2 Astra modeli oddiyroq molekulyar tuzilmalarni aniqlashda mutaxassislar natijasiga erishdi.",
-   "orig_title": "Reconstructing molecular structures with AI",
-   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi tibbiy vositalar va dori vositalarini yaratish jarayoni tezlashishi mumkin. Bu esa hayot fanlari sohasida ilmiy yutuqlarga erishish va bemorlarga yangi dori vositalarini tezroq yetkazib berish imkonini berishi ehtimoli bor.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "https://www.businessinsider.com/openai-reveals-fundraising-struggles-due-to-nonprofit-structure-2025-5",
-    "https://www.businessinsider.com/openai-publishes-elon-musk-emails-for-profit-structure-2024-12"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1253419410",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1253419877",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1253419411",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1253419878",
-     "Vimeo"
-    ]
-   ]
-  },
   {
    "t": 1796965412.022663,
    "title": "Google muhandisi AI rivojlanish tezligi sababli iste’foga chiqdi",
