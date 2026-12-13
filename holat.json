@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": 1796277673.7103047,
-  "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/": 1796277673.7103047,
-  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": 1796277673.7103047,
-  "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/": 1796277673.7103047,
-  "https://www.jsonline.com/press-release/story/276226/svgmaker-enables-seamless-ai-editing-and-image-conversion-into-editable-svgs-without-leaving-figma-or-chatgpt/": 1796277673.7103047,
-  "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": 1796277673.7103047,
   "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648": 1796281340.7784374,
   "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": 1796281340.7784374,
   "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225,
@@ -411,11 +405,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796796073.4890418,
-   "title": "Born of the Tide Showcases a New Hybrid Approach to Animated Feature Production with Kling AI",
-   "soha": "AI video"
-  },
   {
    "t": 1796799932.2575822,
    "title": "Accra AI hackathon winner beat 1,000 sign-ups without CV",
@@ -1347,29 +1336,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796968870.9894853,
-   "title": "O‘zbekistonda sun’iy intellekt ta’lim dasturlariga kiritiladi",
-   "text": "O‘zbekistonda 2027–2029-yillarda sun’iy intellekt ta’limini kengaytirish va o‘qituvchilarga ustamalar to‘lash uchun 2,7 trillion so‘m ajratilishi rejalashtirilmoqda.",
-   "orig_title": "Uzbekistan plans to integrate artificial intelligence into educational curricula",
-   "link": "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yo'nalishidagi ta'lim dasturlarini kengaytirish va o'qituvchilarni moddiy qo'llab-quvvatlash mamlakatda raqamli ko'nikmalarga ega mutaxassislar soni oshishiga hamda ta'lim sifatining yaxshilanishiga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/11/24/3ed0c05840b2ef368e184c9e3ba19ec0287de8766bef82047de2cec6ad75525b.webp",
-   "domains": [
-    "daryo.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/",
-    "https://finance.yahoo.com/quote/AIQ/",
-    "https://finance.yahoo.com/quote/BOTZ/"
-   ],
-   "videos": []
-  },
   {
    "t": 1796972522.0235684,
    "title": "Jensen Huangning yopiq guvohligi mojaro keltirib chiqardi",
