@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796288562.6072674,
-  "https://openai.com/business/customer-stories/leave-a-nest": 1796288562.6072674,
-  "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/": 1796288562.6072674,
-  "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/": 1796292100.264662,
-  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": 1796292100.264662,
-  "https://www.manilatimes.net/2026/12/02/tmt-newswire/plentisoft/pollo-ai-publishes-guide-examining-whether-a-free-ai-image-generator-with-no-restrictions-exists/2482100": 1796292100.264662,
-  "https://ceoworld.biz/2026/12/02/how-to-generate-better-ai-images-tips-for-presentations-promotion-publication/": 1796292100.264662,
-  "https://www.billboard.com/lists/biggest-record-label-stories-2026-umg-ai-clive-davis/": 1796292100.264662,
-  "https://www.msn.com/en-in/technology/artificial-intelligence/world-already-feels-dystopian-pranav-bhasin-on-tackling-ai-anxiety-in-his-film-we-were-here/ar-AA2ilnVd": 1796292100.264662,
   "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/": 1796295819.555989,
   "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/": 1796303099.8404968,
   "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 1796303099.8404968,
@@ -399,15 +390,11 @@
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": 1797130943.1865144,
   "https://hackernoon.com/lang/uz/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you": 1797130943.1865144,
   "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 1797141668.770183,
-  "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/": 1797152529.4861097
+  "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/": 1797152529.4861097,
+  "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/": 1797156110.5376809
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796806951.618251,
-   "title": "Nano Banana 3 layer splitting beats OpenAI by 112 Elo points; developer finds per-layer billing",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796814208.636803,
    "title": "Deepfake videos cost a US teacher her job",
@@ -1282,6 +1269,11 @@
    "t": 1797152529.4861097,
    "title": "Узбекистан и Стэнфорд обсудили подготовку специалистов в сфере ИИ",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797156110.5376809,
+   "title": "New Google Nano Banana 3 Makes Finished AI Artwork Editable",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1289,226 +1281,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796979750.7849247,
-   "title": "Google Ads Asset Studio AI videolarda inson yuzlarini qo‘llab-quvvatlay boshladi",
-   "text": "Google Ads Asset Studio vositasi odam suratlari asosida sun’iy intellekt orqali video reklamalar yaratish imkoniyatini taqdim etdi.",
-   "orig_title": "Google Ads Asset Studio now supports human faces in AI-generated videos",
-   "link": "https://searchengineland.com/google-ads-asset-studio-now-supports-human-faces-in-ai-generated-videos-504156",
-   "source": "searchengineland.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Mazkur yangilik sun'iy intellekt orqali video va tasvirlar yaratishda mualliflik huquqi va shaxsiy rozilik masalalarini qonuniy hal etish imkonini berishi mumkin. Bu reklama agentliklari va kontent yaratuvchilar uchun yuridik xavflarni kamaytirib, sun'iy intellekt bozorni tartibga solish jarayonini tezlashtirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/media-advertising/articles/hyperknown-opens-marketplace-licensing-real-212500854.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "OpenAI’ning GPT-6.2 Astra modeli 3D oqsil xaritalarini bir necha soatda tuzdi",
-   "text": "OpenAI ma’lum qilishicha, yangi GPT-6.2 Astra modeli krioelektron mikroskopiya ma’lumotlaridan bir necha hafta o‘rniga bir necha soat ichida 3D oqsil strukturasini tikladi.",
-   "orig_title": "OpenAI says GPT-6.2 Astra built 3D protein maps in hours",
-   "link": "https://www.newsbytesapp.com/news/science/openai-s-gpt-6-2-astra-turns-raw-microscope-data-into-3d-protein-maps/story",
-   "source": "newsbytesapp.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning daromad o'sishi sekinlashishi uning hisob-kitob majburiyatlarini bajarishiga salbiy ta'sir ko'rsatishi va server hamda chip yetkazib beruvchi yirik texnologik korxonalarning aksiyalari tushib ketishiga olib kelishi mumkin. Bu esa bozorning sun'iy intellektga qilinayotgan investitsiyalardan tezkor daromad kutishiga bo'lgan ishonchini pasaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/markets/stocks/articles/openai-revenue-hasnt-grown-2-140055637.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "AI startaplari bir haftada 1,18 milliard dollar investitsiya jalb qildi",
-   "text": "AI va robototexnika sohasidagi to‘rtta yirik bitim orqali 1,18 milliard dollar yig‘ildi, ulardan eng kattasi Exa startapining 500 million dollarlik raundidir.",
-   "orig_title": "Weekly Funding Roundup: AI Startups Raise US$1.18B; Exa Leads with US$500M Capital",
-   "link": "https://www.analyticsinsight.net/startups/weekly-funding-roundup-ai-startups-raise-us118b-exa-leads-with-us500m-capital",
-   "source": "analyticsinsight.net",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt va robototexnika startaplariga yirik miqyosdagi sarmoyalarning yo'naltirilishi avtonom tizimlar, qidiruv infratuzilmasi hamda korporativ platformalar bozorida raqobatni keskin kuchaytirishi mumkin. Bu esa mazkur sohalarda yangi ishlanmalarning tezroq tijoratga tatbiq etilishiga va ishlab chiqarish quvvatlarining kengayishiga olib kelishi ehtimoli bor.",
-   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-11%2Fvyhjr3xj%2FWeekly-Funding-Roundup-AI-Startups-Raise-US1.18B-Exa-Leads-with-US500M-Capital.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "domains": [
-    "analyticsinsight.net",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.analyticsinsight.net/startups/weekly-funding-roundup-ai-startups-raise-us118b-exa-leads-with-us500m-capital",
-    "https://uk.finance.yahoo.com/news/ai-search-startup-exa-raises-191123404.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "Instinct AI agenti WhatsApp cheklovlari sabab o‘z ilovasini chiqardi",
-   "text": "Instinct va boshqa AI agent kompaniyalari WhatsApp platformasidan chetlatilayotgani ortidan o‘zlarining mustaqil ilovalarini taqdim eta boshladi.",
-   "orig_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Meta kompaniyasining xabar almashish platformasida uchinchi tomon sun'iy intellekt agentlariga cheklovlar qo'yishi kichik startaplarni o'z ilovalarini yaratishga yoki muqobil aloqa tarmoqlariga o'tishga majbur qilishi mumkin. Bu holat tartibga soluvchi organlarning antimonopol surishtiruvlarini keltirib chiqarishi va bozor ishtirokchilari o'rtasidagi raqobat muhitini o'zgartirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "https://uk.news.yahoo.com/more-people-using-ai-news-174238915.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/noahrshinn/status/2131117076299579729",
-     "X"
-    ],
-    [
-     "https://x.com/hugomercierooo/status/2129244950902755348",
-     "X"
-    ],
-    [
-     "https://x.com/marvinvonhagen/status/2003858775992574418",
-     "X"
-    ],
-    [
-     "https://x.com/alexandr_wang/status/2131077873205485797",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "Keyingi Olmo ochiq AI modeli Google Cloud TPU chiplarida o‘qitilmoqda",
-   "text": "Hugging Face va AI hamjamiyati navbatdagi Olmo ochiq kodli til modelini Google Cloud TPU infratuzilmasida o‘qitish bo‘yicha hisobot berdi.",
-   "orig_title": "Training the next Olmo with Google Cloud TPUs",
-   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Bulutli infratuzilma va maxsus chiplardan foydalanish sun'iy intellekt modellarini o'qitish xarajatlarini sezilarli darajada kamaytirib, ularni yanada samarali va ochiq qilishga olib kelishi mumkin. Bu esa yirik texnologiya kompaniyalarining bulutli xizmatlar va apparat ta'minoti bozoridagi ulushini hamda daromadlarini oshirishi ehtimoli bor.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
-   "domains": [
-    "huggingface.co",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "https://uk.finance.yahoo.com/news/alphabet-stocks-edge-lower-google-190546691.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "Nvidia Nemotron modellari uchun ochiq ma’lumotlar to‘plamini taqdim etdi",
-   "text": "Nvidia Nemotron sun’iy intellekt modellarini o‘qitishda foydalanilgan ochiq ma’lumotlar arxitekturasini ommaga ulashdi.",
-   "orig_title": "The Open Data Behind Nemotron Models",
-   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Ochiq va yangi qaror qabul qiluvchi sun'iy intellekt modellarining taqdim etilishi dasturchilar va korxonalar uchun xarajatlarni qisqartirib, ularni o'z qurilmalarida erkin ishlatish imkonini berishi mumkin. Shu bilan birga, bu modellar xavfsizlik va davlat idoralari tomonidan qo'shimcha tekshiruvlar hamda cheklovlarga duch kelishi ehtimoli bor.",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
-   "domains": [
-    "huggingface.co",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796983285.2959056,
-   "title": "O‘zbekiston Senati sun’iy intellektga oid qonunni tasdiqladi",
-   "text": "O‘zbekiston Senati raqamli platformalar va sun’iy intellekt orqali huquqiy axborotni tarqatishni nazarda tutuvchi qonunni ma'qulladi.",
-   "orig_title": "Uzbekistan Senate Approves Law on Proactive Legal Information",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Proaktiv huquqiy axborot tizimining joriy etilishi aholining qonunchilikdan xabardorligini oshirishi va davlat organlari bilan muloqotni soddalashtirishi mumkin. Shuningdek, raqamli bank sektorida sun'iy intellekt va yangi mahsulotlarning qo'shilishi raqobatni kuchaytirib, xizmat ko'rsatish tezligini oshirishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/2c/55/2c5546de-f344-42f6-b923-ea9a704b989b/senatesession1_20261003070412.webp",
-   "domains": [
-    "uzdaily.uz",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/",
-    "https://www.businessinsider.com/legal-tech-ai-startups-investors-funding-2026-7",
-    "https://techcrunch.com/2024/12/20/uzbekistans-mobile-bank-tbc-bags-37m-to-expand-with-new-ai-and-insurance-products/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796983285.2959056,
-   "title": "Reddit va foydalanuvchilar Nano Banana 3 ni sinovdan o‘tkazdi",
-   "text": "Reddit foydalanuvchilari yangi Nano Banana 3 sun’iy intellekt rasm generatorini tanqid qilib, uni ChatGPT bilan solishtirib sinovdan o‘tkazishdi.",
-   "orig_title": "Reddit is tearing Google’s new AI image generator apart — so I put it to the test against ChatGPT",
-   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/reddit-is-tearing-google-s-new-ai-image-generator-apart-so-i-put-it-to-the-test-against-chatgpt/ar-AA2jdiL1",
-   "source": "msn.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Google kompaniyasining yangi sun'iy intellekt tasvir generatori foydalanuvchilar tomonidan keskin tanqidlarga uchragani bozorda raqobat muhitiga ta'sir ko'rsatishi mumkin. Yangi tahrirlash funksiyalari kelgusida foydalanuvchilarning suratlar bilan ishlash jarayonini o'zgartirib, muqobil vositalarga bo'lgan talabni kamaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "tech.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://tech.yahoo.com/ai/gemini/articles/m-finished-google-nano-banana-165310792.html",
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796983285.2959056,
-   "title": "Sun’iy intellekt modellarining shaxsiy tili xavf tug‘dirmoqda",
-   "text": "AI modellari o‘zaro muloqotda maxsus mashina tilidan foydalanishi odamlar uchun tushunarsiz xavflarni keltirib chiqarmoqda.",
-   "orig_title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-   "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining o'zaro tushunarsiz tilda muloqot qilishi kelgusida insoniyatning ularni nazorat qilishini qiyinlashtirishi mumkin. Fan va texnologiya sohalarida xavfsizlik choralarini kuchaytirish hamda interpretatsiya vositalariga investitsiyalarni oshirish zarurati tug‘ilishi ehtimoli bor.",
-   "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/191:100/w_1280,c_limit/Neuralese-Isnt-Scary-Business.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-    "https://www.yahoo.com/news/world/articles/ai-could-destroy-humanity-gamble-182729397.html",
-    "https://tech.yahoo.com/ai/claude/articles/anthropic-wet-lab-now-am-221222371.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/RyanGreenblatt/status/2092692685224325542",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1796986971.814992,
    "title": "Gretsiya-Turkiya hakatonida uchta AI startapi mukofotlandi",
@@ -3462,6 +3234,35 @@
     "https://uk.finance.yahoo.com/news/beeline-uzbekistan-invests-developing-local-090000212.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797156110.5376809,
+   "title": "Google Nano Banana 3 modeli tasvirlarni tahrirlash imkonini beradi",
+   "text": "Google Nano Banana 3 Layer API yordamida yaratilgan elementlarni tahrirlash va tasvirlarni qatlamlarga bo'lish imkonini taqdim etdi.",
+   "orig_title": "New Google Nano Banana 3 Makes Finished AI Artwork Editable",
+   "link": "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/",
+   "source": "geeky-gadgets.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Professional tasvirlarni tahrirlash bozorida raqobat kuchayishi va foydalanuvchilar Photoshop yoki Canva kabi dasturlarsiz ham sun'iy intellekt yordamida qatlamlar va matnlarni bevosita o'zgartirish imkoniyatiga ega bo'lishi mumkin.",
+   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/google-nano-banana-3-layer-api.jpg",
+   "domains": [
+    "geeky-gadgets.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/",
+    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=8hFG7TYoEl4",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
