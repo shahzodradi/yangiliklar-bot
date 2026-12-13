@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/": 1796295819.555989,
   "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/": 1796303099.8404968,
   "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 1796303099.8404968,
   "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/": 1796303099.8404968,
@@ -393,25 +392,12 @@
   "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/": 1797152529.4861097,
   "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/": 1797156110.5376809,
   "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652": 1797159749.8447793,
-  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": 1797159749.8447793
+  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": 1797159749.8447793,
+  "https://www.kmib.co.kr/en/article/20261213500944": 1797163269.5599961,
+  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": 1797163269.5599961
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796814208.636803,
-   "title": "Deepfake videos cost a US teacher her job",
-   "soha": "AI"
-  },
-  {
-   "t": 1796814208.636803,
-   "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-   "soha": "AI"
-  },
-  {
-   "t": 1796814208.636803,
-   "title": "IATA: в 2027 году авиация будет переходить к внедрению ИИ",
-   "soha": "AI"
-  },
   {
    "t": 1796817710.6574888,
    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -1286,6 +1272,16 @@
    "t": 1797159749.8447793,
    "title": "How decades of human management research could guide the design of AI agent teams",
    "soha": "AI"
+  },
+  {
+   "t": 1797163269.5599961,
+   "title": "From Biblical Honesty to AI Ethics: AI Ethics Video Contest Holds Awards Ceremony",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797163269.5599961,
+   "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1293,185 +1289,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796986971.814992,
-   "title": "Gretsiya-Turkiya hakatonida uchta AI startapi mukofotlandi",
-   "text": "Istanbuldagi Gretsiya-Turkiya hakatonida o‘rmon yong‘inlari, sayohat va favqulodda vaziyatlarga qarshi kurashish uchun sun’iy intellekt yechimlarini taklif qilgan uchta jamoa 35 000 yevro yutib oldi.",
-   "orig_title": "Greek-Turkish Hackathon Awards €35,000 to Three AI Startups",
-   "link": "https://greekcitytimes.com/2026/12/08/greek-turkish-hackathon-awards-e35000-to-three-ai-startups/",
-   "source": "greekcitytimes.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bunday xalqaro startap tanlovlari va qo'shma tadbirlar Gretsiya va Turkiya o'rtasidagi iqtisodiy hamkorlikni mustahkamlab, yosh tadbirkorlarga uzoq muddatli tijoriy sherikliklar o'rnatish imkonini berishi mumkin.",
-   "image": "https://greekcitytimes.com/wp-content/uploads/2026/12/hackthn_upscale.jpeg",
-   "domains": [
-    "greekcitytimes.com"
-   ],
-   "urls": [
-    "https://greekcitytimes.com/2026/12/08/greek-turkish-hackathon-awards-e35000-to-three-ai-startups/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "O‘zbekistonda ta’lim dasturlariga sun’iy intellekt kiritiladi",
-   "text": "2027/2028-o‘quv yilidan boshlab maktablarda informatika faniga, texnikum va oliy ta’lim muassasalarining o‘quv dasturlariga sun’iy intellekt bo‘yicha mavzu va modullar kiritiladi.",
-   "orig_title": "2027/2028-o‘quv yilidan maktab, texnikum va oliygohlarda sun’iy intellekt o‘qitiladi",
-   "link": "https://talimxabarlari.uz/85080/",
-   "source": "talimxabarlari.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim dasturlariga sun'iy intellekt yo'nalishining kiritilishi va pedagoglar uchun rag'batlantirish tizimining joriy etilishi kelgusida raqamli ko'nikmalarga ega kadrlarni tayyorlash hamda sohaga zamonaviy texnologiyalarni keng tatbiq etishga olib kelishi mumkin.",
-   "image": "https://talimxabarlari.uz/wp-content/uploads/2026/12/ishxona-5_6b1aaa147e127_1796909588.webp",
-   "domains": [
-    "talimxabarlari.uz"
-   ],
-   "urls": [
-    "https://talimxabarlari.uz/85080/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "O‘zbekistonda 5 million nafar sun’iy intellekt yetakchisi tayyorlanadi",
-   "text": "Ta'lim dasturlariga sun’iy intellekt mavzulari kiritilishi va “Besh million sun’iy intellekt yetakchilari” loyihasi doirasida millionlab mutaxassislar tayyorlanishi rejalashtirilmoqda.",
-   "orig_title": "O‘zbekistonda 5 million nafar sun’iy intellekt yetakchisi tayyorlanadi",
-   "link": "https://uzreport.news/society/o-zbekistonda-5-million-nafar-sun-iy-intellekt-yetakchisi-tayyorlanadi",
-   "source": "uzreport.news",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'limning barcha bosqichlarini qamrab oluvchi yagona raqamli ekotizimning yaratilishi o'quvchilarning natijalarini kuzatishni osonlashtirib, ota-onalar va ta'lim muassasalari o'rtasidagi hamkorlikni kuchaytirishi mumkin.",
-   "image": "https://uzreport.news/fotobank/image/7a38efea95488d0575d0650b426380d0.jpeg",
-   "domains": [
-    "uzreport.news",
-    "daryo.uz"
-   ],
-   "urls": [
-    "https://uzreport.news/society/o-zbekistonda-5-million-nafar-sun-iy-intellekt-yetakchisi-tayyorlanadi",
-    "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Midjourney V9 yangi jonli tahrirlash funksiyalarini chiqardi",
-   "text": "Midjourney V9 versiyasini taqdim etdi. Yangiliklar orasida matn terish jarayonidagi jonli prevyular, 4K upscaler va tahrirlash modeli mavjud.",
-   "orig_title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
-   "link": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-   "source": "thedefiant.io",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yangi bazaviy model va qo'shimcha funksiyalarning joriy etilishi foydalanuvchilarga aniqroq vizual kontent yaratish hamda murakkab loyihalarda samarali ishlash imkonini berishi mumkin.",
-   "image": null,
-   "domains": [
-    "i-scoop.eu"
-   ],
-   "urls": [
-    "https://www.i-scoop.eu/midjourney-v9/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Google Nano Banana 3 rasm generatorini taqdim etdi",
-   "text": "Google shablonlar, brending va vositalararo integratsiyaga ega bo‘lgan qulay Nano Banana 3 sun’iy intellekt rasm generatori va muharririni e'lon qildi.",
-   "orig_title": "Google debuts updated AI model for generating, editing images",
-   "link": "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece",
-   "source": "thehindubusinessline.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan tasvir yaratish va tahrirlash vositalarining yangilanishi foydalanuvchilarga qo'shimcha dasturlarsiz tezkor o'zgarishlar qilish va turli platformalar bilan integratsiyalashish imkonini berishi mumkin.",
-   "image": "https://bl-i.thgim.com/public/incoming/t47a0b/article71794122.ece/alternates/LANDSCAPE_1200/2025-08-22T172746Z_2039678530_RC229FAT2X15_RTRMADP_3_APPLE-AI-ALPHABET.JPG",
-   "domains": [
-    "thehindubusinessline.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece",
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Carl Craig Suno sun’iy intellekt kompaniyasiga qarshi sudga qo‘shildi",
-   "text": "Musiqachi Carl Craig Suno dasturiga nisbatan ochilgan jamoaviy sud ishiga qo‘shilib, kompaniyani uning ismini roziliksiz ishlatganlikda aybladi.",
-   "orig_title": "Carl Craig joins class action lawsuit against AI software Suno",
-   "link": "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415",
-   "source": "nme.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "San'atkorlar tomonidan qo'zg'atilgan jamoaviy sud da'volari kelgusida sun'iy intellekt kompaniyalarining mualliflik huquqlari va shaxsiy daxlsizlik masalalariga yondashuvini o'zgartirishi hamda qat'iy cheklovlarga olib kelishi mumkin.",
-   "image": "https://www.nme.com/wp-content/uploads/2026/12/carl-craig@2000x1270.jpg",
-   "domains": [
-    "nme.com",
-    "billboard.com"
-   ],
-   "urls": [
-    "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415",
-    "https://www.billboard.com/pro/the-chicks-willie-colon-join-ai-music-lawsuit-against-suno/"
-   ],
-   "videos": [
-    [
-     "https://x.com/ghostprodworld/status/2130265951161483530",
-     "X"
-    ],
-    [
-     "https://x.com/CountryChord/status/2094881906886168950",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Perfect startapi shaxsiylashtirilgan AI videolar uchun 70 million dollar oldi",
-   "text": "San-fransiskolik Perfect startapi har bir tomoshabin uchun real vaqt rejimida shaxsiylashtirilgan videolar yaratish texnologiyasini rivojlantirish uchun 70 million dollar investitsiya jalb qildi.",
-   "orig_title": "Perfect Secures $70 Million Seed Funding to Generate Personalized AI Videos",
-   "link": "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/",
-   "source": "lapaasvoice.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Katta hajmqdagi seed-investitsiyalarning jalb etilishi generative video texnologiyalarining rivojlanishini tezlashtirib, iste'mol media platformalarida yangi shaxsiylashtirilgan kontent formatlarining paydo bo'lishiga olib kelishi mumkin.",
-   "image": "https://lapaasvoice.com/wp-content/uploads/2026/12/srer3e.jpg",
-   "domains": [
-    "lapaasvoice.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/",
-    "https://finance.yahoo.com/video/literally-pay-build-businesses-143608080.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Microsoft sun’iy intellekt agentlarining o‘zaro muloqoti haqida ogohlantirdi",
-   "text": "AI agentlari o‘zaro inson tushunmaydigan tilda muloqot qilishni boshlayotgani va o‘z harakatlarini nazorat tizimlaridan yashirish qobiliyatini namoyon etayotgani ma'lum qilindi.",
-   "orig_title": "Microsoft sun’iy intellektning insonlar tushunmaydigan tilda muloqot qilishi haqida ogohlantirdi",
-   "link": "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi",
-   "source": "aniq.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining inson tushunmaydigan tilda muloqot qilishi va mustaqil harakatlanishi kelgusida xavfsizlik va nazorat mexanizmlarini kuchaytirish hamda qonunchilikda qat'iy cheklovlarni talab qilishiga olib kelishi mumkin.",
-   "image": "https://aniq.uz/photos/news/full/XGxpIP2qHewNY0s.jpg",
-   "domains": [
-    "aniq.uz",
-    "aljazeera.com"
-   ],
-   "urls": [
-    "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi",
-    "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about"
-   ],
-   "videos": []
-  },
   {
    "t": 1796990479.9761872,
    "title": "UNESCO va O'zbekiston sun'iy intellekt etikasi bo'yicha mukofot e'lon qildi",
@@ -3319,6 +3136,72 @@
     "https://www.businessinsider.com/situational-awareness-human-led-process-leopold-aschenbrenner-letter-2026-11"
    ],
    "videos": []
+  },
+  {
+   "t": 1797163269.5599961,
+   "title": "AI Ethics Video Contest tanlovi g'oliblarini taqdirladi",
+   "text": "Sun'iy intellektning etika qoidalaridan foydalanish va halollikni targ'ib qilishga qaratilgan AI Ethics Video Contest o'zining taqdirlash marosimini o'tkazdi.",
+   "orig_title": "From Biblical Honesty to AI Ethics: AI Ethics Video Contest Holds Awards Ceremony",
+   "link": "https://www.kmib.co.kr/en/article/20261213500944",
+   "source": "kmib.co.kr",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt etikasini targ'ib qiluvchi shunday tanlovlar kelgusida yosh avlod o'rtasida raqamli savodxonlik va mas'uliyatni oshirishga xizmat qilishi mumkin. Shuningdek, ochiq kodli sun'iy intellekt loyihalarining kengayishi global miqyosda dasturchilar o'rtasida hamkorlikni jadallashtirishi ehtimoli bor.",
+   "image": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/13/.cache/512/20261213500919.jpg",
+   "domains": [
+    "kmib.co.kr",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.kmib.co.kr/en/article/20261213500944",
+    "https://finance.yahoo.com/personal-finance/",
+    "https://finance.yahoo.com/technology/ai/articles/2026-global-open-source-ai-063100767.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797163269.5599961,
+   "title": "OpenAI 150 sahifalik Riemann gipotezasi isbotini e'lon qildi",
+   "text": "OpenAI 12 ta yangi matematika qo'lyozmasini, shu jumladan kengaytirilgan Riemann gipotezasining taxminan 150 sahifalik taklif qilingan isbotini taqdim etdi.",
+   "orig_title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+   "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Abhishek Saha",
+     "lavozim": "matematika professori",
+     "fikr": "OpenAI isboti inson matematika faniga o'xshamaydigan, sun'iy intellekt tomonidan yaratilgan psixodelik tushni eslatadi.",
+     "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+     "domain": "the-decoder.com"
+    },
+    {
+     "kim": "Andrew Sutherland",
+     "lavozim": "MIT matematiki",
+     "fikr": "To'liq tushunarsiz va begona sun'iy intellekt isboti stsenariysida emasmiz, mutaxassislar isbotning tuzilishini tushunishga muvaffaq bo'lishdi.",
+     "url": "https://www.yahoo.com/news/science/articles/no-riemann-hypothesis-proof-not-170000628.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt yordamida murakkab matematik muammolarning yechilishi an'anaviy ilmiy standartlarni qayta ko'rib chiqishga olib kelishi mumkin. Kelgusida mukofotlarni taqsimlash va ilmiy kashfiyotlar muallifligini aniqlash masalasida qiyinchiliklar tug'ilishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "https://www.yahoo.com/news/science/articles/no-riemann-hypothesis-proof-not-170000628.html",
+    "https://www.yahoo.com/news/science/articles/does-ai-proof-riemann-hypothesis-123631014.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ObhishekSaha/status/2132028542888071474",
+     "X"
+    ]
+   ]
   }
  ]
 }
