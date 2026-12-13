@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.musicweek.com/publishing/read/prs-for-music-joins-koda-in-danish-legal-action-against-suno/095648": 1796281340.7784374,
-  "https://www.billboard.com/pro/taylor-swift-talks-ai-music-new-interview-julia-roberts/": 1796281340.7784374,
   "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225,
   "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796288562.6072674,
   "https://openai.com/business/customer-stories/leave-a-nest": 1796288562.6072674,
@@ -405,36 +403,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796799932.2575822,
-   "title": "Accra AI hackathon winner beat 1,000 sign-ups without CV",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796799932.2575822,
-   "title": "I compared Gemini Omni's new video tools against Runway and Veo; only one won me over",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796799932.2575822,
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "soha": "AI"
-  },
-  {
-   "t": 1796799932.2575822,
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "soha": "AI"
-  },
-  {
-   "t": 1796799932.2575822,
-   "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
-   "soha": "AI"
-  },
-  {
-   "t": 1796799932.2575822,
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "soha": "AI"
-  },
   {
    "t": 1796803277.0624454,
    "title": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
@@ -1336,113 +1304,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796972522.0235684,
-   "title": "Jensen Huangning yopiq guvohligi mojaro keltirib chiqardi",
-   "text": "AQSh Vakillar palatasi qo'mitasida Nvidia bosh direktori Jensen Huangning yopiq eshiklar ortidagi guvohligi qonunchilar orasida jiddiy e'tiroz va noroziliklarga sabab bo'ldi.",
-   "orig_title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-   "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Nvidia atrofidagi janjal va tekshiruvlar kuchayishi natijasida kompaniya boshqaruvida o‘zgarishlar ro‘y berishi hamda yarimo‘tkazgichlar eksportiga nisbatan davlat nazorati yanada qat’iylashishi mumkin.",
-   "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/191:100/w_1280,c_limit/GettyImages-2307472245.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-    "https://www.yahoo.com/news/politics/articles/jensen-huang-gets-bipartisan-criticism-031953954.html",
-    "https://www.yahoo.com/news/politics/articles/lot-doesn-t-recall-jensen-000304722.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796972522.0235684,
-   "title": "Anthropic kompaniyasining korporativ tuzilmasi",
-   "text": "Gарvard huquq professori Noa Feldman Anthropic kompaniyasining boshqaruv kengashini tayinlash va ozod qilish huquqiga ega bo'lgan o'ziga xos tuzilmasini yaratgani haqida so'zlab berdi.",
-   "orig_title": "Meet the man who designed Anthropic’s wild corporate structure",
-   "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Anthropic tuzilmasidagi nazorat mexanizmlari IPO’dan keyin xavfsizlik va investorlar manfaati o‘rtasida ziddiyat keltirib chiqarishi hamda infratuzilma xarajatlarining kattaligi aksiyadorlar daromadiga bosim o‘tkazishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-    "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
-    "https://finance.yahoo.com/markets/stocks/articles/best-long-term-investment-stocks-183746558.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796972522.0235684,
-   "title": "Google sun'iy intellekt ko'zoynaklari sinovdan o'tkazildi",
-   "text": "Android XR ko'zoynaklariga o'rnatilgan Gemini yordamchisi foydalanuvchiga atrofdagi eng yaxshi qahvaxona va maskanlarni ovozli tarzda tavsiya qilish funksiyasini bajaradi.",
-   "orig_title": "I wore Google’s trendy new AI glasses for a week",
-   "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Android XR aqlli ko‘zoynaklarining taqdim etilishi kiyiladigan aqlli qurilmalar bozorida Meta bilan raqobatni kuchaytirishi, biroq xususiy daxlsizlik va ommaviy joylardagi taqiqlar tufayli ommalashuvi sekinlashishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "wired.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
-    "https://tech.yahoo.com/deals/articles/best-buy-black-friday-deals-191230938.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=WqSKg85uFME",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796972522.0235684,
-   "title": "Black Forest Labs robototexnika sohasiga kirib bormoqda",
-   "text": "Rasm yaratish modellari bilan tanilgan Black Forest Labs kompaniyasi o'z texnologiyasini robotlarni boshqarishga moslashtirib, sanoat sohasida qo'llashni rejalashtirmoqda.",
-   "orig_title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-   "source": "Wired AI",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Jan Peters",
-     "lavozim": "Aqlli avtonom tizimlar professori",
-     "fikr": "Eski sanoat robototexnikasi bilan solishtirganda, sun’iy intellekt asosida ishlaydigan robotlar hali ham boshlang‘ich bosqichda turibdi.",
-     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Vizual sun’iy intellektning robototexnikaga integratsiyalashuvi Yevropada zavodlarni avtomatlashtirish darajasini oshirib, Xitoyning sanoat ishlab chiqarishidagi ustunligini pasaytirishga xizmat qilishi mumkin.",
-   "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-unveils-flux-150000480.html",
-    "https://finance.yahoo.com/technology/ai/articles/black-forest-labs-expands-access-150500027.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796979750.7849247,
    "title": "Google Ads Asset Studio AI videolarda inson yuzlarini qo‘llab-quvvatlay boshladi",
