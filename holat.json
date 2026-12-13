@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://zamin.uz/ru/uzbekistan/228800-v-uzbekistane-iskusstvennyy-intellekt-budut-prepodavat-s-1-go-klassa-peredovym-uchitelyam-vruchat-premii.html": 1796313701.3176093,
-  "https://www.uzdaily.uz/en/mirziyoyev-reviews-it-park-and-start-up-development/": 1796313701.3176093,
-  "https://www.uzdaily.uz/en/uzbekistans-banks-to-conduct-cyberattack-drills-at-cyber-range/": 1796313701.3176093,
-  "https://huggingface.co/blog/allenai/molmo3": 1796313701.3176093,
-  "https://openai.com/business/customer-stories/intuit": 1796313701.3176093,
-  "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/": 1796317367.6341043,
-  "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": 1796317367.6341043,
   "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": 1796320879.1235495,
   "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 1796320879.1235495,
   "https://www.ctvnews.ca/northern-ontario/video/2026/12/03/algoma-students-win-ai-hackathon-with-security-platform-sync/": 1796353367.5189562,
@@ -393,40 +386,11 @@
   "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918": 1797174207.1325731,
   "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": 1797174207.1325731,
   "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": 1797174207.1325731,
-  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": 1797177670.9388213
+  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": 1797177670.9388213,
+  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": 1797181394.0284817
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796832490.4716647,
-   "title": "Team from China Wins First International AIGC Hackathon Finals @ ATF 2026",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "soha": "AI"
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "soha": "AI"
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "soha": "AI"
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-   "soha": "AI"
-  },
-  {
-   "t": 1796832490.4716647,
-   "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-   "soha": "AI"
-  },
   {
    "t": 1796836189.0452,
    "title": "AI feature films test the limits of model consistency",
@@ -1286,6 +1250,11 @@
    "t": 1797177670.9388213,
    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
    "soha": "AI"
+  },
+  {
+   "t": 1797181394.0284817,
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1293,52 +1262,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797004941.144997,
-   "title": "OpenAI o'z-o'zidan sozlash funksiyasini to'xtatmoqda",
-   "text": "OpenAI 2026-yil 15-dekabrda foydalanuvchilar uchun o'z-o'zidan nozik sozlash (fine-tuning) imkoniyatini yopishini e'lon qildi.",
-   "orig_title": "OpenAI Ends Self-Serve Fine-Tuning Dec. 15: What Developers Should Save Now",
-   "link": "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
-   "source": "eweek.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Dasturchilar va kichik jamoalar o'z loyihalarini sozlashda qo'shimcha qiyinchiliklarga duch kelishi va muqobil xizmatlarga o'tish ehtimoli bor.",
-   "image": "https://cdn.eweek.com/openai-self-serve-fine-tuning-shutdown.png",
-   "domains": [
-    "eweek.com",
-    "finance.yahoo.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/",
-    "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-    "https://tech.yahoo.com/gaming/articles/30-first-person-shooter-masterpieces-163000933.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797004941.144997,
-   "title": "InsMelo sun'iy intellektga asoslangan video yaratish funksiyalarini taqdim etdi",
-   "text": "InsMelo ijodiy platformasi matn va rasmlardan sun'iy intellekt yordamida video generatsiya qilish imkoniyatlarini ishga tushirdi.",
-   "orig_title": "InsMelo Introduces AI-Powered Text-to-Video and Image-to-Video Generation Capabilities",
-   "link": "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/",
-   "source": "usatoday.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kontent yaratuvchilar uchun video ishlab chiqarish jarayoni osonlashishi va sun'iy intellekt vositalari o'rtasidagi raqobat yanada kuchayishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html",
-    "https://www.cnbc.com/news-videos/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797008657.3799932,
    "title": "Seulda 5 million ishtirokchi qatnashgan milliy AI festivali bo‘lib o‘tmoqda",
@@ -3081,6 +3004,55 @@
     "https://www.businessinsider.com/bank-liable-ai-agents-mistakes-2026-11"
    ],
    "videos": []
+  },
+  {
+   "t": 1797181394.0284817,
+   "title": "Internetda tarqalayotgan AI viking videolari ortidagi siyosiy sabablar",
+   "text": "Ijtimoiy tarmoqlarda keng tarqalayotgan AI orqali yaratilgan viking mavzusidagi kontentlar o‘ng qanot siyosiy harakatlar vizual uslubi bilan bog‘liq ekani aniqlandi.",
+   "orig_title": "There’s more to the AI viking slop that’s circulating the internet",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch AI",
+   "soha": "AI video",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Matthew Gabriele",
+     "lavozim": "O‘rta asrlar tarixi professori",
+     "fikr": "AI yaratgan vikinglar haqidagi kontent oq tanlilar ustunligi g‘oyalariga bog‘liq bo‘lgan erkaklik tushunchasini targ‘ib qiladi va yo‘qolgan deb hisoblangan rolni qaytarib olishga chaqiradi.",
+     "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Ijtimoiy tarmoqlarda sun’iy intellekt vositasida yaratilgan bunday stereotipik kontentlar keng tarqalishi mafkuraviy radikallashuv va dezinformatsiyaning kuchayishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "https://www.cnbc.com/world-politics/",
+    "https://finance.yahoo.com/quote/VIK/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=_nvNfcKicGE",
+     "YouTube"
+    ],
+    [
+     "https://x.com/itsClintSteel/status/2130812019444248943",
+     "X"
+    ],
+    [
+     "https://www.tiktok.com/@allpov1/video/7709518849061735702",
+     "TikTok"
+    ],
+    [
+     "https://www.tiktok.com/@timeportals/video/7708342031508180256",
+     "TikTok"
+    ]
+   ]
   }
  ]
 }
