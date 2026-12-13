@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/en/2026/12/03/uzbekistan-to-train-nearly-18-500-computer-science-teachers-in-artificial-intelligence/": 1796303099.8404968,
-  "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 1796303099.8404968,
-  "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/": 1796303099.8404968,
   "https://yuz.uz/uz/news/prezident-shavkat-mirziyoev-raqamli-texnologiyalar-sohasidagi-investor-va-tadbirkorlar-bilan-uchrashuv-otkazmoqda": 1796306477.773582,
   "https://daryo.uz/2026/12/03/ozbekistonda-suniy-intellekt-1-sinfdan-boshlab-orgatiladi/": 1796310219.617923,
   "https://www.uzdaily.uz/uz/mirziyoyev-raqamli-sohaga-20-milliard-dollar-jalb-qili%C5%9F-maqsadini-q%C3%B6ydi/": 1796310219.617923,
@@ -395,20 +392,11 @@
   "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": 1797159749.8447793,
   "https://www.kmib.co.kr/en/article/20261213500944": 1797163269.5599961,
   "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": 1797163269.5599961,
-  "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121": 1797166918.31237
+  "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121": 1797166918.31237,
+  "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version": 1797170477.7637818
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796821593.601829,
-   "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-   "soha": "AI"
-  },
-  {
-   "t": 1796821593.601829,
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "soha": "AI"
-  },
   {
    "t": 1796824955.5887423,
    "title": "“Sun’iy intellekt odamlar tushunmaydiga tilda muloqot qilishni boshladi” — Microsoft prezidenti",
@@ -1283,6 +1271,11 @@
    "t": 1797166918.31237,
    "title": "'Canada & India Working On Talent & Innovation Strategy!': FM Anita Anand At AI Hackathon In Toronto",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1797170477.7637818,
+   "title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1290,150 +1283,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1796994272.8398354,
-   "title": "Nano Banana 3 brend ranglarini saqlash imkonini taqdim etdi",
-   "text": "Nano Banana 3 vositasida mos yozuvlar va HEX kodlarini saqlab, bir xil uslubdagi rasmlar yaratish imkoni paydo bo‘ldi.",
-   "orig_title": "Nano Banana 3 Reusable Styles Lets You Save Exact Brand Colors",
-   "link": "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/",
-   "source": "geeky-gadgets.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Brendlar vizual kontent yaratish jarayonini tezlashtirishi, dizaynerlar esa qatlamli SVG va alohida elementlar bilan ishlash orqali marketing kampaniyalarida vaqt va xarajatlarni sezilarli darajada tejashi mumkin.",
-   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/google-gemini-brand-styles.jpg",
-   "domains": [
-    "geeky-gadgets.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/",
-    "https://finance.yahoo.com/news/google-releases-nano-banana-3-092605747.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=RUnmuAvYsqM",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1796994272.8398354,
-   "title": "Taniqli rejissyor Chu Chang-min AI film yaratishni o‘rganmoqda",
-   "text": "Koreyalik taniqli rejissyor Chu Chang-min K-Arts universitetida sun’iy intellekt orqali film yaratish kursini tamomladi.",
-   "orig_title": "Director Chu Chang-min joins AI film creation",
-   "link": "https://www.msn.com/en-xl/entertainment/general/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kino sanoatida sun’iy intellekt texnologiyalarining jadal kirib kelishi an’anaviy ijodiy jarayonlarni o‘zgartirishi, ammo tomoshabinlar va soha vakillari orasida inson omiliga bo‘lgan talabni kuchaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/tv/articles/best-bl-dramas-2026-ticket-120000931.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796994272.8398354,
-   "title": "Anthropic ichki Model 7 sababli xavf darajasini oshirdi",
-   "text": "Anthropic kompaniyasi yangi Model 7 xavfsizlik chegarasidan o‘tgani sababli avtonom AI tadqiqotlari xavfini noaniq deb baholadi.",
-   "orig_title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
-   "link": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AI modellari o‘zini o‘zi takomillashtira boshlashi xavfsizlik va kiberxavflarni keskin oshirishi, bu esa yetakchi kompaniyalarni keyingi avlod modellarini chiqarishni kechiktirishga majbur qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "au.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-    "https://au.finance.yahoo.com/news/anthropic-upgrades-catastrophic-risk-assessment-082913309.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796994272.8398354,
-   "title": "AQSh senatori AI rahbarlarini jinoiy javobgarlikka tortishni taklif qildi",
-   "text": "Senator Elizabet Uorren AI modellari keltirgan zararlar uchun kompaniya rahbarlari qamoq jazosidan qochib qutulmasligini ta’kidladi.",
-   "orig_title": "Elizabeth Warren is sharpening her knives for AI industry",
-   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AQShda AI sohasini nazorat qiluvchi yangi regulyator paydo bo‘lishi, Nvidia kabi kompaniyalarning eksport amaliyotlari tergov qilinishi va texnologiya rahbarlariga nisbatan qat’iy jazo choralari joriy etilishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-    "https://finance.yahoo.com/news/elizabeth-warren-alleges-jensen-huangs-223150747.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=qqMsBpEarEA",
-     "YouTube"
-    ],
-    [
-     "https://x.com/mychaelschnell/status/2128586732287205627",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1796994272.8398354,
-   "title": "Chamberlain foydalanuvchilar ma’lumotlarida AI o‘qitish qaroridan qaytdi",
-   "text": "Garaj eshiklari ishlab chiqaruvchi Chamberlain kompaniyasi noroziliklardan so‘ng yangi litsenziya shartlarini bekor qildi.",
-   "orig_title": "After outcry, Chamberlain decides it doesn’t own your data",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Aqlli uy qurilmalari bozorida foydalanuvchilar maxfiyligi bo‘yicha talablar oshishi, kompaniyalar esa ommaviy noroziliklar sababli AI o‘qitish uchun mijozlar ma’lumotlaridan roziliksiz foydalanishdan tiyilishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-   "domains": [
-    "theverge.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-    "https://tech.yahoo.com/home/articles/chamberlains-terms-claim-permanent-license-043000346.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1796994272.8398354,
-   "title": "Nvidia aksiyalari Huang nutqidan keyingi o‘sishni yo‘qotdi",
-   "text": "Jensun Huangning chiqishidan keyingi uch hafta ichida Nvidia aksiyalari avvalgi o‘sish sur’atini butunlay boy berdi.",
-   "orig_title": "Nvidia’s stock gives back its Huang bump entirely",
-   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Siyosiy bosimlar, eksport jarimalari xavfi va sheriklarning moliyaviy muammolari Nvidia aksiyalari beqarorligini kuchaytirishi hamda sun’iy intellekt bozoridagi umumiy investitsion ishtiyoqni susaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "https://finance.yahoo.com/markets/stocks/articles/nvidia-goes-washington-high-stakes-105001014.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1796997717.556149,
    "title": "Google Nano Banana 3 bepul taqdim etildi",
@@ -3198,6 +3047,28 @@
    "urls": [
     "https://finance.yahoo.com/technology/ai/articles/canada-india-bring-together-students-011600189.html",
     "https://finance.yahoo.com/economy/policy/articles/joint-statement-prime-minister-carney-053900996.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797170477.7637818,
+   "title": "OpenAI takdim etgan GPT-6.3 Astra modeli",
+   "text": "OpenAI audio va videoni to'g'ridan-to'g'ri qayta ishlaydigan yangi GPT-6.3 Astra modelini ishga tushirdi va API narxlarini avvalgi versiya darajasida saqlab qoldi.",
+   "orig_title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
+   "link": "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version",
+   "source": "seekingalpha.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi sun'iy intellekt modeli korporativ bozorda raqobatni yanada kuchaytirishi va yaqinlashib kelayotgan IPO oldidan kompaniya pozitsiyasini mustahkamlashi mumkin. Shuningdek, video va audioni to'g'ridan-to'g'ri qayta ishlash imkoniyati tahlil xarajatlarini kamaytirib, foydalanuvchilar uchun kundalik ish jarayonlarini tezlashtirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "cnbc.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
    ],
    "videos": []
   }
