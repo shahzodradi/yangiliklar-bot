@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-xl/entertainment/general/seoul-s-5060-generation-jumps-into-ai-drama-and-music-production/ar-AA2iLaCU": 1796284867.0868225,
   "https://huggingface.co/blog/qvac/visionpsy2-blog": 1796288562.6072674,
   "https://openai.com/business/customer-stories/leave-a-nest": 1796288562.6072674,
   "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/": 1796288562.6072674,
@@ -399,30 +398,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797130943.1865144,
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": 1797130943.1865144,
   "https://hackernoon.com/lang/uz/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you": 1797130943.1865144,
-  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 1797141668.770183
+  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 1797141668.770183,
+  "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/": 1797152529.4861097
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796803277.0624454,
-   "title": "Google's Nano Banana 3 can split any image into editable layers, just like Photoshop",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796803277.0624454,
-   "title": "HappyWan AI Video Generator Tops Seedance 2.5 in Blind Tests: 45-Second Scenes, 70 References, 33% Lower Cost",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796803277.0624454,
-   "title": "Musk: “Grok Imagine Gains Traction” as It Tops Google’s Veo on Vercel’s Leaderboard. Good News for SpaceX",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796803277.0624454,
-   "title": "Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796806951.618251,
    "title": "Nano Banana 3 layer splitting beats OpenAI by 112 Elo points; developer finds per-layer billing",
@@ -1297,6 +1277,11 @@
    "t": 1797141668.770183,
    "title": "OpenAI reportedly sees major revenue slowdown",
    "soha": "AI"
+  },
+  {
+   "t": 1797152529.4861097,
+   "title": "Узбекистан и Стэнфорд обсудили подготовку специалистов в сфере ИИ",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -3451,6 +3436,30 @@
     "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
     "https://finance.yahoo.com/technology/ai/articles/dan-niles-openai-missing-revenue-133259793.html",
     "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797152529.4861097,
+   "title": "O‘zbekiston va Stenford sun’iy intellekt bo‘yicha mutaxassislar tayyorlaydi",
+   "text": "O‘zbekiston va Stenford universiteti sun’iy intellekt sohasida mutaxassislar tayyorlash bo‘yicha 2027-yilda birinchi pilot ta’lim dasturini ishlab chiqishga kelishib oldi.",
+   "orig_title": "Узбекистан и Стэнфорд обсудили подготовку специалистов в сфере ИИ",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Dastur O‘zbekiston davlat va xususiy sektorida sun’iy intellekt hamda ma’lumotlar tahlili bo‘yicha malakali kadrlarni ko‘paytirishi va boshqaruv samaradorligini oshirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/af/f7/aff757a0-2bc7-412c-8cc9-5cbccc30d0f2/stanforduniver1312_20261213033340.webp",
+   "domains": [
+    "uzdaily.uz",
+    "bbc.com",
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/",
+    "https://www.bbc.com/news/articles/ck20v51z3zlzo",
+    "https://uk.finance.yahoo.com/news/beeline-uzbekistan-invests-developing-local-090000212.html"
    ],
    "videos": []
   }
