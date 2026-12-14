@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/": 1796389763.570417,
-  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": 1796392886.4883692,
   "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": 1796396873.7881649,
   "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": 1796396873.7881649,
   "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": 1796396873.7881649,
@@ -375,7 +373,7 @@
   "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": 1797253428.4007385,
   "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": 1797253428.4007385
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
   {
    "t": 1796918515.2167997,
@@ -1123,35 +1121,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797084080.7488992,
-   "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
-   "text": "OpenAI kompaniyasi ovoz va video bilan ishlash imkoniyatlarini kengaytiruvchi yangi flagman GPT-6.3 Astra modelini namoyish etdi.",
-   "orig_title": "Introducing GPT‑6.3 Astra",
-   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi modelning chiqarilishi sun'iy intellekt bozorida raqobatni yanada kuchaytirishi, korporativ foydalanuvchilar va dasturchilar uchun xarajatlarni kamaytirishi mumkin.",
-   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-   "domains": [
-    "openai.com",
-    "cnbc.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1254602440",
-     "Vimeo"
-    ]
-   ]
-  },
   {
    "t": 1797087736.5020375,
    "title": "AI fanat filmlari tahlili va muammolari",
