@@ -373,7 +373,7 @@
   "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": 1797253428.4007385,
   "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": 1797253428.4007385
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
   {
    "t": 1796918515.2167997,
@@ -1121,69 +1121,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797087736.5020375,
-   "title": "AI fanat filmlari tahlili va muammolari",
-   "text": "The Verge nashri AI vositalarida yaratilayotgan fanat filmlari va yirik loyihalarni an'anaviy past byudjetli ijodiy ishlar bilan taqqoslab, ularning sifati va kamchiliklarini tahlil qildi.",
-   "orig_title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "source": "The Verge AI",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Arzon sun’iy intellekt vositalari ko‘ngilochar kontent yaratish xarajatlarini keskin pasaytirsa-da, sifat va samimiyat yetishmasligi sababli an’anaviy havaskor ijodkorlar o‘rnini to‘liq egallay olmasligi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&w=1200",
-   "domains": [
-    "theverge.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-    "https://www.wired.com/story/best-movies-disney-plus/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=2IuignCFXA8",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=fKB-6vfYmUo",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=FN6b6JngKNw",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=m6RVX6ua6Lg",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797087736.5020375,
-   "title": "CISA sobiq rahbari kiberxavfsizlik va AI xatarlaridan ogohlantirdi",
-   "text": "CISA sobiq rahbari Jen Easterly sun'iy intellekt xatarlari, xakerlik hujumlari va texnologik xavfsizlik inqirozlari davrida qolayotgan imkoniyatlar oynasi qisqarib borayotganini ma'lum qildi.",
-   "orig_title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-   "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun’iy intellekt xavfsizligiga yetarlicha e’tibor berilmasligi kiberhujumlar va jiddiy tizim nosozliklari xavfini oshirib, kompaniyalar hamda davlat idoralariga katta moliyaviy zarar yetkazishi mumkin.",
-   "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/191:100/w_1280,c_limit/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg",
-   "domains": [
-    "wired.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "https://www.cnbc.com/video/2026/12/10/we-need-to-wake-up-former-cisa-director-jen-easterly-calls-for-congress-to-act-on-ai-risks.html",
-    "https://finance.yahoo.com/news/jen-easterly-keynote-2025-hybrid-052000746.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797095132.5903587,
    "title": "Suno platformasi inson hissasini ko‘rsatuvchi belgilarni joriy qilmoqda",
