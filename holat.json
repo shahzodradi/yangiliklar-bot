@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/": 1796371280.4369075,
-  "https://www.wired.com/story/jensen-huangs-story-keeps-changing/": 1796371280.4369075,
-  "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": 1796371280.4369075,
-  "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": 1796371280.4369075,
-  "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": 1796371280.4369075,
-  "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": 1796371280.4369075,
   "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/": 1796375180.491619,
   "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/": 1796378468.6510432,
   "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/": 1796382269.2149851,
@@ -376,45 +370,13 @@
   "https://cryptobriefing.com/openai-sora-3-completed-robotics-former-researcher/": 1797217403.6692693,
   "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797217403.6692693,
   "https://www.republicworld.com/videos/global/ai-will-not-define-your-future-you-will-eam-s-jaishankar-s-big-message-at-toronto-hackathon-2026-12-12-143122": 1797220880.518981,
-  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": 1797220880.518981
+  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": 1797220880.518981,
+  "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/": 1797239172.9057193,
+  "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html": 1797239172.9057193,
+  "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/": 1797239172.9057193
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796889689.204105,
-   "title": "O‘zbekistonda aholiga huquqiy axborotni proaktiv yetkazish tizimi joriy etilmoqda",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "Sherzod Asadov O‘zbekiston mahallalari uyushmasining media markazi faoliyati bilan tanishdi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-   "soha": "AI"
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "AI’s Jevons paradox may be losing steam",
-   "soha": "AI"
-  },
-  {
-   "t": 1796889689.204105,
-   "title": "TruthScan Detects AI-generated Images at Scale",
-   "soha": "AI"
-  },
-  {
-   "t": 1796893356.56811,
-   "title": "Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment",
-   "soha": "AI"
-  },
-  {
-   "t": 1796893356.56811,
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "soha": "AI"
-  },
   {
    "t": 1796896897.5024698,
    "title": "Protoface Launches the Cheapest Kling 4 API at All Resolutions, Starting at $0.12 per Second for 720p",
@@ -1144,6 +1106,21 @@
    "t": 1797220880.518981,
    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
    "soha": "AI"
+  },
+  {
+   "t": 1797239172.9057193,
+   "title": "ByteDance reportedly readies Seedance 2.6 with longer video generation",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797239172.9057193,
+   "title": "Half The New Songs On Some Music Apps Are Now Made By AI, And Most Listeners Have No Idea",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797239172.9057193,
+   "title": "ElevenLabs opens office in Bengaluru and signs second MOU with Government of Karnataka",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -2401,6 +2378,79 @@
     "https://www.cnbc.com/2026/10/13/anthropic-wants-court-in-dc-to-rehear-appeal-of-pentagon-blacklist-.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797239172.9057193,
+   "title": "ByteDance uzoqroq videolar yaratuvchi Seedance 2.6 modelini tayyorlamoqda",
+   "text": "ByteDance kompaniyasi to‘g‘ridan-to‘g‘ri 3.0 talqiniga o‘tmasdan, avvalroq ancha uzoq davomiylikdagi video generatsiya qila oladigan Seedance 2.6 modelini taqdim etishga tayyorgarlik ko‘rmoqda.",
+   "orig_title": "ByteDance reportedly readies Seedance 2.6 with longer video generation",
+   "link": "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/",
+   "source": "technode.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "AI modellari orasida video davomiyligi bo‘yicha raqobat kuchayishi va foydalanuvchilarning kontent yaratish jarayonini sezilarli darajada osonlashtirishi mumkin.",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "domains": [
+    "technode.com",
+    "markets.businessinsider.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/",
+    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
+    "https://www.cnbc.com/2026/02/12/chinese-ai-stocks-new-model-and-agent-releases-zhipu-minimax.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797239172.9057193,
+   "title": "Musiqa ilovalaridagi yangi qo‘shiqlarning yarmi AI tomonidan yaratilmoqda",
+   "text": "Deezer platformasidagi yangi treklarning 50 foizdan ortig‘i sun’iy intellekt mahsuloti ekani, Tidal esa 29 million AI qo‘shiqlarini o‘chirib tashlayotgani ma’lum bo‘ldi.",
+   "orig_title": "Half The New Songs On Some Music Apps Are Now Made By AI, And Most Listeners Have No Idea",
+   "link": "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html",
+   "source": "gizbot.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Striming platformalari AI musiqalarini monetizatsiyadan chiqarishi, noqonuniy strimlarni keskin kamaytirishi va an’anaviy ijrochilar daromadini himoya qilishi mumkin.",
+   "image": "https://images.gizbot.com/img/2026/12/ai-music-artists-streams-luminate-15731797224466.jpg",
+   "domains": [
+    "gizbot.com",
+    "theguardian.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html",
+    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797239172.9057193,
+   "title": "ElevenLabs Hindistonning Bengalur shahrida ilk ofisini ochdi",
+   "text": "Sun’iy intellektga asoslangan ovoz va audio texnologiyalari yaratuvchisi ElevenLabs Hindistonda yangi ofis ochib, Karnataka hukumati bilan hamkorlik memorandumini imzoladi.",
+   "orig_title": "ElevenLabs opens office in Bengaluru and signs second MOU with Government of Karnataka",
+   "link": "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/",
+   "source": "cxotoday.com",
+   "soha": "AI musiqa",
+   "baho": 7,
+   "experts": [],
+   "effect": "Mahalliy startaplar va korxonalar uchun milliy tillardagi ovozli AI xizmatlarini joriy etish tezlashishi hamda davlat xizmatlarining samaradorligi oshishi mumkin.",
+   "image": "https://cxotoday.com/wp-content/uploads/2026/12/ElevenLabs-1.jpg",
+   "domains": [
+    "cxotoday.com"
+   ],
+   "urls": [
+    "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=lln79Qt8vH8",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
