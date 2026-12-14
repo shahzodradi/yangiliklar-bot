@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/": 1796404002.0373867,
-  "https://musically.com/2026/12/04/2026-ai-song-contest-showcases-creativity-of-human-musicians/": 1796407272.2704058,
-  "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/": 1796407272.2704058,
   "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/": 1796411255.7738044,
   "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/": 1796411255.7738044,
   "https://rainnews.com/ai-song-contest-selects-2026-winner/": 1796439736.1141949,
@@ -374,30 +371,12 @@
   "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/": 1797267973.5484807,
   "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797267973.5484807,
   "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/": 1797267973.5484807,
-  "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/": 1797267973.5484807
+  "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/": 1797267973.5484807,
+  "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced": 1797271313.2886841,
+  "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/": 1797271313.2886841
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796925675.1601858,
-   "title": "Ideogram 4.6 Dev runs a precise image editor on one GPU, but the free licence counts your clients’ revenue too",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796925675.1601858,
-   "title": "Michael Burry defends Adobe — even as he admits to creating AI images with ease",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796925675.1601858,
-   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-   "soha": "AI"
-  },
-  {
-   "t": 1796925675.1601858,
-   "title": "Getty Images loses UK appeal in copyright dispute with Stability AI",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796929582.9457648,
    "title": "New updates to SynthID Detector",
@@ -1137,6 +1116,16 @@
    "t": 1797267973.5484807,
    "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
    "soha": "AI"
+  },
+  {
+   "t": 1797271313.2886841,
+   "title": "Decentralize AI Hackathon: First Round Winners Announced",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797271313.2886841,
+   "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1144,89 +1133,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797098493.5320642,
-   "title": "Samsung va O'zbekiston yoshlar uchun sun'iy intellekt bo'yicha ta'lim dasturini boshladi",
-   "text": "O'zbekiston va Samsung Electronics Uzbekistan raqamli texnologiyalar va sun'iy intellekt yo'nalishida yosh mutaxassislarni o'qitish bo'yicha hamkorlik memorandumini imzoladi.",
-   "orig_title": "Samsung and Uzbekistan launch AI training programme for youth",
-   "link": "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Yoshlar va ijtimoiy zaif qatlam vakillari raqamli texnologiyalar hamda sun’iy intellekt sohasida nou-xau va amaliy ko‘nikmalarga ega bo‘lishi mumkin. Bu esa mehnat bozorida mutaxassislarning bandligini ta’minlash va hududlarda malakali kadrlar zaxirasini kengaytirishga xizmat qilishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/40/e6/40e691e8-089a-4b19-bd30-b293338c52a5/samsungelectronicsuzbekistan_20261212122204.webp",
-   "domains": [
-    "uzdaily.uz",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/",
-    "https://www.businessinsider.com/silicon-valley-idolize-youth-ai-changing-tech-hiring-signalfire-genz-2025-5",
-    "https://www.wired.com/category/artificial-intelligence/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797098493.5320642,
-   "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
-   "text": "OpenAI kompaniyasi avvalgi versiyaga bildirilgan e'tirozlardan so'ng, foydalanuvchilar ishonchini qaytarish va korporativ mijozlarni jalb qilish maqsadida yangi GPT-6.3 Astra modelini e'lon qildi.",
-   "orig_title": "OpenAI launches GPT-6.3 Astra after users express disappointment with previous model",
-   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/openai-launches-gpt-6-3-astra-after-users-express-disappointment-with-previous-model/ar-AA2jnmwm",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yangi sun’iy intellekt modelining taqdim etilishi va limitlarning uch barobar oshirilishi kompaniyaning korporativ bozor va biznes foydalanuvchilari uchun raqobatbardoshligini oshirishi mumkin. Bu holat kelgusi yilda kutilayotgan IPO oldidan foydalanuvchilarning ishonchini tiklashga va daromad ko‘rsatkichlarini yaxshilashga olib kelishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "cnbc.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "https://uk.finance.yahoo.com/news/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797098493.5320642,
-   "title": "OpenAI va Anthropic xavfsizlik xodimlari qonunchilarga murojaat qilmoqda",
-   "text": "OpenAI va Anthropic kompaniyalarining sobiq xavfsizlik xodimlari sun'iy intellektni ishlab chiqishni tartibga solish bo'yicha qonun loyihalarini ilgari surmoqda.",
-   "orig_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Chloe Autio",
-     "lavozim": "sun’iy intellekt siyosati bo‘yicha maslahatchi",
-     "fikr": "Texnologiya rahbarlari nozik chiziq bo‘ylab yurishga majbur bo‘lmoqda va ular ayni paytda ikkita xo‘jayinga xizmat qilmoqda.",
-     "url": "https://www.yahoo.com/news/politics/articles/jensen-huangs-senate-grilling-may-010443211.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Qonunchilik va davlat darajasidagi qattiq nazorat choralari texnologiya kompaniyalarining rivojlanish sur'atiga cheklovlar kiritishi mumkin. Bu esa yirik IT-gigantlarning bozor strategiyasini o‘zgartirishga va kelgusida sun’iy intellekt tadqiqotlarini sekinlashtirish talablariga olib kelishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com",
-    "africa.businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "https://www.yahoo.com/news/politics/articles/jensen-huangs-senate-grilling-may-010443211.html",
-    "https://africa.businessinsider.com/news/gavin-newsom-is-expected-to-set-out-new-ai-safety-measures-today-heres-what-to-know/8zft2z0"
-   ],
-   "videos": [
-    [
-     "https://x.com/gavinlweinberg/status/2130010968424157291",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797102141.7412534,
    "title": "GPT-6.3 Astra radiologiya bo‘yicha yuqori natija ko‘rsatdi",
@@ -2506,6 +2412,56 @@
      "Vimeo"
     ]
    ]
+  },
+  {
+   "t": 1797271313.2886841,
+   "title": "Decentralize AI Hackathon g'oliblari e'lon qilindi",
+   "text": "HackerNoon, Nosana, Arweave va MEXC tomonidan tashkil etilgan Decentralize AI Hackathon musobaqasining birinchi bosqich g'oliblari va finalistlari aniqlandi.",
+   "orig_title": "Decentralize AI Hackathon: First Round Winners Announced",
+   "link": "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced",
+   "source": "hackernoon.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Desentralizatsiyalashgan sun'iy intellekt infratuzilmasi va ma'lumotlarni saqlash yo'nalishidagi loyihalar rivojlanishi mumkin. Agentli tijorat va bulutli tarmoqlarga talab oshishi, shuningdek optik tolali tarmoqlar bozori va sun'iy intellekt chip ishlab chiqaruvchilari o'rtasidagi raqobat kuchayishi ehtimoli bor.",
+   "image": "https://hackernoon.imgix.net/images/5wpKgV75aONqkTJlafw2yQmK9yd2-3783b7p.png",
+   "domains": [
+    "hackernoon.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced",
+    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html",
+    "https://finance.yahoo.com/markets/stocks/articles/quiet-ai-winner-doesnt-show-010100363.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/hackernoon/status/2132521012197458294",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797271313.2886841,
+   "title": "ElevenLabs san'atkorlar ovozini tiklovchi albomini chiqardi",
+   "text": "ElevenLabs kompaniyasi o'z texnologiyasi yordamida qayta tiklangan yoki yaratilgan xonandalarning qo'shiq ovozlarini o'z ichiga olgan yangi Impact Album to'plamini taqdim etdi.",
+   "orig_title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+   "link": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+   "source": "musically.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa sanoatida sun'iy intellekt vositalaridan foydalanish va ovozlarni tiklash texnologiyalariga qiziqish ortishi mumkin. Mualliflik huquqi va tijorat huquqlarini saqlagan holda ijodiy imkoniyatlarni kengaytirish artistlar uchun yangi imkoniyatlar ochishi ehtimoli bor.",
+   "image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-14T121624.006.png?fit=2000%2C1500&ssl=1",
+   "domains": [
+    "musically.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+    "https://www.theverge.com/news/864843/elevenlabs-ai-music-eleven-album-release"
+   ],
+   "videos": []
   }
  ]
 }
