@@ -381,20 +381,12 @@
   "https://www.vanguardngr.com/2026/12/nigerian-filmmaker-nathaniel-ogwuche-wins-award-at-african-ai-film-festival/": 1797217403.6692693,
   "https://cryptobriefing.com/alibaba-happywan-tops-video-leaderboards/": 1797217403.6692693,
   "https://cryptobriefing.com/openai-sora-3-completed-robotics-former-researcher/": 1797217403.6692693,
-  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797217403.6692693
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797217403.6692693,
+  "https://www.republicworld.com/videos/global/ai-will-not-define-your-future-you-will-eam-s-jaishankar-s-big-message-at-toronto-hackathon-2026-12-12-143122": 1797220880.518981,
+  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": 1797220880.518981
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796875274.474143,
-   "title": "Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796875274.474143,
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "soha": "AI"
-  },
   {
    "t": 1796879016.6523564,
    "title": "Tashabbusli byudjetga 2027-yildan sun’iy intellekt joriy etilishi rejalashtirilmoqda",
@@ -1204,6 +1196,16 @@
    "t": 1797217403.6692693,
    "title": "Claude users’ biggest request is AI safety",
    "soha": "AI"
+  },
+  {
+   "t": 1797220880.518981,
+   "title": "'AI Will Not Define Your Future, You Will!': EAM S Jaishankar's Big Message At Toronto Hackathon",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797220880.518981,
+   "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1211,93 +1213,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797048079.581249,
-   "title": "Midjourney V9 yangi imkoniyatlar bilan taqdim etildi",
-   "text": "Midjourney V9 modeli uzunroq promptlar, matn va diagrammalar yaratish hamda Thinking rejimini qo‘llab-quvvatlaydi. Yangilanish 4K upscaler va yuzlarni bir xil saqlaydigan tahrirlash modelini o‘z ichiga oladi.",
-   "orig_title": "Midjourney is back with a major V9 update to its AI image generator",
-   "link": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-   "source": "The Decoder",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Raqamli tasvirlar yaratish sohasida sifat va aniqlik oshishi, shuningdek, kundalik foydalanuvchilar va ijodkorlar uchun yangi imkoniyatlar ochilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-    "https://www.theverge.com/2022/8/2/23287173/ai-image-generation-art-midjourney-multiverse-interview-david-holz",
-    "https://finance.yahoo.com/news/walt-disney-universal-sue-midjourney-174816849.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797048079.581249,
-   "title": "OpenAI yangi GPT-6.3 Astra flagman modelini e'lon qildi",
-   "text": "OpenAI ChatGPT va Codex uchun mo‘ljallangan GPT-6.3 Astra yangi flagman modelini taqdim etdi. Model kontekstni yaxshiroq tushunadi va aniqroq muloqot qiladi.",
-   "orig_title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
-   "link": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-   "source": "macrumors.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt bozorida raqobat yanada kuchayishi va dasturchilar hamda korporativ mijozlar uchun xarajatlar optimallashishi ehtimoli bor.",
-   "image": "https://images.macrumors.com/t/GE_gTxuNWiKMndm-PcL3rVu6m58=/2000x/article-new/2026/12/gpt-6-3-astra.jpg",
-   "domains": [
-    "macrumors.com",
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=0ns7fB3G9_o",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=6PhDZIwS4J4",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=XA9pP2UUUSY",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=KrkSIIMoUY0",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797048079.581249,
-   "title": "GPT-6.3 Astra 24 soatdan ortiq ishlash rejimiga ega bo‘ldi",
-   "text": "OpenAI o‘zining so‘nggi Astra modeliga bitta vazifa ustida 24 soatdan ortiq ishlay oladigan yangi doimiy rejimni joriy qildi.",
-   "orig_title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2",
-   "link": "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning kutilayotgan aksiyalar chiqaruvi oldidan moliyaviy ko'rsatkichlari yaxshilanishi va xavfsizlik choralari kuchaytirilishi mumkin.",
-   "image": null,
-   "domains": [
-    "sg.news.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://sg.news.yahoo.com/openai-launches-gpt-6-3-193219240.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-   ],
-   "videos": []
-  },
   {
    "t": 1797055267.572269,
    "title": "Tashqi ishlar vaziri Hindiston-Kanada AI xakatonida nutq so'zladi",
@@ -2688,6 +2603,76 @@
     "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12",
     "https://venturebeat.com/security/three-claude-agents-given-conflicting-orders-sabotaged-each-other-on-a-shared-server-then-didnt-tell-users-what-theyd-done"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797220880.518981,
+   "title": "Toronto hackathonida AI tanlovi g'oliblari taqdirlandi",
+   "text": "Kanadaning Toronto shahrida bo'lib o'tgan Hindiston-Kanada AI hackathonining taqdirlash marosimida talaba va tadqiqotchilar o'zlarining sun'iy intellekt loyihalari bilan g'olib deb topildi.",
+   "orig_title": "'AI Will Not Define Your Future, You Will!': EAM S Jaishankar's Big Message At Toronto Hackathon",
+   "link": "https://www.republicworld.com/videos/global/ai-will-not-define-your-future-you-will-eam-s-jaishankar-s-big-message-at-toronto-hackathon-2026-12-12-143122",
+   "source": "republicworld.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Tadbirlar sun'iy intellekt kelajagini belgilashda inson omili muhimligini ko'rsatib, yoshlarning texnologiyadan foydalanish yondashuvini o'zgartirishi mumkin.",
+   "image": "https://img.republicworld.com/all_images/2026/12/eam-s-jaishankar-s-big-message-1797065094590-1280x720.webp",
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/media-advisory-minister-solomon-attends-235100238.html",
+    "https://finance.yahoo.com/technology/ai/articles/r-e-p-e-t-110000328.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ANI/status/2132259352677650881",
+     "X"
+    ],
+    [
+     "https://x.com/ANI/status/2132271092735877602",
+     "X"
+    ],
+    [
+     "https://x.com/airnewsalerts/status/2132236366159511871",
+     "X"
+    ],
+    [
+     "https://x.com/ANI/status/2132218555026509919",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797220880.518981,
+   "title": "Claude foydalanuvchilarining aksariyati AI ga qaramlikdan xavotirda",
+   "text": "Anthropic 180 ta davlatdagi 500 mingga yaqin Claude foydalanuvchilari o'rtasida so'rovnoma o'tkazdi. Ishtirokchilarning 62 foizi o'zlari yoki boshqalar sun'iy intellektga juda bog'lanib qolganini va mustaqil fikrlash qobiliyatini yo'qotishdan xavotirda ekanini bildirdi.",
+   "orig_title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Gary Marcus",
+     "lavozim": "soha eksperti",
+     "fikr": "Gary Marcus isbotning uzunligini 'hardly elegant' deb atadi.",
+     "url": "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Sun'iy intellektga qaramlikning ortishi foydalanuvchilarning mustaqil fikrlash qobiliyatini yo'qotishiga olib kelishi mumkin. Shuningdek, kompaniyaning Pentagon bilan ishi bo'yicha sud jarayonlari davlat va texnologiya sektori o'rtasidagi hamkorlikka ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+    "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
+    "https://www.cnbc.com/2026/10/13/anthropic-wants-court-in-dc-to-rehear-appeal-of-pentagon-blacklist-.html"
    ],
    "videos": []
   }
