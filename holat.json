@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://avesta.tj/2026/12/04/uzbekistan-prodlit-it-vizy-dlya-inostrantsev-do-pyati-let/": 1796375180.491619,
   "https://www.androidauthority.com/google-phone-calling-cards-remix-apk-teardown-3742917/": 1796378468.6510432,
   "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/": 1796382269.2149851,
   "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z": 1796382269.2149851,
@@ -373,7 +372,8 @@
   "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": 1797220880.518981,
   "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/": 1797239172.9057193,
   "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html": 1797239172.9057193,
-  "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/": 1797239172.9057193
+  "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/": 1797239172.9057193,
+  "https://www.msn.com/en-us/money/general/alibaba-s-12-ai-video-model-could-pressure-bytedance-and-google/ar-AA2jvJQ0": 1797242463.8087752
  },
  "fails": 0,
  "sent": [
@@ -1121,6 +1121,11 @@
    "t": 1797239172.9057193,
    "title": "ElevenLabs opens office in Bengaluru and signs second MOU with Government of Karnataka",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797242463.8087752,
+   "title": "Alibaba’s $12 AI video model could pressure ByteDance and Google",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -2451,6 +2456,27 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1797242463.8087752,
+   "title": "Alibaba HappyWan AI video modeli raqobatchilarga bosim o'tkazmoqda",
+   "text": "Alibaba tomonidan yaratilgan HappyWan modeli Artificial Analysis reytingining barcha oltita yo'nalishida peshqadam bo'ldi. Bir daqiqalik video narxi 12 dollarni tashkil etadi.",
+   "orig_title": "Alibaba’s $12 AI video model could pressure ByteDance and Google",
+   "link": "https://www.msn.com/en-us/money/general/alibaba-s-12-ai-video-model-could-pressure-bytedance-and-google/ar-AA2jvJQ0",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Arzon sun'iy intellekt modellarining bozorga chiqarilishi ByteDance va Google kabi raqobatchilarga bosimni oshirishi hamda sun'iy intellekt xizmatlari narxining pasayishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/alibaba-nyse-baba-unveils-qwen4-151237586.html",
+    "https://finance.yahoo.com/quote/BABA/press-releases/"
+   ],
+   "videos": []
   }
  ]
 }
