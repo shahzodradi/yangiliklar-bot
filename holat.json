@@ -373,7 +373,8 @@
   "https://www.msn.com/en-us/money/general/alibaba-s-12-ai-video-model-could-pressure-bytedance-and-google/ar-AA2jvJQ0": 1797242463.8087752,
   "https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/": 1797246305.595135,
   "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797246305.595135,
-  "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/": 1797246305.595135
+  "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/": 1797246305.595135,
+  "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html": 1797249665.3598268
  },
  "fails": 0,
  "sent": [
@@ -1121,6 +1122,11 @@
    "t": 1797246305.595135,
    "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
    "soha": "AI"
+  },
+  {
+   "t": 1797249665.3598268,
+   "title": "HBO Max Picks Up Three AI-Generated Films From Turkish Pioneering Studio Spongeworthy (EXCLUSIVE)",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -1128,28 +1134,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797076863.466962,
-   "title": "OpenAI taqdim etgan GPT-6.3 Astra video va ovozni qayta ishlay oladi",
-   "text": "OpenAI kompaniyasi kod yozish va dizayn kabi kasbiy vazifalarga mo'ljallangan GPT-6.3 Astra modelini chiqardi. Yangi flagman model ovoz va video ma'lumotlarni bevosita tushunish imkoniyatiga ega.",
-   "orig_title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for forgiveness",
-   "link": "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi modelning chiqarilishi sun'iy intellekt bozorida raqobatni yanada kuchaytirishi va OpenAI'ning kelgusi yilga rejalashtirilgan IPO'siga tayyorgarlik ko'rishida muhim qadam bo'lishi mumkin.",
-   "image": null,
-   "domains": [
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797080523.456341,
    "title": "Samsung va O‘zbekiston yoshlarni sun’iy intellektga o‘qitadi",
@@ -2484,6 +2468,28 @@
     "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
     "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
     "https://www.yahoo.com/news/politics/articles/huang-admits-suspected-spy-applied-185349295.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797249665.3598268,
+   "title": "HBO Max uchta sun'iy intellekt yordamida yaratilgan filmni sotib oldi",
+   "text": "Istanbulning Spongeworthy studiyasi tomonidan sun'iy intellekt yordamida yaratilgan uchta ingliz tilidagi film HBO Max platformasida namoyish etiladi.",
+   "orig_title": "HBO Max Picks Up Three AI-Generated Films From Turkish Pioneering Studio Spongeworthy (EXCLUSIVE)",
+   "link": "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html",
+   "source": "yahoo.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida to'liq yaratilgan filmlarning yirik striming xizmatlari tomonidan sotib olinishi kinoteatrlar va striming bozorida yangi yo'nalishni ochishi mumkin. Bu kabi loyihalar kelgusida an'anaviy kinematografiya bilan raqobatni kuchaytirishi va kino ishlab chiqarish xarajatlarini sezilarli darajada kamaytirish ehtimolini tug'diradi.",
+   "image": "https://s.yimg.com/lo/mysterio/api/ed107bc75f65e7a675344a390938a05728c77fe652261014c63be91390794554/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fe8465f578a3a34a5be46a4630c83186e.jpg",
+   "domains": [
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html",
+    "https://www.theguardian.com/thefilter-us/2026/nov/26/best-streaming-black-friday-deals"
    ],
    "videos": []
   }
