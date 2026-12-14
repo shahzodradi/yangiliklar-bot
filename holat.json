@@ -381,16 +381,6 @@
  "fails": 0,
  "sent": [
   {
-   "t": 1796882469.4996257,
-   "title": "Taiwan’s Mobileheroes Global Competition Winners Announced: Seizing AI and Next-Generation Communications Opportunities",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796882469.4996257,
-   "title": "Alibaba Takes Aim at ByteDance With New AI Video Model",
-   "soha": "AI video"
-  },
-  {
    "t": 1796886158.1362805,
    "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
    "soha": "AI"
@@ -1176,85 +1166,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797055267.572269,
-   "title": "Tashqi ishlar vaziri Hindiston-Kanada AI xakatonida nutq so'zladi",
-   "text": "S. Jaishankar sun'iy intellekt tengsizlikni kuchaytirmasdan, tibbiy yordamni barcha uchun ochiq qilishi kerakligini ta'kidladi.",
-   "orig_title": "India-Canada Ties | Jaishankar At AI Hackathon: AI Must Be Accessible To All, Not Deepen Inequality",
-   "link": "https://www.ndtv.com/video/india-canada-ties-jaishankar-at-ai-hackathon-ai-must-be-accessible-to-all-not-deepen-inequality-1207608",
-   "source": "ndtv.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Hindiston va Kanada o'rtasidagi iqtisodiy hamkorlikning kengayishi va savdo bitimlarining imzolanishi ikki davlat o'rtasidagi eksport va investitsiya oqimlariga ijobiy ta'sir ko'rsatishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/canada-india-bring-together-students-011600189.html",
-    "https://finance.yahoo.com/news/modi-seek-trade-deal-canada-110452894.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797055267.572269,
-   "title": "Women in Tech & AI Global Awards 2026 g'oliblari e'lon qilindi",
-   "text": "WomenTech Network yilning eng yaxshi ta'sir ko'rsatgan texnologik startapi nominatsiyasida TRIALNAV loyihasini g'olib deb topdi.",
-   "orig_title": "TRIALNAV recognized as a winner at the Women in Tech & AI Global Awards 2026 Impact Tech Startup of the Year",
-   "link": "https://www.freep.com/press-release/story/281659/trialnav-recognized-as-a-winner-at-the-women-in-tech-ai-global-awards-2026-impact-tech-startup-of-the-year/",
-   "source": "freep.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Gavin Baker",
-     "lavozim": "Hedge-fond menejeri",
-     "fikr": "Sun'iy intellekt infratuzilmasiga qilingan xarajatlar bo'yicha daromadlilik savollariga javob beradigan tezlashuvni ko'rasiz va hisoblash shartnomalari past baholangan.",
-     "url": "https://www.businessinsider.com/gavin-baker-big-tech-ai-capex-spending-investing-2026-8",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Katta texnologiya kompaniyalarining sun'iy intellekt infratuzilmasiga kiritayotgan yuqori xarajatlari o'zini oqlashi va rentabellikning oshishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/gavin-baker-big-tech-ai-capex-spending-investing-2026-8",
-    "https://www.businessinsider.com/stock-market-plunge-tech-ai-michael-burry-nvda-ant-2026-11"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797055267.572269,
-   "title": "OpenAI GPT-6.3 Astra modelini taqdim etdi",
-   "text": "OpenAI kompaniyasi dasturlash, vizual tahlil va ijodiy imkoniyatlari yaxshilangan yangi flagman GPT-6.3 Astra modelini e'lon qildi.",
-   "orig_title": "OpenAI has launched GPT-6.3 Astra AI model.",
-   "link": "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html",
-   "source": "digit.in",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi sun'iy intellekt modelining taqdim etilishi dasturlash, professional xizmatlar va multimedia kontentini yaratish bo'yicha raqobatni yanada kuchaytirishi mumkin.",
-   "image": "https://static.digit.in/OpenAI-GPT-6.3-Astra.png",
-   "domains": [
-    "digit.in",
-    "cnbc.com",
-    "sg.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html",
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "https://sg.news.yahoo.com/openai-launches-gpt-6-3-193219240.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/sama/status/2131470192236515461",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797058956.745525,
    "title": "Zoox asoschisi shaklini o‘zgartiruvchi yetkazib berish robotini yaratdi",
