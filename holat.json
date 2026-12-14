@@ -370,30 +370,14 @@
   "https://www.romaniajournal.ro/society-people/four-high-school-students-win-romanias-biggest-ai-hackathon/": 1797264077.3451378,
   "https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/": 1797264077.3451378,
   "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning": 1797264077.3451378,
-  "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/": 1797264077.3451378
+  "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/": 1797264077.3451378,
+  "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/": 1797267973.5484807,
+  "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797267973.5484807,
+  "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/": 1797267973.5484807,
+  "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/": 1797267973.5484807
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796918515.2167997,
-   "title": "В Узбекистане искусственный интеллект будет определять, какие семьи нуждаются в социальной ...",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796918515.2167997,
-   "title": "O‘zbekistonda ta’lim dasturlariga sun’iy intellekt bo‘yicha mavzular kiritilishi rejalashtirilmoqda",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796918515.2167997,
-   "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-   "soha": "AI"
-  },
-  {
-   "t": 1796918515.2167997,
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "soha": "AI"
-  },
   {
    "t": 1796925675.1601858,
    "title": "Ideogram 4.6 Dev runs a precise image editor on one GPU, but the free licence counts your clients’ revenue too",
@@ -1133,6 +1117,26 @@
    "t": 1797264077.3451378,
    "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
    "soha": "AI"
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+   "soha": "AI"
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "soha": "AI"
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "soha": "AI"
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1140,98 +1144,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797095132.5903587,
-   "title": "Suno platformasi inson hissasini ko‘rsatuvchi belgilarni joriy qilmoqda",
-   "text": "Suno AI musiqa platformasi ijodkorlarning insoniy hissasini ajratib ko‘rsatish va platformadagi sifatni oshirish maqsadida maxsus nishonlarni taqdim etadi.",
-   "orig_title": "AI music platform Suno will let creators show badges to flaunt the human input",
-   "link": "https://www.msn.com/en-us/news/other/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/ar-AA2jiMMG",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqa striming platformalari Suno yorliqlarini qabul qilsa, sun'iy intellekt orqali yaratilgan treklarning monetizatsiyasi saqlanib qolishi va mualliflik huquqi bo'yicha nizolar kamayishi mumkin.",
-   "image": null,
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797095132.5903587,
-   "title": "Dreamina o‘z veb-generatoriga yangi Seedream 5.5 modelini qo‘shdi",
-   "text": "Dreamina platformasiga Seedream 5.5 modeli qo‘shildi. U matndan rasm yaratish, referens asosida tahrirlash va shaffof fonli tasvirlar hosil qilish imkonini beradi.",
-   "orig_title": "Dreamina Adds Seedream 5.5 to Its Web Image Generator",
-   "link": "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006",
-   "source": "manilatimes.net",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Grafik dizaynerlar va ijodkorlar murakkab illyustratsiyalarni tezroq tahrirlashi, bir nechta alohida dasturlarga ehtiyoj qolmasligi va kontent yaratish jarayoni arzonlashishi mumkin.",
-   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/12/1347184.jpg",
-   "domains": [
-    "manilatimes.net",
-    "techcrunch.com",
-    "tw.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006",
-    "https://techcrunch.com/2026/10/01/opus-5-5-loves-to-tell-you-this-matters-and-other-ai-writing-tells/",
-    "https://tw.news.yahoo.com/gpt-images-2-5%E5%AE%98%E6%96%B9%E7%94%9F%E5%9C%96%E6%8C%87%E5%8D%97-%E6%B5%81%E7%A8%8B%E5%9C%96-062941533.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797095132.5903587,
-   "title": "Hue.AI turli generativ modellarni birlashtirgan yangi ijodiy studiyasini taqdim etdi",
-   "text": "Mustaqil Hue.AI platformasi bitta hisob orqali bir nechta raqobatdosh generativ AI modellaridan foydalangan holda vizual kontent yaratish imkonini beruvchi studiyani ishga tushirdi.",
-   "orig_title": "Hue.AI Launches a New Creative Studio Built Around Competing AI Models",
-   "link": "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyalar va ijodkorlar bir nechta neyrotarmoq xizmatlariga alohida obuna bo'lish xarajatlarini tejashi hamda bitta platformada video va tasvirlarni tezroq sintez qilishi mumkin bo'ladi.",
-   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "domains": [
-    "finance.yahoo.com",
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html",
-    "https://techcrunch.com/2026/04/16/luma-launches-ai-powered-production-studio-with-faith-focused-wonder-project/",
-    "https://www.theverge.com/tech/956668/meta-facebook-creator-studio-ai-app-relaunch"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797095132.5903587,
-   "title": "Suno asoschisi AI musiqasi va inson ijodkorligi kelajagi haqida so‘zladi",
-   "text": "Suno vakili Martin Kamacho sun’iy intellekt yordamida musiqa yaratish, ijodiy o‘ziga xoslik, inson bilan hamkorlik va madaniy aloqalarni saqlash masalalarini muhokama qildi.",
-   "orig_title": "Suno Reinvents Music: What’s Next?",
-   "link": "https://www.forbes.com/sites/johnwerner/2026/12/12/suno-reinvents-music-whats-next/",
-   "source": "forbes.com",
-   "soha": "AI musiqa",
-   "baho": 7,
-   "experts": [],
-   "effect": "Striming xizmatlari to'liq avtomatlashtirilgan sun'iy intellekt musiqalarini taqiqlashni kuchaytirishi, bu esa ijodkorlarni trek yaratishda ko'proq insoniy mehnat va parametrlarni qo'llashga majbur qilishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
-    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797098493.5320642,
    "title": "Samsung va O'zbekiston yoshlar uchun sun'iy intellekt bo'yicha ta'lim dasturini boshladi",
@@ -2484,6 +2396,116 @@
     "https://finance.yahoo.com/technology/ai/articles/why-amazon-blocking-ai-shopping-132826288.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "DeepSeek V4.1-Flash agentlar uchun yangilanish chiqardi",
+   "text": "DeepSeek V4.1-Flash modeliga parallel vositalarni chaqirish va kompyuterni boshqarish imkoniyatini qo‘shib, AI agentlar ishini tezlashtirdi.",
+   "orig_title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+   "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Dasturchilar va korxonalar uchun agentlarni parallel vositalar bilan ishga tushirish tezlashib, xarajatlar qisqarishi mumkin. Bu ochiq kodli modellar va yirik tijoriy tizimlar o‘rtasidagi raqobatni kuchaytirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+    "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
+   ],
+   "videos": [
+    [
+     "https://x.com/deepseek_ai/status/2132452693746864478",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "Google Gemini uchun yangi agent interfeysini taqdim etadi",
+   "text": "Google o‘zining Gemini AI xizmatini Meta’ning Muse tizimiga o‘xshash agent formatida qayta ishlab chiqmoqda.",
+   "orig_title": "Gemini AI is getting a Muse-like agentic makeover",
+   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Korporativ bozorda sun’iy intellekt agentlaridan foydalanish ko‘payib, Google va Microsoft o‘rtasidagi raqobat kuchayishi mumkin. Xodimlar uchun kundalik vazifalar avtomatlashib, bulutli xizmatlar daromadi o‘sish ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0%2C2.8868126464378%2C100%2C94.226374707124&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "Janubiy Koreya ChatGPT’ga raqobatchi bepul AI xizmatini ishga tushirmoqda",
+   "text": "Janubiy Koreya hukumati xorijiy modellarga muqobil sifatida fuqarolar uchun bepul davlat sun’iy intellekt platformasini taqdim etmoqda.",
+   "orig_title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Saemi Nadine Jung",
+     "lavozim": "tadqiqotchi",
+     "fikr": "Janubiy Koreyada ijtimoiy va institutsional sharoitlar bilan bog‘liq bo‘lgan ko‘plab ta’lim muammolari tobora texnologiya hal qila oladigan masalalar sifatida muhokama qilinmoqda.",
+     "url": "https://ca.news.yahoo.com/ai-cheating-smart-glasses-wireless-142902457.html",
+     "domain": "ca.news.yahoo.com"
+    }
+   ],
+   "effect": "Aholining bepul milliy SI agentlaridan keng foydalanishi xorijiy pullik servislarga bo‘lgan talabni kamaytirishi mumkin. Shuningdek, ma’muriy va ijtimoiy xizmatlarni olish jarayoni fuqarolar uchun sezilarli darajada yengillashishi kutiladi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png",
+   "domains": [
+    "the-decoder.com",
+    "malaysia.news.yahoo.com",
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+    "https://malaysia.news.yahoo.com/south-korea-launch-free-homegrown-051035854.html",
+    "https://ca.news.yahoo.com/ai-cheating-smart-glasses-wireless-142902457.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797267973.5484807,
+   "title": "Nvidia va AQSh hukumatining chiplar mojarosi tafsilotlari ochiqlandi",
+   "text": "Tahlillarga ko‘ra, Nvidia va sobiq ma’muriyat davrida Xitoyga noqonuniy chiplar yetkazib berish sxemalari yo‘lga qo‘yilgan.",
+   "orig_title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "AQShda yarimo‘tkazgichlar va intellektual mulk eksportiga qo‘yilgan cheklovlar yanada kuchayishi mumkin. Bu holat texnologiya kompaniyalarining xalqaro savdo amaliyotlariga va Xitoy bilan hamkorligiga jiddiy zarba berishi ehtimoli bor.",
+   "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/191:100/w_1280,c_limit/JensenFeature-1214-v7.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+    "https://www.yahoo.com/news/politics/articles/nvidias-chip-scandal-fuels-push-142414645.html",
+    "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-net-worth-nvidia-204554319.html"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1226810297",
+     "Vimeo"
+    ]
+   ]
   }
  ]
 }
