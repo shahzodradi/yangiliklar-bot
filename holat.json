@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://timesca.com/uzbekistan-ai-industry-digital-investment/": 1796385684.571794,
-  "https://www.ad-hoc-news.de/boerse/news/corporate-news/universal-music-group-stock-faces-new-suno-subpoena-fight/70632409": 1796385684.571794,
-  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": 1796385684.571794,
-  "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/": 1796385684.571794,
   "https://daryo.uz/2026/12/04/iphonening-noodatiy-suniy-intellekt-funksiyalaridan-biri-samsung-galaxy-smartfonlarida-ham-paydo-bolishi-mumkin/": 1796389763.570417,
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": 1796392886.4883692,
   "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": 1796396873.7881649,
@@ -374,35 +370,13 @@
   "https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/": 1797246305.595135,
   "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797246305.595135,
   "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/": 1797246305.595135,
-  "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html": 1797249665.3598268
+  "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html": 1797249665.3598268,
+  "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/": 1797253428.4007385,
+  "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": 1797253428.4007385,
+  "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": 1797253428.4007385
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796904090.5175936,
-   "title": "Escape Velocity 2.0: EVOCS Engages 250+ Builders in Agentic AI Hackathon at ABES Engineering College",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "Bryus Lining qizi otasining obrazini sun’iy intelekt yordamida qayta yaratmoqchi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "Microters LLC Releases MoVids, an AI Motion Graphics Video Generator, on Web, Android, and Windows",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-   "soha": "AI"
-  },
-  {
-   "t": 1796907774.6815016,
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "soha": "AI"
-  },
   {
    "t": 1796918515.2167997,
    "title": "В Узбекистане искусственный интеллект будет определять, какие семьи нуждаются в социальной ...",
@@ -1127,6 +1101,21 @@
    "t": 1797249665.3598268,
    "title": "HBO Max Picks Up Three AI-Generated Films From Turkish Pioneering Studio Spongeworthy (EXCLUSIVE)",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1797253428.4007385,
+   "title": "OpenAI GPT-6.3 Astra Wins Blind Coding Test vs Claude Fable 5.2",
+   "soha": "AI"
+  },
+  {
+   "t": 1797253428.4007385,
+   "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+   "soha": "AI"
+  },
+  {
+   "t": 1797253428.4007385,
+   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1134,151 +1123,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797080523.456341,
-   "title": "Samsung va O‘zbekiston yoshlarni sun’iy intellektga o‘qitadi",
-   "text": "O‘zbekiston Bandlik vazirligi va Samsung yoshlarni dasturlash, ma’lumotlar tahlili va sun’iy intellekt bo‘yicha o‘qitish bo‘yicha memorandum imzoladi.",
-   "orig_title": "Samsung и Узбекистан запустят обучение молодёжи технологиям ИИ",
-   "link": "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ijtimoiy himoyaga muhtoj yoshlarning raqamli ko‘nikmalari oshib, mahalliy IT bozorida sun’iy intellekt bo‘yicha boshlang‘ich mutaxassislar soni ko‘payishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/40/e6/40e691e8-089a-4b19-bd30-b293338c52a5/samsungelectronicsuzbekistan_20261212122204.webp",
-   "domains": [
-    "uzdaily.uz",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/",
-    "https://www.businessinsider.com/silicon-valley-idolize-youth-ai-changing-tech-hiring-signalfire-genz-2025-5"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "Allen Institute 3D fazoviy tushunishga ega Molmo 3 modelini chiqardi",
-   "text": "Allen AI ochiq kodli Molmo 3 ko‘rish modelini taqdim etdi. U masofa va 3D obyektlarni aniqlashda GPT-6 Astra va Gemini 4 Argon modellaridan ustun natija ko‘rsatgan.",
-   "orig_title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-   "link": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ochiq kodli ixcham modellar robototexnika sohasida fazoviy tushunishni osonlashtirishi va yopiq tijoriy tizimlarga bo‘lgan bog‘liqlikni kamaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/molmo-3-01-hero.jpg",
-   "domains": [
-    "the-decoder.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-    "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-win-over-wizards-133216512.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "OpenAI noyabr rejalarini bajara olmadi, ammo 2027-yilgi IPOga tayyorlanmoqda",
-   "text": "GPT-6.2 Astra’ning sust starti sababli OpenAI korporativ rejalardan 42 foiz ortda qoldi, biroq kompaniya 2027-yil birinchi yarmida IPO o‘tkazish niyatida.",
-   "orig_title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-   "link": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Chris Beauchamp",
-     "lavozim": "IG bosh bozor tahlilchisi",
-     "fikr": "OpenAI’ning daromad bo‘yicha qiyinchiliklari haqidagi xabarlar ortidan texnologiya sohasida xavotir uyg‘onib, bozor kayfiyatiga salbiy ta’sir ko‘rsatmoqda.",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-     "domain": "theguardian.com"
-    }
-   ],
-   "effect": "Daromadning sekinlashishi OpenAI’ning bozor bahosini tushirishi, kutilayotgan IPO jarayonini qiyinlashtirishi va texnologiya aksiyalari sotuvini kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-    "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
-   ],
-   "videos": [
-    [
-     "https://x.com/OpenRouter/status/2131456947669069896",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "OpenAI, Google va Anthropic bir xil ma’lumot yetkazib beruvchilarga tayanadi",
-   "text": "Tadqiqotga ko‘ra, yirik AI gigantlari ma’lumotlarni bir xil manbalardan oladi. Scale AI kabi ta’minotchilardagi uzilish bir nechta raqobatchilarga birdek ta’sir qilishi mumkin.",
-   "orig_title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-   "link": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Bir necha yetakchi AI kompaniyalari umumiy ma’lumot yetkazib beruvchilarga tayangani sababli, ma’lumotlardagi xatolar bir vaqtning o‘zida barcha modellarga tarqalishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_data_delivery.jpg",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "AI agentlar real biznes sinovida foyda keltira olmadi",
-   "text": "Andon Labs tomonidan GPT-6.2, Claude va Gemini modellariga real biznes boshlash uchun 1000 dollardan berildi. Sinovdagi 15 ta startapning hech biri foyda keltira olmadi.",
-   "orig_title": "Real-world business test shows leading AI agents still cannot turn a profit",
-   "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Avtonom AI agentlarining daromad keltira olmasligi ularning biznes jarayonlariga keng joriy etilishini kechiktirishi va xavfsizlik vositalariga talabni oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-    "https://finance.yahoo.com/technology/ai/articles/white-circle-raises-60-million-120000719.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "AI remiks vositalari master yozuvlar bozorini o‘zgartirishi kutilmoqda",
-   "text": "Yaqin kelajakda AI remiks vositalari treklarning original master yozuvlarini o‘zgartirish imkonini beradi. Bu musiqachilar va huquq egalari oldiga yangi masalalarni qo‘ymoqda.",
-   "orig_title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
-   "link": "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
-   "source": "billboard.com",
-   "soha": "AI musiqa",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun’iy intellekt remiks vositalarining ommalashishi musiqachilarning mualliflik huquqlarini himoya qilishni murakkablashtirishi va litsenziyalash nizolarini keltirib chiqarishi mumkin.",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/ai-pov-cr-petra-peterffy-billboard-2026-bb14-1800.jpg?w=1024",
-   "domains": [
-    "billboard.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
-    "https://finance.yahoo.com/quote/BOTZ/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797084080.7488992,
    "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
@@ -2492,6 +2336,123 @@
     "https://www.theguardian.com/thefilter-us/2026/nov/26/best-streaming-black-friday-deals"
    ],
    "videos": []
+  },
+  {
+   "t": 1797253428.4007385,
+   "title": "GPT-6.3 Astra kod yozish sinovida Claude va Gemini ustidan g‘alaba qozondi",
+   "text": "OpenAI kompaniyasining GPT-6.3 Astra modeli dasturlash bo‘yicha ko‘r-ko‘rona testda Claude Fable 5.2 va Gemini 4 Neon modellarini ortda qoldirib, 27 ochko to‘pladi.",
+   "orig_title": "OpenAI GPT-6.3 Astra Wins Blind Coding Test vs Claude Fable 5.2",
+   "link": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/",
+   "source": "geeky-gadgets.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi sun'iy intellekt modeli raqobat muhitini keskinlashtirib, video va kodlash vazifalarini bajarish tezligini oshirishi hamda xarajatlarni qisqartirishi mumkin.",
+   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-coding.jpg",
+   "domains": [
+    "geeky-gadgets.com",
+    "finance.yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/",
+    "https://finance.yahoo.com/technology/ai/articles/openai-astra-6-3-off-053754725.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=Ik-qFyGGBN4",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797253428.4007385,
+   "title": "Tadqiqot: AI agentlar maqtov va tasdiq so‘zlariga insondek ehtiyoj sezmoqda",
+   "text": "Ish joylarida qo‘llanilayotgan AI agentlari faoliyati tahlil qilinganda, ularga ijobiy tasdiq so‘zlari bilan murojaat qilish samaradorlikka ta’sir qilishi ma’lum bo‘ldi.",
+   "orig_title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+   "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Alexandra Mousavizadeh",
+     "lavozim": "asoschi va ham-bosh direktori",
+     "fikr": "Yangi yetakchilar sun'iy intellekt salohiyatini o'z baholashida namoyish etayotgani sababli bozor yetakchilari o'rinni boy bermasligi kerak.",
+     "url": "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "AI xodimlarga nisbatan ijobiy munosabat bildirish ularning samaradorligini oshirishi va korporativ madaniyatni yaxshilashga xizmat qilishi mumkin.",
+   "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/191:100/w_1280,c_limit/Tell-You-AI-Worker-I-Love-You-Business.jpg",
+   "domains": [
+    "wired.com",
+    "forbes.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "https://www.forbes.com/councils/forbestechcouncil/2025/09/25/ai-as-a-driver-of-workplace-culture/",
+    "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797253428.4007385,
+   "title": "Trampga qarshi virusli AI videolari ortida antisemit brend turgani aniqlandi",
+   "text": "Ijtimoiy tarmoqlarda keng tarqalgan AI orqali yaratilgan siyosiy satira videolarini Forbidden Clothes nomli o‘ta o‘ng qanot kiyim brendi boshqarayotgani ma’lum bo‘ldi.",
+   "orig_title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+   "source": "Wired AI",
+   "soha": "AI video",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Winston Ma",
+     "lavozim": "huquq bo'yicha dotsent va AI investori",
+     "fikr": "Inson resurslari va kadrlar qatlamini saqlab qolgan tomon texnologik tarmoqning qolgan qismini egallaydi.",
+     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+     "domain": "cnbc.com"
+    },
+    {
+     "kim": "Damien Ma",
+     "lavozim": "direktor",
+     "fikr": "AQSh va Xitoy texnologik poygasida ishtirok etayotgan shaxslar nazorati kuchaygani bois muhandislarning chiqib ketishi cheklanishi mumkin.",
+     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "AQSh va Xitoy o'rtasidagi texnologik raqobat kuchayib, malakali muhandislar va tadqiqotchilar uchun kurash hamda migratsiya oqimlari o'zgarishi ehtimoli bor.",
+   "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/191:100/w_1280,c_limit/111226-magatard-forbidden-studios-memes.jpg",
+   "domains": [
+    "wired.com",
+    "cnbc.com",
+    "bbc.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+    "https://www.bbc.com/future/article/20251118-the-words-you-cant-say-on-the-internet"
+   ],
+   "videos": [
+    [
+     "https://x.com/WearForbidden/status/2118398889124343930",
+     "X"
+    ],
+    [
+     "https://x.com/WearForbidden/status/2117701599690899634",
+     "X"
+    ],
+    [
+     "https://x.com/WearForbidden/status/2061661738441834987",
+     "X"
+    ],
+    [
+     "https://x.com/GnasherJew/status/2097301055088255031",
+     "X"
+    ]
+   ]
   }
  ]
 }
