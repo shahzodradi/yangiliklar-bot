@@ -373,7 +373,11 @@
   "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/": 1797267973.5484807,
   "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/": 1797267973.5484807,
   "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced": 1797271313.2886841,
-  "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/": 1797271313.2886841
+  "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/": 1797271313.2886841,
+  "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/": 1797274966.5445957,
+  "https://www.uzdaily.uz/en/uzbekistan-sets-out-plan-to-expand-ai-use-in-education/": 1797274966.5445957,
+  "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/": 1797274966.5445957,
+  "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/": 1797274966.5445957
  },
  "fails": 0,
  "sent": [
@@ -1126,6 +1130,26 @@
    "t": 1797271313.2886841,
    "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "ADC 106th Annual Awards Announces New CapCut AI Filmmaking Category; free to enter and offers a total of US$36,000 in cash prizes",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "Uzbekistan sets out plan to expand AI use in education",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1133,59 +1157,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797102141.7412534,
-   "title": "GPT-6.3 Astra radiologiya bo‘yicha yuqori natija ko‘rsatdi",
-   "text": "Greg Brockman OpenAI'ning GPT-6.3 Astra modeli 230 nafar inson radiologi bilan bellashib, 20 ta murakkab holatda yetakchi mutaxassislar darajasini qayd etganini ma’lum qildi.",
-   "orig_title": "Greg Brockman amplifies claim that GPT-6.3 Astra reaches top-radiologist level",
-   "link": "https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim/",
-   "source": "cryptobriefing.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Tibbiy da’volar mustaqil tasdiqlanmagani va xavfsizlik muammolari sababli, sog‘liqni saqlash muassasalarida AI modellarini joriy etish kechikishi va regulyatorlar tomonidan nazorat kuchaytirilishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/12130045/library-greg-brockman-amplifies-claim-that-gpt-6-3-astra-reaches.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "businessinsider.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim/",
-    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
-    "https://www.cnbc.com/select/6-percent-interest-savings-accounts/"
-   ],
-   "videos": [
-    [
-     "https://x.com/gdb/status/2131807422507581786",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797102141.7412534,
-   "title": "Buyuk Britaniya ilg‘or AI modellari uchun ilk qo‘llanmani chiqardi",
-   "text": "Britaniya AI xavfsizlik instituti ilg‘or modellar ishlab chiquvchilari uchun tizimlarni kuzatish va xatarlarni hujjatlashtirish bo‘yicha dastlabki uchta texnik ko‘rsatmasini taqdim etdi.",
-   "orig_title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-   "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Katta AI modellarini ishlab chiquvchilar uchun xavfsizlik talablari va hisobot berish majburiyatlari oshib, yangi ilg‘or modellarni bozorga chiqarish jarayoni sekinlashishi va qimmatlashishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-    "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
-    "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797130943.1865144,
    "title": "Gavana kinofestivali bu yilgi e’tiborini sun’iy intellektga qaratadi",
@@ -2460,6 +2431,98 @@
    "urls": [
     "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
     "https://www.theverge.com/news/864843/elevenlabs-ai-music-eleven-album-release"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "ADC Awards va CapCut $36,000 sovrinli AI kino tanlovini e'lon qildi",
+   "text": "ADC 106-yillik mukofotlarida CapCut bilan hamkorlikda yangi AI Filmmaking nominatsiyasi ochildi. Ishtirok etish bepul bo‘lib, umumiy mukofot jamg‘armasi 36 000 dollarni tashkil etadi.",
+   "orig_title": "ADC 106th Annual Awards Announces New CapCut AI Filmmaking Category; free to enter and offers a total of US$36,000 in cash prizes",
+   "link": "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/",
+   "source": "campaignbriefasia.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kichik mustaqil ijodkorlar katta budjet va jamoasiz to‘liq metrajli filmlar yaratish imkoniga ega bo‘lib, an’anaviy yirik kino va reklama studiyalari bilan raqobat kuchayishi mumkin.",
+   "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/ADC106-CapCut-AI-1024x545.jpg",
+   "domains": [
+    "campaignbriefasia.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/",
+    "https://finance.yahoo.com/sectors/technology/articles/capitale-hosts-adc-105th-annual-172200625.html",
+    "https://finance.yahoo.com/news/aruliden-material-company-named-adc-171500621.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "O‘zbekiston 5 million kishini sun'iy intellektga o‘qitish rejasini e'lon qildi",
+   "text": "O‘zbekiston ta'lim tizimida AI texnologiyalarini keng joriy etish orqali kamida besh million o‘quvchi va talabani sun'iy intellekt bo‘yicha o‘qitishni rejalashtirmoqda.",
+   "orig_title": "Uzbekistan sets out plan to expand AI use in education",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-sets-out-plan-to-expand-ai-use-in-education/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Maktab ta’limiga sun’iy intellekt vositalarining integratsiyalashuvi o‘quvchilarning raqamli ko‘nikmalarini erta shakllantirib, mehnat bozoriga tayyor mutaxassislar tayyorlashni tezlashtirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/kyndryl-skillsoft-expand-ai-education-130000758.html",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/08/27/rethinking-ai-in-education-from-digital-access-to-human-empowerment/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "ByteDance 4K va 8K sifatli Seed3D 3.0 modelini chiqardi",
+   "text": "ByteDance kompaniyasi 4K geometriya va 8K teksturali 3D obyektlar yaratuvchi Seed3D 3.0 tizimini taqdim etdi. Model murakkab obyektlarni tahrirlanadigan qismlarga ajrata oladi.",
+   "orig_title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "source": "The Decoder",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yuqori sifatli 3D modellarni tez yaratish sanoat dizayni, o‘yin ishlab chiqish va robototexnika sohasidagi ishlab chiqarish jarayonlarini sezilarli darajada arzonlashtirishi hamda tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+    "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
+    "https://finance.yahoo.com/quote/SGOV/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797274966.5445957,
+   "title": "Google mustaqil ishlay oladigan yangi Gemini Agent yordamchisini taqdim etdi",
+   "text": "Google doimiy muloqot rejimida vazifalarni mustaqil bajaruvchi Gemini Agent va Gemini 4 Live funksiyalarini e'lon qildi. Tizim ilovalarga ulanib, topshiriqlarni avtonom bajaradi.",
+   "orig_title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Foydalanuvchilarning onlayn xaridlar, bron qilish va shaxsiy topshiriqlarini to‘liq avtonom agentlarga topshirishi elektron tijorat tizimlari va raqamli servislar faoliyatini tubdan o‘zgartirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+    "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
    ],
    "videos": []
   }
