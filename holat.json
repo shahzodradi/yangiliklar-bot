@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": 1796360549.253503,
-  "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": 1796360549.253503,
   "https://daryo.uz/en/2026/12/04/uzbekistan-to-introduce-new-tax-incentives-for-it-park-residents-and-expand-ai-education/": 1796371280.4369075,
   "https://www.wired.com/story/jensen-huangs-story-keeps-changing/": 1796371280.4369075,
   "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/": 1796371280.4369075,
@@ -382,36 +380,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796879016.6523564,
-   "title": "Tashabbusli byudjetga 2027-yildan sun’iy intellekt joriy etilishi rejalashtirilmoqda",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-   "soha": "AI"
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "soha": "AI"
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "soha": "AI"
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "soha": "AI"
-  },
-  {
-   "t": 1796879016.6523564,
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "soha": "AI"
-  },
   {
    "t": 1796882469.4996257,
    "title": "Taiwan’s Mobileheroes Global Competition Winners Announced: Seizing AI and Next-Generation Communications Opportunities",
