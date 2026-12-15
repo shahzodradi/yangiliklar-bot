@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii": 1796443289.3840697,
-  "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": 1796443289.3840697,
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697,
-  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": 1796446937.5033944,
   "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": 1796450481.4891412,
   "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH": 1796454200.557236,
   "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
@@ -374,35 +370,11 @@
   "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/": 1797303686.250183,
   "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797303686.250183,
   "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797303686.250183,
-  "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797307272.546586
+  "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797307272.546586,
+  "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": 1797311175.3143764
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796965412.022663,
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "soha": "AI"
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "soha": "AI"
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "soha": "AI"
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-   "soha": "AI"
-  },
-  {
-   "t": 1796965412.022663,
-   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "soha": "AI"
-  },
   {
    "t": 1796968870.9894853,
    "title": "Uzbekistan plans to integrate artificial intelligence into educational curricula",
@@ -1107,6 +1079,11 @@
    "t": 1797307272.546586,
    "title": "Suno says its v6.1 AI music model fixes v6’s muffled sound",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797311175.3143764,
+   "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -2522,6 +2499,30 @@
     "https://thenextweb.com/news/suno-v6-1-ai-music-model-update",
     "https://malaysia.news.yahoo.com/youtube-plans-demonetize-ai-music-214311783.html",
     "https://www.yahoo.com/entertainment/music/articles/10-biggest-music-law-stories-170000278.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797311175.3143764,
+   "title": "Kling 4.5 Preview 45 soniyali videolarni taqdim etdi",
+   "text": "Kuaishou kompaniyasining Kling AI obunachilarga bir urinishda 45 soniyagacha bo'lgan videolarni yaratish imkonini beruvchi Kling 4.5 Preview versiyasini chiqardi.",
+   "orig_title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
+   "link": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+   "source": "technode.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kling 4.5 Preview va arzonroq Draft Mode versiyasining taqdim etilishi video yaratish xarajatlarini kamaytirib, foydalanuvchilar oqimini oshirishi mumkin. Shuningdek, sun'iy intellekt yordamida tayyorlanadigan videolarning sifati yanada yaxshilanib, raqobatni kuchaytirishi ehtimoli bor.",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2560%2C1355&ssl=1",
+   "domains": [
+    "technode.com",
+    "malaysia.news.yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html",
+    "https://www.theverge.com/news/834905/runway-ai-text-video-generator-launch"
    ],
    "videos": []
   }
