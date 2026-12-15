@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": 1796468480.1262877,
-  "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": 1796468480.1262877,
-  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": 1796468480.1262877,
   "https://www.hindustantimes.com/trending/iitians-journey-from-small-indian-town-to-building-ai-startup-in-us-that-raised-66-million-in-funding-101796441867355.html": 1796475914.4746916,
   "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/": 1796479268.581986,
   "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/": 1796483215.1699376,
@@ -379,50 +376,11 @@
   "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": 1797329018.6562011,
   "https://openai.com/index/is-insurance-the-answer": 1797329018.6562011,
   "https://openai.com/index/preserving-human-understanding": 1797329018.6562011,
-  "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/": 1797329018.6562011
+  "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/": 1797329018.6562011,
+  "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf": 1797332793.8616128
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796986971.814992,
-   "title": "Greek-Turkish Hackathon Awards €35,000 to Three AI Startups",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "2027/2028-o‘quv yilidan maktab, texnikum va oliygohlarda sun’iy intellekt o‘qitiladi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "O‘zbekistonda 5 million nafar sun’iy intellekt yetakchisi tayyorlanadi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Midjourney V9 Adds Live Image Previews and 4K Upscaling",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Google debuts updated AI model for generating, editing images",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Carl Craig joins class action lawsuit against AI software Suno",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Perfect Secures $70 Million Seed Funding to Generate Personalized AI Videos",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796986971.814992,
-   "title": "Microsoft sun’iy intellektning insonlar tushunmaydigan tilda muloqot qilishi haqida ogohlantirdi",
-   "soha": "AI"
-  },
   {
    "t": 1796990479.9761872,
    "title": "Call for nominations: 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence",
@@ -1092,6 +1050,11 @@
    "t": 1797329018.6562011,
    "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
    "soha": "AI"
+  },
+  {
+   "t": 1797332793.8616128,
+   "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1099,50 +1062,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797159749.8447793,
-   "title": "Higgsfield AI asosidagi yangi ilova bir kunda 23 000 dollar ishladi",
-   "text": "16 yoshli o‘smir Higgsfield AI video platformasiga tayanib, texnik bilimi bo‘lmaganlar uchun video yaratuvchi Ride FX ilovasini ishga tushirdi va dastlabki 24 soatda 23 000 dollar daromad ko‘rdi.",
-   "orig_title": "A 16-Year-Old Built An AI Side Hustle Overnight—It Made $23,000 In 24 Hours",
-   "link": "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652",
-   "source": "ndtvprofit.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Bunday tashabbuslar yoshlar orasida sun’iy intellekt vositalaridan foydalangan holda kichik biznes boshlashni ommalashtirishi va mikrotadbirkorlik bozorida raqobatni kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/thefilter/2026/nov/06/best-christmas-gifts-teenagers-uk"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797159749.8447793,
-   "title": "Boshqaruv tadqiqotlari AI agentlar guruhlari samaradorligini oshirdi",
-   "text": "Stanford universiteti tadqiqotchilari insonlar menejmenti tamoyillarini AI agentlariga qo‘lladi. Natijada murakkab matematik masalalarni yechish ko‘rsatkichi 35 foizdan 78 foizgacha ko‘tarildi.",
-   "orig_title": "How decades of human management research could guide the design of AI agent teams",
-   "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Inson boshqaruvi tamoyillarining sun’iy intellekt agentlariga tatbiq etilishi korporativ xizmatlar tannarxini pasaytirishi va IT-qo‘llab-quvvatlash bozorida yangi natijaga asoslangan to‘lov modellarini kengaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-    "https://finance.yahoo.com/technology/ai/articles/glob-ai-globants-ai-native-220800274.html",
-    "https://www.businessinsider.com/situational-awareness-human-led-process-leopold-aschenbrenner-letter-2026-11"
-   ],
-   "videos": []
-  },
   {
    "t": 1797163269.5599961,
    "title": "AI Ethics Video Contest tanlovi g'oliblarini taqdirladi",
@@ -2810,6 +2729,35 @@
     "https://www.yahoo.com/news/us/articles/ai-tool-helped-hackers-breach-175436720.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797332793.8616128,
+   "title": "MVLAND Yangi Cinema Mode Funksiyasini Taqdim etdi",
+   "text": "Meitu tomonidan ishlab chiqilgan AI musiqiy video generatori MVLAND yozma hikoyalarni tahrirlanadigan musiqiy videolarga aylantiruvchi Cinema Mode funksiyasini chiqardi.",
+   "orig_title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos",
+   "link": "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf",
+   "source": "markets.businessinsider.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan musiqiy videolarning ommalashuvi mustaqil ijodkorlar uchun vizual kontent tayyorlashni osonlashtirishi mumkin. Shu bilan birga, striming platformalarining sun'iy intellekt treklarini monetizatsiyadan mahrum qilish va ularni belgilash siyosati ijodkorlar daromadiga ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+   "domains": [
+    "markets.businessinsider.com",
+    "theverge.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf",
+    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=mQjkqge_UQA",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
