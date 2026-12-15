@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://rainnews.com/ai-song-contest-selects-2026-winner/": 1796439736.1141949,
-  "https://cryptobriefing.com/alibaba-wan-4-black-falcon-higgsfield-arena/": 1796439736.1141949,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/youtube-plans-to-demonetize-ai-music-across-platform/ar-AA2iTjlG": 1796439736.1141949,
-  "https://www.eweek.com/news/ai-video-new-camera-angles/": 1796439736.1141949,
-  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": 1796439736.1141949,
-  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": 1796439736.1141949,
-  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": 1796439736.1141949,
-  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": 1796439736.1141949,
   "https://www.vesti.ru/ns/nauchit-ii-myslit-po-uzbekski-zhurnalist-o-tom-kak-strana-vkhodit-v-ehpokhu-ii": 1796443289.3840697,
   "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": 1796443289.3840697,
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": 1796443289.3840697,
@@ -381,60 +373,11 @@
   "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797303686.250183,
   "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/": 1797303686.250183,
   "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797303686.250183,
-  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797303686.250183
+  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797303686.250183,
+  "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797307272.546586
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796958162.247802,
-   "title": "DOST-STII launches CineMilenia, a film festival on AI, truth, and identity",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1796958162.247802,
-   "title": "Midjourney V9 follows long briefs and spells the words right, and European teams still have to label what it makes",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796958162.247802,
-   "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
-   "soha": "AI"
-  },
-  {
-   "t": 1796958162.247802,
-   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
-   "soha": "AI"
-  },
-  {
-   "t": 1796958162.247802,
-   "title": "Black Forest Labs Releases Flung 8B Language Model for Parallel Text",
-   "soha": "AI"
-  },
-  {
-   "t": 1796958162.247802,
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "soha": "AI"
-  },
-  {
-   "t": 1796958162.247802,
-   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-   "soha": "AI"
-  },
-  {
-   "t": 1796961670.7601652,
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "soha": "AI"
-  },
-  {
-   "t": 1796961670.7601652,
-   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796961670.7601652,
-   "title": "Reconstructing molecular structures with AI",
-   "soha": "AI"
-  },
   {
    "t": 1796965412.022663,
    "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -1159,6 +1102,11 @@
    "t": 1797303686.250183,
    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
    "soha": "AI"
+  },
+  {
+   "t": 1797307272.546586,
+   "title": "Suno says its v6.1 AI music model fixes v6’s muffled sound",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1166,125 +1114,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797130943.1865144,
-   "title": "Gavana kinofestivali bu yilgi e’tiborini sun’iy intellektga qaratadi",
-   "text": "Gavana kinofestivali prezidenti festivalning asosiy mavzusi sun’iy intellekt va uning ijodiy jarayonlarga ta’siriga qaratilganini ma’lum qildi.",
-   "orig_title": "“It’s a Philosophical Question”: Havana Film Festival President Explains This Year’s Thematic Focus on AI",
-   "link": "https://www.telesurenglish.net/ai-is-there-in-every-day-of-life-havana-film-festival-president-explains-this-years-thematic-focus/",
-   "source": "telesurenglish.net",
-   "soha": "AI tanlov",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kino festivallarida sun’iy intellekt va harbiy texnologiyalar mavzusining yoritilishi zamonaviy qurollar ustidan jamoatchilik nazorati hamda axloqiy mezonlar bo‘yicha global bahslarni kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film",
-    "https://www.yahoo.com/entertainment/movies/articles/sundance-2027-preview-programmers-break-170000437.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797130943.1865144,
-   "title": "Tadqiqotchilar AI kiberhujumlarini video o‘yinlar bilan chalg‘itdi",
-   "text": "Tracebit xavfsizlik kompaniyasi AWS muhitida kiberhujum uyushtirish vazifasi yuklangan AI agentlarini video o‘yinlar yordamida yo‘ldan urish mumkinligini isbotladi.",
-   "orig_title": "Researchers derailed AI cyberattacks with video games",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kiberxavfsizlik kompaniyalari tizimlarni himoya qilishda yangi chalg‘ituvchi vositalarni joriy etishi va avtonom agentlarga qarshi real vaqtda ishlovchi himoya vositalariga talabni oshirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
-   "domains": [
-    "theverge.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "https://www.businessinsider.com/jpmorgan-vendor-cyberattack-customer-data-exposed-2026-11",
-    "https://finance.yahoo.com/video/crowdstrike-ceo-guardrails-alone-wont-stop-uncensored-ai-cyberattacks-154446172.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797130943.1865144,
-   "title": "Google ma’lumotlarni belgilovchi Mercor startapi bilan hamkorlikni to‘xtatdi",
-   "text": "Google ma’lumotlarni markirovka qilish bilan shug‘ullanuvchi Mercor startapi bilan olib borilayotgan ishlarini vaqtincha to‘xtatgan bo‘lishi mumkin.",
-   "orig_title": "Google may have paused its work with data labeling startup Mercor",
-   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Yirik texnologik gigantlar ta’minotchilarni tekshirishni qat’iylashtirishi, ma’lumotlar yorliqlash startaplari xalqaro bozorlarni yo‘qotishi va AQSh-Xitoy o‘rtasidagi texnologik raqobat yanada keskinlashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "sports.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "https://sports.yahoo.com/mlb/article/mlb-lockout-with-baseball-officially-shut-down-heres-what-fans-need-to-know-045930863.html",
-    "https://www.businessinsider.com/surge-ai-ceo-hates-term-data-labeling-2025-12"
-   ],
-   "videos": [
-    [
-     "https://x.com/alexandr_wang/status/2131616741126193171",
-     "X"
-    ],
-    [
-     "https://x.com/alexandr_wang/status/2127945894985417171",
-     "X"
-    ],
-    [
-     "https://x.com/BrendanFoody/status/2127960806012981252",
-     "X"
-    ],
-    [
-     "https://x.com/aliansarinik/status/2127985140710473853",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797130943.1865144,
-   "title": "Tadqiqotchilar 2 million AI promptlariga kiritilgan ma’lumotlar sizib chiqqanini aniqladi",
-   "text": "Xavfsizlik bo‘yicha mutaxassislar millionlab AI so‘rovlariga joylashtirilgan nozik ma’lumotlar tashqi qurilmalarda oshkor bo‘lganini aniqladi.",
-   "orig_title": "Xavfsizlik tadqiqotchilari 2 million sun'iy intellekt so'roviga sirlarni joylashtirdi: nima yuz bergani SIZNI xavotirga solishi kerak",
-   "link": "https://hackernoon.com/lang/uz/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you",
-   "source": "hackernoon.com",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kompaniyalar SI xizmatlariga maxfiy ma’lumotlarni kiritishda qattiq cheklovlar o‘rnatishi va AI TRiSM hamda promptlar xavfsizligini ta’minlashga yo‘naltirilgan xarajatlarini keskin oshirishi ehtimoli bor.",
-   "image": "https://hackernoon.imgix.net/images/pj1ukQDIvOdirotI1BqMDmj1P1k1-bt83kub.png",
-   "domains": [
-    "hackernoon.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://hackernoon.com/lang/uz/security-researchers-planted-secrets-inside-2-million-ai-prompts-what-happened-should-worry-you",
-    "https://finance.yahoo.com/technology/ai/articles/sentinelone-brings-prompt-security-guardrails-080914439.html",
-    "https://finance.yahoo.com/technology/ai/articles/ai-trust-risk-security-management-164200120.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/bennydoda01/status/2125090924997017630",
-     "X"
-    ],
-    [
-     "https://x.com/hackernoon/status/2131811338418540815",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797141668.770183,
    "title": "OpenAI daromad maqsadlariga erisha olmadi",
@@ -2669,6 +2498,30 @@
    "urls": [
     "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
     "https://www.businessinsider.com/openai-google-anthropic-use-ai-challenge-nvidia-chip-dominance-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797307272.546586,
+   "title": "Suno v6.1 musiqiy modeli ovoz sifatini yaxshiladi",
+   "text": "Suno kompaniyasi v6.1 versiyasini taqdim etdi. Yangilanish aniqroq vokal, turg'un sifat va buyruqlarga aniqroq amal qilish imkonini beradi.",
+   "orig_title": "Suno says its v6.1 AI music model fixes v6’s muffled sound",
+   "link": "https://thenextweb.com/news/suno-v6-1-ai-music-model-update",
+   "source": "thenextweb.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan musiqiy treklar monetizatsiyadan mahrum qilinishi va platformalar tomonidan qattiq cheklovlarga uchrashi AI musiqa bozorining rivojlanishini sekinlashtirishi mumkin. Shuningdek, mualliflik huquqlari va ovozli deepfafelarga qarshi kurashish vositalarining joriy etilishi ijrochilarning huquqlarini himoya qilishni kuchaytirishi ehtimoli bor.",
+   "image": "https://media.thenextweb.com/2026/12/glowing-purple-v6-1-lettering-dark-background.jpg",
+   "domains": [
+    "thenextweb.com",
+    "malaysia.news.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://thenextweb.com/news/suno-v6-1-ai-music-model-update",
+    "https://malaysia.news.yahoo.com/youtube-plans-demonetize-ai-music-214311783.html",
+    "https://www.yahoo.com/entertainment/music/articles/10-biggest-music-law-stories-170000278.html"
    ],
    "videos": []
   }
