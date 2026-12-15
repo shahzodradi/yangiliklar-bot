@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/": 1796461368.5750353,
   "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875,
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": 1796468480.1262877,
   "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": 1796468480.1262877,
@@ -380,36 +379,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796979750.7849247,
-   "title": "Google Ads Asset Studio now supports human faces in AI-generated videos",
-   "soha": "AI video"
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "OpenAI says GPT-6.2 Astra built 3D protein maps in hours",
-   "soha": "AI"
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "Weekly Funding Roundup: AI Startups Raise US$1.18B; Exa Leads with US$500M Capital",
-   "soha": "AI"
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "soha": "AI"
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "soha": "AI"
-  },
-  {
-   "t": 1796979750.7849247,
-   "title": "The Open Data Behind Nemotron Models",
-   "soha": "AI"
-  },
   {
    "t": 1796983285.2959056,
    "title": "Uzbekistan Senate Approves Law on Proactive Legal Information",
@@ -1116,30 +1085,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797152529.4861097,
-   "title": "O‘zbekiston va Stenford sun’iy intellekt bo‘yicha mutaxassislar tayyorlaydi",
-   "text": "O‘zbekiston va Stenford universiteti sun’iy intellekt sohasida mutaxassislar tayyorlash bo‘yicha 2027-yilda birinchi pilot ta’lim dasturini ishlab chiqishga kelishib oldi.",
-   "orig_title": "Узбекистан и Стэнфорд обсудили подготовку специалистов в сфере ИИ",
-   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Dastur O‘zbekiston davlat va xususiy sektorida sun’iy intellekt hamda ma’lumotlar tahlili bo‘yicha malakali kadrlarni ko‘paytirishi va boshqaruv samaradorligini oshirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/af/f7/aff757a0-2bc7-412c-8cc9-5cbccc30d0f2/stanforduniver1312_20261213033340.webp",
-   "domains": [
-    "uzdaily.uz",
-    "bbc.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/",
-    "https://www.bbc.com/news/articles/ck20v51z3zlzo",
-    "https://uk.finance.yahoo.com/news/beeline-uzbekistan-invests-developing-local-090000212.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797156110.5376809,
    "title": "Google Nano Banana 3 modeli tasvirlarni tahrirlash imkonini beradi",
