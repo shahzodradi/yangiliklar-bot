@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/": 1796411255.7738044,
-  "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/": 1796411255.7738044,
   "https://rainnews.com/ai-song-contest-selects-2026-winner/": 1796439736.1141949,
   "https://cryptobriefing.com/alibaba-wan-4-black-falcon-higgsfield-arena/": 1796439736.1141949,
   "https://www.msn.com/en-us/technology/artificial-intelligence/youtube-plans-to-demonetize-ai-music-across-platform/ar-AA2iTjlG": 1796439736.1141949,
@@ -377,35 +375,16 @@
   "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/": 1797274966.5445957,
   "https://www.uzdaily.uz/en/uzbekistan-sets-out-plan-to-expand-ai-use-in-education/": 1797274966.5445957,
   "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/": 1797274966.5445957,
-  "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/": 1797274966.5445957
+  "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/": 1797274966.5445957,
+  "https://cryptobriefing.com/deepmind-video-models-in-context-learning/": 1797303686.250183,
+  "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/": 1797303686.250183,
+  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797303686.250183,
+  "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/": 1797303686.250183,
+  "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797303686.250183,
+  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797303686.250183
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796929582.9457648,
-   "title": "New updates to SynthID Detector",
-   "soha": "AI"
-  },
-  {
-   "t": 1796929582.9457648,
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "soha": "AI"
-  },
-  {
-   "t": 1796929582.9457648,
-   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "soha": "AI"
-  },
-  {
-   "t": 1796929582.9457648,
-   "title": "Investing in San Francisco",
-   "soha": "AI"
-  },
-  {
-   "t": 1796929582.9457648,
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "soha": "AI"
-  },
   {
    "t": 1796958162.247802,
    "title": "DOST-STII launches CineMilenia, a film festival on AI, truth, and identity",
@@ -1149,6 +1128,36 @@
   {
    "t": 1797274966.5445957,
    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "soha": "AI"
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Google DeepMind finds video models can learn visual tasks from a few prompt examples",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "soha": "AI"
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "soha": "AI"
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+   "soha": "AI"
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
    "soha": "AI"
   }
  ],
@@ -2523,6 +2532,143 @@
     "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
     "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
     "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Google DeepMind video modellari bir nechta namunadan o‘rganishini aniqladi",
+   "text": "DeepMind tadqiqotiga ko‘ra, video modellari qayta o‘qitilmasdan, promptdagi bir nechta namuna orqali vizual vazifalarni bajara oladi.",
+   "orig_title": "Google DeepMind finds video models can learn visual tasks from a few prompt examples",
+   "link": "https://cryptobriefing.com/deepmind-video-models-in-context-learning/",
+   "source": "cryptobriefing.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Videomodellarni qayta o‘qitmasdan bir nechta namunalar yordamida tez moslashtirish AI ishlab chiquvchilarining hisoblash xarajatlarini keskin kamaytirishi va yangi vizual funksiyalarni joriy etishni tezlashtirishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/14202107/library-google-deepmind-finds-video-models-can-learn-visual-task.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/deepmind-video-models-in-context-learning/",
+    "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+   ],
+   "videos": [
+    [
+     "https://x.com/rohanpaul_ai/status/2132645566119358579",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "OpenAI kompyuterni jonli video orqali boshqaruvchi Skydive vositasini chiqardi",
+   "text": "macOS ilovasiga qo‘shilgan Skydive tizimi alohida skrinshotlar o‘rniga ekranni jonli translatsiya tarzida kuzatib, kompyuterni tezkor boshqaradi.",
+   "orig_title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompyuterni ovoz orqali real vaqtda tez boshqarish imkoniyati foydalanuvchilarning ish unumdorligini oshirishi, biroq yuqori hisoblash xarajatlari sababli dastlab faqat qimmat obunachilar bilan cheklanishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Perplexity Nvidia ishtirokida 35 milliard dollar baho bilan investitsiya jalb qildi",
+   "text": "AI qidiruv tizimi Perplexity korporativ bozorga yo‘naltirilgan biznesini kengaytirib, 35 milliard dollarlik baholash bilan yangi sarmoya oldi.",
+   "orig_title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Katta mablag‘ va korporativ daromadlarning o‘sishi Perplexity pozitsiyasini mustahkamlab, AI qidiruv va agentlar bozorida Google hamda OpenAI kabi gigantlar bilan raqobatni kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "https://finance.yahoo.com/technology/ai/articles/perplexity-ceo-unveils-35b-valuation-173418867.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "OpenAI ChatGPT’ning alohida Work agent rejimini asosiy chatga birlashtirdi",
+   "text": "OpenAI alohida Work rejimini bekor qildi va murakkab agent vazifalarini to‘g‘ridan-to‘g‘ri oddiy suhbatlarga integratsiya qildi.",
+   "orig_title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Interfeysning soddalashishi va fikrlash darajasining avtomatik tanlanishi ChatGPT foydalanuvchilari uchun murakkab vazifalarni osonlashtiradi, ammo umumiy token chegarasi resurslarni tezroq tugatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+    "https://www.businessinsider.com/openai-chief-economist-studying-ai-impact-work-team-2026-8"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Apple iOS 27.3 yangilanishida Siri AI imkoniyatlarini kengaytirdi",
+   "text": "Apple iOS 27.3 tizimini chiqarib, unda Siri AI imkoniyatlarini hamda Safari, Health va Apple TV ilovalaridagi sun’iy intellekt funksiyalarini yangiladi.",
+   "orig_title": "Apple’s iOS 27.3 update expands Siri AI",
+   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Siri imkoniyatlarining kengayishi foydalanuvchilarga Apple ilovalarini ovoz orqali boshqarishni yengillashtiradi, biroq audio intellekt funksiyalarining kechikishi to‘liq AI integratsiyasini biroz sekinlashtirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
+   "domains": [
+    "theverge.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797303686.250183,
+   "title": "Kara AI chiplarini olmoslar bilan sovutish uchun 8,2 million dollar jalb qildi",
+   "text": "Kara startapi sun’iy intellekt chiplaridagi qizib ketish muammosini laboratoriyada o‘stirilgan olmoslar yordamida hal qilish uchun 8,2 million dollar oldi.",
+   "orig_title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Laboratoriya olmoslari bilan sovutish texnologiyasi muvaffaqiyatli tatbiq etilsa, ma’lumotlar markazlarining energiya sarfini tejab, yuqori unumdor AI chiplarining qizib ketish muammosini hal qilishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "https://www.businessinsider.com/openai-google-anthropic-use-ai-challenge-nvidia-chip-dominance-2026-11"
    ],
    "videos": []
   }
