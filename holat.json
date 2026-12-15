@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875,
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": 1796468480.1262877,
   "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": 1796468480.1262877,
   "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": 1796468480.1262877,
@@ -375,25 +374,15 @@
   "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/": 1797321671.9406507,
   "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913": 1797321671.9406507,
   "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/": 1797321671.9406507,
-  "https://mashable.com/tech/openai-releases-gpt-6-3-astra": 1797321671.9406507
+  "https://mashable.com/tech/openai-releases-gpt-6-3-astra": 1797321671.9406507,
+  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": 1797329018.6562011,
+  "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": 1797329018.6562011,
+  "https://openai.com/index/is-insurance-the-answer": 1797329018.6562011,
+  "https://openai.com/index/preserving-human-understanding": 1797329018.6562011,
+  "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/": 1797329018.6562011
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796983285.2959056,
-   "title": "Uzbekistan Senate Approves Law on Proactive Legal Information",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1796983285.2959056,
-   "title": "Reddit is tearing Google’s new AI image generator apart — so I put it to the test against ChatGPT",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1796983285.2959056,
-   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-   "soha": "AI"
-  },
   {
    "t": 1796986971.814992,
    "title": "Greek-Turkish Hackathon Awards €35,000 to Three AI Startups",
@@ -1078,6 +1067,31 @@
    "t": 1797321671.9406507,
    "title": "OpenAI releases GPT-6.3 Astra",
    "soha": "AI"
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "soha": "AI"
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "soha": "AI"
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Is insurance the answer?",
+   "soha": "AI"
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Preserving human understanding in the age of superintelligence",
+   "soha": "AI"
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1085,35 +1099,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797156110.5376809,
-   "title": "Google Nano Banana 3 modeli tasvirlarni tahrirlash imkonini beradi",
-   "text": "Google Nano Banana 3 Layer API yordamida yaratilgan elementlarni tahrirlash va tasvirlarni qatlamlarga bo'lish imkonini taqdim etdi.",
-   "orig_title": "New Google Nano Banana 3 Makes Finished AI Artwork Editable",
-   "link": "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/",
-   "source": "geeky-gadgets.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Professional tasvirlarni tahrirlash bozorida raqobat kuchayishi va foydalanuvchilar Photoshop yoki Canva kabi dasturlarsiz ham sun'iy intellekt yordamida qatlamlar va matnlarni bevosita o'zgartirish imkoniyatiga ega bo'lishi mumkin.",
-   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/google-nano-banana-3-layer-api.jpg",
-   "domains": [
-    "geeky-gadgets.com",
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/",
-    "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=8hFG7TYoEl4",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1797159749.8447793,
    "title": "Higgsfield AI asosidagi yangi ilova bir kunda 23 000 dollar ishladi",
@@ -2708,6 +2693,121 @@
    "urls": [
     "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
     "https://finance.yahoo.com/technology/ai/articles/openai-astra-6-3-off-053754725.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Oracle AI infratuzilmasini moliyalashtirishni 2030 yilgacha ta'minladi",
+   "text": "Oracle kompaniyasi AI infratuzilmasini kengaytirish uchun 2030 yilgacha to'liq moliyalashtirilganini ma'lum qildi.",
+   "orig_title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Oracle'ning ulkan investitsiya majburiyatlari va qarzlari uzoq muddatda uning moliyaviy barqarorligiga xavf tug‘dirishi, sun’iy intellekt infratuzilmasiga bo‘lgan talab pasaysa, kompaniya foydasini keskin qisqartirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "https://finance.yahoo.com/technology/ai/articles/oracle-thumbs-nose-ai-bears-004647914.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/Oracle/status/2123884437045760420",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Apple Siri Recap va Live Rewind funksiyalarini keyinga surdi",
+   "text": "Apple kompaniyasi Audio Intelligence funksiyalarini takomillashtirish maqsadida Siri Recap va Live Rewind yangiliklarini keyingi dasturiy ta'minot yangilanishiga qoldirdi.",
+   "orig_title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Maxfiylik va funksiyalarni sayqallash bilan bog‘liq kechikishlar tufayli foydalanuvchilar to‘liq sun’iy intellekt imkoniyatlaridan kechroq bahramand bo‘ladi, bu esa Apple'ning raqobatchilardan ortda qolish xavfini oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Frontier AI agentlari xavfsizligini sug'urta orqali baholash",
+   "text": "Tadqiqotchi Dean Ball tadqiqot laboratoriyalarida sun'iy intellekt agentlari ustidan nazoratni yo'qotish xavfini sug'urta kompaniyalari qanday baholashi mumkinligini ko'rib chiqdi.",
+   "orig_title": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Banklarning moliyaviy xatarlardan o‘zini himoyalashi oqibatida AI agentlari tomonidan yo‘l qo‘yilgan xatolar va moliyaviy yo‘qotishlar uchun butun javobgarlik foydalanuvchilarning o‘z zimmasiga yuklatilishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://openai.com/index/is-insurance-the-answer",
+    "https://www.businessinsider.com/bank-liable-ai-agents-mistakes-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "OpenAI superintellekt davrida inson nazoratini saqlab qolish rejasini e'lon qildi",
+   "text": "OpenAI sun'iy intellekt tadqiqotlarini inson boshqaruvi ostida saqlash va to'liq rekursiv o'z-o'zini yaxshilashga intilmaslik rejalarini bayon etdi.",
+   "orig_title": "Preserving human understanding in the age of superintelligence",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Superintellekt ustidan inson nazoratining zaiflashishi muhim qarorlarning to‘liq sun’iy intellektga bog‘lanib qolishiga va xavfsizlik hamda boshqaruvda jiddiy inqirozlarga olib kelishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/preserving-human-understanding",
+    "https://www.yahoo.com/news/politics/articles/trumps-superintelligence-rebrand-causes-confusion-092000076.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797329018.6562011,
+   "title": "Videoo'yin tuzoqlari avtonom AI xakerlarini sekinlashtirishi mumkin",
+   "text": "Raqamli vaqt tuzoqlari avtonom sun'iy intellekt xakerlarini biroz ortda qoldirishi mumkin, ammo yangi modellar bu to'siqlarni chetlab o'tish yo'llarini topmoqda.",
+   "orig_title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+   "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Yangi avlod AI xakerlik modellari tuzoqlarni tezda chetlab o‘ta boshlagani sababli, kiberhujumlar davomiyligi qisqarishi va tashkilotlar uchun kiberxavfsizlik xarajatlari sezilarli darajada oshishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2025/05/gameboy_retro_vibes_neural_Network.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+    "https://www.yahoo.com/news/us/articles/ai-tool-helped-hackers-breach-175436720.html"
    ],
    "videos": []
   }
