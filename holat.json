@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/": 1796479268.581986,
   "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/": 1796483215.1699376,
   "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/": 1796483215.1699376,
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": 1796483215.1699376,
@@ -386,13 +385,8 @@
   "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": 1797340100.829137,
   "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": 1797340100.829137
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
-  {
-   "t": 1796997717.556149,
-   "title": "Pakistanis Can Now Use Google’s Best AI Image Generator for Free",
-   "soha": "AI rasm"
-  },
   {
    "t": 1797001390.4956772,
    "title": "Higgsfield is nearing a $15 billion valuation. Its next bet isn’t just on video",
@@ -1074,28 +1068,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797170477.7637818,
-   "title": "OpenAI takdim etgan GPT-6.3 Astra modeli",
-   "text": "OpenAI audio va videoni to'g'ridan-to'g'ri qayta ishlaydigan yangi GPT-6.3 Astra modelini ishga tushirdi va API narxlarini avvalgi versiya darajasida saqlab qoldi.",
-   "orig_title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
-   "link": "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version",
-   "source": "seekingalpha.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yangi sun'iy intellekt modeli korporativ bozorda raqobatni yanada kuchaytirishi va yaqinlashib kelayotgan IPO oldidan kompaniya pozitsiyasini mustahkamlashi mumkin. Shuningdek, video va audioni to'g'ridan-to'g'ri qayta ishlash imkoniyati tahlil xarajatlarini kamaytirib, foydalanuvchilar uchun kundalik ish jarayonlarini tezlashtirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "cnbc.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-   ],
-   "videos": []
-  },
   {
    "t": 1797174207.1325731,
    "title": "“Sweet Marby” AI filmi Accolade kinotanlovida g‘olib bo‘ldi",
