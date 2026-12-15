@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH": 1796454200.557236,
-  "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
-  "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236,
   "https://www.pravda.ru/news/world/2454061-uzbekistan-ai-procurement/": 1796461368.5750353,
   "https://www.ridus.ru/prezident-uzbekistana-mirzieev-zapustil-proekt-ii-razvitiya-yazyka-1007129.html": 1796464863.285875,
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": 1796468480.1262877,
@@ -374,7 +371,12 @@
   "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797314483.550588,
   "https://openai.com/index/meet-skydive": 1797314483.550588,
   "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/": 1797314483.550588,
-  "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/": 1797318156.2483506
+  "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/": 1797318156.2483506,
+  "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/": 1797321671.9406507,
+  "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/": 1797321671.9406507,
+  "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913": 1797321671.9406507,
+  "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/": 1797321671.9406507,
+  "https://mashable.com/tech/openai-releases-gpt-6-3-astra": 1797321671.9406507
  },
  "fails": 0,
  "sent": [
@@ -1082,6 +1084,31 @@
    "t": 1797318156.2483506,
    "title": "Google Cloud quotas page lists unreleased Lyria 4 and Gemini Decision 2 models",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Исследование: 69% технологических компаний Центральной Азии используют ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Sunʼiy intellekt yirik banklar faoliyatini falaj qilişi mumkin",
+   "soha": "AI"
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Figma adds OpenAI’s GPT-6.3 Astra to its Make design tool",
+   "soha": "AI"
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "OpenAI releases GPT-6.3 Astra",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2614,6 +2641,130 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Kanon foto tanlovi g'olibi sun'iy intellekt bo'yicha ayblovlarga duch keldi",
+   "text": "Yaponiyadagi foto tanlovda mukofot olgan oilaviy surat sun'iy intellekt yordamida yaratilgani haqida munozaralar kelib chiqdi va Canon uni himoya qildi.",
+   "orig_title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations",
+   "link": "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/",
+   "source": "petapixel.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli san’at va fotosuratlar tanlovlarida asarlarning sun’iy intellekt yordamida yaratilgani haqidagi asossiz ayblovlar ko‘payishi, tashkilotchilarni har bir ish bo‘yicha asl RAW ma’lumotlarini talab qilishga majbur qilishi mumkin.",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Canon-Photo-Contest-Winner-AI-Accusation.jpg",
+   "domains": [
+    "petapixel.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/",
+    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/kuromakisuke/status/2129017271888859602",
+     "X"
+    ],
+    [
+     "https://x.com/drunkenAndo/status/2129272460000538648",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Markaziy Osiyodagi texnologik kompaniyalarning 69 foizi sun'iy intellektdan foydalanmoqda",
+   "text": "Servercore tadqiqotiga ko'ra, kompaniyalarning 86,3 foizi sun'iy intellekt hisobiga ish jarayonlari tezlashganini qayd etgan, biroq xavfsizlik va infratuzilma muammolari to'sqinlik qilmoqda.",
+   "orig_title": "Исследование: 69% технологических компаний Центральной Азии используют ИИ",
+   "link": "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Markaziy Osiyoda sun’iy intellekt texnologiyalarining jadal joriy etilishi axborot xavfsizligi va malakali kadrlar yetishmasligi muammolarini kuchaytirib, gibrid infratuzilmalarga talabni oshirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/aa/cd/aacd560b-1cc4-448b-be65-a610aba62c0b/servercore_20261202174811.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/",
+    "https://finance.yahoo.com/technology/ai/articles/kraneshares-launches-asia-ai-technology-130000453.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Sun'iy intellekt yirik banklar faoliyatini falaj qilishi mumkin",
+   "text": "Nobel mukofoti laureati Jeffri Hinton yaqin kelajakda sun'iy intellekt yordamida dunyoning eng yirik moliya muassasalari faoliyati o'zgarishini bildirdi.",
+   "orig_title": "Sunʼiy intellekt yirik banklar faoliyatini falaj qilişi mumkin",
+   "link": "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913",
+   "source": "kun.uz",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt asosidagi murakkab kiberhujumlarning ortishi yirik banklar faoliyatini falaj qilib, an’anaviy shifrlash va xavfsizlik tizimlarini jiddiy sinchkovlik ostida qoldirishi mumkin.",
+   "image": "https://storage.kun.uz/source/1/Ij8tNY8krEE4iiFOamLCOZKd8Gqx56Cr.webp",
+   "domains": [
+    "kun.uz",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913",
+    "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "Figma dizayn vositasiga GPT-6.3 Astra qo'shildi",
+   "text": "Figma o'zining Make dizayn vositasiga OpenAI tomonidan yaratilgan GPT-6.3 Astra modelini qo'shdi va bu dizaynerlarga tasvirlar hamda tartiblar bilan ishlashda yordam beradi.",
+   "orig_title": "Figma adds OpenAI’s GPT-6.3 Astra to its Make design tool",
+   "link": "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/",
+   "source": "cryptobriefing.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Dizayn vositalariga ilg‘or sun’iy intellekt modellarining tezkorlik bilan integratsiya qilinishi veb-sayt va interfeys yaratish jarayonlarini sezilarli darajada tezlashtirishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/14182232/library-figma-adds-openai-s-gpt-6-3-astra-to-its-make-design-too.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/",
+    "https://finance.yahoo.com/news/openai-shelves-ai-model-internal-223403113.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/figma/status/2132604959883767880",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797321671.9406507,
+   "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
+   "text": "GPT-6.3 Astra modeli ChatGPT va Codex foydalanuvchilari uchun foydalanishga topshirildi, shuningdek API narxlari saqlanib qoldi.",
+   "orig_title": "OpenAI releases GPT-6.3 Astra",
+   "link": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+   "source": "mashable.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Arzonroq va takomillashgan yangi sun’iy intellekt modellarining bozorga chiqishi raqobatni keskinlashtirib, yetakchi kompaniyalarning aksiyalar narxi va daromadlariga ta’sir ko‘rsatishi mumkin.",
+   "image": "https://helios-i.mashable.com/imagery/articles/0538KAo8AMRwArhw89V0so8/hero-image.fill.size_1200x675.v1797101027.jpg",
+   "domains": [
+    "mashable.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+    "https://finance.yahoo.com/technology/ai/articles/openai-astra-6-3-off-053754725.html"
+   ],
+   "videos": []
   }
  ]
 }
