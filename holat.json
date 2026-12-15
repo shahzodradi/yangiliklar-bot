@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": 1796450481.4891412,
   "https://www.msn.com/en-us/entertainment/music/how-light-box-explores-suno-and-the-wrenching-dilemma-of-ai-music/ar-AA2iSDYH": 1796454200.557236,
   "https://www.techrepublic.com/article/news-openai-grok-build-gpt-6-deal-pricing/": 1796454200.557236,
   "https://openai.com/index/expanding-ai-access-california-government": 1796454200.557236,
@@ -371,15 +370,13 @@
   "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797303686.250183,
   "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797303686.250183,
   "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797307272.546586,
-  "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": 1797311175.3143764
+  "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": 1797311175.3143764,
+  "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797314483.550588,
+  "https://openai.com/index/meet-skydive": 1797314483.550588,
+  "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/": 1797314483.550588
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796968870.9894853,
-   "title": "Uzbekistan plans to integrate artificial intelligence into educational curricula",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1796972522.0235684,
    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
@@ -1084,6 +1081,21 @@
    "t": 1797311175.3143764,
    "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
    "soha": "AI video"
+  },
+  {
+   "t": 1797314483.550588,
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "soha": "AI"
+  },
+  {
+   "t": 1797314483.550588,
+   "title": "Meet Skydive",
+   "soha": "AI"
+  },
+  {
+   "t": 1797314483.550588,
+   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1091,37 +1103,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797141668.770183,
-   "title": "OpenAI daromad maqsadlariga erisha olmadi",
-   "text": "OpenAI kompaniyasi noyabr oyida rejalashtirilgan aksariyat daromad ko'rsatkichlariga erisha olmagani ma'lum bo'ldi.",
-   "orig_title": "OpenAI reportedly sees major revenue slowdown",
-   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Dan Niles",
-     "lavozim": "Satori Fund portfolio manager va texnologiya investori",
-     "fikr": "OpenAI daromad rejasidan 20 foizga ortda qolishi va o'sishning to'xtashi asosiy muammo bo'lib, investorlar Nvidia yangiliklaridan ko'ra sun'iy intellektga bo'lgan real talabdan ko'proq tashvishlanishlari kerak.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dan-niles-openai-missing-revenue-133259793.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "OpenAI kompaniyasining daromadlari sekinlashishi va rejalardan ortda qolishi unga bog'liq bo'lgan Microsoft, Oracle va AMD kabi yirik hamkorlarning kelgusidagi o'sishiga xavf tug'dirishi mumkin. Shuningdek, ushbu holat sun'iy intellekt infratuzilmasiga talab pasayishidan xavotir bildirgan chip ishlab chiqaruvchilar va uskunalar yetkazib beruvchi kompaniyalar aksiyalari narxining tushishiga olib kelishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "https://finance.yahoo.com/technology/ai/articles/dan-niles-openai-missing-revenue-133259793.html",
-    "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797152529.4861097,
    "title": "O‘zbekiston va Stenford sun’iy intellekt bo‘yicha mutaxassislar tayyorlaydi",
@@ -2523,6 +2504,100 @@
     "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
     "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html",
     "https://www.theverge.com/news/834905/runway-ai-text-video-generator-launch"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797314483.550588,
+   "title": "OpenAI’s Skydive orqali kompyuterni ovoz bilan boshqaring",
+   "text": "OpenAI o'z modellari orqali to'g'ridan-to'g'ri ovoz yordamida kompyuterni boshqarish imkonini beruvchi Skydive funksiyasini taqdim etdi.",
+   "orig_title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yuqori hisoblash quvvatini talab qilishi va qimmatga tushishi sababli ushbu imkoniyat dastlab cheklangan hajmda foydalanuvchilarga yetib borishi mumkin. Shuningdek, ilg'or funksiyalarning tezkor joriy etilishi bozor raqobatini kuchaytirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=suIHOhNhgao",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797314483.550588,
+   "title": "ChatGPT Mac kompyuterlarini real vaqtda boshqarishi mumkin",
+   "text": "Skydive ChatGPT'ga Mac kompyuterini real vaqtda ko'rish va boshqarish imkonini beradi. Unga yozma yoki ovozli ko'rsatmalar berib ishlashni yo'naltirish mumkin.",
+   "orig_title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Shaxsiy yordamchi mahsulotlarining rivojlanishi foydalanuvchilarning kundalik vazifalarini bajarish jarayonini tubdan o'zgartirishi va kompaniyaning sun'iy intellekt bozoridagi yetakchiligini mustahkamlashi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://openai.com/index/meet-skydive",
+    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
+    "https://www.wired.com/story/model-behavior-interview-with-openai-codex-lead-tibo-sottiaux/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=suIHOhNhgao",
+     "YouTube"
+    ],
+    [
+     "https://vimeo.com/1255049710",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1254654048",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1255220650",
+     "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1797314483.550588,
+   "title": "Meta maxfiy AI kitob loyihasi uchun skanerlarni sotib oldi",
+   "text": "Meta STEM darsliklariga qaratilgan maxfiy AI kitob loyihasi uchun dunyodagi barcha skanerlar zaxirasini qisqa muddatga sotib oldi.",
+   "orig_title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+   "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kitoblarni ommaviy ravishda raqamlashtirish va yo'q qilish amaliyoti ikkilamchi kitob bozorida narxlar hamda noyob nashrlar taqdiriga ta'sir ko'rsatishi mumkin. Shuningdek, mualliflik huquqi bo'yicha sud jarayonlari boshqa texnologiya kompaniyalarining ma'lumot yig'ish strategiyasini o'zgartirishiga olib kelishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/meta_logo-2.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+    "https://finance.yahoo.com/technology/ai/articles/ai-book-burning-companies-destroying-163825061.html",
+    "https://www.wired.com/story/meta-pushes-its-new-ai-agent-on-employees-but-eases-off-on-tokenmaxxing/"
    ],
    "videos": []
   }
