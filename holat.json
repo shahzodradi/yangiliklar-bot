@@ -373,30 +373,11 @@
   "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": 1797311175.3143764,
   "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797314483.550588,
   "https://openai.com/index/meet-skydive": 1797314483.550588,
-  "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/": 1797314483.550588
+  "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/": 1797314483.550588,
+  "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/": 1797318156.2483506
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1796972522.0235684,
-   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-   "soha": "AI"
-  },
-  {
-   "t": 1796972522.0235684,
-   "title": "Meet the man who designed Anthropic’s wild corporate structure",
-   "soha": "AI"
-  },
-  {
-   "t": 1796972522.0235684,
-   "title": "I wore Google’s trendy new AI glasses for a week",
-   "soha": "AI"
-  },
-  {
-   "t": 1796972522.0235684,
-   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "soha": "AI rasm"
-  },
   {
    "t": 1796979750.7849247,
    "title": "Google Ads Asset Studio now supports human faces in AI-generated videos",
@@ -1096,6 +1077,11 @@
    "t": 1797314483.550588,
    "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
    "soha": "AI"
+  },
+  {
+   "t": 1797318156.2483506,
+   "title": "Google Cloud quotas page lists unreleased Lyria 4 and Gemini Decision 2 models",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -2600,6 +2586,34 @@
     "https://www.wired.com/story/meta-pushes-its-new-ai-agent-on-employees-but-eases-off-on-tokenmaxxing/"
    ],
    "videos": []
+  },
+  {
+   "t": 1797318156.2483506,
+   "title": "Google Cloud kvotalar sahifasida Lyria 4 va Gemini Decision 2 modellari paydo bo'ldi",
+   "text": "Google Cloud kvotalar sahifasida hali chiqarilmagan Lyria 4 musiqa modeli va Gemini Decision 2 modellarining paydo bo'lishi yangi yangilanishlardan darak beradi.",
+   "orig_title": "Google Cloud quotas page lists unreleased Lyria 4 and Gemini Decision 2 models",
+   "link": "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/",
+   "source": "cryptobriefing.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Google yangi Lyria 4 va Gemini Decision 2 modellarini rasman taqdim etishi hamda ularning narxlari va chiqarilish sanasini e'lon qilishi mumkin. Bu yangi sun'iy intellekt vositalari musiqa yaratish va ma'lumotlarni tahlil qilish bozorida raqobatni yanada kuchaytirishi ehtimoli bor.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/15012741/library-google-cloud-quotas-page-lists-unreleased-lyria-4-and-ge.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/",
+    "https://finance.yahoo.com/quote/CLOU/",
+    "https://finance.yahoo.com/quote/GGLL/"
+   ],
+   "videos": [
+    [
+     "https://x.com/testingcatalog/status/2132723129315168457",
+     "X"
+    ]
+   ]
   }
  ]
 }
