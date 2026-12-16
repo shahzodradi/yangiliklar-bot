@@ -433,30 +433,13 @@
   "https://www.therundown.ai/news/black-forest-labs-acquires-mimic-robotics": 1797429761.4297645,
   "https://finance.yahoo.com/media-advertising/articles/oscar-qualifying-ssff-asia-2027-133800051.html": 1797433734.9559972,
   "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797433734.9559972,
-  "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972
+  "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972,
+  "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html": 1797440758.1477764,
+  "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": 1797440758.1477764,
+  "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH": 1797440758.1477764
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
-  {
-   "t": 1797095132.5903587,
-   "title": "AI music platform Suno will let creators show badges to flaunt the human input",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797095132.5903587,
-   "title": "Dreamina Adds Seedream 5.5 to Its Web Image Generator",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797095132.5903587,
-   "title": "Hue.AI Launches a New Creative Studio Built Around Competing AI Models",
-   "soha": "AI"
-  },
-  {
-   "t": 1797095132.5903587,
-   "title": "Suno Reinvents Music: What’s Next?",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797098493.5320642,
    "title": "Samsung and Uzbekistan launch AI training programme for youth",
@@ -1251,6 +1234,21 @@
    "t": 1797433734.9559972,
    "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
    "soha": "AI"
+  },
+  {
+   "t": 1797440758.1477764,
+   "title": "No Camera, No Editing: Remipop Launches AI Video Generator and Opens Its First Christmas Challenge",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797440758.1477764,
+   "title": "Seedance now makes 75% of studios’ AI video on Magnific, data chief says",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797440758.1477764,
+   "title": "Google launches Lyria 4 AI music model with five-minute song generation and multilingual vocals",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -3894,6 +3892,75 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797440758.1477764,
+   "title": "Remipop launches AI video generator and Christmas challenge",
+   "text": "Remipop released a new AI video tool converting photos into short clips alongside a Christmas challenge offering gift cards up to $150.",
+   "orig_title": "No Camera, No Editing: Remipop Launches AI Video Generator and Opens Its First Christmas Challenge",
+   "link": "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Foydalanuvchilar maxsus montaj dasturlarisisiz sifatli video yaratish imkoniga ega bo‘ladi, bu esa mustaqil kontent yaratuvchilar orasida video ishlab chiqarish xarajatlarini pasaytirishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/2996c355eb0e7cb7c282ab365de5e5bc3534cf678541bf675765acc7a761c147/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2F7856b6005a7884209f3c56d71c0e4fcb.png_up.jpg",
+   "domains": [
+    "finance.yahoo.com",
+    "yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html",
+    "https://www.yahoo.com/news/world/articles/crack-british-spy-agency-christmas-145528626.html",
+    "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797440758.1477764,
+   "title": "Seedance generates 75 percent of studio AI video on Magnific",
+   "text": "Mario Lopez noted that Seedance drives the majority of studio AI video creation on Magnific while utilizing higher credit consumption compared to Kling.",
+   "orig_title": "Seedance now makes 75% of studios’ AI video on Magnific, data chief says",
+   "link": "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez",
+   "source": "thenextweb.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kino va televideniye studiyalarida video ishlab chiqarishda Osiyo modellarining ustunligi kuchayib, g‘arbiy sun’iy intellekt ishlab chiquvchilari uchun jiddiy raqobat paydo bo‘lishi mumkin.",
+   "image": "https://media.thenextweb.com/2026/12/mario-lopez-magnific-chief-data-officer-landscape.jpg",
+   "domains": [
+    "thenextweb.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez",
+    "https://www.yahoo.com/entertainment/movies/articles/holiday-movie-filmed-wny-stars-040304857.html",
+    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jennifer-lopez-manager-claps-back-055211545.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797440758.1477764,
+   "title": "Google launches Lyria 4 with long song generation",
+   "text": "Google released Lyria 4 supporting five-minute songs, multilingual vocals, audio uploads, and section-by-section editing capabilities.",
+   "orig_title": "Google launches Lyria 4 AI music model with five-minute song generation and multilingual vocals",
+   "link": "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Matnlarda yangilikka aloqador ma’lumot berilmagan, biroq to‘liq musiqalarni tez yaratish imkoniyati musiqa sanoati va mualliflik huquqi bozorida jiddiy munozaralarni kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "ca.news.yahoo.com",
+    "sg.style.yahoo.com"
+   ],
+   "urls": [
+    "https://ca.news.yahoo.com/65-most-memorable-moments-pop-163737194.html",
+    "https://sg.style.yahoo.com/millennials-share-theyre-grateful-everything-001601025.html"
+   ],
+   "videos": []
   }
  ]
 }
