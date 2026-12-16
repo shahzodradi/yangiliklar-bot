@@ -409,15 +409,16 @@
   "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/": 1797404629.5741596,
   "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797404629.5741596,
   "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi/": 1797404629.5741596,
-  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": 1797404629.5741596
+  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": 1797404629.5741596,
+  "https://www.msn.com/en-in/news/other/canva-dream-lab-gets-ai-makeover-create-videos-images-and-music-in-one-place/ar-AA2jEwkZ": 1797408082.8224096,
+  "https://www.msn.com/en-us/news/other/musician-is-suing-the-riaa-a2im-suno-youtube-and-others/ar-AA2jDUL1": 1797408082.8224096,
+  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": 1797408082.8224096,
+  "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/": 1797408082.8224096,
+  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": 1797408082.8224096,
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": 1797408082.8224096
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797062460.592554,
-   "title": "Узбекистан на карте мирового ИИ: новое исследование MIT показывает масштаб технологического ...",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797069694.0649648,
    "title": "Best AI Video Generators With Sound: Dialogue, Effects and Music",
@@ -1121,6 +1122,36 @@
   {
    "t": 1797404629.5741596,
    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "soha": "AI"
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Canva Dream Lab gets AI makeover: Create videos, images and music in one place",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Musician is suing the RIAA, A2IM, Suno, YouTube, and others",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "soha": "AI"
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+   "soha": "AI"
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "How Gemini 4 is helping scientists accelerate their research",
    "soha": "AI"
   }
  ],
@@ -3366,6 +3397,169 @@
     "https://finance.yahoo.com/technology/ai/articles/allstate-finally-admits-massive-tech-234841886.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Canva Dream Lab yangi sun'iy intellekt vositalari bilan yangilandi",
+   "text": "Canva Dream Lab platformasi yangilanib, foydalanuvchilarga bitta ish maydonida tasvir, video va musiqa yaratish imkonini beruvchi 15 dan ortiq sun'iy intellekt funksiyalarini taqdim etdi.",
+   "orig_title": "Canva Dream Lab gets AI makeover: Create videos, images and music in one place",
+   "link": "https://www.msn.com/en-in/news/other/canva-dream-lab-gets-ai-makeover-create-videos-images-and-music-in-one-place/ar-AA2jEwkZ",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "To‘liq sun'iy intellekt tomonidan yaratilgan musiqalarning striming to'lovlaridan chetlashtirilishi mualliflik huquqi va artistlarning daromadlarini himoya qilishga xizmat qilishi mumkin. Bu kabi qat'iy cheklovlar kelgusida musiqa sanoatida sun'iy intellekt kontentiga nisbatan raqobat muhitini o'zgartirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Musiqachi Suno va boshqa tashkilotlarga qarshi sudga murojaat qildi",
+   "text": "Songwriter Mark Grissom RIAA, striming gigantlari va Suno kompaniyasini sun'iy intellekt yordamida yaratilgan musiqalarni cheklash va taqiqlash bo'yicha til biriktirganlikda ayblab sudga berdi.",
+   "orig_title": "Musician is suing the RIAA, A2IM, Suno, YouTube, and others",
+   "link": "https://www.msn.com/en-us/news/other/musician-is-suing-the-riaa-a2im-suno-youtube-and-others/ar-AA2jDUL1",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalarining xavfsizlik cheklovlarisiz ishga tushirilishi kompaniyalarga nisbatan yirik sud jarayonlari va moliyaviy jarimalarga olib kelishi mumkin. Bu holat kelgusida texnologiya gigantlarining iste'molchilar xavfsizligi va qonunchilik talablariga jiddiyroq yondashishini taqozo etishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/mexico-ag-sues-musk-companies-045900053.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Meta Muse ilovasini Hindistonda taqdim etdi",
+   "text": "Meta WhatsApp'dagi Instinct ilovasidan so'ng o'zining Muse ilovasini Hindiston bozoriga chiqardi, u dastlab faqat iOS qurilmalarida ishlaydi.",
+   "orig_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining bozorga faol kirib kelishi va tezkor yuklab olishlar ko'rsatkichi kompaniyaning aksiyalari va bozor qiymatining o'sishiga turtki bo'lishi mumkin. Shu bilan birga, uchinchi tomon startaplarining cheklanishi xabardorlik va raqobat muhitiga o'z ta'sirini ko'rsatishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "https://finance.yahoo.com/technology/ai/articles/meta-muse-overtakes-chatgpt-1-103903374.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/purvaasays/status/2131634308708213074",
+     "X"
+    ],
+    [
+     "https://x.com/prvkhvr/status/2131283303017947202",
+     "X"
+    ],
+    [
+     "https://x.com/kushgrwl/status/2131598160925712725",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Zavodlarda ishchilar harakatini kuzatuvchi sun'iy intellekt tizimlari joriy etilmoqda",
+   "text": "Squint kabi sun'iy intellekt startaplari tajribali ishchilarning harakatlarini kamerada kuzatib, ishlab chiqarish jarayonlarini yaxshilash va mahsulot unumdorligini oshirish uchun interaktiv o'quv qo'llanmalarini yaratmoqda.",
+   "orig_title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+   "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Willy Shih",
+     "lavozim": "professor",
+     "fikr": "Even Kodak, once a photography giant, often relied on the instincts of individual specialists.",
+     "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Ishlab chiqarish jarayonlarini sun'iy intellekt yordamida kuzatish va raqamlashtirish zavodlarda unumdorlikning sezilarli darajada oshishiga olib kelishi mumkin. Biroq bu holat ishchilar o'rtasida ish o'rinlarini yo'qotish xavotirlarini keltirib chiqarishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_training_at_factory-scaled.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+    "https://www.yahoo.com/news/articles/rebecca-ruppert-maryland-woman-accused-213448172.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "2026 yilda sun'iy intellekt yordamida yaratilgan ko'plab ko'ngilochar loyihalar namoyish etildi",
+   "text": "O'tgan yili turli studiyalar va texnologiya kompaniyalari tomoshabinlarga generativ sun'iy intellekt imkoniyatlarini namoyish etuvchi bir qator yangi film va seriallarni taqdim etdi.",
+   "orig_title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "source": "The Verge AI",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kino va ko'ngilochar sanoatda sun'iy intellekt texnologiyalarining tatbiq etilishi ijodkorlar tomonidan qarshiliklarga uchrab, ba'zi loyihalarning kutilgan natijani bermasligiga olib kelishi mumkin. Shunga qaramay, studiyalar ijodiy jarayonlarni tezlashtirish va xarajatlarni kamaytirish maqsadida texnologiyadan foydalanishga urinishda davom etishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "https://www.yahoo.com/entertainment/movies/articles/biggest-ai-stories-hollywood-2026-194513725.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=eCk5VFKKz08",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=sV52AUVGc6I",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797408082.8224096,
+   "title": "Gemini 4 ilmiy tadqiqotlarni tezlashtirishga yordam bermoqda",
+   "text": "Google sun'iy intellekti olimlarga murakkab ma'lumotlarni tahlil qilish va tadqiqot jarayonlarini tezlashtirishda yangi imkoniyatlarni taqdim etmoqda.",
+   "orig_title": "How Gemini 4 is helping scientists accelerate their research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ilmiy tadqiqotlarda sun'iy intellekt agentlaridan foydalanish murakkab hisob-kitoblar va simulyatsiyalarning bajarilish vaqtini haftalardan kunlarga qisqartirishi mumkin. Bu holat tibbiyot, kvant fizikasi va biologiya yo'nalishlarida yangi kashfiyotlarning tezroq yuzaga kelishini ta'minlashi ehtimoli bor.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+   "domains": [
+    "blog.google",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
