@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/": 1796547847.8762934,
-  "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796547847.8762934,
-  "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/": 1796551266.2880359,
-  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/": 1796551266.2880359,
-  "https://www.i-scoop.eu/flux-3-1-image/": 1796551266.2880359,
   "https://www.msn.com/en-sg/entertainment/streaming-movies-and-tv/new-ai-animation-contest-launching-in-january-offers-10-000-prize-and-viu-streaming-debut/ar-AA2iGa2u": 1796555144.8429873,
   "https://pravdareport.com/news/world/175785-uzbekistan-ai-education-reform/": 1796558504.175552,
   "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/": 1796558504.175552,
@@ -421,7 +416,9 @@
   "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797411786.7277317,
   "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": 1797411786.7277317,
   "https://openai.com/index/dynamic-weird-machine-programming": 1797411786.7277317,
-  "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": 1797411786.7277317
+  "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": 1797411786.7277317,
+  "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/": 1797415281.057956,
+  "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/": 1797415281.057956
  },
  "fails": 0,
  "sent": [
@@ -1189,6 +1186,16 @@
    "t": 1797411786.7277317,
    "title": "Public’s new trading platform is built around AI",
    "soha": "AI"
+  },
+  {
+   "t": 1797415281.057956,
+   "title": "Uzbekistan Rises to 52nd in Government AI Readiness Index",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797415281.057956,
+   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1196,100 +1203,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797239172.9057193,
-   "title": "ByteDance uzoqroq videolar yaratuvchi Seedance 2.6 modelini tayyorlamoqda",
-   "text": "ByteDance kompaniyasi to‘g‘ridan-to‘g‘ri 3.0 talqiniga o‘tmasdan, avvalroq ancha uzoq davomiylikdagi video generatsiya qila oladigan Seedance 2.6 modelini taqdim etishga tayyorgarlik ko‘rmoqda.",
-   "orig_title": "ByteDance reportedly readies Seedance 2.6 with longer video generation",
-   "link": "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/",
-   "source": "technode.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "AI modellari orasida video davomiyligi bo‘yicha raqobat kuchayishi va foydalanuvchilarning kontent yaratish jarayonini sezilarli darajada osonlashtirishi mumkin.",
-   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-   "domains": [
-    "technode.com",
-    "markets.businessinsider.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/",
-    "https://markets.businessinsider.com/news/stocks/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini-1036807672",
-    "https://www.cnbc.com/2026/02/12/chinese-ai-stocks-new-model-and-agent-releases-zhipu-minimax.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797239172.9057193,
-   "title": "Musiqa ilovalaridagi yangi qo‘shiqlarning yarmi AI tomonidan yaratilmoqda",
-   "text": "Deezer platformasidagi yangi treklarning 50 foizdan ortig‘i sun’iy intellekt mahsuloti ekani, Tidal esa 29 million AI qo‘shiqlarini o‘chirib tashlayotgani ma’lum bo‘ldi.",
-   "orig_title": "Half The New Songs On Some Music Apps Are Now Made By AI, And Most Listeners Have No Idea",
-   "link": "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html",
-   "source": "gizbot.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Striming platformalari AI musiqalarini monetizatsiyadan chiqarishi, noqonuniy strimlarni keskin kamaytirishi va an’anaviy ijrochilar daromadini himoya qilishi mumkin.",
-   "image": "https://images.gizbot.com/img/2026/12/ai-music-artists-streams-luminate-15731797224466.jpg",
-   "domains": [
-    "gizbot.com",
-    "theguardian.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html",
-    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-    "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797239172.9057193,
-   "title": "ElevenLabs Hindistonning Bengalur shahrida ilk ofisini ochdi",
-   "text": "Sun’iy intellektga asoslangan ovoz va audio texnologiyalari yaratuvchisi ElevenLabs Hindistonda yangi ofis ochib, Karnataka hukumati bilan hamkorlik memorandumini imzoladi.",
-   "orig_title": "ElevenLabs opens office in Bengaluru and signs second MOU with Government of Karnataka",
-   "link": "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/",
-   "source": "cxotoday.com",
-   "soha": "AI musiqa",
-   "baho": 7,
-   "experts": [],
-   "effect": "Mahalliy startaplar va korxonalar uchun milliy tillardagi ovozli AI xizmatlarini joriy etish tezlashishi hamda davlat xizmatlarining samaradorligi oshishi mumkin.",
-   "image": "https://cxotoday.com/wp-content/uploads/2026/12/ElevenLabs-1.jpg",
-   "domains": [
-    "cxotoday.com"
-   ],
-   "urls": [
-    "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=lln79Qt8vH8",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797242463.8087752,
-   "title": "Alibaba HappyWan AI video modeli raqobatchilarga bosim o'tkazmoqda",
-   "text": "Alibaba tomonidan yaratilgan HappyWan modeli Artificial Analysis reytingining barcha oltita yo'nalishida peshqadam bo'ldi. Bir daqiqalik video narxi 12 dollarni tashkil etadi.",
-   "orig_title": "Alibaba’s $12 AI video model could pressure ByteDance and Google",
-   "link": "https://www.msn.com/en-us/money/general/alibaba-s-12-ai-video-model-could-pressure-bytedance-and-google/ar-AA2jvJQ0",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Arzon sun'iy intellekt modellarining bozorga chiqarilishi ByteDance va Google kabi raqobatchilarga bosimni oshirishi hamda sun'iy intellekt xizmatlari narxining pasayishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/alibaba-nyse-baba-unveils-qwen4-151237586.html",
-    "https://finance.yahoo.com/quote/BABA/press-releases/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797246305.595135,
    "title": "O‘zbekistonda 85 ta startapga 6 million dollar mukofot berildi",
@@ -3742,6 +3655,58 @@
     "https://markets.businessinsider.com/news-release/2026/12/16/3422368/0/en/21shares-launches-the-21shares-openai-synthetic-etp-chat-s6j66i"
    ],
    "videos": []
+  },
+  {
+   "t": 1797415281.057956,
+   "title": "O‘zbekiston sun’iy intellektga tayyorlik reytingida 52-o‘ringa ko‘tarildi",
+   "text": "Oxford Insights ma'lumotlariga ko'ra, O'zbekiston Government AI Readiness Index 2026 reytingida 196 ta davlat orasida 52-o'rinni egallab, 10 pog'ona yuqoriladi.",
+   "orig_title": "Uzbekistan Rises to 52nd in Government AI Readiness Index",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga tayyorgarlik reytingidagi o'sish O'zbekistonda raqamli texnologiyalar va davlat boshqaruvi sohasidagi islohotlarni yanada tezlashtirishi, shuningdek, mamlakatning xalqaro investitsiyaviy jozibadorligini oshirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/93/04/9304cb82-3db8-4352-8717-29d46c5f1d57/shermatov1202_20260613102736.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/",
+    "https://finance.yahoo.com/quote/VWOB/",
+    "https://finance.yahoo.com/quote/VWOB/performance/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797415281.057956,
+   "title": "Google Lyria 4 musiqiy modeli taqdim etildi",
+   "text": "Google DeepMind foydalanuvchilarga matnli so‘rovlar va gitara kuylaridan foydalangan holda qo‘shiq qismlarini tahrirlash imkonini beruvchi Lyria 4 sun’iy intellekt modelini chiqardi.",
+   "orig_title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "source": "The Decoder",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yangi musiqiy modelning taqdim etilishi ijodkorlar uchun kontent yaratish jarayonini soddalashtirib, sun'iy intellekt yordamida yaratilgan musiqalar hajmi va raqobatni oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
+   "domains": [
+    "the-decoder.com",
+    "sg.style.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+    "https://sg.style.yahoo.com/millennials-share-theyre-grateful-everything-001601025.html",
+    "https://techcrunch.com/2023/11/16/deepmind-and-youtube-release-lyria-a-gen-ai-model-for-music-and-dream-track-to-build-ai-tunes/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=7xRooahzm-8",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
