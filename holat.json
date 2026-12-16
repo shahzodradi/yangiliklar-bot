@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/": 1796529662.4869766,
   "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html": 1796533336.5270545,
   "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": 1796533336.5270545,
   "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/": 1796547847.8762934,
@@ -395,7 +394,10 @@
   "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": 1797390345.9087632,
   "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/": 1797390345.9087632,
   "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": 1797390345.9087632,
-  "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models": 1797390345.9087632
+  "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models": 1797390345.9087632,
+  "https://www.msn.com/en-us/entertainment/music/deeper-creative-control-with-lyria-4-in-google-flow-music/ar-AA2jCEaV": 1797393672.076152,
+  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 1797393672.076152,
+  "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/": 1797393672.076152
  },
  "fails": 0,
  "sent": [
@@ -1068,6 +1070,21 @@
    "t": 1797390345.9087632,
    "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
    "soha": "AI"
+  },
+  {
+   "t": 1797393672.076152,
+   "title": "Deeper creative control with Lyria 4 in Google Flow Music",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797393672.076152,
+   "title": "Gemini’s computer use is now free on Mac",
+   "soha": "AI"
+  },
+  {
+   "t": 1797393672.076152,
+   "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -2992,6 +3009,74 @@
    "urls": [
     "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models",
     "https://finance.yahoo.com/technology/ai/articles/deepseek-v4-1-flash-1214-145000065.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797393672.076152,
+   "title": "Google Lyria 4 modelini Google Flow Music ilovasiga chiqardi",
+   "text": "Google ovoz dizaynerlari va produserlarga qo'shiq qismlari ustidan aniqroq nazorat o'rnatish imkonini beruvchi Lyria 4 modelini taqdim etdi.",
+   "orig_title": "Deeper creative control with Lyria 4 in Google Flow Music",
+   "link": "https://www.msn.com/en-us/entertainment/music/deeper-creative-control-with-lyria-4-in-google-flow-music/ar-AA2jCEaV",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa yaratish jarayonida muayyan bo'laklarni alohida tahrirlash imkoniyati ijrochilarning vaqtini sezilarli darajada tejashi va sun'iy intellekt yordamida treklar tayyorlash jarayonini tezlashtirishi mumkin.",
+   "image": null,
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "https://www.yahoo.com/entertainment/music/new-albums/articles/26-best-hip-hop-albums-140000666.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797393672.076152,
+   "title": "Gemini kompyuterni boshqarish funksiyasi Mac uchun bepul bo'ldi",
+   "text": "Google macOS uchun Gemini ilovasida kompyuterni mustaqil boshqarish funksiyasini bepul taqdim etdi, u fonda ishlaydi va jonli ko'rinishni ta'minlaydi.",
+   "orig_title": "Gemini’s computer use is now free on Mac",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ish stollarida sun'iy intellekt vositalarining bepul taqdim etilishi foydalanuvchilarning kundalik ishlarini avtomatlashtirishni ommalashtirishi va texnologik kompaniyalar o'rtasidagi raqobatni yanada kuchaytirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html",
+    "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797393672.076152,
+   "title": "Google studiya hamkori sifatida ishlaydigan Lyria 4 modelini chiqardi",
+   "text": "Google'ning yangi musiqiy modeli har bir qo'shiqni yaratishdan oldin rejalashtiradi, bu esa boshidan boshlamasdan alohida cholg'u yoki misrani o'zgartirish imkonini beradi.",
+   "orig_title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
+   "link": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/",
+   "source": "musicbusinessworldwide.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqiy sun'iy intellekt modellarining API orqali taqdim etilishi ijodkorlar uchun interaktiv tarzda qo'shiqlar yaratish va ularni tahrirlash imkoniyatlarini kengaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/gemini/articles/google-gives-advertisers-expanded-collaborative-214231983.html",
+    "https://techcrunch.com/2025/05/20/google-brings-a-music-generating-ai-model-to-its-api-with-lyria-realtime/"
    ],
    "videos": []
   }
