@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": 1796562345.0612688,
-  "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": 1796562345.0612688,
   "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": 1796569405.5984163,
   "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya": 1796583720.5778008,
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796612743.9803507,
@@ -421,40 +419,14 @@
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797419246.6057577,
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797419246.6057577,
   "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": 1797422514.653197,
-  "https://www.msn.com/en-us/entertainment/music/google-lyria-4-ai-music-generator-launches-with-song-section-edits-licensed-training-unconfirmed/ar-AA2jE5gk": 1797422514.653197
+  "https://www.msn.com/en-us/entertainment/music/google-lyria-4-ai-music-generator-launches-with-song-section-edits-licensed-training-unconfirmed/ar-AA2jE5gk": 1797422514.653197,
+  "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": 1797426457.4784799,
+  "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/": 1797426457.4784799,
+  "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/": 1797426457.4784799,
+  "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/": 1797426457.4784799
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797080523.456341,
-   "title": "Samsung и Узбекистан запустят обучение молодёжи технологиям ИИ",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-   "soha": "AI"
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-   "soha": "AI"
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-   "soha": "AI"
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-   "soha": "AI"
-  },
-  {
-   "t": 1797080523.456341,
-   "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797084080.7488992,
    "title": "Introducing GPT‑6.3 Astra",
@@ -1209,6 +1181,26 @@
    "t": 1797422514.653197,
    "title": "Google Lyria 4 AI music generator launches with song section edits; licensed training unconfirmed",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+   "soha": "AI"
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+   "soha": "AI"
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+   "soha": "AI"
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "AI agents are running into a busywork problem",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1216,123 +1208,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797253428.4007385,
-   "title": "GPT-6.3 Astra kod yozish sinovida Claude va Gemini ustidan g‘alaba qozondi",
-   "text": "OpenAI kompaniyasining GPT-6.3 Astra modeli dasturlash bo‘yicha ko‘r-ko‘rona testda Claude Fable 5.2 va Gemini 4 Neon modellarini ortda qoldirib, 27 ochko to‘pladi.",
-   "orig_title": "OpenAI GPT-6.3 Astra Wins Blind Coding Test vs Claude Fable 5.2",
-   "link": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/",
-   "source": "geeky-gadgets.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi sun'iy intellekt modeli raqobat muhitini keskinlashtirib, video va kodlash vazifalarini bajarish tezligini oshirishi hamda xarajatlarni qisqartirishi mumkin.",
-   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/openai-gpt-6-3-astra-coding.jpg",
-   "domains": [
-    "geeky-gadgets.com",
-    "finance.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/",
-    "https://finance.yahoo.com/technology/ai/articles/openai-astra-6-3-off-053754725.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=Ik-qFyGGBN4",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797253428.4007385,
-   "title": "Tadqiqot: AI agentlar maqtov va tasdiq so‘zlariga insondek ehtiyoj sezmoqda",
-   "text": "Ish joylarida qo‘llanilayotgan AI agentlari faoliyati tahlil qilinganda, ularga ijobiy tasdiq so‘zlari bilan murojaat qilish samaradorlikka ta’sir qilishi ma’lum bo‘ldi.",
-   "orig_title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-   "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Alexandra Mousavizadeh",
-     "lavozim": "asoschi va ham-bosh direktori",
-     "fikr": "Yangi yetakchilar sun'iy intellekt salohiyatini o'z baholashida namoyish etayotgani sababli bozor yetakchilari o'rinni boy bermasligi kerak.",
-     "url": "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "AI xodimlarga nisbatan ijobiy munosabat bildirish ularning samaradorligini oshirishi va korporativ madaniyatni yaxshilashga xizmat qilishi mumkin.",
-   "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/191:100/w_1280,c_limit/Tell-You-AI-Worker-I-Love-You-Business.jpg",
-   "domains": [
-    "wired.com",
-    "forbes.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-    "https://www.forbes.com/councils/forbestechcouncil/2025/09/25/ai-as-a-driver-of-workplace-culture/",
-    "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797253428.4007385,
-   "title": "Trampga qarshi virusli AI videolari ortida antisemit brend turgani aniqlandi",
-   "text": "Ijtimoiy tarmoqlarda keng tarqalgan AI orqali yaratilgan siyosiy satira videolarini Forbidden Clothes nomli o‘ta o‘ng qanot kiyim brendi boshqarayotgani ma’lum bo‘ldi.",
-   "orig_title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-   "source": "Wired AI",
-   "soha": "AI video",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Winston Ma",
-     "lavozim": "huquq bo'yicha dotsent va AI investori",
-     "fikr": "Inson resurslari va kadrlar qatlamini saqlab qolgan tomon texnologik tarmoqning qolgan qismini egallaydi.",
-     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-     "domain": "cnbc.com"
-    },
-    {
-     "kim": "Damien Ma",
-     "lavozim": "direktor",
-     "fikr": "AQSh va Xitoy texnologik poygasida ishtirok etayotgan shaxslar nazorati kuchaygani bois muhandislarning chiqib ketishi cheklanishi mumkin.",
-     "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "AQSh va Xitoy o'rtasidagi texnologik raqobat kuchayib, malakali muhandislar va tadqiqotchilar uchun kurash hamda migratsiya oqimlari o'zgarishi ehtimoli bor.",
-   "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/191:100/w_1280,c_limit/111226-magatard-forbidden-studios-memes.jpg",
-   "domains": [
-    "wired.com",
-    "cnbc.com",
-    "bbc.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-    "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-    "https://www.bbc.com/future/article/20251118-the-words-you-cant-say-on-the-internet"
-   ],
-   "videos": [
-    [
-     "https://x.com/WearForbidden/status/2118398889124343930",
-     "X"
-    ],
-    [
-     "https://x.com/WearForbidden/status/2117701599690899634",
-     "X"
-    ],
-    [
-     "https://x.com/WearForbidden/status/2061661738441834987",
-     "X"
-    ],
-    [
-     "https://x.com/GnasherJew/status/2097301055088255031",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797264077.3451378,
    "title": "To'rt nafar o'quvchi Ruminiyaning yirik AI hakatonida g'olib chiqdi",
@@ -3777,6 +3652,99 @@
    "urls": [
     "https://tech.yahoo.com/ai/gemini/articles/google-gives-advertisers-expanded-collaborative-214231983.html",
     "https://sports.yahoo.com/articles/scottish-open-leaderboard-round-4-080107218.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "ChatGPT uchun macOS ilovasida Skydive ovozli boshqaruv rejimi taqdim etildi",
+   "text": "ChatGPT ish stoli ilovasida ovozli boshqaruvga mo‘ljallangan yangi Skydive rejimi foydalanuvchilarga qulay va tezkor ishlash imkonini bermoqda.",
+   "orig_title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kompyuterni ovoz orqali boshqaruvchi agentlar foydalanuvchilarning an’anaviy klaviatura va sichqonchaga bog‘liqligini kamaytirishi, shuningdek, Apple’ning o‘z operatsion tizimi ustidagi nazoratini susaytirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "https://www.yahoo.com/news/articles/explainer-openais-skydive-does-let-225302993.html",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "Tadqiqot: ChatGPT va Claude shaxsiy ma’lumotlarni o‘chirish so‘rovlarini to‘liq bajarmayapti",
+   "text": "MemCtrl benchmarki bo‘yicha o‘tkazilgan testlarda ChatGPT va Claude foydalanuvchilar o‘chirishni so‘ragan shaxsiy ma’lumotlarni 40-65% holatlarda ishlatishda davom etgani aniqlandi.",
+   "orig_title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+   "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Foydalanuvchilarning shaxsiy ma’lumotlari to‘liq o‘chirilmasligi maxfiylik xavflarini oshirishi, bu esa sun’iy intellekt xizmatlariga nisbatan tartibga soluvchi organlar tekshiruvini kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/chatbot-eraser-memory-nano-banana-3.webp",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+    "https://www.cnbc.com/2026/07/07/ai-personal-finance-advice.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "Meta sun’iy intellekt ma’lumotlar markazlari quvvatini oshirishda qiyinchiliklarga duch kelmoqda",
+   "text": "Ichki hujjatlarga ko‘ra, Meta kompaniyasi 2026-yilgi hisoblash quvvati maqsadlariga yetishda rejalardan ortda qolmoqda.",
+   "orig_title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+   "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Hisoblash quvvatlarini kengaytirishdagi kechikishlar Meta’ning bulutli xizmatlar bozoriga kirishini sekinlashtirishi va kutilgan daromad o‘sishini cheklashi mumkin.",
+   "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/191:100/w_1280,c_limit/GettyImages-2290400797.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+    "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html",
+    "https://finance.yahoo.com/technology/articles/everpure-sees-higher-margins-ahead-101207773.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797426457.4784799,
+   "title": "AI agentlar to‘dasi unumdorlik muammolariga duch kelmoqda",
+   "text": "Avtonom AI agentlar tizimlari murakkab vazifalarni bajarayotgan bo‘lsa-da, ularning real foydali ishi va sarflangan resurslari nisbati savollar tug‘dirmoqda.",
+   "orig_title": "AI agents are running into a busywork problem",
+   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Agentlar guruhlaridagi ortiqcha byurokratiya va samarasizlik kompaniyalarning hisoblash xarajatlarini oshirib, ularni ko‘p agentli murakkab tizimlardan voz kechishga majbur qilishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "https://finance.yahoo.com/small-business/articles/financial-cents-launches-ai-agents-150000016.html"
    ],
    "videos": []
   }
