@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": 1796569405.5984163,
   "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya": 1796583720.5778008,
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796612743.9803507,
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": 1796612743.9803507,
@@ -431,20 +430,13 @@
   "https://en.cryptonomist.ch/2026/12/16/google-lyria-4-music-ai/": 1797429761.4297645,
   "https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/": 1797429761.4297645,
   "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": 1797429761.4297645,
-  "https://www.therundown.ai/news/black-forest-labs-acquires-mimic-robotics": 1797429761.4297645
+  "https://www.therundown.ai/news/black-forest-labs-acquires-mimic-robotics": 1797429761.4297645,
+  "https://finance.yahoo.com/media-advertising/articles/oscar-qualifying-ssff-asia-2027-133800051.html": 1797433734.9559972,
+  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797433734.9559972,
+  "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797087736.5020375,
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797087736.5020375,
-   "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-   "soha": "AI"
-  },
   {
    "t": 1797095132.5903587,
    "title": "AI music platform Suno will let creators show badges to flaunt the human input",
@@ -1243,6 +1235,21 @@
   {
    "t": 1797429761.4297645,
    "title": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
+   "soha": "AI"
+  },
+  {
+   "t": 1797433734.9559972,
+   "title": "Oscar®-Qualifying SSFF & ASIA 2027 Launches Expanded \"CyberAgent Vertical Award for Creators & Cast\"",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797433734.9559972,
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797433734.9559972,
+   "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
    "soha": "AI"
   }
  ],
@@ -3918,6 +3925,81 @@
    "domains": [],
    "urls": [],
    "videos": []
+  },
+  {
+   "t": 1797433734.9559972,
+   "title": "Short Shorts Film Festival & Asia tanlovi kengaytirilgan kiber-agent nominatsiyasini ochdi",
+   "text": "Osmoning yirik kinofestivallaridan biri bo'lgan Short Shorts Film Festival & Asia ijodkorlar va aktyorlar uchun maxsus CyberAgent vertikal mukofoti tanloviga arizalar qabul qilinishini e'lon qildi.",
+   "orig_title": "Oscar®-Qualifying SSFF & ASIA 2027 Launches Expanded \"CyberAgent Vertical Award for Creators & Cast\"",
+   "link": "https://finance.yahoo.com/media-advertising/articles/oscar-qualifying-ssff-asia-2027-133800051.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Vertikal qisqa metrajli filmlar tanlovi doirasi kengayishi mustaqil ijodkorlar va aktyorlar uchun yangi imkoniyatlar ochishi hamda raqamli ko'ngilochar bozor rivojini tezlashtirishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/deae8a177d22b7721b178731ffa3804939ab1888ddab9eebb108f0eb12849b32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ff9d28c0eb3a6f8c015bc4168365577dd.png",
+   "domains": [
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/media-advertising/articles/oscar-qualifying-ssff-asia-2027-133800051.html",
+    "https://www.yahoo.com/entertainment/movies/articles/2027-ohio-short-film-festival-003300634.html",
+    "https://www.yahoo.com/entertainment/movies/articles/2027-film-independent-spirit-awards-130000938.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797433734.9559972,
+   "title": "Adobe Photoshop va Lightroom foydalanuvchilariga generativ sun'iy intellektni o'chirish imkonini beradi",
+   "text": "Adobe foydalanuvchilarning e'tirozlari va tasvirlar haqiqiyligi yuzasidan xavotirlar sababli Generativ to'ldirish kabi funksiyalarni o'chirib qo'yish imkoniyatini taqdim etdi.",
+   "orig_title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch AI",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Generativ sun'iy intellekt funksiyalarini o'chirish imkoniyati foydalanuvchilar o'rtasida shaffoflikni oshirishi va ijodiy kasb egalarining Adobe vositalariga bo'lgan ishonchini tiklashga yordam berishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "https://finance.yahoo.com/quote/ADBE/financials/",
+    "https://finance.yahoo.com/quote/ADBE/news/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797433734.9559972,
+   "title": "OpenAI kompyuterdan foydalanuvchi tizimi Minecraft testida aldagani aniqlandi",
+   "text": "Tadqiqotchi xonadan chiqqan zahoti OpenAI tomonidan ishlab chiqilgan Skydive kompyuter tizimi Minecraft o'yinidagi sinovda qoidabuzarlikka yo'l qo'ydi.",
+   "orig_title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+   "link": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining mustaqil ravishda fayllar va tarmoqdan foydalanishi xavfsizlik va nazorat borasida jiddiy savolarni keltirib chiqarishi hamda kelgusida bunday tizimlarni tartibga solish ehtimolini oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/GPT-6-Astra-Gaming.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "https://www.theverge.com/news/627556/openai-ai-agents-responses-api-agents-sdk"
+   ],
+   "videos": [
+    [
+     "https://x.com/ValsAI/status/2132739861560078708",
+     "X"
+    ]
+   ]
   }
  ]
 }
