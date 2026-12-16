@@ -397,25 +397,15 @@
   "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 1797393672.076152,
   "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/": 1797393672.076152,
   "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/": 1797397393.8070776,
-  "https://www.tokenpost.com/news/technology/76312": 1797397393.8070776
+  "https://www.tokenpost.com/news/technology/76312": 1797397393.8070776,
+  "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/": 1797400883.982422,
+  "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months": 1797400883.982422,
+  "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/": 1797400883.982422,
+  "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": 1797400883.982422,
+  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/": 1797400883.982422
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797055267.572269,
-   "title": "India-Canada Ties | Jaishankar At AI Hackathon: AI Must Be Accessible To All, Not Deepen Inequality",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797055267.572269,
-   "title": "TRIALNAV recognized as a winner at the Women in Tech & AI Global Awards 2026 Impact Tech Startup of the Year",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797055267.572269,
-   "title": "OpenAI has launched GPT-6.3 Astra AI model.",
-   "soha": "AI"
-  },
   {
    "t": 1797058956.745525,
    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -1080,6 +1070,31 @@
    "t": 1797397393.8070776,
    "title": "ByteDance Releases Seedance 2.6, Plans Seedance 3.0 for 2027",
    "soha": "AI video"
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "soha": "AI"
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "ByteDance's DouPao Work surpasses 12 million daily active users in four months",
+   "soha": "AI"
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+   "soha": "AI"
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "soha": "AI"
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3050,6 +3065,116 @@
     "https://www.tokenpost.com/news/technology/76312",
     "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
     "https://markets.ft.com/data/announce/detail?dockey=600-202611100901BIZWIRE_USPRX____20261110_BW476316-1"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "Meta’s personal AI agent Muse becomes available in India",
+   "text": "Meta has launched its personal AI agent Muse in India, making the world’s first personal AI agent available for everyday users on iOS.",
+   "orig_title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "link": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+   "source": "Meta Newsroom",
+   "soha": "AI",
+   "baho": 10,
+   "experts": [],
+   "effect": "Metaning shaxsiy sun'iy intellekt agenti Hindistonda ishga tushishi raqobatni kuchaytirishi va mahalliy startaplar faoliyatiga ta'sir qilishi mumkin. Foydalanuvchilar kundalik vazifalarni avtomatlashtirishda yangi imkoniyatlarga ega bo'lishi ehtimoli bor.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?w=1200",
+   "domains": [
+    "about.fb.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "ByteDance's DouBao Work surpasses 12 million daily active users",
+   "text": "ByteDance CEO Liang Ruibo announced that the DouBao Work platform has exceeded 12 million daily active users within four months of launch.",
+   "orig_title": "ByteDance's DouPao Work surpasses 12 million daily active users in four months",
+   "link": "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months",
+   "source": "kucoin.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Xitoy texnologiya gigantlarining AQSh cheklovlari sababli mahalliy chip va muqobil xizmatlarga o'tishi texnologik mustaqillikni tezlashtirishi, biroq sun'iy intellekt modellarini rivojlantirish jarayonini sekinlashtirishi mumkin.",
+   "image": "https://assets.staticimg.com/@kudos/runtime/1.0.2/assets/tw-ea52b6f9440e857c.jpg",
+   "domains": [
+    "kucoin.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months",
+    "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "AI agent swarm startup All Purpose raises $180M",
+   "text": "Artificial intelligence startup All Purpose Inc. has secured $180 million in funding at a valuation exceeding $1 billion.",
+   "orig_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+   "link": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+   "source": "siliconangle.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlari va qidiruv tarmoqlariga ixtisoslashgan startaplarning yirik mablag' jalb qilishi bozor ishtirokchilari o'rtasidagi raqobatni keskin oshirishi mumkin. Yangi texnologiyalar korxonalarga o'z brendlarini yanada samarali targ'ib qilish imkonini berishi ehtimoli bor.",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/All-Purpose.png",
+   "domains": [
+    "siliconangle.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+    "https://techcrunch.com/2026/09/15/aeo-startup-profound-hits-unicorn-valuation-raises-180m-series-d-7-months-after-last-round/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "Nvidia releases its first open weight decision model",
+   "text": "Nvidia has launched its first decision model, adding to its expanding lineup of open weight artificial intelligence products.",
+   "orig_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Nvidia tomonidan ochiq vaznli qaror qabul qilish modelining chiqarilishi dasturchilar va kompaniyalar uchun muqobil vositalar ko'lamini kengaytirishi mumkin. Bu holat bozordagi mavjud qaror modellariga bo'lgan talabni o'zgartirishi va raqobatni kuchaytirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "https://finance.yahoo.com/markets/stocks/articles/nvidia-week-chaos-explained-222805745.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797400883.982422,
+   "title": "OpenAI reports top enterprises generate more AI tokens",
+   "text": "According to OpenAI, the top 10 percent of companies generate 8.1 times as many output tokens per user, with AI agents driving the growth.",
+   "orig_title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+   "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kompaniyalarning sun'iy intellekt texnologiyalaridan foydalanish hajmi oshishi yetakchilar va o'rtamiyona ishtirokchilar orasidagi tafovutni yanada kengaytirishi mumkin. Korxonalar kelgusi yilda AI xarajatlarini sezilarli darajada oshirishi va agentlik tizimlariga o'tishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "https://finance.yahoo.com/technology/ai/articles/deutsche-bank-says-aws-reasserting-221700917.html"
    ],
    "videos": []
   }
