@@ -415,7 +415,13 @@
   "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": 1797408082.8224096,
   "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/": 1797408082.8224096,
   "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": 1797408082.8224096,
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": 1797408082.8224096
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": 1797408082.8224096,
+  "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/": 1797411786.7277317,
+  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": 1797411786.7277317,
+  "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797411786.7277317,
+  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": 1797411786.7277317,
+  "https://openai.com/index/dynamic-weird-machine-programming": 1797411786.7277317,
+  "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": 1797411786.7277317
  },
  "fails": 0,
  "sent": [
@@ -1152,6 +1158,36 @@
   {
    "t": 1797408082.8224096,
    "title": "How Gemini 4 is helping scientists accelerate their research",
+   "soha": "AI"
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "AI-Assisted Film on Semipalatinsk Opens Busan AI Film Festival",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "soha": "AI"
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "soha": "AI"
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "soha": "AI"
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Dynamic Weird Machine Programming",
+   "soha": "AI"
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Public’s new trading platform is built around AI",
    "soha": "AI"
   }
  ],
@@ -3560,6 +3596,152 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Busan AI kinofestivalini Semipalatinsk haqidagi film ochib berdi",
+   "text": "Busan AI kinofestivalida Semipalatinsk yadro poligoniga bag'ishlangan, sun'iy intellekt yordamida yaratilgan film namoyish etildi.",
+   "orig_title": "AI-Assisted Film on Semipalatinsk Opens Busan AI Film Festival",
+   "link": "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/",
+   "source": "astanatimes.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun’iy intellekt vositalaridan foydalangan holda mualliflik animatsion filmlarini yaratish xarajatlari kamayishi va festivallarda yangi mustaqil ijodkorlar ko‘payishi mumkin.",
+   "image": "http://astanatimes.com/wp-content/uploads/2026/12/IMG_3236.jpeg",
+   "domains": [
+    "astanatimes.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/",
+    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=oOVVefBPxQU",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=t3TBDnP1TCc",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Fujifilm AI vositalarida yozilgan norasmiy dasturiy ta'minotdan ogohlantirdi",
+   "text": "Kompaniya foydalanuvchilarni AI kodlash vositalari orqali yaratilgan norasmiy proshivkalarni kameralarga o'rnatmaslikka chaqirib, rasmiy dasturlardan foydalanishni talab qildi.",
+   "orig_title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Foydalanuvchilarning norasmiy AI dasturlarini o‘rnatishi fototexnikalarning ommaviy buzilishiga va Fujifilm servis markazlarida kafolat bilan bog‘liq nizolarning ortishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "https://finance.yahoo.com/news/anthropic-ceo-dario-amodei-20-182551685.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Microsoft sobiq rahbari turli AI chatlarini birlashtiruvchi Galileo ilovasini yaratdi",
+   "text": "Joe Belfiore ChatGPT, Claude va Gemini kabi platformalardagi yozishmalarni yagona ma'lumotlar bazasiga jamlovchi Galileo eksperimental chat ilovasini taqdim etdi.",
+   "orig_title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Bir nechta neyrotarmoqlardan bir vaqtda foydalanuvchilar uchun qidiruv va ma’lumotlarni boshqarish osonlashishi, neyrotarmoqlar o‘rtasidagi raqobat esa yanada kuchayishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "https://www.cnbc.com/select/best-buy-now-pay-later-apps/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=54bR8sd6s9c",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "AI dasturlash agentlariga qaratilgan yangi turdagi kiberhujum aniqlandi",
+   "text": "Yangi virus dasturlash bilan shug'ullanuvchi AI agentlari har sessiyada o'qiydigan konfiguratsiya fayllarini o'zgartirish orqali tizimga hujum qiladi.",
+   "orig_title": "A new kind of cyberattack is targeting coding agents",
+   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AI agentlariga asoslangan dasturiy ta’minot ishlab chiqish jarayonlarida xavfsizlik xatarlari oshib, IT kompaniyalarni konfiguratsiya fayllari uchun qat’iy tekshiruv standartlarini joriy etishga majbur qilishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "https://www.yahoo.com/news/world/articles/nestl-cyberattack-probe-latest-growing-021310109.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "OpenAI GPT-6 Cyber yordamida NGINX zaifliklarini sinovdan o'tkazdi",
+   "text": "OpenAI GPT-6 Cyber modeli orqali NGINX HTTP/2 zaifliklarini o'rganib, ayrim kamchiliklardan foydalanish xavfi kutilganidan yuqori ekanligini aniqladi.",
+   "orig_title": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AI tizimlari murakkab zaifliklarni mustaqil buzib kira olishi tufayli an’anaviy kiberxavfsizlik choralari samarasiz bo‘lib qolishi va kompaniyalar CVSS baholarini qayta ko‘rib chiqishga majbur bo‘lishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797411786.7277317,
+   "title": "Public brokeri sun'iy intellektga asoslangan Public Pro savdo platformasini chiqardi",
+   "text": "Public kompaniyasi treyderlarga aksiyalarni tahlil qilish va maxsus instrumentlar yaratishda ovozli AI yordamchisidan foydalanish imkonini beruvchi tizimni ishga tushirdi.",
+   "orig_title": "Public’s new trading platform is built around AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Chakana investorlar uchun murakkab tahliliy instrumentlar va avtomatlashtirilgan savdo strategiyalaridan foydalanish osonlashib, brokerlik platformalari o‘rtasidagi raqobat AI imkoniyatlari hisobiga kuchayishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0%2C3.4815841800901%2C100%2C93.03683163982&w=1200",
+   "domains": [
+    "theverge.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "https://markets.businessinsider.com/news-release/2026/12/16/3422368/0/en/21shares-launches-the-21shares-openai-synthetic-etp-chat-s6j66i"
+   ],
+   "videos": []
   }
  ]
 }
