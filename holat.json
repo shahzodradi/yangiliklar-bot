@@ -435,7 +435,7 @@
   "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797433734.9559972,
   "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
   {
    "t": 1797095132.5903587,
@@ -1258,112 +1258,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797264077.3451378,
-   "title": "To'rt nafar o'quvchi Ruminiyaning yirik AI hakatonida g'olib chiqdi",
-   "text": "1200 nafar ishtirokchi qatnashgan HACKSTAGE tadbirida to'rt nafar o'rta maktab o'quvchisi ko'ngilochar soha uchun sun'iy intellekt yechimlarini ishlab chiqib g'olib bo'ldi.",
-   "orig_title": "Four High School Students Win Romania’s Biggest AI Hackathon",
-   "link": "https://www.romaniajournal.ro/society-people/four-high-school-students-win-romanias-biggest-ai-hackathon/",
-   "source": "romaniajournal.ro",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu g'alaba Demokratlar partiyasining Kongressdagi o'rnini mustahkamlashi hamda kelgusida quyi palitada siyosiy tashabbuslarni ilgari surishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/us-news/2026/dec/04/minnesota-house-seat-jake-johnson-democrat-teacher",
-    "https://sports.yahoo.com/high-school-sports/articles/indian-valley-vs-shelby-high-231533896.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797264077.3451378,
-   "title": "Suno V6.1 yangi versiyasini taqdim etdi",
-   "text": "Suno obunachilar uchun v6.1 modelini chiqarib, ovoz ravshanligini yaxshiladi, uzun qo'shiqlarda audio sifatini barqaror saqlash va ko'rsatmalarga amal qilishni kuchaytirdi.",
-   "orig_title": "Suno Rolls Out V6.1 to Address Audio Fidelity and Prompt Drift",
-   "link": "https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/",
-   "source": "unite.ai",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi v6.1 modeli va mualliflik huquqi bo'yicha cheklovlar ijodkorlarga qo'shiq yaratish jarayonini aniqroq boshqarish imkonini berishi hamda musiqiy striming platformalarida sun'iy intellekt qo'shiqlariga qarshi kurashni kuchaytirishi mumkin.",
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift.webp",
-   "domains": [
-    "unite.ai",
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/",
-    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-    "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797264077.3451378,
-   "title": "Meta sun'iy intellektni o'qitish uchun millionlab kitoblarni skanerlashni rejalashtirgan",
-   "text": "Politico xabariga ko'ra, Meta mualliflik huquqi muammolarini chetlab o'tish uchun millionlab jismoniy kitoblarni sotib olib, sanoat skanerlari yordamida sun'iy intellekt modellarini o'qitishda foydalangan.",
-   "orig_title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kitoblarni ommaviy xarid qilib, ularni raqamlashtirish va yo'q qilish amaliyoti mualliflik huquqi bo'yicha sud jarayonlarini yanada keskinlashtirishi hamda nashriyotlar va yozuvchilarning noroziligiga sabab bo'lishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-    "https://www.yahoo.com/news/science/articles/50-ton-shipment-japanese-books-185541858.html",
-    "https://www.yahoo.com/news/science/articles/fact-check-least-one-ai-175300011.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/elonmusk/status/2081844165881594362",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797264077.3451378,
-   "title": "Kriptografiya tadqiqotlarida sun'iy intellektni cheklash xavfsizlikka salbiy ta'sir ko'rsatishi mumkin",
-   "text": "OpenAI va Anthropic shifrlash tizimlariga qilingan hujumlardan so'ng kriptografiya xususiyatlarini blokladi. Mutaxassislar bu filtrlash qonuniy tadqiqotlarga ham zarar yetkazishidan ogohlantirmoqda.",
-   "orig_title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-   "link": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Paul Grubbs",
-     "lavozim": "Kriptograf",
-     "fikr": "Filtrlar hujum va himoyani ajratish qiyin bo'lgani sababli xavfsiz tizimlar rivojlanishiga to'sqinlik qiladi.",
-     "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Kriptografiya tadqiqotlariga sun'iy intellektni cheklash mustaqil tadqiqotchilarni ortda qoldirishi va davlat idoralariga axborot ustunligini taqdim etishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
-    "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer?googsrc=ai-uk",
-    "https://finance.yahoo.com/technology/ai/articles/why-amazon-blocking-ai-shopping-132826288.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797267973.5484807,
    "title": "DeepSeek V4.1-Flash agentlar uchun yangilanish chiqardi",
