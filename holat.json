@@ -436,7 +436,8 @@
   "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972,
   "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html": 1797440758.1477764,
   "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": 1797440758.1477764,
-  "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH": 1797440758.1477764
+  "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH": 1797440758.1477764,
+  "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/": 1797444083.5139325
  },
  "fails": 0,
  "sent": [
@@ -1249,6 +1250,11 @@
    "t": 1797440758.1477764,
    "title": "Google launches Lyria 4 AI music model with five-minute song generation and multilingual vocals",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797444083.5139325,
+   "title": "ByteDance Releases Seedance 2.6 With Native 4K AI Video Creation Support on CapCut",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1256,116 +1262,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797267973.5484807,
-   "title": "DeepSeek V4.1-Flash agentlar uchun yangilanish chiqardi",
-   "text": "DeepSeek V4.1-Flash modeliga parallel vositalarni chaqirish va kompyuterni boshqarish imkoniyatini qo‘shib, AI agentlar ishini tezlashtirdi.",
-   "orig_title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-   "link": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Dasturchilar va korxonalar uchun agentlarni parallel vositalar bilan ishga tushirish tezlashib, xarajatlar qisqarishi mumkin. Bu ochiq kodli modellar va yirik tijoriy tizimlar o‘rtasidagi raqobatni kuchaytirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-    "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
-   ],
-   "videos": [
-    [
-     "https://x.com/deepseek_ai/status/2132452693746864478",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797267973.5484807,
-   "title": "Google Gemini uchun yangi agent interfeysini taqdim etadi",
-   "text": "Google o‘zining Gemini AI xizmatini Meta’ning Muse tizimiga o‘xshash agent formatida qayta ishlab chiqmoqda.",
-   "orig_title": "Gemini AI is getting a Muse-like agentic makeover",
-   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Korporativ bozorda sun’iy intellekt agentlaridan foydalanish ko‘payib, Google va Microsoft o‘rtasidagi raqobat kuchayishi mumkin. Xodimlar uchun kundalik vazifalar avtomatlashib, bulutli xizmatlar daromadi o‘sish ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0%2C2.8868126464378%2C100%2C94.226374707124&w=1200",
-   "domains": [
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797267973.5484807,
-   "title": "Janubiy Koreya ChatGPT’ga raqobatchi bepul AI xizmatini ishga tushirmoqda",
-   "text": "Janubiy Koreya hukumati xorijiy modellarga muqobil sifatida fuqarolar uchun bepul davlat sun’iy intellekt platformasini taqdim etmoqda.",
-   "orig_title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-   "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Saemi Nadine Jung",
-     "lavozim": "tadqiqotchi",
-     "fikr": "Janubiy Koreyada ijtimoiy va institutsional sharoitlar bilan bog‘liq bo‘lgan ko‘plab ta’lim muammolari tobora texnologiya hal qila oladigan masalalar sifatida muhokama qilinmoqda.",
-     "url": "https://ca.news.yahoo.com/ai-cheating-smart-glasses-wireless-142902457.html",
-     "domain": "ca.news.yahoo.com"
-    }
-   ],
-   "effect": "Aholining bepul milliy SI agentlaridan keng foydalanishi xorijiy pullik servislarga bo‘lgan talabni kamaytirishi mumkin. Shuningdek, ma’muriy va ijtimoiy xizmatlarni olish jarayoni fuqarolar uchun sezilarli darajada yengillashishi kutiladi.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities.png",
-   "domains": [
-    "the-decoder.com",
-    "malaysia.news.yahoo.com",
-    "ca.news.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-    "https://malaysia.news.yahoo.com/south-korea-launch-free-homegrown-051035854.html",
-    "https://ca.news.yahoo.com/ai-cheating-smart-glasses-wireless-142902457.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797267973.5484807,
-   "title": "Nvidia va AQSh hukumatining chiplar mojarosi tafsilotlari ochiqlandi",
-   "text": "Tahlillarga ko‘ra, Nvidia va sobiq ma’muriyat davrida Xitoyga noqonuniy chiplar yetkazib berish sxemalari yo‘lga qo‘yilgan.",
-   "orig_title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "AQShda yarimo‘tkazgichlar va intellektual mulk eksportiga qo‘yilgan cheklovlar yanada kuchayishi mumkin. Bu holat texnologiya kompaniyalarining xalqaro savdo amaliyotlariga va Xitoy bilan hamkorligiga jiddiy zarba berishi ehtimoli bor.",
-   "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/191:100/w_1280,c_limit/JensenFeature-1214-v7.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-    "https://www.yahoo.com/news/politics/articles/nvidias-chip-scandal-fuels-push-142414645.html",
-    "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-net-worth-nvidia-204554319.html"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1226810297",
-     "Vimeo"
-    ]
-   ]
-  },
   {
    "t": 1797271313.2886841,
    "title": "Decentralize AI Hackathon g'oliblari e'lon qilindi",
@@ -3961,6 +3857,35 @@
     "https://sg.style.yahoo.com/millennials-share-theyre-grateful-everything-001601025.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797444083.5139325,
+   "title": "ByteDance Seedance 2.6 bilan 4K videolarni taqdim etdi",
+   "text": "ByteDance kompaniyasi CapCut platformasida ishlaydigan Seedance 2.6 modelini chiqardi. Yangi versiya 4K formatdagi sun'iy intellekt videolarini yaratishni qo'llab-quvvatlaydi.",
+   "orig_title": "ByteDance Releases Seedance 2.6 With Native 4K AI Video Creation Support on CapCut",
+   "link": "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/",
+   "source": "techgenyz.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video yaratish va tahrirlash jarayonlari yanada soddalashishi, shuningdek professional loyihalar va reklama kampaniyalarida foydalanish imkoniyatlari kengayishi mumkin.",
+   "image": "https://techgenyz.com/wp-content/uploads/2026/12/image-29-3.webp",
+   "domains": [
+    "techgenyz.com",
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/",
+    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
+    "https://www.cnbc.com/2026/03/31/huawei-annual-report-2025-cloud-computing-revenue.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/capcutapp/status/2133170054439313533",
+     "X"
+    ]
+   ]
   }
  ]
 }
