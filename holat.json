@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://pravdareport.com/news/world/175785-uzbekistan-ai-education-reform/": 1796558504.175552,
-  "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/": 1796558504.175552,
   "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": 1796562345.0612688,
   "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": 1796562345.0612688,
   "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": 1796569405.5984163,
@@ -421,15 +419,12 @@
   "https://www.msn.com/en-in/technology/artificial-intelligence/hundreds-of-paper-scraps-four-documents-20-minutes-openai-s-gpt-6-3-astra-pulls-off-a-shocker/ar-AA2jFEGz": 1797419246.6057577,
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797419246.6057577,
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797419246.6057577,
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797419246.6057577
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797419246.6057577,
+  "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": 1797422514.653197,
+  "https://www.msn.com/en-us/entertainment/music/google-lyria-4-ai-music-generator-launches-with-song-section-edits-licensed-training-unconfirmed/ar-AA2jE5gk": 1797422514.653197
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797076863.466962,
-   "title": "OpenAI takes on Anthropic and Google with GPT 6.3 Astra, CEO Sam Altman asks for forgiveness",
-   "soha": "AI"
-  },
   {
    "t": 1797080523.456341,
    "title": "Samsung и Узбекистан запустят обучение молодёжи технологиям ИИ",
@@ -1204,6 +1199,16 @@
    "t": 1797419246.6057577,
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "soha": "AI"
+  },
+  {
+   "t": 1797422514.653197,
+   "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+   "soha": "AI"
+  },
+  {
+   "t": 1797422514.653197,
+   "title": "Google Lyria 4 AI music generator launches with song section edits; licensed training unconfirmed",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1211,28 +1216,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797249665.3598268,
-   "title": "HBO Max uchta sun'iy intellekt yordamida yaratilgan filmni sotib oldi",
-   "text": "Istanbulning Spongeworthy studiyasi tomonidan sun'iy intellekt yordamida yaratilgan uchta ingliz tilidagi film HBO Max platformasida namoyish etiladi.",
-   "orig_title": "HBO Max Picks Up Three AI-Generated Films From Turkish Pioneering Studio Spongeworthy (EXCLUSIVE)",
-   "link": "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html",
-   "source": "yahoo.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida to'liq yaratilgan filmlarning yirik striming xizmatlari tomonidan sotib olinishi kinoteatrlar va striming bozorida yangi yo'nalishni ochishi mumkin. Bu kabi loyihalar kelgusida an'anaviy kinematografiya bilan raqobatni kuchaytirishi va kino ishlab chiqarish xarajatlarini sezilarli darajada kamaytirish ehtimolini tug'diradi.",
-   "image": "https://s.yimg.com/lo/mysterio/api/ed107bc75f65e7a675344a390938a05728c77fe652261014c63be91390794554/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fe8465f578a3a34a5be46a4630c83186e.jpg",
-   "domains": [
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html",
-    "https://www.theguardian.com/thefilter-us/2026/nov/26/best-streaming-black-friday-deals"
-   ],
-   "videos": []
-  },
   {
    "t": 1797253428.4007385,
    "title": "GPT-6.3 Astra kod yozish sinovida Claude va Gemini ustidan g‘alaba qozondi",
@@ -3748,6 +3731,52 @@
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
     "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
     "https://finance.yahoo.com/quote/ROBO/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797422514.653197,
+   "title": "Mira Murati yangi sun'iy intellekt kompaniyasini qurmoqda",
+   "text": "OpenAI sobiq rahbari Mira Murati yangi startapi uchun mablag' yig'ish va sun'iy intellekt sohasida raqobat qilish rejalarini ma'lum qildi.",
+   "orig_title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+   "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt bozorida raqobat yanada kuchayishi va OpenAI kabi yirik kompaniyalarning media va aloqa strategiyalarini o'zgartirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg",
+   "domains": [
+    "wired.com",
+    "theverge.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "https://www.businessinsider.com/openai-acquires-tbpn-tech-talk-show-in-media-push-2026-4"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797422514.653197,
+   "title": "Google Lyria 4 sun'iy intellekt musiqa generatori taqdim etildi",
+   "text": "Google kompaniyasi foydalanuvchilarga qo'shiq qismlarini o'zgartirish imkonini beruvchi Lyria 4 sun'iy intellekt musiqa modelini chiqardi.",
+   "orig_title": "Google Lyria 4 AI music generator launches with song section edits; licensed training unconfirmed",
+   "link": "https://www.msn.com/en-us/entertainment/music/google-lyria-4-ai-music-generator-launches-with-song-section-edits-licensed-training-unconfirmed/ar-AA2jE5gk",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa yaratish jarayonini soddalashtirib, ijodkorlar uchun vaqtni tejash va audio kontent bozorida raqobatni kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/gemini/articles/google-gives-advertisers-expanded-collaborative-214231983.html",
+    "https://sports.yahoo.com/articles/scottish-open-leaderboard-round-4-080107218.html"
    ],
    "videos": []
   }
