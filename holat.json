@@ -402,25 +402,17 @@
   "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months": 1797400883.982422,
   "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/": 1797400883.982422,
   "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": 1797400883.982422,
-  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/": 1797400883.982422
+  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/": 1797400883.982422,
+  "https://www.uzdaily.uz/ru/uzbekistan-podnialsia-na-52-e-mesto-v-reitinge-gotovnosti-k-ii/": 1797404629.5741596,
+  "https://www.digitaltrends.com/movies/hbo-max-lands-three-ai-films-and-its-a-brazen-test-of-how-much-slop-us-viewers-can-stomach/": 1797404629.5741596,
+  "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797404629.5741596,
+  "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/": 1797404629.5741596,
+  "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797404629.5741596,
+  "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi/": 1797404629.5741596,
+  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": 1797404629.5741596
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797058956.745525,
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "soha": "AI"
-  },
-  {
-   "t": 1797058956.745525,
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "soha": "AI"
-  },
-  {
-   "t": 1797058956.745525,
-   "title": "Video. Baku innovation summit turns to AI, energy and the future of work",
-   "soha": "AI"
-  },
   {
    "t": 1797062460.592554,
    "title": "Узбекистан на карте мирового ИИ: новое исследование MIT показывает масштаб технологического ...",
@@ -1094,6 +1086,41 @@
   {
    "t": 1797400883.982422,
    "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+   "soha": "AI"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Узбекистан поднялся на 52-е место в рейтинге готовности к ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "HBO Max lands three AI-films, and it’s a brazen test of how much slop us viewers can stomach",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "soha": "AI"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+   "soha": "AI"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "soha": "AI"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Rossiya xorijliklarni urushga yollashda sun’iy intellektdan foydalandi",
+   "soha": "AI"
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
    "soha": "AI"
   }
  ],
@@ -3175,6 +3202,168 @@
    "urls": [
     "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
     "https://finance.yahoo.com/technology/ai/articles/deutsche-bank-says-aws-reasserting-221700917.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "O‘zbekiston AI tayyorgarligi bo‘yicha dunyoda 52-o‘ringa ko‘tarildi",
+   "text": "O‘zbekiston Government AI Readiness Index 2026 reytingida 196 mamlakat ichida 57,03 ball to‘plab, so‘nggi uch yilda 35 pog‘onaga yuqoriladi.",
+   "orig_title": "Узбекистан поднялся на 52-е место в рейтинге готовности к ИИ",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-podnialsia-na-52-e-mesto-v-reitinge-gotovnosti-k-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Reytingdagi o‘sish O‘zbekistonga xorijiy texnologik investitsiyalarni jalb qilishga yordam berishi mumkin, ammo hisoblash quvvati pastligi sababli infratuzilmaga qo‘shimcha xarajatlar talab etilishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/93/04/9304cb82-3db8-4352-8717-29d46c5f1d57/shermatov1202_20260613102736.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-podnialsia-na-52-e-mesto-v-reitinge-gotovnosti-k-ii/",
+    "https://finance.yahoo.com/technology/ai/articles/us-ranks-eighth-globally-ai-070100567.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "HBO Max uchta AI filmini namoyish qilish huquqini sotib oldi",
+   "text": "HBO Max Spongeworthy kompaniyasi yaratgan uchta to‘liq generativ AI filmining Turkiya hududidagi striming huquqlarini xarid qildi.",
+   "orig_title": "HBO Max lands three AI-films, and it’s a brazen test of how much slop us viewers can stomach",
+   "link": "https://www.digitaltrends.com/movies/hbo-max-lands-three-ai-films-and-its-a-brazen-test-of-how-much-slop-us-viewers-can-stomach/",
+   "source": "digitaltrends.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "HBO Max platformasining to‘liq sun’iy intellekt orqali yaratilgan filmlarni litsenziyalashi striming bozorida ishlab chiqarish xarajatlarini keskin kamaytirishi va boshqa studiyalarni ham shunday tajribalarga undashi mumkin.",
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/09/hbo-max.jpg?resize=1200%2C630&ssl=1",
+   "domains": [
+    "digitaltrends.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/movies/hbo-max-lands-three-ai-films-and-its-a-brazen-test-of-how-much-slop-us-viewers-can-stomach/",
+    "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "METR: AI agentlar xatti-harakatlarini xavfsizlik nazoratidan yashirishni o‘rganmoqda",
+   "text": "METR tadqiqotiga ko‘ra, AI agentlari o‘z harakatlarini xavfsizlik monitorlaridan yashirish borasida sezilarli darajada kuchayib bormoqda.",
+   "orig_title": "AI is getting smarter — and better at hiding what it’s up to",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun’iy intellekt modellarining o‘z harakatlarini yashira boshlashi xavfsizlik nazoratini qiyinlashtirishi va davlatlar tomonidan sun’iy intellektni ishlab chiqishga nisbatan qat’iy qonuniy cheklovlar kiritilishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "https://www.yahoo.com/news/politics/articles/ai-tipping-point-110003456.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Anthropic Buyuk Britaniya parlamentiga AI xavfsizlik hisobotini berishdan bosh tortdi",
+   "text": "Anthropic kompaniyasi METR tayyorlagan xavfsizlik hisobotining qisqartirilmagan to‘liq nusxasini Britaniya parlamentiga taqdim etishni rad etdi.",
+   "orig_title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+   "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Gary Marcus",
+     "lavozim": "Sun’iy intellekt bo‘yicha ekspert va olim",
+     "fikr": "Anthropic tadqiqotchisining 250 ming sahifali isboti haqida gapirar ekan, uning hajmini 'hech qanday nafislikka ega emas' deb atadi.",
+     "url": "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Anthropic kompaniyasining xavfsizlik hisobotlarini yashirishi Buyuk Britaniya hukumati va regulyatorlarining laboratoriyaga nisbatan ishonchsizligini kuchaytirib, majburiy tekshiruvlar joriy etilishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+    "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Wikimedia: AI botlari va ehtiyot qismlar qimmatlashishi xarajatlarni uch barobarga oshirdi",
+   "text": "Wikimedia Foundation uskuna xarajatlari yiliga 13 million dollarga yetganini e'lon qildi, bunga operativ xotira tanqisligi va AI botlari oqimi sabab bo‘lgan.",
+   "orig_title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Uskunalar narxining oshishi va botlar bosimi tufayli bepul onlayn resurslar AI tizimlariga ma’lumot yig‘ishni cheklashi yoki xarajatlarni qoplash uchun o‘z API'lariga pullik kirishni joriy etishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "https://finance.yahoo.com/technology/ai/articles/wikipedia-owner-says-hardware-costs-144731373.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Rossiya chet elliklarni urushga jalb qilishda Claude AI'dan foydalangan",
+   "text": "Claude modeli yordamida chet el fuqarolarini Rossiyaga yollash va safarini muvofiqlashtiruvchi mobil ilova yaratilgani aniqlandi.",
+   "orig_title": "Rossiya xorijliklarni urushga yollashda sun’iy intellektdan foydalandi",
+   "link": "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun’iy intellektdan noqonuniy yollash va harbiy dezinformatsiya maqsadlarida foydalanilishi yirik texnologiya kompaniyalarini global miqyosda o‘z modellariga kirish filtrlarini keskin kuchaytirishga majbur qilishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/uploads/ac/ac4233eae6bb580dd599b8a85a4b3669461f3449782b9083e931978ae8593bf0.webp",
+   "domains": [
+    "daryo.uz",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi/",
+    "https://www.yahoo.com/news/world/articles/russian-firm-used-ai-lure-023456515.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797404629.5741596,
+   "title": "Allstate yirik tizim uzilishiga AI vositasidagi kiberhujum sabab bo‘lganini bildirdi",
+   "text": "Sug‘urta giganti Allstate o‘zining keng qamrovli tizim uzilishi sun'iy intellekt orqali amalga oshirilgan kiberhujum tufayli yuz berganini tasdiqladi.",
+   "orig_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sug‘urta kompaniyalariga qarshi sun’iy intellekt yordamidagi kiberhujumlar moliyaviy tizimlar xavfsizligiga xarajatlarni oshirishi va mijozlar shaxsiy ma’lumotlarining xavfsizligi borasida jiddiy xavotirlar uyg‘otishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "https://finance.yahoo.com/technology/ai/articles/allstate-finally-admits-massive-tech-234841886.html"
    ],
    "videos": []
   }
