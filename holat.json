@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.yahoo.com/entertainment/music/articles/kenny-beats-challenges-suno-ceo-035946972.html": 1796533336.5270545,
-  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": 1796533336.5270545,
   "https://daryo.uz/en/2026/12/06/a-year-ago-ai-could-not-speak-uzbek-about-kotib-ai-the-startup-whose-founder-met-the-president/": 1796547847.8762934,
   "https://www.msn.com/en-xl/entertainment/movies/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796547847.8762934,
   "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/": 1796551266.2880359,
@@ -397,25 +395,12 @@
   "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models": 1797390345.9087632,
   "https://www.msn.com/en-us/entertainment/music/deeper-creative-control-with-lyria-4-in-google-flow-music/ar-AA2jCEaV": 1797393672.076152,
   "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 1797393672.076152,
-  "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/": 1797393672.076152
+  "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/": 1797393672.076152,
+  "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/": 1797397393.8070776,
+  "https://www.tokenpost.com/news/technology/76312": 1797397393.8070776
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797048079.581249,
-   "title": "Midjourney is back with a major V9 update to its AI image generator",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797048079.581249,
-   "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
-   "soha": "AI"
-  },
-  {
-   "t": 1797048079.581249,
-   "title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2",
-   "soha": "AI"
-  },
   {
    "t": 1797055267.572269,
    "title": "India-Canada Ties | Jaishankar At AI Hackathon: AI Must Be Accessible To All, Not Deepen Inequality",
@@ -1085,6 +1070,16 @@
    "t": 1797393672.076152,
    "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797397393.8070776,
+   "title": "Shavkat Mirziyoyev G20 sammiti sessiyalarida nutq so‘zladi: energetika, muhim minerallar va sun’iy intellekt bo‘yicha tashabbuslar ilgari surildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797397393.8070776,
+   "title": "ByteDance Releases Seedance 2.6, Plans Seedance 3.0 for 2027",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1092,76 +1087,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797220880.518981,
-   "title": "Toronto hackathonida AI tanlovi g'oliblari taqdirlandi",
-   "text": "Kanadaning Toronto shahrida bo'lib o'tgan Hindiston-Kanada AI hackathonining taqdirlash marosimida talaba va tadqiqotchilar o'zlarining sun'iy intellekt loyihalari bilan g'olib deb topildi.",
-   "orig_title": "'AI Will Not Define Your Future, You Will!': EAM S Jaishankar's Big Message At Toronto Hackathon",
-   "link": "https://www.republicworld.com/videos/global/ai-will-not-define-your-future-you-will-eam-s-jaishankar-s-big-message-at-toronto-hackathon-2026-12-12-143122",
-   "source": "republicworld.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Tadbirlar sun'iy intellekt kelajagini belgilashda inson omili muhimligini ko'rsatib, yoshlarning texnologiyadan foydalanish yondashuvini o'zgartirishi mumkin.",
-   "image": "https://img.republicworld.com/all_images/2026/12/eam-s-jaishankar-s-big-message-1797065094590-1280x720.webp",
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/media-advisory-minister-solomon-attends-235100238.html",
-    "https://finance.yahoo.com/technology/ai/articles/r-e-p-e-t-110000328.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/ANI/status/2132259352677650881",
-     "X"
-    ],
-    [
-     "https://x.com/ANI/status/2132271092735877602",
-     "X"
-    ],
-    [
-     "https://x.com/airnewsalerts/status/2132236366159511871",
-     "X"
-    ],
-    [
-     "https://x.com/ANI/status/2132218555026509919",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797220880.518981,
-   "title": "Claude foydalanuvchilarining aksariyati AI ga qaramlikdan xavotirda",
-   "text": "Anthropic 180 ta davlatdagi 500 mingga yaqin Claude foydalanuvchilari o'rtasida so'rovnoma o'tkazdi. Ishtirokchilarning 62 foizi o'zlari yoki boshqalar sun'iy intellektga juda bog'lanib qolganini va mustaqil fikrlash qobiliyatini yo'qotishdan xavotirda ekanini bildirdi.",
-   "orig_title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Gary Marcus",
-     "lavozim": "soha eksperti",
-     "fikr": "Gary Marcus isbotning uzunligini 'hardly elegant' deb atadi.",
-     "url": "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Sun'iy intellektga qaramlikning ortishi foydalanuvchilarning mustaqil fikrlash qobiliyatini yo'qotishiga olib kelishi mumkin. Shuningdek, kompaniyaning Pentagon bilan ishi bo'yicha sud jarayonlari davlat va texnologiya sektori o'rtasidagi hamkorlikka ta'sir ko'rsatishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-    "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
-    "https://www.cnbc.com/2026/10/13/anthropic-wants-court-in-dc-to-rehear-appeal-of-pentagon-blacklist-.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797239172.9057193,
    "title": "ByteDance uzoqroq videolar yaratuvchi Seedance 2.6 modelini tayyorlamoqda",
@@ -3077,6 +3002,54 @@
    "urls": [
     "https://tech.yahoo.com/ai/gemini/articles/google-gives-advertisers-expanded-collaborative-214231983.html",
     "https://techcrunch.com/2025/05/20/google-brings-a-music-generating-ai-model-to-its-api-with-lyria-realtime/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797397393.8070776,
+   "title": "Shavkat Mirziyoyev G20 sammitida sun’iy intellekt tashabbuslarini ilgari surdi",
+   "text": "O‘zbekiston prezidenti Shavkat Mirziyoyev G20 sammitining raqamli iqtisodiyotga bag‘ishlangan yalpi sessiyasida energetika va sun’iy intellekt bo‘yicha muhim tashabbuslarni e'lon qildi.",
+   "orig_title": "Shavkat Mirziyoyev G20 sammiti sessiyalarida nutq so‘zladi: energetika, muhim minerallar va sun’iy intellekt bo‘yicha tashabbuslar ilgari surildi",
+   "link": "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu tashabbuslar xalqaro darajada davlatning iqtisodiy mavqeini oshirishi, g‘arb investitsiyalarini jalb etishga xizmat qilishi mumkin. Shuningdek, energetika va transport yo‘laklarini diversifikatsiya qilish orqali tashqi ta’sirga qaramlikni kamaytirish ehtimoli bor.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/16/d5224927514586ad30768eae30978a9351348fc8a2518e69561aab2e21981ec5.webp",
+   "domains": [
+    "daryo.uz",
+    "sg.news.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/",
+    "https://sg.news.yahoo.com/pm-wong-meets-european-leaders-002822190.html",
+    "https://www.yahoo.com/news/us/articles/washington-g20-guest-list-reveals-180000690.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797397393.8070776,
+   "title": "ByteDance Seedance 2.6 versiyasini chiqardi va 2027 yilga Seedance 3.0'ni rejalashtirmoqda",
+   "text": "ByteDance kompaniyasining yangi yangilanishi mos yozuvlar asosida generatsiya qilish, tahrirlash va harakat barqarorligini yaxshilaydi, shuningdek, kelgusi versiya rejalari e'lon qilindi.",
+   "orig_title": "ByteDance Releases Seedance 2.6, Plans Seedance 3.0 for 2027",
+   "link": "https://www.tokenpost.com/news/technology/76312",
+   "source": "tokenpost.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Mazkur yangi model video yaratish bozorida raqobatni yanada kuchaytirishi, muqobil platformalar orasida qamrov va imkoniyatlarni kengaytirishi mumkin. Shuningdek, sun’iy intellekt vositalarining tezkor rivojlanishi ijodkorlar uchun xarajatlar va ish jarayonlarini optimallashtirishga olib kelishi ehtimoli bor.",
+   "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/33cc7db37a545a8c5e6ebdf6e56862d17293b4eb634ef0108d7d3ab5e90cb11a.webp",
+   "domains": [
+    "tokenpost.com",
+    "techcrunch.com",
+    "markets.ft.com"
+   ],
+   "urls": [
+    "https://www.tokenpost.com/news/technology/76312",
+    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
+    "https://markets.ft.com/data/announce/detail?dockey=600-202611100901BIZWIRE_USPRX____20261110_BW476316-1"
    ],
    "videos": []
   }
