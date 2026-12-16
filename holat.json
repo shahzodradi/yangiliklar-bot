@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://anons.uz/uz/events/lektsiya-biznes-s-ai-granitsa-doveriya": 1796583720.5778008,
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": 1796612743.9803507,
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": 1796612743.9803507,
   "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": 1796612743.9803507,
@@ -437,35 +436,13 @@
   "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html": 1797440758.1477764,
   "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": 1797440758.1477764,
   "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH": 1797440758.1477764,
-  "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/": 1797444083.5139325
+  "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/": 1797444083.5139325,
+  "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellektga-tayyorlik-reytingida-52-%C3%B6ringa-k%C3%B6tarildi/": 1797447870.3490286,
+  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": 1797447870.3490286,
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": 1797447870.3490286
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797098493.5320642,
-   "title": "Samsung and Uzbekistan launch AI training programme for youth",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797098493.5320642,
-   "title": "OpenAI launches GPT-6.3 Astra after users express disappointment with previous model",
-   "soha": "AI"
-  },
-  {
-   "t": 1797098493.5320642,
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "soha": "AI"
-  },
-  {
-   "t": 1797102141.7412534,
-   "title": "Greg Brockman amplifies claim that GPT-6.3 Astra reaches top-radiologist level",
-   "soha": "AI"
-  },
-  {
-   "t": 1797102141.7412534,
-   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-   "soha": "AI"
-  },
   {
    "t": 1797130943.1865144,
    "title": "“It’s a Philosophical Question”: Havana Film Festival President Explains This Year’s Thematic Focus on AI",
@@ -1255,6 +1232,21 @@
    "t": 1797444083.5139325,
    "title": "ByteDance Releases Seedance 2.6 With Native 4K AI Video Creation Support on CapCut",
    "soha": "AI video"
+  },
+  {
+   "t": 1797447870.3490286,
+   "title": "Özbekiston sun’iy intellektga tayyorlik reytingida 52-öringa kötarildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797447870.3490286,
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797447870.3490286,
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1262,148 +1254,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797271313.2886841,
-   "title": "Decentralize AI Hackathon g'oliblari e'lon qilindi",
-   "text": "HackerNoon, Nosana, Arweave va MEXC tomonidan tashkil etilgan Decentralize AI Hackathon musobaqasining birinchi bosqich g'oliblari va finalistlari aniqlandi.",
-   "orig_title": "Decentralize AI Hackathon: First Round Winners Announced",
-   "link": "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced",
-   "source": "hackernoon.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Desentralizatsiyalashgan sun'iy intellekt infratuzilmasi va ma'lumotlarni saqlash yo'nalishidagi loyihalar rivojlanishi mumkin. Agentli tijorat va bulutli tarmoqlarga talab oshishi, shuningdek optik tolali tarmoqlar bozori va sun'iy intellekt chip ishlab chiqaruvchilari o'rtasidagi raqobat kuchayishi ehtimoli bor.",
-   "image": "https://hackernoon.imgix.net/images/5wpKgV75aONqkTJlafw2yQmK9yd2-3783b7p.png",
-   "domains": [
-    "hackernoon.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced",
-    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html",
-    "https://finance.yahoo.com/markets/stocks/articles/quiet-ai-winner-doesnt-show-010100363.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/hackernoon/status/2132521012197458294",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797271313.2886841,
-   "title": "ElevenLabs san'atkorlar ovozini tiklovchi albomini chiqardi",
-   "text": "ElevenLabs kompaniyasi o'z texnologiyasi yordamida qayta tiklangan yoki yaratilgan xonandalarning qo'shiq ovozlarini o'z ichiga olgan yangi Impact Album to'plamini taqdim etdi.",
-   "orig_title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
-   "link": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
-   "source": "musically.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Musiqa sanoatida sun'iy intellekt vositalaridan foydalanish va ovozlarni tiklash texnologiyalariga qiziqish ortishi mumkin. Mualliflik huquqi va tijorat huquqlarini saqlagan holda ijodiy imkoniyatlarni kengaytirish artistlar uchun yangi imkoniyatlar ochishi ehtimoli bor.",
-   "image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/12/news-stories-images-4x3-2026-12-14T121624.006.png?fit=2000%2C1500&ssl=1",
-   "domains": [
-    "musically.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
-    "https://www.theverge.com/news/864843/elevenlabs-ai-music-eleven-album-release"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "ADC Awards va CapCut $36,000 sovrinli AI kino tanlovini e'lon qildi",
-   "text": "ADC 106-yillik mukofotlarida CapCut bilan hamkorlikda yangi AI Filmmaking nominatsiyasi ochildi. Ishtirok etish bepul bo‘lib, umumiy mukofot jamg‘armasi 36 000 dollarni tashkil etadi.",
-   "orig_title": "ADC 106th Annual Awards Announces New CapCut AI Filmmaking Category; free to enter and offers a total of US$36,000 in cash prizes",
-   "link": "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/",
-   "source": "campaignbriefasia.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kichik mustaqil ijodkorlar katta budjet va jamoasiz to‘liq metrajli filmlar yaratish imkoniga ega bo‘lib, an’anaviy yirik kino va reklama studiyalari bilan raqobat kuchayishi mumkin.",
-   "image": "https://campaignbriefasia.com/wp-content/uploads/sites/2/2026/12/ADC106-CapCut-AI-1024x545.jpg",
-   "domains": [
-    "campaignbriefasia.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/",
-    "https://finance.yahoo.com/sectors/technology/articles/capitale-hosts-adc-105th-annual-172200625.html",
-    "https://finance.yahoo.com/news/aruliden-material-company-named-adc-171500621.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "O‘zbekiston 5 million kishini sun'iy intellektga o‘qitish rejasini e'lon qildi",
-   "text": "O‘zbekiston ta'lim tizimida AI texnologiyalarini keng joriy etish orqali kamida besh million o‘quvchi va talabani sun'iy intellekt bo‘yicha o‘qitishni rejalashtirmoqda.",
-   "orig_title": "Uzbekistan sets out plan to expand AI use in education",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-sets-out-plan-to-expand-ai-use-in-education/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Maktab ta’limiga sun’iy intellekt vositalarining integratsiyalashuvi o‘quvchilarning raqamli ko‘nikmalarini erta shakllantirib, mehnat bozoriga tayyor mutaxassislar tayyorlashni tezlashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/kyndryl-skillsoft-expand-ai-education-130000758.html",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/08/27/rethinking-ai-in-education-from-digital-access-to-human-empowerment/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "ByteDance 4K va 8K sifatli Seed3D 3.0 modelini chiqardi",
-   "text": "ByteDance kompaniyasi 4K geometriya va 8K teksturali 3D obyektlar yaratuvchi Seed3D 3.0 tizimini taqdim etdi. Model murakkab obyektlarni tahrirlanadigan qismlarga ajrata oladi.",
-   "orig_title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-   "source": "The Decoder",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yuqori sifatli 3D modellarni tez yaratish sanoat dizayni, o‘yin ishlab chiqish va robototexnika sohasidagi ishlab chiqarish jarayonlarini sezilarli darajada arzonlashtirishi hamda tezlashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/bytedance_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
-    "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html",
-    "https://finance.yahoo.com/quote/SGOV/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "Google mustaqil ishlay oladigan yangi Gemini Agent yordamchisini taqdim etdi",
-   "text": "Google doimiy muloqot rejimida vazifalarni mustaqil bajaruvchi Gemini Agent va Gemini 4 Live funksiyalarini e'lon qildi. Tizim ilovalarga ulanib, topshiriqlarni avtonom bajaradi.",
-   "orig_title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-   "link": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Foydalanuvchilarning onlayn xaridlar, bron qilish va shaxsiy topshiriqlarini to‘liq avtonom agentlarga topshirishi elektron tijorat tizimlari va raqamli servislar faoliyatini tubdan o‘zgartirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-    "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797303686.250183,
    "title": "Google DeepMind video modellari bir nechta namunadan o‘rganishini aniqladi",
@@ -3886,6 +3736,76 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797447870.3490286,
+   "title": "O‘zbekiston sun’iy intellektga tayyorlik reytingida 52-o‘ringa ko‘tarildi",
+   "text": "O‘zbekiston Government AI Readiness Index reytingida 196 ta mamlakat orasida 52-o‘rinni egallab, bir yilda 10 pog‘ona yuqoriladi.",
+   "orig_title": "Özbekiston sun’iy intellektga tayyorlik reytingida 52-öringa kötarildi",
+   "link": "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellektga-tayyorlik-reytingida-52-%C3%B6ringa-k%C3%B6tarildi/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu yangilik mamlakatda raqamli texnologiyalar va raqobat muhitini yaxshilashga xizmat qilishi mumkin. Shuningdek, xorijiy investorlar e'tiborini oshirishi va sohada yangi loyihalar boshlanishiga turtki bo'lishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/markets/indices/nasdaq_composite",
+    "https://finance.yahoo.com/quote/KOID/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797447870.3490286,
+   "title": "Photoshop va Lightroom generative AI funksiyalarini o‘chirish imkonini beradi",
+   "text": "Adobe foydalanuvchilarga Photoshop va Lightroom ilovalarida barcha generativ sun’iy intellekt xususiyatlarini butunlay o‘chirib qo‘yish imkonini beruvchi yangi sozlamani joriy qilmoqda.",
+   "orig_title": "Photoshop and Lightroom will let you disable generative AI",
+   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge AI",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt funksiyalarini o'chirib qo'yish imkoniyati foydalanuvchilarga kontent ustidan to'liq nazoratni taqdim etishi mumkin. Bu esa dizaynerlar va fotograflar o'rtasida sun'iy intellekt vositalaridan foydalanish bo'yicha ishonchni qayta tiklash ehtimolini oshiradi.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200",
+   "domains": [
+    "theverge.com",
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "https://tech.yahoo.com/ai/meta-ai/articles/adobe-photoshop-now-ai-killswitch-171053121.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797447870.3490286,
+   "title": "Devin yaratuvchisi Zellic kiberxavfsizlik startapini sotib oldi",
+   "text": "Sun’iy intellektga asoslangan kodlash agenti Devin’ni ishlab chiqaruvchi Cognition kompaniyasi kiberxavfsizlik sohasidagi xizmatlarini kengaytirish maqsadida yana bir startapni sotib oldi.",
+   "orig_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kiberxavfsizlik bo'yicha xaridlar va birlashuvlar bozordagi raqobatni kuchaytirishi mumkin. Bu esa kompaniyalarga sun'iy intellekt orqali sodir etiladigan kiberhujumlarga qarshi samaraliroq himoya vositalarini yaratish imkonini berishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
+   "domains": [
+    "techcrunch.com",
+    "sports.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "https://sports.yahoo.com/mlb/live/mlb-lockout-news-live-updates-free-agency-best-available-181745136.html",
+    "https://finance.yahoo.com/technology/ai/articles/spacex-held-talks-acquire-ai-195535936.html"
+   ],
+   "videos": []
   }
  ]
 }
