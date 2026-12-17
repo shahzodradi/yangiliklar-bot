@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/news/other/karan-malhotra-on-making-ai-film-kesar-ai-will-replace-some-tasks-not-people-interview/ar-AA2j38G9": 1796670170.6798904,
-  "https://www.uzdaily.uz/en/world-bank-delegation-reviews-uzbekistans-it-sector/": 1796670170.6798904,
-  "https://www.usatoday.com/press-release/story/61777/alibaba-cloud-unveils-happywan-next-generation-flagship-ai-video-model-tops-seedance-2-5-in-independent-blind-benchmarks/": 1796670170.6798904,
-  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": 1796670170.6798904,
-  "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/": 1796670170.6798904,
   "https://www.cincinnati.com/press-release/story/159339/fal-releases-happy-wan-on-api-mcp-to-unlock-the-future-of-ai-video/": 1796698985.2075157,
   "https://www.unite.ai/suno-plans-human-authored-badges-and-private-song-liner-notes/": 1796698985.2075157,
   "https://variety.com/2026/music/news/suno-new-guidelines-ai-music-1236967842/": 1796698985.2075157,
@@ -470,7 +465,12 @@
   "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/": 1797530514.6517463,
   "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/": 1797530514.6517463,
   "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/": 1797530514.6517463,
-  "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 1797530514.6517463
+  "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 1797530514.6517463,
+  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": 1797534335.09926,
+  "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/": 1797534335.09926,
+  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": 1797534335.09926,
+  "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": 1797534335.09926,
+  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": 1797534335.09926
  },
  "fails": 0,
  "sent": [
@@ -1488,6 +1488,31 @@
    "t": 1797530514.6517463,
    "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
    "soha": "AI"
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "soha": "AI"
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "soha": "AI"
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "soha": "AI"
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "soha": "AI"
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1495,143 +1520,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797361473.3262782,
-   "title": "Google DeepMind musiqa tahrirlash imkoniga ega Lyria 4 modelini chiqardi",
-   "text": "Google DeepMind yangi Lyria 4 musiqiy AI modelini taqdim etdi. Model qo‘shiqni to‘liq qayta yaratmasdan turib alohida kupleti, cholg‘usi yoki aranjirovkasini o‘zgartirish imkonini beradi.",
-   "orig_title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing",
-   "link": "https://www.unite.ai/google-deepmind-launches-lyria-4-with-multi-turn-music-editing/",
-   "source": "unite.ai",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/google-deepmind-launches-lyria-4-with-multi-turn-music-editing.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Brauzerda rasm, video va musiqa yaratuvchi Diffusers.js taqdim etildi",
-   "text": "Hugging Face platformasida to‘g‘ridan to‘g‘ri brauzer ichida lokal tarzda rasm, video va musiqa generatsiya qilish imkonini beruvchi Diffusers.js kutubxonasi chiqarildi.",
-   "orig_title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "link": "https://huggingface.co/blog/diffusersjs",
-   "source": "Hugging Face",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "BeatMelo mustaqil ijodkorlar uchun AI musiqa ekotizimini kengaytirdi",
-   "text": "BeatMelo mustaqil mualliflar uchun matn yozish, stem ajratish va vizual hikoyalar yaratish jarayonini soddalashtiruvchi generativ AI musiqiy vositalarini yangiladi.",
-   "orig_title": "BeatMelo Expands Its AI Music Creation Ecosystem to Streamline Songwriting, Stem Production, and Visual Storytelling for Independent Creators",
-   "link": "https://finance.yahoo.com/technology/ai/articles/beatmelo-expands-ai-music-creation-143000158.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Suno foydalanuvchisi musiqa sanoati tashkilotlarini sudga berdi",
-   "text": "Suno foydalanuvchisi Mark Grissom AQSh musiqiy tashkilotlari (RIAA, Recording Academy) hamda Apple, Tidal va Suno ustidan AI musiqa cheklovlari yuzasidan sud da’vosi qo‘zg‘atdi.",
-   "orig_title": "Suno user sues the music industry over AI-music labels and bans",
-   "link": "https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/",
-   "source": "musically.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://i0.wp.com/musically.com/wp-content/uploads/2026/07/news-stories-images-4x3-23.png?fit=2000%2C1500&ssl=1",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "DeepSeek V4.1 Flash xakerlik reytingida Claude va Amazon ustidan g‘alaba qozondi",
-   "text": "DeepSeek V4.1 Flash 1214 modeli Blackbox Arena xakerlik reytingida birinchi o‘rinni egalladi. Ochiq vaznli model 100 ta topshiriqdan 37 tasini har biriga 1,08 dollar sarflab bajardi.",
-   "orig_title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber-1200x678.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Meta o‘zining Muse AI agenti uchun Windows ilovasini chiqardi",
-   "text": "Meta kompaniyasi Muse AI agenti uchun rasmiy Windows ilovasini Microsoft Store do‘konida e’lon qildi. Avvalroq sentabr oyida ushbu ilova Mac uchun chiqarilgan edi.",
-   "orig_title": "Muse AI now has a Windows app",
-   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/Muse/status/2132871658432233952",
-     "X"
-    ],
-    [
-     "https://x.com/alexandr_wang/status/2129863766187930091",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Phonon hajmi 12 MB dan 22 MB gacha bo‘lgan ixcham TTS modellarini chiqardi",
-   "text": "Phonon loyihasi matnni nutqqa aylantiruvchi uchta ixcham va ochiq kodli TTS modellarini taqdim etdi, ularning hajmi bor-yo‘g‘i 12 MB dan 22 MB gachani tashkil qiladi.",
-   "orig_title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "link": "https://huggingface.co/blog/phonon-small",
-   "source": "Hugging Face",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "AI startapi Aesona 6,2 million dollar investitsiya jalb qildi",
-   "text": "Fikrlar xilma-xilligini saqlash va sun’iy intellekt bir xilligiga qarshi kurashishni maqsad qilgan Aesona startapi 6,2 million dollarlik investitsiya raundini yakunladi.",
-   "orig_title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
-   "link": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
-   "source": "siliconangle.com",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": null,
-   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-06-11-05-56.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1797390345.9087632,
    "title": "Shavkat Mirziyoyev Meta kompaniyasi bilan Llama modelini o‘zbek tiliga moslashtirishni muhokama qildi",
@@ -4533,6 +4421,133 @@
    "urls": [
     "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
     "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Meta ishlab chiquvchilar uchun Muse ovozli modelini taqdim etdi",
+   "text": "Meta Muse ovozli interaksiyalarini ta'minlovchi modelini dasturchilar uchun ochiqladi. Endi bu ovozli imkoniyatlarni istalgan ilovalarga integratsiya qilish mumkin.",
+   "orig_title": "Meta’s Muse wants to be the voice of your app",
+   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Suniy intellekt bozorida ovozli boshqaruv va mustaqil agentlar poygasi kuchayishi, kompaniyalar o‘rtasida foydalanuvchilarning vaqti va puli uchun raqobat yanada keskinlashishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Anthropic AI yaratgan biologik gipotezalarni sinash uchun 120 ming dollar ajratadi",
+   "text": "Anthropic 'Claude Conjectures' dasturi doirasida AI agentlar yaratgan biologik gipotezalarni e'lon qildi va ularni sinovdan o'tkazish uchun olimlarga $120,000 grant taklif etmoqda.",
+   "orig_title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+   "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Michael Fischbach",
+     "lavozim": "bioinjeneriya professori",
+     "fikr": "Odamlar buni muhim o‘zgarish yuz bergan payt sifatida eslashadi. Suniy intellekt yangi g‘oyalar generatsiya qila olmaydi degan shubhalarni bu taxminlar yo‘qqa chiqarmoqda.",
+     "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Ilmiy tadqiqotlarda suniy intellektning imkoniyatlari kengayib, biologiya va matematika sohalarida yangi kashfiyotlar tezlashishi hamda ilmiy tajribalarni boshlash uchun qulay zamin yaratilishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_bio_engineering_ai_agents-1200x678.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+    "https://finance.yahoo.com/video/how-engineers-used-anthropics-claude-to-crack-8-complex-math-problems-161426946.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=mY9lemOtqmU",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=1tyywaRhWck",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Mistral Xitoy modellariga raqobatchi ikkita yangi ochiq AI modelini chiqardi",
+   "text": "Fransiyaning Mistral startapi Xitoyning yetakchi ochiq modellariga narx va samaradorlik bo'yicha raqobat qiluvchi ikkita ixcham modelini taqdim etdi.",
+   "orig_title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yevropa kompaniyalari uchun ma'lumotlar xavfsizligi va maxfiyligini ta'minlagan holda Xitoyning ochiq modellariga qaramlik kamayishi hamda suniy intellekt bozorida narxlar arzonlashishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "https://finance.yahoo.com/markets/stocks/articles/docusign-docu-q3-2027-earnings-152827365.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Claude ish stoli ilovasida boshqa dasturlarga to'g'ridan-to'g'ri yozish funksiyasi qo'shildi",
+   "text": "Claude desktop ilovasida yangi beta funksiya ishga tushdi: u ovoz bilan aytilgan gaplarni to'g'ridan-to'g'ri boshqa dasturlar yoki veb-sayt matn maydonlariga kiritib beradi.",
+   "orig_title": "You can use Claude to dictate text in other apps and websites now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Foydalanuvchilar uchun matn kiritish va moliyaviy amallarni bajarish jarayonlari sezilarli darajada qulaylashib, bizneslarda mijozlarni jalb qilish va xizmatlarga ulanish ko‘rsatkichlari ortishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "https://finance.yahoo.com/technology/ai/articles/intuit-brings-quickbooks-claude-ai-143100450.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797534335.09926,
+   "title": "Lovable ilovasi orqali iOS va Android uchun ilovalar yaratish imkoni ochildi",
+   "text": "AI yordamida ilova yasovchi Lovable servisi veb-ilovalardan kengayib, App Store va Google Play uchun to'laqonli mobil ilovalarni kodlash va yuborish imkoniyatini taqdim etdi.",
+   "orig_title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Dasturlashni bilmaydigan foydalanuvchilar uchun mobil ilovalar yaratish osonlashishi, natijada ilovalar do‘konlariga dasturlar oqimi ko‘payib, ularni tekshirish vaqtining sekinlashishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "https://tech.yahoo.com/science/articles/why-airplane-windows-round-design-171729253.html"
    ],
    "videos": []
   }
