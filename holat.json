@@ -459,7 +459,10 @@
   "https://www.msn.com/en-us/entertainment/general/la-film-festival-refuses-ai-movies-and-calls-them-creative-theft/vi-AA2jJZYT": 1797498405.4770055,
   "https://www.msn.com/en-us/technology/artificial-intelligence/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo": 1797498405.4770055,
   "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 1797498405.4770055,
-  "https://hackernoon.com/lang/uz/heyopenai-launches-to-offer-uncensored-ai-with-privacy-and-freedom-of-choice": 1797498405.4770055
+  "https://hackernoon.com/lang/uz/heyopenai-launches-to-offer-uncensored-ai-with-privacy-and-freedom-of-choice": 1797498405.4770055,
+  "https://www.wam.ae/en/article/c3spu3l-billion-followers-summit-announces-shortlisted": 1797501679.352062,
+  "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html": 1797501679.352062,
+  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797501679.352062
  },
  "fails": 0,
  "sent": [
@@ -1371,6 +1374,21 @@
   {
    "t": 1797498405.4770055,
    "title": "HeyOpen.AI tanqidsiz AI, maxfiylik va tanlov erkinligini taklif qilish uchun ishga tushdi",
+   "soha": "AI"
+  },
+  {
+   "t": 1797501679.352062,
+   "title": "1 Billion Followers Summit announces 10 shortlisted films competing for world’s largest $1 million AI Film Award",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797501679.352062,
+   "title": "ByteDance Launches Seedance 2.6 as AI Video Price War Heats Up",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797501679.352062,
+   "title": "Muse arrives on Meta AI glasses in the US",
    "soha": "AI"
   }
  ],
@@ -4150,6 +4168,83 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797501679.352062,
+   "title": "1 Billion Followers Summit e'lon qilgan 10 ta film AI Film Award uchun kurashmoqda",
+   "text": "1 Billion Followers Summit dunyodagi eng yirik 1 million dollarlik mukofot uchun kurashayotgan 10 ta qisqa metrajli AI filmini e'lon qildi.",
+   "orig_title": "1 Billion Followers Summit announces 10 shortlisted films competing for world’s largest $1 million AI Film Award",
+   "link": "https://www.wam.ae/en/article/c3spu3l-billion-followers-summit-announces-shortlisted",
+   "source": "wam.ae",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "San’at va sun’iy intellekt yo‘nalishidagi mukofotlar va tanlovlar ushbu texnologiyaning ijodiy sohalardagi mavqeini yanada oshirishi hamda yangi iste’dodlarni qo‘llab-quvvatlashga xizmat qilishi mumkin.",
+   "image": "https://www.wam.ae/assets/images/logo/logo.png",
+   "domains": [
+    "businessinsider.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/tech-startup-founders-larp-definition-garry-tan-ai-2026-9",
+    "https://www.forbes.com/connect/event/2026-forbes-power-womens-summit/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797501679.352062,
+   "title": "ByteDance Seedance 2.6 modelini taqdim etdi",
+   "text": "ByteDance raqobat kuchaygan bir paytda kengaytirilgan tahrirlash funksiyalariga ega Seedance 2.6 video modelini chiqardi.",
+   "orig_title": "ByteDance Launches Seedance 2.6 as AI Video Price War Heats Up",
+   "link": "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html",
+   "source": "caixinglobal.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Tai Hui",
+     "lavozim": "APAC bosh bozor strategi",
+     "fikr": "Sohadagi sun’iy intellekt pufakchasi haqidagi gaplar biroz erta bo‘lib, bozorda puxta fundamental ko‘rsatkichlarga ega sifatli kompaniyalar yetarli.",
+     "url": "https://www.cnbc.com/2026/02/12/chinese-ai-stocks-new-model-and-agent-releases-zhipu-minimax.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Sun’iy intellekt video generatorlari bozorida narxlarning keskin tushishi va raqobatning kuchayishi kompaniyalarning foydaliligiga ta’sir ko‘rsatishi hamda foydalanuvchilar uchun xizmatlarni arzonlashtirishi mumkin.",
+   "image": "https://img.caixin.com/2026-12-16/179739796636679_560_373.jpg",
+   "domains": [
+    "caixinglobal.com",
+    "cnbc.com",
+    "markets.ft.com"
+   ],
+   "urls": [
+    "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html",
+    "https://www.cnbc.com/2026/02/12/chinese-ai-stocks-new-model-and-agent-releases-zhipu-minimax.html",
+    "https://markets.ft.com/data/announce/detail?dockey=600-202611100901BIZWIRE_USPRX____20261110_BW476316-1"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797501679.352062,
+   "title": "Meta's Muse arrives on Meta AI glasses in the US",
+   "text": "Meta brings its Muse AI platform to smart glasses in the US, allowing users to access connected apps and voice features.",
+   "orig_title": "Muse arrives on Meta AI glasses in the US",
+   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt yordamchilarining taqiladigan qurilmalar va maxsus gadjetlarga integratsiya qilinishi foydalanuvchilarning an’anaviy mobil platformalarga bo‘lgan qaramligini kamaytirishi hamda bozorda yangi raqobat muhitini keltirib chiqarishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "https://finance.yahoo.com/technology/articles/meta-wants-ai-beyond-phone-121657278.html",
+    "https://finance.yahoo.com/technology/ai/articles/meta-brings-299-muse-charm-154812267.html"
+   ],
+   "videos": []
   }
  ]
 }
