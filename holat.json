@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658": 1796637680.5708442,
-  "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/": 1796637680.5708442,
-  "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": 1796637680.5708442,
-  "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": 1796637680.5708442,
   "https://www.gigwise.com/telling-a-duets-story-with-an-ai-music-video-generator/": 1796641569.0565717,
   "https://www.msn.com/en-xl/entertainment/movies/director-choo-chang-min-turns-to-ai-for-new-creative-opportunity/ar-AA2iX4D4": 1796641569.0565717,
   "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/": 1796644997.3344731,
@@ -464,23 +460,8 @@
   "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html": 1797501679.352062,
   "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797501679.352062
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
-  {
-   "t": 1797156110.5376809,
-   "title": "New Google Nano Banana 3 Makes Finished AI Artwork Editable",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797159749.8447793,
-   "title": "A 16-Year-Old Built An AI Side Hustle Overnight—It Made $23,000 In 24 Hours",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797159749.8447793,
-   "title": "How decades of human management research could guide the design of AI agent teams",
-   "soha": "AI"
-  },
   {
    "t": 1797163269.5599961,
    "title": "From Biblical Honesty to AI Ethics: AI Ethics Video Contest Holds Awards Ceremony",
@@ -1397,121 +1378,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797329018.6562011,
-   "title": "Oracle AI infratuzilmasini moliyalashtirishni 2030 yilgacha ta'minladi",
-   "text": "Oracle kompaniyasi AI infratuzilmasini kengaytirish uchun 2030 yilgacha to'liq moliyalashtirilganini ma'lum qildi.",
-   "orig_title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Oracle'ning ulkan investitsiya majburiyatlari va qarzlari uzoq muddatda uning moliyaviy barqarorligiga xavf tug‘dirishi, sun’iy intellekt infratuzilmasiga bo‘lgan talab pasaysa, kompaniya foydasini keskin qisqartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "https://finance.yahoo.com/technology/ai/articles/oracle-thumbs-nose-ai-bears-004647914.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/Oracle/status/2123884437045760420",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Apple Siri Recap va Live Rewind funksiyalarini keyinga surdi",
-   "text": "Apple kompaniyasi Audio Intelligence funksiyalarini takomillashtirish maqsadida Siri Recap va Live Rewind yangiliklarini keyingi dasturiy ta'minot yangilanishiga qoldirdi.",
-   "orig_title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Maxfiylik va funksiyalarni sayqallash bilan bog‘liq kechikishlar tufayli foydalanuvchilar to‘liq sun’iy intellekt imkoniyatlaridan kechroq bahramand bo‘ladi, bu esa Apple'ning raqobatchilardan ortda qolish xavfini oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-    "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Frontier AI agentlari xavfsizligini sug'urta orqali baholash",
-   "text": "Tadqiqotchi Dean Ball tadqiqot laboratoriyalarida sun'iy intellekt agentlari ustidan nazoratni yo'qotish xavfini sug'urta kompaniyalari qanday baholashi mumkinligini ko'rib chiqdi.",
-   "orig_title": "Is insurance the answer?",
-   "link": "https://openai.com/index/is-insurance-the-answer",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Banklarning moliyaviy xatarlardan o‘zini himoyalashi oqibatida AI agentlari tomonidan yo‘l qo‘yilgan xatolar va moliyaviy yo‘qotishlar uchun butun javobgarlik foydalanuvchilarning o‘z zimmasiga yuklatilishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://openai.com/index/is-insurance-the-answer",
-    "https://www.businessinsider.com/bank-liable-ai-agents-mistakes-2026-11"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "OpenAI superintellekt davrida inson nazoratini saqlab qolish rejasini e'lon qildi",
-   "text": "OpenAI sun'iy intellekt tadqiqotlarini inson boshqaruvi ostida saqlash va to'liq rekursiv o'z-o'zini yaxshilashga intilmaslik rejalarini bayon etdi.",
-   "orig_title": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Superintellekt ustidan inson nazoratining zaiflashishi muhim qarorlarning to‘liq sun’iy intellektga bog‘lanib qolishiga va xavfsizlik hamda boshqaruvda jiddiy inqirozlarga olib kelishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/preserving-human-understanding",
-    "https://www.yahoo.com/news/politics/articles/trumps-superintelligence-rebrand-causes-confusion-092000076.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Videoo'yin tuzoqlari avtonom AI xakerlarini sekinlashtirishi mumkin",
-   "text": "Raqamli vaqt tuzoqlari avtonom sun'iy intellekt xakerlarini biroz ortda qoldirishi mumkin, ammo yangi modellar bu to'siqlarni chetlab o'tish yo'llarini topmoqda.",
-   "orig_title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-   "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Yangi avlod AI xakerlik modellari tuzoqlarni tezda chetlab o‘ta boshlagani sababli, kiberhujumlar davomiyligi qisqarishi va tashkilotlar uchun kiberxavfsizlik xarajatlari sezilarli darajada oshishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2025/05/gameboy_retro_vibes_neural_Network.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-    "https://www.yahoo.com/news/us/articles/ai-tool-helped-hackers-breach-175436720.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797332793.8616128,
    "title": "MVLAND Yangi Cinema Mode Funksiyasini Taqdim etdi",
