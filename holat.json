@@ -460,15 +460,13 @@
   "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": 1797516582.6950185,
   "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 1797520132.9048233,
   "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": 1797520132.9048233,
-  "https://www.globaltimes.cn/page/202612/1376466.shtml": 1797520132.9048233
+  "https://www.globaltimes.cn/page/202612/1376466.shtml": 1797520132.9048233,
+  "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html": 1797523337.9744146,
+  "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": 1797523337.9744146,
+  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": 1797523337.9744146
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797177670.9388213,
-   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-   "soha": "AI"
-  },
   {
    "t": 1797181394.0284817,
    "title": "There’s more to the AI viking slop that’s circulating the internet",
@@ -1393,6 +1391,21 @@
    "t": 1797520132.9048233,
    "title": "Chinese AI video models roll out flurry of new releases; expert credit R&D, application strengths",
    "soha": "AI video"
+  },
+  {
+   "t": 1797523337.9744146,
+   "title": "Dobogó Launches AI Drama Contest with $30,000 in Prizes, Open to Previously Published Series",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797523337.9744146,
+   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+   "soha": "AI"
+  },
+  {
+   "t": 1797523337.9744146,
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -4204,6 +4217,86 @@
    "urls": [
     "https://malaysia.news.yahoo.com/kuaishous-kling-hits-45-second-041700448.html",
     "https://www.wired.com/story/made-in-china-bytedances-ai-ambitions-are-being-hampered-by-compute-restraints/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797523337.9744146,
+   "title": "Dobogó 30 ming dollar mukofotli AI drama tanlovini e'lon qildi",
+   "text": "Fanaai kompaniyasining Dobogó striming platformasi 30 000 dollarlik mukofot jamg'armasiga ega 2027 AI Series Awards tanlovini boshladi.",
+   "orig_title": "Dobogó Launches AI Drama Contest with $30,000 in Prizes, Open to Previously Published Series",
+   "link": "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ijodkorlarning o'z ishlarini keng auditoriyaga yetkazishi va qo'shimcha daromad topishi uchun yangi imkoniyatlar ochilishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/51335fec4183db28d5a3bd91f955ed5dcabdaf901bb2b8c3923e7093384848a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F79122bd9bbc7663f1a489dfb4b97d405.jpg_up.jpg",
+   "domains": [
+    "finance.yahoo.com",
+    "yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html",
+    "https://www.yahoo.com/entertainment/blue-dragon-series-awards-2024-145754350.html",
+    "https://www.theverge.com/news/849144/indie-game-awards-game-of-the-year-expedition-33-generative-ai-chantey-modretro"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797523337.9744146,
+   "title": "AI modellari 1593-yilgi Shakespeare hujjatini topdi",
+   "text": "Claude va GPT yordamida tadqiqotchi Glyph Machina ma'lumotlar bazasidan William Shakespeare haqidagi noma'lum hujjatni topdi.",
+   "orig_title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+   "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Daniel Starza Smith",
+     "lavozim": "erta davr ingliz adabiyoti o'qituvchisi",
+     "fikr": "Topilgan qo'lyozma Shekspir o'z hayotidayoq axloqiy va intellektual avtoritet hamda yangi ingliz tili qismi sifatida ko'rilganini ko'rsatadi.",
+     "url": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day",
+     "domain": "theguardian.com"
+    }
+   ],
+   "effect": "Tarixiy va huquqiy arxivlarni o'rganish tezligi keskin oshib, yangi ilmiy kashfiyotlar qilinishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797523337.9744146,
+   "title": "Physical Intelligence yangi robototexnika modelini taqdim etdi",
+   "text": "Physical Intelligence kompaniyasi harakatni til, tasvir va video bilan birlashtirgan yangi pi1 robot modelini namoyish etdi.",
+   "orig_title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Robotlarning murakkab ko'p bosqichli vazifalarni bajarish qobiliyati oshib, ularni sanoatdan tashqari kundalik hayot va xizmat ko'rsatish sohalarida qo'llash imkoniyatini kengaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting-1200x675.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+    "https://finance.yahoo.com/quote/KOID/",
+    "https://www.wired.com/story/when-robots-have-their-chatgpt-moment-remember-these-pincers/"
    ],
    "videos": []
   }
