@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/": 1796644997.3344731,
-  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": 1796644997.3344731,
   "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": 1796652069.5019786,
   "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/": 1796655749.468807,
   "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 1796655749.468807,
@@ -458,15 +456,12 @@
   "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html": 1797501679.352062,
   "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797501679.352062,
   "https://www.digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/": 1797508876.5273495,
-  "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/": 1797508876.5273495
+  "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/": 1797508876.5273495,
+  "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": 1797512749.7790835,
+  "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/": 1797512749.7790835
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797166918.31237,
-   "title": "'Canada & India Working On Talent & Innovation Strategy!': FM Anita Anand At AI Hackathon In Toronto",
-   "soha": "AI tanlov"
-  },
   {
    "t": 1797170477.7637818,
    "title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
@@ -1370,6 +1365,16 @@
   {
    "t": 1797508876.5273495,
    "title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears",
+   "soha": "AI"
+  },
+  {
+   "t": 1797512749.7790835,
+   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+   "soha": "AI"
+  },
+  {
+   "t": 1797512749.7790835,
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
    "soha": "AI"
   }
  ],
@@ -4088,6 +4093,69 @@
     "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/",
     "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-model-reconstructs-shredded-documents-205517677.html",
     "https://tech.yahoo.com/science/articles/sandia-national-laboratories-scientists-create-224542458.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797512749.7790835,
+   "title": "GPT-6.3 Astra helps build attack on Bitcoin encryption",
+   "text": "Tsinghua universiteti matematigi OpenAI GPT-6.3 Astra yordamida Bitcoin va veb-trafik xavfsizligini ta'minlovchi elliptik egri chiziq shifrlashiga qarshi nazariy hujum ishlab chiqdi.",
+   "orig_title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+   "link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Chris Peikert",
+     "lavozim": "University of Michigan olimi",
+     "fikr": "Natija nazariy jihatdan juda kuchli, biroq sun'iy intellekt amaliy hujumlar uchun yondashuvni optimallashtirishga yordam berishi mumkin.",
+     "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Kriptografik himoya tizimlariga tahdidlar tufayli Bitcoin va boshqa kriptovalyutalar kursining keskin tushishi vaqtinchalik davom etishi mumkin. Tashkilotlar o'z xavfsizlik standartlarini tezkorlik bilan yangi post-kvant shifrlash usullariga o'tkazishga majbur bo'ladi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+    "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+    "https://www.businessinsider.com/bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto-2026-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797512749.7790835,
+   "title": "Taiwan pipeline funnels banned Nvidia chips to China",
+   "text": "Ichki AQSh hujjatlariga ko'ra, smuglik tarmog'i taqiqlangan Nvidia Blackwell Ultra chiplarini Tayvan orqali 1.2 milliard dollarga Xitoyga olib o'tgan.",
+   "orig_title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+   "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Brian Andersen",
+     "lavozim": "Tesari bosh razvedka xodimi",
+     "fikr": "Eksport nazorati ilg'or Amerikan texnologiyalaridan raqiblar o'z manfaatlari yo'lida foydalanishining oldini olish uchun milliy xavfsizlik masalasidir.",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "AQSh rasmiylari va Savdo vazirligi eksport qoidalarini yanada qattiqlashtirishi hamda Osiyo orqali amalga oshiriladigan noqonuniy chiplar savdosiga qarshi qo'shimcha tekshiruvlar boshlashi mumkin. Bu esa kompaniyalarning ta'minot zanjirlariga ta'sir ko'rsatib, Xitoyning sun'iy intellekt bo'yicha ishlanmalarini sekinlashtirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+    "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+    "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
    ],
    "videos": []
   }
