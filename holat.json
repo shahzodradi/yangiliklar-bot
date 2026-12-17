@@ -455,7 +455,9 @@
   "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/": 1797487292.5877469,
   "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/": 1797487292.5877469,
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": 1797487292.5877469,
-  "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/": 1797487292.5877469
+  "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/": 1797487292.5877469,
+  "https://www.msn.com/en-us/entertainment/general/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo": 1797490946.873173,
+  "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/": 1797490946.873173
  },
  "fails": 0,
  "sent": [
@@ -1343,6 +1345,16 @@
    "t": 1797487292.5877469,
    "title": "AI isn't killing US jobs yet, Anthropic says",
    "soha": "AI"
+  },
+  {
+   "t": 1797490946.873173,
+   "title": "How artificial intelligence is redefining modern art",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797490946.873173,
+   "title": "Uzbekistan and Meta discuss adapting Llama for Uzbek language and launching joint startup program",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -4129,6 +4141,52 @@
    "urls": [
     "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
     "https://finance.yahoo.com/economy/articles/believe-economy-undergoing-structural-change-180500952.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797490946.873173,
+   "title": "Midjourney rami san'at tanlovida birinchi o'rinni egalladi",
+   "text": "Sun'iy intellekt yordamida yaratilgan tasvir an'anaviy ijodiy sohalarni o'zgartirib, Midjourney orqali ishlangan rasm tanlovda birinchi o'rinni qo'lga kiritdi.",
+   "orig_title": "How artificial intelligence is redefining modern art",
+   "link": "https://www.msn.com/en-us/entertainment/general/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu o‘zgarish Nobel qo‘mitasining mustaqilligiga putur yetkazishi va xalqaro miqyosda uning siyosiy nazorat ostida ekanligi haqidagi tanqidlarni kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "bbc.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/quote/ROBT/performance/",
+    "https://www.bbc.com/news/articles/cw987n7qrqnyo"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797490946.873173,
+   "title": "O'zbekiston va Meta Llama'ni o'zbek tiliga moslashtirishni muhokama qildi",
+   "text": "O'zbekiston sun'iy intellekt va raqamli rivojlanish yo'nalishida Meta bilan hamkorlikni chuqurlashtirib, Llama modelini o'zbek tiliga moslashtirish va qo'shma startap dasturini boshlash masalalarini muhokama qildi.",
+   "orig_title": "Uzbekistan and Meta discuss adapting Llama for Uzbek language and launching joint startup program",
+   "link": "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Llama modelining o‘zbek tiliga moslashtirilishi va qo‘shma dasturning ishga tushirilishi mahalliy startaplar uchun xalqaro bozorga chiqish imkoniyatlarini kengaytirishi hamda sun'iy intellekt ekotizimini rivojlantirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/16/4c971267b18bad48ebbd1dcdf9def9d8b9dcf8e8c1276dd1f5d9a1994972ea3c.webp",
+   "domains": [
+    "daryo.uz",
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/",
+    "https://finance.yahoo.com/news/metas-ai-pioneer-yann-lecun-121358965.html",
+    "https://techcrunch.com/2025/05/21/meta-launches-program-to-encourage-startups-to-use-its-llama-ai-models/"
    ],
    "videos": []
   }
