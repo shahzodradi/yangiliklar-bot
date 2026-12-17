@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/": 1796655749.468807,
-  "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 1796655749.468807,
-  "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": 1796655749.468807,
-  "https://finance.yahoo.com/technology/ai/articles/insmelo-expands-ai-creative-platform-132400445.html": 1796655749.468807,
   "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/": 1796659406.6759076,
   "https://www.eweek.com/newsletter/daily-tech-insider/2026-12-07/": 1796659406.6759076,
   "https://www.newsbytesapp.com/news/science/ai-music-found-on-streaming-platforms-without-any-labeling/story": 1796659406.6759076,
@@ -461,25 +457,13 @@
   "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/": 1797516582.6950185,
   "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": 1797516582.6950185,
   "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": 1797516582.6950185,
-  "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": 1797516582.6950185
+  "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": 1797516582.6950185,
+  "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 1797520132.9048233,
+  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": 1797520132.9048233,
+  "https://www.globaltimes.cn/page/202612/1376466.shtml": 1797520132.9048233
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797174207.1325731,
-   "title": "\"Sweet Marby\" Wins Award of Merit Special Mention in Animation and AI Film at the Accolade Global Film Competition",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797174207.1325731,
-   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-   "soha": "AI"
-  },
-  {
-   "t": 1797174207.1325731,
-   "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-   "soha": "AI"
-  },
   {
    "t": 1797177670.9388213,
    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
@@ -1394,6 +1378,21 @@
    "t": 1797516582.6950185,
    "title": "Orange Collective has a new playbook for AI-native venture capital",
    "soha": "AI"
+  },
+  {
+   "t": 1797520132.9048233,
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "soha": "AI"
+  },
+  {
+   "t": 1797520132.9048233,
+   "title": "These 10 charts show what changed in AI in 2026",
+   "soha": "AI"
+  },
+  {
+   "t": 1797520132.9048233,
+   "title": "Chinese AI video models roll out flurry of new releases; expert credit R&D, application strengths",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -4129,6 +4128,83 @@
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797520132.9048233,
+   "title": "Signal rahbari Meredith Whittaker AI xavfidan ogohlantirdi",
+   "text": "Signal Foundation prezidenti Meredith Whittaker sun'iy intellekt kelgusida shaxsiy xabarlashuv xavfsizligiga tahdid solishi mumkinligini bildirdi.",
+   "orig_title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AI agentlarining shaxsiy ma’lumotlarga kirishi va hisoblash quvvati o‘sishi shifrlangan xabarlar xavfsizligini zaiflashtirib, kompaniyalarni kvantdan keyingi kriptografiyaga shoshilinch o‘tishga majbur qilishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+   "domains": [
+    "theverge.com",
+    "theguardian.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "https://www.businessinsider.com/tines-hides-message-in-job-postings-for-ai-agents-2026-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797520132.9048233,
+   "title": "MIT Technology Review 2026-yilgi AI yutuqlarini e'lon qildi",
+   "text": "2026-yilda sun'iy intellekt texnologiyalari kiberhujumlar, matematika va o'z-o'zini rivojlantirish sohalarida katta o'zgarishlarga sabab bo'ldi.",
+   "orig_title": "These 10 charts show what changed in AI in 2026",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Tech Review",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Katta modellarni masshtablash xarajatlari va ma’lumotlar taqchilligi AI kompaniyalarini arzonroq va ixcham algoritmlarga o‘tishga undashi, shuningdek, energiya iste’moli oshishi sababli ekologik talablar kuchayishi mumkin.",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+   "domains": [
+    "technologyreview.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "https://www.yahoo.com/news/us/articles/stuck-scores-grade-inflation-ai-113000537.html",
+    "https://www.yahoo.com/news/us/articles/data-center-expansion-puts-power-152000515.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797520132.9048233,
+   "title": "Xitoyning yangi AI video modellari taqdim etildi",
+   "text": "Xitoylik ishlab chiquvchilar professional kino va video yaratishga mo'ljallangan bir nechta yangi sun'iy intellekt modellarini taqdim etishdi.",
+   "orig_title": "Chinese AI video models roll out flurry of new releases; expert credit R&D, application strengths",
+   "link": "https://www.globaltimes.cn/page/202612/1376466.shtml",
+   "source": "globaltimes.cn",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Afra Wang",
+     "lavozim": "Concurrent tahliliy nashri muallifi",
+     "fikr": "Xitoyda munosib dasturlash AI vositasi yaratilmagan bo‘lsa-da, video yaratuvchi sun’iy intellekt sohasida u AQShdan ancha oldinda bormoqda.",
+     "url": "https://www.wired.com/story/made-in-china-bytedances-ai-ambitions-are-being-hampered-by-compute-restraints/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Xitoy kompaniyalari o‘rtasidagi raqobat va xarajatni kamaytiruvchi rejimlar AI video generatsiyasi narxini keskin pasaytirishi, shu bilan birga hisoblash quvvati yetishmovchiligi hamda mualliflik huquqi bahslarini keltirib chiqarishi mumkin.",
+   "image": "https://www.globaltimes.cn/Portals/0/attachment/2026/2026-08-31/d8a92044-80fb-4dcd-a528-2b996785f8ab.jpeg",
+   "domains": [
+    "malaysia.news.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://malaysia.news.yahoo.com/kuaishous-kling-hits-45-second-041700448.html",
+    "https://www.wired.com/story/made-in-china-bytedances-ai-ambitions-are-being-hampered-by-compute-restraints/"
+   ],
    "videos": []
   }
  ]
