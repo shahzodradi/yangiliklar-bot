@@ -446,7 +446,11 @@
   "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/": 1797480088.9186964,
   "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": 1797480088.9186964,
   "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/": 1797480088.9186964,
-  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": 1797480088.9186964
+  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": 1797480088.9186964,
+  "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/": 1797483753.1562371,
+  "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": 1797483753.1562371,
+  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": 1797483753.1562371,
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": 1797483753.1562371
  },
  "fails": 0,
  "sent": [
@@ -1288,6 +1292,26 @@
   {
    "t": 1797480088.9186964,
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "soha": "AI"
   }
  ],
@@ -3949,6 +3973,120 @@
    "urls": [
     "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
     "https://www.yahoo.com/news/us/articles/4-state-attorneys-general-sue-183706425.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "AQSHning to'rtta shtati yetakchi sun'iy intellekt kompaniyalarini sudga berdi",
+   "text": "AQSHning to'rtta shtati OpenAI, Google, Anthropic hamda Xitoy sun'iy intellekt kompaniyalarini xavfsizlik qoidalarini qabul qilish talabi bilan sudga berdi.",
+   "orig_title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
+   "link": "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/",
+   "source": "daryo.uz",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sudning ijobiy qarori yirik texnologiya kompaniyalarining yuqori xavfli suniy intellekt ishlanmalarini vaqtincha to'xtatib qo'yishi hamda xavfsizlik choralarini kuchaytirishga majbur qilishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/uploads/75/75d299b52a2adfbfad5f8306f62b25543ee61bac33856eb671a9a56a7588a17e.webp",
+   "domains": [
+    "daryo.uz",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/",
+    "https://www.yahoo.com/news/us/articles/us-states-sue-openai-anthropic-144605431.html",
+    "https://www.yahoo.com/news/politics/articles/four-states-sue-openai-google-180910315.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "Higgsfield sun'iy intellekt videolari bo'yicha qanday rivojlandi",
+   "text": "Higgsfield kompaniyasining asoschisi sun'iy intellekt video startapining tezkor o'sishini ta'minlayotgan omillar va raqobatchilardan oldinda qolish yo'llarini tushuntirdi.",
+   "orig_title": "How Higgsfield built a fast-growing business around AI video",
+   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "TechCrunch AI",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Hao Zheng",
+     "lavozim": "Elektr va kompyuter muhandisligi professori",
+     "fikr": "Arxitektura dizayni muddatlari taassurot qoldiradi, biroq bir nechta startaplar va tashkil etilgan kompaniyalar ham chip loyihalash jarayonini tezlashtirish uchun suniy intelleqtdan foydalanmoqda.",
+     "url": "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Suniy intellekt asosida chip dizaynini tezlashtirish jarayoni apparat ta'minoti ishlab chiqarish vaqtini keskin qisqartirib, chipsozlik bozorida raqobat muhitini o'zgartirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://finance.yahoo.com/technology/ai/articles/kazakhstan-deputy-pm-ai-growth-103000985.html",
+    "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "Meta kompaniyasining Muse agenti rasm va videolar yaratishni boshladi",
+   "text": "Meta kompaniyasining Muse agenti foydalanuvchilarga rasm va videolar generatsiya qilish hamda ularni ijtimoiy tarmoqlarda ulashish imkonini taqdim etdi.",
+   "orig_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch AI",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Joe Russo",
+     "lavozim": "Rejissyor",
+     "fikr": "Martin Skorsezeni tanqid qilgan o'yinimiz yomon hazil edi, lekin keksa avlod yoshlar nima yoqtirishini tushunmasligi abadiy davom etadigan hikoyadir.",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-director-joe-russo-says-232638338.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Metaning yangi tasvir va video yaratish funksiyalarining ishga tushirilishi bayram mavsumida ijtimoiy tarmoqlarda past sifatli suniy intellekt kontentining keskin ko'payishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "https://www.yahoo.com/entertainment/movies/articles/avengers-director-joe-russo-says-232638338.html",
+    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/met-gala-2027-co-chairs-153400463.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/finkd/status/2133321305361613137",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797483753.1562371,
+   "title": "Sobiq tadqiqotchilar OpenAI va Anthropic'ni xavfsizlik standartlarini buzganlikda aybladi",
+   "text": "OpenAI va Anthropic sobiq xodimlarining bayonotlari tijoriy bosimlar kompaniyalarning sun'iy intellekt xavfsizligini ta'minlashiga to'sqinlik qilayotganini ko'rsatdi.",
+   "orig_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kompaniyalarning tijorat bosimi ostida xavfsizlik standartlarini yumshatishi kelgusida nazorat qilib bo'lmaydigan xavfli suniy intellekt modellarining yaratilish xavfini oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "https://www.yahoo.com/news/politics/articles/ex-openai-anthropic-safety-insiders-180000281.html",
+    "https://www.yahoo.com/news/politics/articles/four-states-sue-openai-google-180910315.html"
    ],
    "videos": []
   }
