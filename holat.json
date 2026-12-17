@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.musicbusinessworldwide.com/indie-artist-zanther-sues-udio-alleging-ai-generator-recreated-his-songs-chorus-from-a-prompt-naming-only-him/": 1796659406.6759076,
-  "https://www.eweek.com/newsletter/daily-tech-insider/2026-12-07/": 1796659406.6759076,
-  "https://www.newsbytesapp.com/news/science/ai-music-found-on-streaming-platforms-without-any-labeling/story": 1796659406.6759076,
-  "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 1796659406.6759076,
-  "https://www.detroitnews.com/press-release/story/208333/apixo-ai-introduces-alibabas-happywan-video-model-on-its-website/": 1796663045.5560653,
-  "https://news.marketersmedia.com/which-ai-video-generator-should-you-use-in-2027-plans-and-models-checked/89212160": 1796663045.5560653,
-  "https://www.msn.com/en-us/entertainment/music/biggest-ai-music-stories-2026-suno-lawsuits-spotify-remix-tool-more/ar-AA2iNJYg": 1796663045.5560653,
-  "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/": 1796663045.5560653,
-  "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/": 1796663045.5560653,
   "https://www.msn.com/en-in/news/other/karan-malhotra-on-making-ai-film-kesar-ai-will-replace-some-tasks-not-people-interview/ar-AA2j38G9": 1796670170.6798904,
   "https://www.uzdaily.uz/en/world-bank-delegation-reviews-uzbekistans-it-sector/": 1796670170.6798904,
   "https://www.usatoday.com/press-release/story/61777/alibaba-cloud-unveils-happywan-next-generation-flagship-ai-video-model-tops-seedance-2-5-in-independent-blind-benchmarks/": 1796670170.6798904,
@@ -463,15 +454,21 @@
   "https://www.globaltimes.cn/page/202612/1376466.shtml": 1797520132.9048233,
   "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html": 1797523337.9744146,
   "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": 1797523337.9744146,
-  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": 1797523337.9744146
+  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": 1797523337.9744146,
+  "https://daryo.uz/2026/12/17/ozbekistonda-ilk-bor-chorrahadagi-svetoforlarni-suniy-intellekt-yordamida-boshqarish-tizimi-joriy-etildi/": 1797527048.3901496,
+  "https://www.unesco.org/en/articles/technology-users-digital-leaders-uzbekistans-teachers-embrace-ai-better-learning": 1797527048.3901496,
+  "https://anewz.tv/region/central-asia/28220/uzbekistan-and-meta-explore-strategic-ai-partnership/news": 1797527048.3901496,
+  "https://ru.beincrypto.com/uzbekistan-meta-ii-partnerstvo/": 1797527048.3901496,
+  "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/": 1797527048.3901496,
+  "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/": 1797527048.3901496,
+  "https://letsdatascience.com/news/bytedance-adds-nearly-100-licensed-film-properties-to-seedan-be73284b": 1797527048.3901496,
+  "https://phemex.com/news/article/higgsfield-reportedly-raising-at-15b-valuation-tripling-from-august-round-106878": 1797527048.3901496,
+  "https://mx.ibtimes.com/google-lyria-4-ai-music-model-5855": 1797527048.3901496,
+  "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/": 1797527048.3901496,
+  "https://news.meaww.com/what-is-gpt-6-3-astra-inside-openais-viral-ai-model-raising-privacy-and-security-concerns": 1797527048.3901496
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797181394.0284817,
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "soha": "AI video"
-  },
   {
    "t": 1797217403.6692693,
    "title": "Nigerian filmmaker Nathaniel Ogwuche wins award at African AI Film Festival",
@@ -1405,6 +1402,61 @@
   {
    "t": 1797523337.9744146,
    "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "soha": "AI"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Uzbekistan eyes Meta AI partnership in push to become regional tech hub",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Мирзиеев обсудил с создателем Llama ИИ-партнерство и стартапы",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "ByteDance Adds Nearly 100 Licensed Film Properties to Seedance",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Higgsfield Reportedly Raising at $15B Valuation, Tripling From August Round",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+   "soha": "AI"
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
    "soha": "AI"
   }
  ],
@@ -4299,6 +4351,217 @@
     "https://www.wired.com/story/when-robots-have-their-chatgpt-moment-remember-these-pincers/"
    ],
    "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "O‘zbekistonda svetoforlarni sun’iy intellekt boshqarish tizimi joriy etildi",
+   "text": "Toshkentdagi chorrahalardan birida sinov tariqasida svetoforlarni sun’iy intellekt yordamida adaptiv boshqarish tizimi ishga tushirildi va dastlabki natijalar olindi.",
+   "orig_title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
+   "link": "https://daryo.uz/2026/12/17/ozbekistonda-ilk-bor-chorrahadagi-svetoforlarni-suniy-intellekt-yordamida-boshqarish-tizimi-joriy-etildi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://gocdn.daryo.uz/large/2026/12/17/8f52ba39df5b5edaa0b6d48b9693c5df925dc8b0925dba9ae1a54b0ee60df089.webp",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "O‘zbekiston o‘qituvchilari ta’limda sun’iy intellektni o‘rganmoqda",
+   "text": "O‘zbekiston bo‘ylab 400 dan ortiq ustozlar raqamli texnologiyalar va sun’iy intellekt yordamida o‘qitish jarayonini yaxshilash ko‘nikmalarini egallamoqda.",
+   "orig_title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
+   "link": "https://www.unesco.org/en/articles/technology-users-digital-leaders-uzbekistans-teachers-embrace-ai-better-learning",
+   "source": "unesco.org",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "O‘zbekiston va Meta sun’iy intellekt bo‘yicha hamkorlikni muhokama qildi",
+   "text": "Toshkent shahri hududiy texnologik markazga aylanish intilishida O‘zbekiston va Meta kompaniyasi o‘zbek tilidagi texnologiyalar hamda startablarni qo‘llab-quvvatlashni muhokama qildi.",
+   "orig_title": "Uzbekistan eyes Meta AI partnership in push to become regional tech hub",
+   "link": "https://anewz.tv/region/central-asia/28220/uzbekistan-and-meta-explore-strategic-ai-partnership/news",
+   "source": "anewz.tv",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://anewz.tv/data/images/2026-12-16/41263_mirz-and-pow_gd.jpeg?t=1797439663",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Shavkat Mirziyoyev Meta vakili bilan Llama va startablarni muhokama qildi",
+   "text": "Prezident Shavkat Mirziyoyev Meta kompaniyasi vakili bilan Llama til modelini o‘zbek tiliga moslashtirish, startablarni qo‘llab-quvvatlash va ma’lumotlar markazlarini tashkil etishni muhokama qildi.",
+   "orig_title": "Мирзиеев обсудил с создателем Llama ИИ-партнерство и стартапы",
+   "link": "https://ru.beincrypto.com/uzbekistan-meta-ii-partnerstvo/",
+   "source": "ru.beincrypto.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Meta Muse Video 2 va Muse Image 2 modellarini taqdim etdi",
+   "text": "Meta kompaniyasi matnli so‘rovlar asosida 30 soniyali videolar va yuqori sifatli rasmlar yaratish imkonini beruvchi yangi Muse Video 2 hamda Muse Image 2 sun’iy intellekt modellarini chiqardi.",
+   "orig_title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+   "source": "The Decoder",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://x.com/ArtificialAnlys/status/2133359406905761985",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Meta Muse Video 2 reytinglarda yetakchilik qilmoqda",
+   "text": "Meta Muse Video 2 modeli ovozli va ko‘p kadrli, 30 soniyagacha bo‘lgan AI videolarni yaratish qobiliyati bilan matndan video yaratish reytinglarida birinchi o‘rinni egalladi.",
+   "orig_title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+   "link": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
+   "source": "cined.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=je1PIfKceO4",
+     "YouTube"
+    ],
+    [
+     "https://x.com/ArtificialAnlys/status/2133359406905761985",
+     "X"
+    ],
+    [
+     "https://x.com/AIatMeta/status/2133323393197887676",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "ByteDance Seedance uchun 100 ga yaqin litsenziyalangan filmlarni qo‘shdi",
+   "text": "ByteDance kompaniyasi Seedance AI video generatoriga foydalanuvchilar o‘z videolarida foydalanishi uchun 100 ga yaqin litsenziyalangan kino mulklarini qo‘shganini ma’lum qildi.",
+   "orig_title": "ByteDance Adds Nearly 100 Licensed Film Properties to Seedance",
+   "link": "https://letsdatascience.com/news/bytedance-adds-nearly-100-licensed-film-properties-to-seedan-be73284b",
+   "source": "letsdatascience.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Higgsfield 15 milliard dollar baholash bilan mablag‘ jalb qilmoqda",
+   "text": "AI video sohasida faoliyat yurituvchi Higgsfield startapi o‘zining Series B investitsiya raundini 15 milliard dollar baholash bilan kengaytirmoqda, uning yillik daromadi 1,5 milliard dollarga yetdi.",
+   "orig_title": "Higgsfield Reportedly Raising at $15B Valuation, Tripling From August Round",
+   "link": "https://phemex.com/news/article/higgsfield-reportedly-raising-at-15b-valuation-tripling-from-august-round-106878",
+   "source": "phemex.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "Google hum sozlash va qo‘shiq yaratish imkonini beruvchi Lyria 4 modelini chiqardi",
+   "text": "Google kompaniyasi foydalanuvchilarning xonishlari va vokal namunalarini to‘liq qo‘shiqlarga aylantiruvchi, matn va asboblarni tahrirlashni qo‘llab-quvvatlovchi Lyria 4 sun’iy intellekt musiqa modelini taqdim etdi.",
+   "orig_title": "Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs",
+   "link": "https://mx.ibtimes.com/google-lyria-4-ai-music-model-5855",
+   "source": "mx.ibtimes.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": null,
+   "image": "https://d.mx.ibtimes.com/en/full/1007961/google-lyria-4.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "OpenAI tomonidan tayyorlanayotgan sun’iy intellekt karnaychasi 2027-yilning bahoriga qoldirildi",
+   "text": "The Information xabariga ko‘ra, ta’minot zanjiridagi muammolar tufayli OpenAI kompaniyasining donutsimon sun’iy intellekt karnaychasi erta bilan mart yoki aprel oylarida chiqariladi.",
+   "orig_title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+   "link": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_hardware.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797527048.3901496,
+   "title": "OpenAI'ning GPT-6.3 Astra modeli maxfiylik va xavfsizlik xavotirlarini keltirib chiqardi",
+   "text": "Talaba tomonidan o‘tkazilgan namoyishda GPT-6.3 Astra modeli maydalangan soliq va shaxsiy hujjatlarni qariyb 20 daqiqada qayta tiklay olgani ma’lum bo‘ldi.",
+   "orig_title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
+   "link": "https://news.meaww.com/what-is-gpt-6-3-astra-inside-openais-viral-ai-model-raising-privacy-and-security-concerns",
+   "source": "news.meaww.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://media.pubninja.com/articles/brand-6/covers/1797492938371_f9c9dfbe285c.jpg_1200_630",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://x.com/Intelligence_ai/status/2132995321836052915",
+     "X"
+    ],
+    [
+     "https://x.com/sobradob/status/2133279679331373204",
+     "X"
+    ],
+    [
+     "https://x.com/localghost/status/2133295916090261980",
+     "X"
+    ],
+    [
+     "https://x.com/thijs/status/2132926162313920640",
+     "X"
+    ]
+   ]
   }
  ]
 }
