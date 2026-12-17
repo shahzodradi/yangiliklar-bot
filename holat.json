@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation": 1796652069.5019786,
   "https://25yearslatersite.com/film/news/ai-film-gods-dont-give-gifts-ruled-ineligible-for-best-animated-feature-oscar/": 1796655749.468807,
   "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 1796655749.468807,
   "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/": 1796655749.468807,
@@ -458,15 +457,14 @@
   "https://www.digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/": 1797508876.5273495,
   "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/": 1797508876.5273495,
   "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": 1797512749.7790835,
-  "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/": 1797512749.7790835
+  "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/": 1797512749.7790835,
+  "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/": 1797516582.6950185,
+  "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": 1797516582.6950185,
+  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": 1797516582.6950185,
+  "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": 1797516582.6950185
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797170477.7637818,
-   "title": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
-   "soha": "AI"
-  },
   {
    "t": 1797174207.1325731,
    "title": "\"Sweet Marby\" Wins Award of Merit Special Mention in Animation and AI Film at the Accolade Global Film Competition",
@@ -1376,6 +1374,26 @@
    "t": 1797512749.7790835,
    "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
    "soha": "AI"
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "soha": "AI"
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "soha": "AI"
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "soha": "AI"
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1383,116 +1401,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797340100.829137,
-   "title": "OpenAI GPT-image-2.6 modellari Microsoft Foundry platformasiga qo‘shildi",
-   "text": "OpenAI yangi GPT-image-2.6 Flare va Sunburst modellarini Microsoft Foundry tizimida taqdim etdi. Modellar tasvirni tezroq yaratadi va SVG formatida eksport qilish imkonini beradi.",
-   "orig_title": "OpenAI’s GPT-image-2.6 Flare and Sunburst models land in Microsoft Foundry with faster image generation and SVG export",
-   "link": "https://www.msn.com/en-xl/news/other/openai-s-gpt-image-26-flare-and-sunburst-models-land-in-microsoft-foundry-with-faster-image-generation-and-svg-export/ar-AA2jBcye",
-   "source": "msn.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Google Nano Banana 3 modelida kiyimlarni olib tashlash imkoniyati xavotir uyg‘otdi",
-   "text": "Google taqdim etgan Nano Banana 3 AI modeli foydalanuvchilarga oddiy tahrir orqali suratlardagi kiyimlarni yechish imkonini berayotgani xavfsizlik borasida jiddiy savollarni keltirib chiqardi.",
-   "orig_title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-   "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-   "source": "Wired AI",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/191:100/w_1280,c_limit/Nano%20Banana%203%20Promo%20(Dark).png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Claude mobil ilovalari uchun moslashtirilgan vidjetlar yaratish funksiyasini chiqardi",
-   "text": "Anthropic kompaniyasi Claude foydalanuvchilariga iOS va Android qurilmalari asosiy ekraniga matnli so‘rovlar orqali shaxsiy mini-vidjetlar yaratish imkoniyatini taqdim etdi.",
-   "orig_title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
-     "YouTube"
-    ],
-    [
-     "https://x.com/monogram_ai/status/2130726088817221696",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Nvidia Xitoyga mo‘ljallangan to‘rtta AI chipi yetkazib berishni to‘xtatdi",
-   "text": "Nvidia AQSH eksport cheklovlariga to‘liq mos kelishiga qaramay, Xitoy bozoriga yuboriladigan to‘rtta sun’iy intellekt chipining yetkazib berilishini to‘xtatib qo‘ydi.",
-   "orig_title": "Nvidia halts shipments of four US-compliant AI chips to China",
-   "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Buyuk Britaniya Meta’dan WhatsApp’da raqobatchi AI agentlariga ruxsat berishni talab qildi",
-   "text": "Buyuk Britaniyaning Raqobat va bozorlar boshqarmasi (CMA) tekshiruv davomida Meta kompaniyasidan WhatsApp platformasida boshqa kompaniyalar AI agentlari ishlashiga ruxsat berishni buyurdi.",
-   "orig_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/noahrshinn/status/2131117076299579729",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Neuralwatt ma’lumotlar markazlarida AI quvvatini ikki barobarga oshirish usulini e’lon qildi",
-   "text": "Neuralwatt startapi qo‘shimcha elektr energiyasisiz mavjud ma’lumotlar markazlarining AI xulosalash quvvatini ikki barobarga oshira oladigan dasturiy ta’minot yaratganini ma’lum qildi.",
-   "orig_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1797357699.9704947,
    "title": "AI film tanlovi g'olibi aniqlandi",
@@ -4157,6 +4065,70 @@
     "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
     "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
    ],
+   "videos": []
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Google FTC bilan 1 milliard dollarlik kelishuvga erishdi",
+   "text": "Google bolalar maxfiyligini buzganlik bo‘yicha 1 milliard dollar to‘lashga va maktablarga AI qidiruvsiz versiyani tanlash imkonini berishga rozi bo‘ldi.",
+   "orig_title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+   "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Banklar AI agentlar keltirgan moliyaviy zararga javob bermasligini bildirdi",
+   "text": "Citibank, Bank of America va JPMorgan mijozlarni ogohlantirib, AI agentlarga hisob raqamlariga ruxsat berilganda yuzaga keladigan zararlar uchun javobgarlikni o‘z zimmalariga olmasligini aytdi.",
+   "orig_title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Ramp sun’iy intellekt vositalarini kengaytirish uchun 3 milliard dollar jalb qildi",
+   "text": "Moliyaviy operatsiyalar va AI vositalarini rivojlantirayotgan Ramp startapi 78 milliard dollarlik baholashda 3 milliard dollar investitsiya oldi.",
+   "orig_title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797516582.6950185,
+   "title": "Orange Collective AI tadqiqotlariga tayangan 56 million dollarlik fond ochdi",
+   "text": "Orange Collective venchur fondi sun’iy intellektga asoslangan tahlil va erta bosqichdagi investitsiyalar uchun 56 million dollar jalb qildi.",
+   "orig_title": "Orange Collective has a new playbook for AI-native venture capital",
+   "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+   "source": "TechCrunch Venture",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
