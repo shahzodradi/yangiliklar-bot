@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh": 1796630472.5475366,
-  "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html": 1796634311.57075,
   "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658": 1796637680.5708442,
   "https://pravdareport.com/news/world/175826-tashkent-industrial-tech-shift/": 1796637680.5708442,
   "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report": 1796637680.5708442,
@@ -457,15 +455,14 @@
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": 1797487292.5877469,
   "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/": 1797487292.5877469,
   "https://www.msn.com/en-us/entertainment/general/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo": 1797490946.873173,
-  "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/": 1797490946.873173
+  "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/": 1797490946.873173,
+  "https://www.msn.com/en-us/entertainment/general/la-film-festival-refuses-ai-movies-and-calls-them-creative-theft/vi-AA2jJZYT": 1797498405.4770055,
+  "https://www.msn.com/en-us/technology/artificial-intelligence/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo": 1797498405.4770055,
+  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 1797498405.4770055,
+  "https://hackernoon.com/lang/uz/heyopenai-launches-to-offer-uncensored-ai-with-privacy-and-freedom-of-choice": 1797498405.4770055
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797152529.4861097,
-   "title": "Узбекистан и Стэнфорд обсудили подготовку специалистов в сфере ИИ",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797156110.5376809,
    "title": "New Google Nano Banana 3 Makes Finished AI Artwork Editable",
@@ -1355,6 +1352,26 @@
    "t": 1797490946.873173,
    "title": "Uzbekistan and Meta discuss adapting Llama for Uzbek language and launching joint startup program",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "LA Film Festival refuses AI movies and calls them creative theft",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "How artificial intelligence is redefining modern art",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "soha": "AI"
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "HeyOpen.AI tanqidsiz AI, maxfiylik va tanlov erkinligini taklif qilish uchun ishga tushdi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1362,130 +1379,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797321671.9406507,
-   "title": "Kanon foto tanlovi g'olibi sun'iy intellekt bo'yicha ayblovlarga duch keldi",
-   "text": "Yaponiyadagi foto tanlovda mukofot olgan oilaviy surat sun'iy intellekt yordamida yaratilgani haqida munozaralar kelib chiqdi va Canon uni himoya qildi.",
-   "orig_title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations",
-   "link": "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/",
-   "source": "petapixel.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Raqamli san’at va fotosuratlar tanlovlarida asarlarning sun’iy intellekt yordamida yaratilgani haqidagi asossiz ayblovlar ko‘payishi, tashkilotchilarni har bir ish bo‘yicha asl RAW ma’lumotlarini talab qilishga majbur qilishi mumkin.",
-   "image": "https://petapixel.com/assets/uploads/2026/12/Canon-Photo-Contest-Winner-AI-Accusation.jpg",
-   "domains": [
-    "petapixel.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/",
-    "https://finance.yahoo.com/markets/stocks/articles/prediction-under-radar-ai-stock-153500312.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/kuromakisuke/status/2129017271888859602",
-     "X"
-    ],
-    [
-     "https://x.com/drunkenAndo/status/2129272460000538648",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "Markaziy Osiyodagi texnologik kompaniyalarning 69 foizi sun'iy intellektdan foydalanmoqda",
-   "text": "Servercore tadqiqotiga ko'ra, kompaniyalarning 86,3 foizi sun'iy intellekt hisobiga ish jarayonlari tezlashganini qayd etgan, biroq xavfsizlik va infratuzilma muammolari to'sqinlik qilmoqda.",
-   "orig_title": "Исследование: 69% технологических компаний Центральной Азии используют ИИ",
-   "link": "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Markaziy Osiyoda sun’iy intellekt texnologiyalarining jadal joriy etilishi axborot xavfsizligi va malakali kadrlar yetishmasligi muammolarini kuchaytirib, gibrid infratuzilmalarga talabni oshirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/aa/cd/aacd560b-1cc4-448b-be65-a610aba62c0b/servercore_20261202174811.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/",
-    "https://finance.yahoo.com/technology/ai/articles/kraneshares-launches-asia-ai-technology-130000453.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "Sun'iy intellekt yirik banklar faoliyatini falaj qilishi mumkin",
-   "text": "Nobel mukofoti laureati Jeffri Hinton yaqin kelajakda sun'iy intellekt yordamida dunyoning eng yirik moliya muassasalari faoliyati o'zgarishini bildirdi.",
-   "orig_title": "Sunʼiy intellekt yirik banklar faoliyatini falaj qilişi mumkin",
-   "link": "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913",
-   "source": "kun.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt asosidagi murakkab kiberhujumlarning ortishi yirik banklar faoliyatini falaj qilib, an’anaviy shifrlash va xavfsizlik tizimlarini jiddiy sinchkovlik ostida qoldirishi mumkin.",
-   "image": "https://storage.kun.uz/source/1/Ij8tNY8krEE4iiFOamLCOZKd8Gqx56Cr.webp",
-   "domains": [
-    "kun.uz",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913",
-    "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "Figma dizayn vositasiga GPT-6.3 Astra qo'shildi",
-   "text": "Figma o'zining Make dizayn vositasiga OpenAI tomonidan yaratilgan GPT-6.3 Astra modelini qo'shdi va bu dizaynerlarga tasvirlar hamda tartiblar bilan ishlashda yordam beradi.",
-   "orig_title": "Figma adds OpenAI’s GPT-6.3 Astra to its Make design tool",
-   "link": "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/",
-   "source": "cryptobriefing.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Dizayn vositalariga ilg‘or sun’iy intellekt modellarining tezkorlik bilan integratsiya qilinishi veb-sayt va interfeys yaratish jarayonlarini sezilarli darajada tezlashtirishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/14182232/library-figma-adds-openai-s-gpt-6-3-astra-to-its-make-design-too.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/",
-    "https://finance.yahoo.com/news/openai-shelves-ai-model-internal-223403113.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/figma/status/2132604959883767880",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "OpenAI yangi GPT-6.3 Astra modelini taqdim etdi",
-   "text": "GPT-6.3 Astra modeli ChatGPT va Codex foydalanuvchilari uchun foydalanishga topshirildi, shuningdek API narxlari saqlanib qoldi.",
-   "orig_title": "OpenAI releases GPT-6.3 Astra",
-   "link": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
-   "source": "mashable.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Arzonroq va takomillashgan yangi sun’iy intellekt modellarining bozorga chiqishi raqobatni keskinlashtirib, yetakchi kompaniyalarning aksiyalar narxi va daromadlariga ta’sir ko‘rsatishi mumkin.",
-   "image": "https://helios-i.mashable.com/imagery/articles/0538KAo8AMRwArhw89V0so8/hero-image.fill.size_1200x675.v1797101027.jpg",
-   "domains": [
-    "mashable.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
-    "https://finance.yahoo.com/technology/ai/articles/openai-astra-6-3-off-053754725.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797329018.6562011,
    "title": "Oracle AI infratuzilmasini moliyalashtirishni 2030 yilgacha ta'minladi",
@@ -4161,6 +4054,102 @@
     "https://techcrunch.com/2025/05/21/meta-launches-program-to-encourage-startups-to-use-its-llama-ai-models/"
    ],
    "videos": []
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "LA Film Festivali sun’iy intellekt filmlarini rad etdi",
+   "text": "Los Angeles Film Festival sun’iy intellekt yordamida yaratilgan filmlarni qabul qilmasligini e'lon qildi va ularni ijodiy o'g'rilik deb atadi.",
+   "orig_title": "LA Film Festival refuses AI movies and calls them creative theft",
+   "link": "https://www.msn.com/en-us/entertainment/general/la-film-festival-refuses-ai-movies-and-calls-them-creative-theft/vi-AA2jJZYT",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kinoindustriyada sun'iy intellekt yordamida yaratilgan kontentni qabul qilmaslik tendentsiyasi kuchayishi va mualliflik huquqini himoya qilish choralari yanada qat'iylashishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/introducing-creative-class-140000707.html",
+    "https://www.yahoo.com/entertainment/videos/shakira-reveals-why-shes-more-114900129.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "Sun’iy intellekt zamonaviy san'atni qayta shakllantirmoqda",
+   "text": "Midjourney yordamida yaratilgan tasvir tanlovda birinchi o'rinni egallagach, generativ intellekt an'anaviy ijodiy sohalarni o'zgartira boshladi.",
+   "orig_title": "How artificial intelligence is redefining modern art",
+   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo",
+   "source": "msn.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Zamonaviy san'at va ko'rgazmalar sohasida atrof-muhitni o'rganib, o'z-o'zidan til va muloqot hosil qiluvchi sun'iy intellektga asoslangan gibrid loyihalar ko'payishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/quote/AIQ/",
+    "https://www.theguardian.com/artanddesign/2024/apr/08/artists-ai-dilemma-can-artificial-intelligence-make-intelligent-art"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "OpenAI sun’iy intellekt agentlarini soddalashtirish zarurligini ta'kidladi",
+   "text": "Sanoatda agentlar atrofidagi shovqinlar kuchaygan bir paytda, OpenAI haqiqiy dunyo vazifalarini bajarish uchun texnologiyani soddalashtirish muhimligini bildirdi.",
+   "orig_title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarini boshqarish va ularning xavfsizligini ta'minlashda doimiy avtorizatsiya hamda soddalashtirilgan interfeyslardan foydalanish talabi yanada oshishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/12/14/how-security-can-keep-up-with-ai-agents-moving-faster-than-ever/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797498405.4770055,
+   "title": "HeyOpen.AI platformasi ishga tushirildi",
+   "text": "Yangi platforma 100 dan ortiq AI modellari, shaxsiy chat, senzurasiz AI hamda rasm, video va audio generatsiyasini bir joyga jamlaydi.",
+   "orig_title": "HeyOpen.AI tanqidsiz AI, maxfiylik va tanlov erkinligini taklif qilish uchun ishga tushdi",
+   "link": "https://hackernoon.com/lang/uz/heyopenai-launches-to-offer-uncensored-ai-with-privacy-and-freedom-of-choice",
+   "source": "hackernoon.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Iste'molchilar uchun mo'ljallangan sun'iy intellekt bozorida maxfiylikni saqlovchi, senzurasiz modellarni birlashtiruvchi va ma'lumotlar almashinuvini soddalashtiruvchi yagona platformalarga talab o'sishi mumkin.",
+   "image": "https://hackernoon.imgix.net/images/KqY5Fe1IZpaw5yxrqdMZ7ynJja13-o683gq9.jpeg",
+   "domains": [
+    "hackernoon.com",
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://hackernoon.com/lang/uz/heyopenai-launches-to-offer-uncensored-ai-with-privacy-and-freedom-of-choice",
+    "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+    "https://finance.yahoo.com/technology/ai/articles/datavault-ai-sets-september-15-145130677.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/hackernoon/status/2133283602230071361",
+     "X"
+    ]
+   ]
   }
  ]
 }
