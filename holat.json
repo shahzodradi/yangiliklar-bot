@@ -439,30 +439,16 @@
   "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/": 1797444083.5139325,
   "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellektga-tayyorlik-reytingida-52-%C3%B6ringa-k%C3%B6tarildi/": 1797447870.3490286,
   "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": 1797447870.3490286,
-  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": 1797447870.3490286
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": 1797447870.3490286,
+  "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/": 1797476555.8711977,
+  "https://www.thestreet.com/technology/kuaishous-kling-hits-45-second-ai-video-six-days-after-alibaba": 1797476555.8711977,
+  "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/": 1797476555.8711977,
+  "https://cryptobriefing.com/elevenlabs-launches-elevencreative-mcp-chatgpt/": 1797476555.8711977,
+  "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/": 1797476555.8711977,
+  "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/": 1797476555.8711977
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797130943.1865144,
-   "title": "“It’s a Philosophical Question”: Havana Film Festival President Explains This Year’s Thematic Focus on AI",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797130943.1865144,
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "soha": "AI"
-  },
-  {
-   "t": 1797130943.1865144,
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "soha": "AI"
-  },
-  {
-   "t": 1797130943.1865144,
-   "title": "Xavfsizlik tadqiqotchilari 2 million sun'iy intellekt so'roviga sirlarni joylashtirdi: nima yuz bergani SIZNI xavotirga solishi kerak",
-   "soha": "AI"
-  },
   {
    "t": 1797141668.770183,
    "title": "OpenAI reportedly sees major revenue slowdown",
@@ -1247,6 +1233,36 @@
    "t": 1797447870.3490286,
    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
    "soha": "AI"
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Узбекистан и AWS обсудили расширение сотрудничества в сфере ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Kuaishou’s Kling hits 45-second AI video, six days after Alibaba",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Tell Your Story With New Muse Image and Video Features",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "ElevenLabs launches ElevenCreative MCP to bring voices, music and sound into ChatGPT",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1254,143 +1270,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797303686.250183,
-   "title": "Google DeepMind video modellari bir nechta namunadan o‘rganishini aniqladi",
-   "text": "DeepMind tadqiqotiga ko‘ra, video modellari qayta o‘qitilmasdan, promptdagi bir nechta namuna orqali vizual vazifalarni bajara oladi.",
-   "orig_title": "Google DeepMind finds video models can learn visual tasks from a few prompt examples",
-   "link": "https://cryptobriefing.com/deepmind-video-models-in-context-learning/",
-   "source": "cryptobriefing.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Videomodellarni qayta o‘qitmasdan bir nechta namunalar yordamida tez moslashtirish AI ishlab chiquvchilarining hisoblash xarajatlarini keskin kamaytirishi va yangi vizual funksiyalarni joriy etishni tezlashtirishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/14202107/library-google-deepmind-finds-video-models-can-learn-visual-task.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/deepmind-video-models-in-context-learning/",
-    "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
-   ],
-   "videos": [
-    [
-     "https://x.com/rohanpaul_ai/status/2132645566119358579",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "OpenAI kompyuterni jonli video orqali boshqaruvchi Skydive vositasini chiqardi",
-   "text": "macOS ilovasiga qo‘shilgan Skydive tizimi alohida skrinshotlar o‘rniga ekranni jonli translatsiya tarzida kuzatib, kompyuterni tezkor boshqaradi.",
-   "orig_title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompyuterni ovoz orqali real vaqtda tez boshqarish imkoniyati foydalanuvchilarning ish unumdorligini oshirishi, biroq yuqori hisoblash xarajatlari sababli dastlab faqat qimmat obunachilar bilan cheklanishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "Perplexity Nvidia ishtirokida 35 milliard dollar baho bilan investitsiya jalb qildi",
-   "text": "AI qidiruv tizimi Perplexity korporativ bozorga yo‘naltirilgan biznesini kengaytirib, 35 milliard dollarlik baholash bilan yangi sarmoya oldi.",
-   "orig_title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Katta mablag‘ va korporativ daromadlarning o‘sishi Perplexity pozitsiyasini mustahkamlab, AI qidiruv va agentlar bozorida Google hamda OpenAI kabi gigantlar bilan raqobatni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "https://finance.yahoo.com/technology/ai/articles/perplexity-ceo-unveils-35b-valuation-173418867.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "OpenAI ChatGPT’ning alohida Work agent rejimini asosiy chatga birlashtirdi",
-   "text": "OpenAI alohida Work rejimini bekor qildi va murakkab agent vazifalarini to‘g‘ridan-to‘g‘ri oddiy suhbatlarga integratsiya qildi.",
-   "orig_title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "link": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Interfeysning soddalashishi va fikrlash darajasining avtomatik tanlanishi ChatGPT foydalanuvchilari uchun murakkab vazifalarni osonlashtiradi, ammo umumiy token chegarasi resurslarni tezroq tugatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-    "https://www.businessinsider.com/openai-chief-economist-studying-ai-impact-work-team-2026-8"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "Apple iOS 27.3 yangilanishida Siri AI imkoniyatlarini kengaytirdi",
-   "text": "Apple iOS 27.3 tizimini chiqarib, unda Siri AI imkoniyatlarini hamda Safari, Health va Apple TV ilovalaridagi sun’iy intellekt funksiyalarini yangiladi.",
-   "orig_title": "Apple’s iOS 27.3 update expands Siri AI",
-   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Siri imkoniyatlarining kengayishi foydalanuvchilarga Apple ilovalarini ovoz orqali boshqarishni yengillashtiradi, biroq audio intellekt funksiyalarining kechikishi to‘liq AI integratsiyasini biroz sekinlashtirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200",
-   "domains": [
-    "theverge.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "Kara AI chiplarini olmoslar bilan sovutish uchun 8,2 million dollar jalb qildi",
-   "text": "Kara startapi sun’iy intellekt chiplaridagi qizib ketish muammosini laboratoriyada o‘stirilgan olmoslar yordamida hal qilish uchun 8,2 million dollar oldi.",
-   "orig_title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Laboratoriya olmoslari bilan sovutish texnologiyasi muvaffaqiyatli tatbiq etilsa, ma’lumotlar markazlarining energiya sarfini tejab, yuqori unumdor AI chiplarining qizib ketish muammosini hal qilishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-    "https://www.businessinsider.com/openai-google-anthropic-use-ai-challenge-nvidia-chip-dominance-2026-11"
-   ],
-   "videos": []
-  },
   {
    "t": 1797307272.546586,
    "title": "Suno v6.1 musiqiy modeli ovoz sifatini yaxshiladi",
@@ -3804,6 +3683,150 @@
     "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
     "https://sports.yahoo.com/mlb/live/mlb-lockout-news-live-updates-free-agency-best-available-181745136.html",
     "https://finance.yahoo.com/technology/ai/articles/spacex-held-talks-acquire-ai-195535936.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "O‘zbekiston va AWS sun’iy intellekt sohasida hamkorlikni muhokama qildi",
+   "text": "O‘zbekiston rasmiylari va Amazon Web Services vakillari bulutli texnologiyalar, IT mutaxassislarini tayyorlash va startablarni qo‘llab-quvvatlash masalalarini muhokama qildilar.",
+   "orig_title": "Узбекистан и AWS обсудили расширение сотрудничества в сфере ИИ",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Mazkur hamkorlik O‘zbekistonda bulutli texnologiyalar va sun'iy intellekt xizmatlarini rivojlantirish hamda mahalliy startaplarni qo‘llab-quvvatlash imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/8e/f6/8ef6737e-9154-456f-a04a-dd5ecb509d70/awsshermatov1612_20261216144925.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/",
+    "https://finance.yahoo.com/quote/AIQ/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Kling 4.5 Preview 45 soniyali AI videolarni taqdim etdi",
+   "text": "Kuaishou kompaniyasi Kling 4.5 Preview versiyasini chiqarib, uzunroq videolarni yaratish imkoniyatini va arzonroq qoralama narxlarini e'lon qildi.",
+   "orig_title": "Kuaishou’s Kling hits 45-second AI video, six days after Alibaba",
+   "link": "https://www.thestreet.com/technology/kuaishous-kling-hits-45-second-ai-video-six-days-after-alibaba",
+   "source": "thestreet.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video va tasvir yaratish bo‘zorida raqobat kuchayib, xizmat ko‘rsatuvchi kompaniyalar yangi funksiyalar va qulay tariflarni taklif etish ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "malaysia.news.yahoo.com"
+   ],
+   "urls": [
+    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Meta yangi Muse Image 2 va Muse Video 2 funksiyalarini chiqardi",
+   "text": "Meta kompaniyasi foydalanuvchilarga yanada kengroq imkoniyatlar beruvchi yangi rasm va video yaratish vositalarini taqdim etdi.",
+   "orig_title": "Tell Your Story With New Muse Image and Video Features",
+   "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+   "source": "Meta Newsroom",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "iste'molchilar uchun mo‘ljallangan yangi turdagi sun'iy intellekt qurilmalari bozori kengayishi va ularga qiziqish ortishi mumkin, biroq xarid qilish jarayonidagi cheklovlar talabga ta'sir ko‘rsatishi ehtimoli bor.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+   "domains": [
+    "about.fb.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "ElevenLabs ChatGPT va Claude uchun ElevenCreative MCP'ni ishga tushirdi",
+   "text": "ElevenLabs ovoz, musiqa va tovush effektlarini ChatGPT hamda Claude ilovalariga integratsiya qilish imkonini beruvchi vositani taqdim etdi.",
+   "orig_title": "ElevenLabs launches ElevenCreative MCP to bring voices, music and sound into ChatGPT",
+   "link": "https://cryptobriefing.com/elevenlabs-launches-elevencreative-mcp-chatgpt/",
+   "source": "cryptobriefing.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Dasturchilar va ilova yaratuvchilar uchun sun'iy intellekt yordamchilariga ovoz va musiqa kabi media elementlarini bevosita ulash imkoniyati kengayib, ish jarayonlari tezlashishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/16192114/library-elevenlabs-launches-elevencreative-mcp-to-bring-voices-m.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/elevenlabs-launches-elevencreative-mcp-chatgpt/",
+    "https://finance.yahoo.com/technology/ai/articles/ipacket-launches-mcp-connector-chatgpt-130000777.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/testingcatalog/status/2133355866254463480",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "AI kinematografiya startapi Koyal 3.35 million dollar investitsiya jalb qildi",
+   "text": "Ssenariylarni to‘liq metrajli filmlarga aylantiruvchi Koyal startapi o‘zining ilk moliyalashtirish raundida 3.35 million dollar mablag‘ to‘pladi.",
+   "orig_title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
+   "link": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
+   "source": "siliconangle.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kino sanoatida ssenariylardan to‘liq metrajli filmlar yaratish jarayoni avtomatlashib, xarajatlar qisqarishi va sun'iy intellekt vositalariga bo‘lgan talab oshishi mumkin.",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-14-08-12-55.png",
+   "domains": [
+    "siliconangle.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
+    "https://www.businessinsider.com/millennium-employees-productivity-ai-digital-twin-2026-9"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=uowv6SCVhOw",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=A184Jh3p6Yg",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797476555.8711977,
+   "title": "Agent xavfsizligiga ixtisoslashgan Cyera startapi 1 milliard dollar yig‘di",
+   "text": "Kompaniyalarga sun'iy intellekt agentlari xatti-harakatlarini nazorat qilishda yordam beruvchi Cyera startapi 20 milliard dollarlik baholashga erishdi.",
+   "orig_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlari xavfsizligini ta'minlash va ularning harakatlarini nazorat qilish platformalariga bo‘lgan korporativ talab keskin ortishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "https://finance.yahoo.com/technology/ai/articles/kora-security-raises-20-million-124500994.html"
    ],
    "videos": []
   }
