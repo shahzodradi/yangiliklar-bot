@@ -465,7 +465,12 @@
   "https://phemex.com/news/article/higgsfield-reportedly-raising-at-15b-valuation-tripling-from-august-round-106878": 1797527048.3901496,
   "https://mx.ibtimes.com/google-lyria-4-ai-music-model-5855": 1797527048.3901496,
   "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/": 1797527048.3901496,
-  "https://news.meaww.com/what-is-gpt-6-3-astra-inside-openais-viral-ai-model-raising-privacy-and-security-concerns": 1797527048.3901496
+  "https://news.meaww.com/what-is-gpt-6-3-astra-inside-openais-viral-ai-model-raising-privacy-and-security-concerns": 1797527048.3901496,
+  "https://www.uzdaily.uz/en/it-park-and-curious-refuge-to-train-420-ai-specialists/": 1797530514.6517463,
+  "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/": 1797530514.6517463,
+  "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/": 1797530514.6517463,
+  "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/": 1797530514.6517463,
+  "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 1797530514.6517463
  },
  "fails": 0,
  "sent": [
@@ -1458,6 +1463,31 @@
    "t": 1797527048.3901496,
    "title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
    "soha": "AI"
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "IT Park and Curious Refuge to train 420 AI specialists",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "ByteDance launches Seedance 2.6 with improved video editing and extension",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "soha": "AI"
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1465,183 +1495,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797357699.9704947,
-   "title": "AI film tanlovi g'olibi aniqlandi",
-   "text": "Yosh ijodkor Cát Nhi sun'iy intellekt yordamida yaratilgan \"Ngày Thành Kim\" filmi bilan \"Past Forward\" qisqa metrajli filmlar tanlovida birinchi o'rinni egalladi.",
-   "orig_title": "AI filmmaking competition brings Vietnamese cultural stories to new audiences",
-   "link": "https://vietnamnews.vn/life-style/1806636/ai-filmmaking-competition-brings-vietnamese-cultural-stories-to-new-audiences.html",
-   "source": "vietnamnews.vn",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlari va umumiy sun'iy intellektning rivojlanishi ilm-fan va sog'liqni saqlashdagi ko'plab muammolarni hal qilishga yordam berishi, shuningdek, texnologiya sanoatiga sanoat inqilobidan ham kattaroq ta'sir ko'rsatishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/deepmind-ceo-demis-hassabis-predicts-ai-singularity-google-io-2026-5"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "O'zbekistonning sun'iy intellekt ambitsiyalari GITEX ko'rgazmasida taqdim etildi",
-   "text": "O'zbekiston kengayib borayotgan IT sektori va sun'iy intellekt bo'yicha maqsadlarini xalqaro investitsiyalar uchun markazga aylantirishga intilmoqda.",
-   "orig_title": "‘Promote those programmes’: GITEX representative highlights Uzbekistan’s AI ambitions",
-   "link": "https://daryo.uz/en/2026/12/15/promote-those-programmes-gitex-representative-highlights-uzbekistans-ai-ambitions/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "O'zbekistonning sun'iy intellekt va raqamli texnologiyalar dasturlarini xalqaro miqyosda tanitish mamlakatga xorijiy investitsiyalar oqimini oshirishi hamda IT eksporti hajmini yanada kengaytirishi ehtimoli bor.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/15/bd0bde0cee32a1551aae629fda3c6a64ef73c2820f6207d3aa39ab474bcdb5ea.webp",
-   "domains": [
-    "daryo.uz",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/15/promote-those-programmes-gitex-representative-highlights-uzbekistans-ai-ambitions/",
-    "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=_A2qZaopA9g",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "O'zbekistonda informatika o'qituvchilari uchun mukofot e'lon qilindi",
-   "text": "O'zbekistonda informatika o'qituvchilari uchun \"Yil o'qituvchisi\" tanlovi joriy etilib, mintaqaviy g'oliblarga 28 ming dollardan ortiq mablag' beriladi.",
-   "orig_title": "Uzbekistan to award over $28,000 to regional winners of informatics teacher competition",
-   "link": "https://daryo.uz/en/2026/12/15/uzbekistan-to-award-over-28-000-to-regional-winners-of-informatics-teacher-competition/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Akkreditatsiyaning bekor qilinishi va mavjud sport obyektlarining boks hamda boshqa yakkakurashlarga yo'naltirilishi aralash jang san'atlari bilan shug'ullanuvchi yoshlarni boshqa sport turlariga o'tishiga va ushbu tarmoqdagi tartib-intizomning kuchayishiga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/14/226a8efa436ea45c8210f8315cf3a97e92c6908399f470f8509580fe90cd8da9.webp",
-   "domains": [
-    "daryo.uz",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/15/uzbekistan-to-award-over-28-000-to-regional-winners-of-informatics-teacher-competition/",
-    "https://sports.yahoo.com/mma/articles/uzbekistan-dissolves-national-mma-association-180612478.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "Google Lyria 3 Pro musiqiy modeli taqdim etildi",
-   "text": "Google o'zining yangi Lyria 3 Pro sun'iy intellekt modeli orqali foydalanuvchilarga matnli buyruqlar asosida to'liq uch daqiqalik qo'shiqlar yaratish imkoniyatini taqdim etdi.",
-   "orig_title": "Google’s Latest AI Music Model Gives You More Control",
-   "link": "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/",
-   "source": "cnet.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "AI musiqa modellarida yaratuvchilarga batafsil tahrir qilish imkoniyatlarining berilishi va striming platformalarida sun'iy intellekt orqali yaratilgan kontentni markirovka qilish talablarining kuchayishi foydalanuvchilar va musiqiy brendlar o'rtasida shaffoflikni oshirishi mumkin.",
-   "image": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-15-at-9.27.57-AM.png",
-   "domains": [
-    "cnet.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/",
-    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "Claude Enterprise avtomatik model routeriga ega bo'ldi",
-   "text": "Claude Enterprise mijozlari endi har bir chat uchun eng mos keluvchi modelni tanlaydigan avtomatik routerdan foydalanishlari mumkin.",
-   "orig_title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-   "link": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyalarning avtomatik model routerlari va raqobatbardosh sun'iy intellekt modellari o'rtasidagi kurash foydalanuvchilarning xarajatlari taqsimotiga va bozordagi yetakchilik ulushlarining o'zgarishiga ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-    "https://finance.yahoo.com/technology/ai/articles/biggest-threat-anthropic-claude-opus-091131827.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "PRS Suno kompaniyasiga qarshi sudga qo'shildi",
-   "text": "PRS for Music kompaniyasi sun'iy intellekt yordamida musiqa yaratuvchi Suno'ga qarshi sud da'vosiga qo'shildi va inson ijodini himoya qilish masalasini ko'tardi.",
-   "orig_title": "PRS Joins Lawsuits Against Suno As The AI Company Seeks To Define Human Creativity",
-   "link": "https://www.forbes.com/sites/virginieberger/2026/12/15/prs-joins-lawsuits-against-suno-as-the-ai-company-seeks-to-define-human-creativity/",
-   "source": "forbes.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Elvis Presli merosi egalari va Eminem nashriyoti tomonidan qo'zg'atilgan sud da'volari sun'iy intellekt kompaniyalarining musiqa yaratish va mualliflik huquqini himoya qilish siyosatiga jiddiy ta'sir ko'rsatishi hamda kelgusida generativ musiqiy platformalar faoliyatini cheklashi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/news/politics/articles/elvis-music-owners-eminem-publisher-161526743.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "Claude ilovasi uchun yangi vidjetlar yaratish imkoniyati qo'shildi",
-   "text": "Anthropic kompaniyasining Claude ilovasi matnli buyruqlar yordamida iPhone, iPad va Android uchun maxsus bosh ekran vidjetlarini yaratishga imkon beradi.",
-   "orig_title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-   "link": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Foydalanuvchilarga matnli so'rovlar asosida shaxsiy vidjetlar yaratish imkoniyatining berilishi mobil qurilmalar interfeysini sozlash imkoniyatlarini kengaytirishi va operatsion tizimlar bilan o'zaro ta'sirni soddalashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-    "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797357699.9704947,
-   "title": "Freebuff sun'iy intellekt vositalari uchun 15 million dollar mablag' jalb qildi",
-   "text": "Y Combinator tomonidan qo'llab-quvvatlanadigan startap bepul sun'iy intellekt vositalarini reklama orqali moliyalashtirish uchun 1 million foydalanuvchi bazasi bilan mablag' oldi.",
-   "orig_title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Reklama yordamida moliyalashtiriladigan bepul sun'iy intellekt vositalarining ommalashishi talabalar va dasturchilar uchun xarajatlarni qisqartirib, pullik kodlash vositalari bozoridagi raqobatni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
-   "domains": [
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "https://www.theverge.com/2023/11/1/23941708/netflix-ad-supported-plan-binge-watching"
-   ],
-   "videos": []
-  },
   {
    "t": 1797361473.3262782,
    "title": "Google DeepMind musiqa tahrirlash imkoniga ega Lyria 4 modelini chiqardi",
@@ -4562,6 +4415,126 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "IT Park va Curious Refuge 420 nafar mutaxassisni o‘qitadi",
+   "text": "IT Park Uzbekistan va AQShning Curious Refuge maktabi 2027-yilda sun’iy intellekt yordamida kinochilik, reklama va animatsiya yo‘nalishlarida 420 nafar mutaxassisni o‘qitishni rejalashtirmoqda.",
+   "orig_title": "IT Park and Curious Refuge to train 420 AI specialists",
+   "link": "https://www.uzdaily.uz/en/it-park-and-curious-refuge-to-train-420-ai-specialists/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Mazkur tashabbus ijodiy sohalarda sun'iy intellekt texnologiyalaridan foydalana oladigan mutaxassislar sonini oshirib, mamlakatda raqamli ta'lim va kreativ industriya rivojlanishiga turtki berishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/4c/7f/4c7fa13b-cbee-4267-ba7a-0d7219b9cd10/curiousrefugeuzb1712_20261217142128.webp",
+   "domains": [
+    "uzdaily.uz",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/it-park-and-curious-refuge-to-train-420-ai-specialists/",
+    "https://www.cnbc.com/video/2026/11/06/tim-moe-part-2-india-ai-hegde.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "Suno’ning yangi funksiyasi musiqani qayta ishlashga imkon beradi",
+   "text": "Suno foydalanuvchilarga prompt yozmasdan turib asboblar, temp, musiqa uslublari va matnlarni o'zgartirish hamda real vaqtda natija olish imkonini beruvchi Spin funksiyasini taqdim etdi.",
+   "orig_title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+   "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+   "source": "techcrunch.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi funksiya foydalanuvchilarga matnli buyruqlarsiz musiqa yaratish imkonini berib, platformaning auditoriyasini kengaytirishi va raqobatbardoshligini oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+    "https://finance.yahoo.com/technology/ai/articles/flexs-ai-infrastructure-spin-off-143000426.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=aufScl-0K9U",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "ByteDance Seedance 2.6 versiyasini taqdim etdi",
+   "text": "ByteDance Shanxaydagi konferensiyada video tahrirlash va kengaytirish imkoniyatlari yaxshilangan Seedance 2.6 ning flagman va Flash versiyalarini namoyish etdi.",
+   "orig_title": "ByteDance launches Seedance 2.6 with improved video editing and extension",
+   "link": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+   "source": "technode.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Videoni tahrirlash va kengaytirish imkoniyatlarining yaxshilanishi Xitoyning sun'iy intellekt bozorida raqobatni kuchaytirib, professional ishlab chiqarish vazifalariga ta'sir ko'rsatishi mumkin.",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "domains": [
+    "technode.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
+    "https://www.cnbc.com/2026/03/31/huawei-annual-report-2025-cloud-computing-revenue.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "Arm va Anthropic robototexnika standartini kengaytirmoqda",
+   "text": "Arm, Anthropic va Janelia tadqiqot markazi turli ishlab chiqaruvchilarning qurilmalarini boshqarish uchun Model Hardware Standard standartini robototexnika va sanoat avtomatlashtirishga tatbiq etmoqda.",
+   "orig_title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "link": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yagona standartning joriy etilishi ishlab chiqaruvchilarga o'zaro bog'langan qurilmalarni boshqarishni osonlashtirib, sanoat robototexnikasi bozorida integratsiya jarayonlarini tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png",
+   "domains": [
+    "the-decoder.com",
+    "au.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+    "https://au.finance.yahoo.com/news/anthropic-unveils-ai-agents-control-132552287.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=vjd5lhp2-9I",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797530514.6517463,
+   "title": "Anthropic biologiya tadqiqotlari uchun 100 million dollar ajratdi",
+   "text": "Yangi dastur olimlarga Claude yaratgan biologik farazlarni o'rganish uchun 100 million dollargacha mablag' taklif qiladi, bu esa tadqiqot ustuvorliklarini belgilashda muhim qadamdir.",
+   "orig_title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Tadqiqotchilar uchun moliyaviy grantlarning ajratilishi biologiya sohasidagi ilmiy izlanishlarni jadallashtirib, sun'iy intellekt yordamida yangi ilmiy kashfiyotlar qilinishiga olib kelishi mumkin.",
+   "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/191:100/w_1280,c_limit/science_anthropic_ai_biology.jpg",
+   "domains": [
+    "wired.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11"
+   ],
+   "videos": []
   }
  ]
 }
