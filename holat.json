@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://economictimes.indiatimes.com/news/new-updates/who-is-ryan-nene-meet-madhuri-dixits-21-year-old-son-who-secured-y-combinator-funding-what-is-his-ai-startup-interlatent-about-and-how-does-its-ivy-platform-work/articleshow/136513934.cms": 1796619944.5444248,
   "https://www.msn.com/en-in/news/other/youtube-stands-by-original-artists-stops-paying-subscription-revenue-for-ai-generated-music/ar-AA2j0lMh": 1796630472.5475366,
   "https://www.yahoo.com/entertainment/movies/articles/berlin-film-festival-open-zoma-101558135.html": 1796634311.57075,
   "https://en.apa.az/ict/uzbekistan-proposes-creation-of-unified-ai-audit-model-for-turkic-states-540658": 1796637680.5708442,
@@ -450,15 +449,16 @@
   "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/": 1797483753.1562371,
   "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": 1797483753.1562371,
   "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": 1797483753.1562371,
-  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": 1797483753.1562371
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": 1797483753.1562371,
+  "https://www.msn.com/en-in/news/other/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements/ar-AA2jIZgZ": 1797487292.5877469,
+  "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/": 1797487292.5877469,
+  "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/": 1797487292.5877469,
+  "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/": 1797487292.5877469,
+  "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": 1797487292.5877469,
+  "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/": 1797487292.5877469
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797141668.770183,
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "soha": "AI"
-  },
   {
    "t": 1797152529.4861097,
    "title": "Узбекистан и Стэнфорд обсудили подготовку специалистов в сфере ИИ",
@@ -1313,6 +1313,36 @@
    "t": 1797483753.1562371,
    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
    "soha": "AI"
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Meta launches Muse Image 2 and Video 2 AI models: 30-second videos to improved realism, check all enhancements",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+   "soha": "AI"
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+   "soha": "AI"
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "soha": "AI"
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "AI isn't killing US jobs yet, Anthropic says",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1320,124 +1350,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797311175.3143764,
-   "title": "Kling 4.5 Preview 45 soniyali videolarni taqdim etdi",
-   "text": "Kuaishou kompaniyasining Kling AI obunachilarga bir urinishda 45 soniyagacha bo'lgan videolarni yaratish imkonini beruvchi Kling 4.5 Preview versiyasini chiqardi.",
-   "orig_title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
-   "link": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
-   "source": "technode.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kling 4.5 Preview va arzonroq Draft Mode versiyasining taqdim etilishi video yaratish xarajatlarini kamaytirib, foydalanuvchilar oqimini oshirishi mumkin. Shuningdek, sun'iy intellekt yordamida tayyorlanadigan videolarning sifati yanada yaxshilanib, raqobatni kuchaytirishi ehtimoli bor.",
-   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/kling-45-preview-interface-scaled.png?fit=2560%2C1355&ssl=1",
-   "domains": [
-    "technode.com",
-    "malaysia.news.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
-    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html",
-    "https://www.theverge.com/news/834905/runway-ai-text-video-generator-launch"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797314483.550588,
-   "title": "OpenAI’s Skydive orqali kompyuterni ovoz bilan boshqaring",
-   "text": "OpenAI o'z modellari orqali to'g'ridan-to'g'ri ovoz yordamida kompyuterni boshqarish imkonini beruvchi Skydive funksiyasini taqdim etdi.",
-   "orig_title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yuqori hisoblash quvvatini talab qilishi va qimmatga tushishi sababli ushbu imkoniyat dastlab cheklangan hajmda foydalanuvchilarga yetib borishi mumkin. Shuningdek, ilg'or funksiyalarning tezkor joriy etilishi bozor raqobatini kuchaytirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=suIHOhNhgao",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797314483.550588,
-   "title": "ChatGPT Mac kompyuterlarini real vaqtda boshqarishi mumkin",
-   "text": "Skydive ChatGPT'ga Mac kompyuterini real vaqtda ko'rish va boshqarish imkonini beradi. Unga yozma yoki ovozli ko'rsatmalar berib ishlashni yo'naltirish mumkin.",
-   "orig_title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Shaxsiy yordamchi mahsulotlarining rivojlanishi foydalanuvchilarning kundalik vazifalarini bajarish jarayonini tubdan o'zgartirishi va kompaniyaning sun'iy intellekt bozoridagi yetakchiligini mustahkamlashi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://openai.com/index/meet-skydive",
-    "https://www.businessinsider.com/openai-scraps-release-of-new-astra-model-citing-safety-reasons-2026-9",
-    "https://www.wired.com/story/model-behavior-interview-with-openai-codex-lead-tibo-sottiaux/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=suIHOhNhgao",
-     "YouTube"
-    ],
-    [
-     "https://vimeo.com/1255049710",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1254654048",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1255220650",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1797314483.550588,
-   "title": "Meta maxfiy AI kitob loyihasi uchun skanerlarni sotib oldi",
-   "text": "Meta STEM darsliklariga qaratilgan maxfiy AI kitob loyihasi uchun dunyodagi barcha skanerlar zaxirasini qisqa muddatga sotib oldi.",
-   "orig_title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-   "link": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kitoblarni ommaviy ravishda raqamlashtirish va yo'q qilish amaliyoti ikkilamchi kitob bozorida narxlar hamda noyob nashrlar taqdiriga ta'sir ko'rsatishi mumkin. Shuningdek, mualliflik huquqi bo'yicha sud jarayonlari boshqa texnologiya kompaniyalarining ma'lumot yig'ish strategiyasini o'zgartirishiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/meta_logo-2.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-    "https://finance.yahoo.com/technology/ai/articles/ai-book-burning-companies-destroying-163825061.html",
-    "https://www.wired.com/story/meta-pushes-its-new-ai-agent-on-employees-but-eases-off-on-tokenmaxxing/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797318156.2483506,
    "title": "Google Cloud kvotalar sahifasida Lyria 4 va Gemini Decision 2 modellari paydo bo'ldi",
@@ -4087,6 +3999,136 @@
     "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
     "https://www.yahoo.com/news/politics/articles/ex-openai-anthropic-safety-insiders-180000281.html",
     "https://www.yahoo.com/news/politics/articles/four-states-sue-openai-google-180910315.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Meta Muse Image 2 va Video 2 modellarini taqdim etdi",
+   "text": "Meta yanada realistik tasvirlar va 30 soniyagacha bo'lgan HD videolarni yaratish imkonini beruvchi Muse Video 2 hamda Image 2 modellarini chiqardi.",
+   "orig_title": "Meta launches Muse Image 2 and Video 2 AI models: 30-second videos to improved realism, check all enhancements",
+   "link": "https://www.msn.com/en-in/news/other/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements/ar-AA2jIZgZ",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Meta kompaniyasining yangi sun'iy intellekt modellari kichik biznes va kontent yaratuvchilarga reklama va videolarni tezroq tayyorlash imkonini berib, bozor raqobatini kuchaytirishi mumkin. Shuningdek, bu turli platformalarda foydalanuvchilar e'tiborini jalb qilish uchun mo'ljallangan kontent hajmining keskin oshishiga olib kelishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Higgsfield sun'iy intellekt videostartapi 15 milliard dollarlik baholash bilan investitsiya jalb qilmoqda",
+   "text": "AI video sohasida faoliyat yurituvchi Higgsfield o'z qiymatini to'rt oy ichida deyarli uch baravarga oshirib, 15 milliard dollarlik baholash bilan yangi moliyalashtirish raundini yakunlamoqda.",
+   "orig_title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
+   "link": "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/",
+   "source": "cryptobriefing.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt video yaratish startapining qimmatlashishi va daromadlari o'sishi sohadagi moliyaviy faollikni yanada oshirishi mumkin. Professional video ishlab chiqarish jarayonlarini avtomatlashtirish vositalari kelgusida an'anaviy studiyalar bilan raqobatni kuchaytirishi va bozor narxlariga ta'sir ko'rsatishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/16235709/library-ai-video-startup-higgsfield-reportedly-prepares-funding-.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Blacklight Science ilmiy maqolalardagi soxta ma'lumotlarni aniqladi",
+   "text": "Blacklight Science sun'iy intellekt yordamida tasodifiy raqamlar generatori ma'lumotlarini real o'lchovlar sifatida ko'rsatgan 500 dan ortiq ilmiy maqolani aniqladi.",
+   "orig_title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+   "link": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ilmiy tadqiqotlarda soxta ma'lumotlarni aniqlovchi vositalarning joriy etilishi ilmiy jurnallar va nashrlarning shaffofligini oshirishi mumkin. Bu holat tadqiqotchilarni ma'lumotlarni e'lon qilishda ehtiyotkorroq bo'lishga majbur qilib, soxta tadqiqotlar ko'lamini qisqartirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2025/03/AI-scientist-2-title-1200x673.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+    "https://www.businessinsider.com/openai-jack-clark-anthropic-ai-billionaire-2025-1"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "AI agentlarining foydalanuvchi ehtiyojlarini oldindan sezish qobiliyati o'smoqda",
+   "text": "Sun'iy intellekt agentlari yanada aqlli va tashabbuskor bo'lib borayotgani sababli, ularning harakatlarini nazorat qilish masalasi dolzarb ahamiyat kasb etmoqda.",
+   "orig_title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+   "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Proaktiv sun'iy intellekt agentlarining ommalashuvi foydalanuvchilarning kundalik ishlarini avtomatlashtirishni tezlashtirishi mumkin. Shu bilan birga, shaxsiy ma'lumotlarning xavfsizligi va maxfiyligi borasidagi xavotirlar kuchayib, foydalanuvchilar ustidan nazoratni ta'minlovchi muqobil startaplarga talab ortishi mumkin.",
+   "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/191:100/w_1280,c_limit/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "https://finance.yahoo.com/technology/ai/articles/zocks-launches-mcp-server-agentexchange-140000363.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Google maktablar uchun qidiruv tizimidagi sun'iy intellekt xulosalaridan foydalanish majburiyatidan voz kechdi",
+   "text": "Google AQSh Federal savdo komissiyasi (FTC) bilan tuzilgan kelishuv doirasida ta'lim muassasalariga qidiruvdagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishga majbur bo'ldi.",
+   "orig_title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Google kompaniyasining maktablar uchun sun'iy intellekt xususiyatlarini cheklashga majbur bo'lishi ta'lim muassasalari va ota-onalarga bolalarning raqamli xavfsizligini nazorat qilishda katta imkoniyatlar beradi. Yirik jarima va kelishuvlar texnologiya gigantlarini voyaga yetmaganlar ma'lumotlarini yig'ishda ehtiyotkorroq siyosat yuritishga majbur qilishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "domains": [
+    "theverge.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797487292.5877469,
+   "title": "Anthropic sun'iy intellekt AQShda ish o'rinlariga ta'sir qilmayotganini bildirdi",
+   "text": "Anthropic tomonidan o'tkazilgan iqtisodiy tahlil shuni ko'rsatdiki, sun'iy intellekt yuqori bo'lgan tarmoqlarda unumdorlik o'smoqda, biroq ishsizlik darajasi o'zgarishsiz qolmoqda.",
+   "orig_title": "AI isn't killing US jobs yet, Anthropic says",
+   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt ta'sir yuqori bo'lgan sohalarda qisqa muddatli unumdorlikni oshirgani bilan, yosh bitiruvchilar uchun ish o'rinlarining qisqarishi soliq tushumlarining kamayishiga olib kelishi mumkin. Bu holat mahalliy biznes va davlat xizmatlariga salbiy ta'sir ko'rsatib, iqtisodiyotning boshqa tarmoqlarida ham qo'shimcha ish o'rinlari yo'qolishiga olib kelishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers-1200x675.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+    "https://finance.yahoo.com/economy/articles/believe-economy-undergoing-structural-change-180500952.html"
    ],
    "videos": []
   }
