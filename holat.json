@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/technology/tech-companies/alibaba-s-happywan-generates-45-second-ai-videos-in-a-single-pass/ar-AA2j3jKU": 1796706163.5025153,
-  "https://www.theverge.com/entertainment/1051490/ai-music-company-suno-is-introducing-principles-about-ai-human-creativity-and-monetization": 1796706163.5025153,
-  "https://finance.yahoo.com/technology/ai/articles/fal-launches-alibabas-happywan-ai-194700666.html": 1796706163.5025153,
-  "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/": 1796706163.5025153,
   "https://www.digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/": 1796709693.5404356,
   "https://daryo.uz/2026/12/08/youtube-suniy-intellekt-yordamida-yaratilgan-qoshiqlar-uchun-tolov-tartibini-ozgartirmoqda/": 1796709693.5404356,
   "https://www.marketscreener.com/news/fal-announces-availability-of-alibaba-happywan-ai-video-model-ce7851d3df8df222": 1796709693.5404356,
@@ -472,7 +468,13 @@
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": 1797566584.9505334,
   "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": 1797566584.9505334,
   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": 1797566584.9505334,
-  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": 1797566584.9505334
+  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": 1797566584.9505334,
+  "https://www.desmoinesregister.com/press-release/story/165530/top-brands-awards-names-thumbsy-best-ai-thumbnail-generator-nationwide-for-2026/": 1797570216.5856428,
+  "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": 1797570216.5856428,
+  "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": 1797570216.5856428,
+  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": 1797570216.5856428,
+  "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": 1797570216.5856428,
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": 1797570216.5856428
  },
  "fails": 0,
  "sent": [
@@ -1520,6 +1522,36 @@
    "t": 1797566584.9505334,
    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
    "soha": "AI"
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Top Brands Awards Names Thumbsy Best AI Thumbnail Generator Nationwide for 2026",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "soha": "AI"
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "soha": "AI"
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "soha": "AI"
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+   "soha": "AI"
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1527,54 +1559,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797397393.8070776,
-   "title": "Shavkat Mirziyoyev G20 sammitida sun’iy intellekt tashabbuslarini ilgari surdi",
-   "text": "O‘zbekiston prezidenti Shavkat Mirziyoyev G20 sammitining raqamli iqtisodiyotga bag‘ishlangan yalpi sessiyasida energetika va sun’iy intellekt bo‘yicha muhim tashabbuslarni e'lon qildi.",
-   "orig_title": "Shavkat Mirziyoyev G20 sammiti sessiyalarida nutq so‘zladi: energetika, muhim minerallar va sun’iy intellekt bo‘yicha tashabbuslar ilgari surildi",
-   "link": "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu tashabbuslar xalqaro darajada davlatning iqtisodiy mavqeini oshirishi, g‘arb investitsiyalarini jalb etishga xizmat qilishi mumkin. Shuningdek, energetika va transport yo‘laklarini diversifikatsiya qilish orqali tashqi ta’sirga qaramlikni kamaytirish ehtimoli bor.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/16/d5224927514586ad30768eae30978a9351348fc8a2518e69561aab2e21981ec5.webp",
-   "domains": [
-    "daryo.uz",
-    "sg.news.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/",
-    "https://sg.news.yahoo.com/pm-wong-meets-european-leaders-002822190.html",
-    "https://www.yahoo.com/news/us/articles/washington-g20-guest-list-reveals-180000690.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797397393.8070776,
-   "title": "ByteDance Seedance 2.6 versiyasini chiqardi va 2027 yilga Seedance 3.0'ni rejalashtirmoqda",
-   "text": "ByteDance kompaniyasining yangi yangilanishi mos yozuvlar asosida generatsiya qilish, tahrirlash va harakat barqarorligini yaxshilaydi, shuningdek, kelgusi versiya rejalari e'lon qilindi.",
-   "orig_title": "ByteDance Releases Seedance 2.6, Plans Seedance 3.0 for 2027",
-   "link": "https://www.tokenpost.com/news/technology/76312",
-   "source": "tokenpost.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Mazkur yangi model video yaratish bozorida raqobatni yanada kuchaytirishi, muqobil platformalar orasida qamrov va imkoniyatlarni kengaytirishi mumkin. Shuningdek, sun’iy intellekt vositalarining tezkor rivojlanishi ijodkorlar uchun xarajatlar va ish jarayonlarini optimallashtirishga olib kelishi ehtimoli bor.",
-   "image": "https://mzwrodgsdjfdyvnraeya.supabase.co/storage/v1/object/public/article-media/articles/33cc7db37a545a8c5e6ebdf6e56862d17293b4eb634ef0108d7d3ab5e90cb11a.webp",
-   "domains": [
-    "tokenpost.com",
-    "techcrunch.com",
-    "markets.ft.com"
-   ],
-   "urls": [
-    "https://www.tokenpost.com/news/technology/76312",
-    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
-    "https://markets.ft.com/data/announce/detail?dockey=600-202611100901BIZWIRE_USPRX____20261110_BW476316-1"
-   ],
-   "videos": []
-  },
   {
    "t": 1797400883.982422,
    "title": "Meta’s personal AI agent Muse becomes available in India",
@@ -4534,6 +4518,136 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Thumbsy 2026-yilning eng yaxshi AI thumbnail generatori deb topildi",
+   "text": "Top Brands Awards taqdirlash marosimida Thumbsy xizmati YouTube uchun muqovalar yaratish bo‘yicha 2026-yilning eng yaxshi AI vositasi deb e’lon qilindi.",
+   "orig_title": "Top Brands Awards Names Thumbsy Best AI Thumbnail Generator Nationwide for 2026",
+   "link": "https://www.desmoinesregister.com/press-release/story/165530/top-brands-awards-names-thumbsy-best-ai-thumbnail-generator-nationwide-for-2026/",
+   "source": "desmoinesregister.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bunday mukofotlar raqamli bozorda faoliyat yurituvchi brendlar o'rtasidagi raqobatni kuchaytirishi va iste'molchilarning ishonchini qozonishga intilishini rag'batlantirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/yahoo-hk-best-brand-awards-045900852.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Claude ovozli topshiriqlar va jonli tarjima funksiyalarini taqdim etdi",
+   "text": "Anthropic kompaniyasi Claude foydalanuvchilariga ovoz orqali vazifalarni ishga tushirish, xatlar yozish va suhbatlarni real vaqtda jonli tarjima qilish imkoniyatini qo‘shdi.",
+   "orig_title": "Claude will now let you trigger tasks and write emails by voice",
+   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kod yozish agentlari bozorida narxlarning pasayishiga va kompaniyalar o'rtasidagi raqobatning yanada keskinlashishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "https://finance.yahoo.com/technology/ai/articles/satya-nadella-says-copilot-fusion-165149832.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Nvidia direktorlar kengashi chiplar kontrabandasi bo‘yicha ko‘rsatma beradi",
+   "text": "AQSH qonunchilari Xitoyga taqiqlangan AI chiplari noqonuniy o‘tkazilgani bo‘yicha tekshiruv doirasida Nvidia boshqaruv kengashidan kelgusi yilda ochiq hisobot berishni talab qildi.",
+   "orig_title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Eksport nazorati qoidalarining yanada kuchaytirilishiga va yarimo'tkazgichlar bozorida tartibga solish jarayonlarining o'zgarishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "https://www.yahoo.com/news/politics/articles/lutnick-faces-calls-quit-rejects-193145666.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Pocket 600 ming qurilma sotib, yangi AI agentini e’lon qildi",
+   "text": "Pocket startapi yillik daromadini 200 million dollarga yetkazdi va ish jarayonlarini avtomatlashtirishga mo‘ljallangan yangi sun’iy intellekt agentini taqdim etishga tayyorlanmoqda.",
+   "orig_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Qurilmalar va ish jarayonlarini avtomatlashtirish bozorida raqobat kuchayib, foydalanuvchilar uchun yangi yechimlar paydo bo'lishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "AQSH hukumati va xususiy sektorga AI kiberhujumlari uyushtirildi",
+   "text": "Allstate sug‘urta kompaniyasi va AQSHning 80 ga yaqin davlat idoralari, jumladan NASA va Adliya vazirligi sun’iy intellekt vositasida amalga oshirilgan kiberhujumlardan jabr ko‘rdi.",
+   "orig_title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+   "link": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Moliyaviy institutlar va davlat idoralari kiberxavfsizlikka ajratiladigan mablag'larni keskin oshirishiga va texnologik himoyani kuchaytirishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/cybersecurity_kraken-1.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+    "https://www.yahoo.com/news/us/articles/ai-fueled-cyberattacks-put-us-012240802.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797570216.5856428,
+   "title": "Google tibbiyot uchun yangi EmbeddingGemma modelini chiqardi",
+   "text": "Google biomeditsina sohasi tadqiqotlari va tibbiy ma’lumotlarni tahlil qilish uchun ixtisoslashgan yangi EmbeddingGemma AI modelini taqdim etdi.",
+   "orig_title": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Tibbiyot va sog'liqni saqlash sohasidagi tadqiqotchilar uchun shaxsiy ma'lumotlarni himoya qilgan holda qidiruv va tahlil qilish imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__EmbeddingGemma-Biome.width-1300.png",
+   "domains": [
+    "blog.google",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "https://finance.yahoo.com/quote/ZURA/"
+   ],
+   "videos": []
   }
  ]
 }
