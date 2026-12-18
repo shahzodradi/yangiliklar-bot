@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/": 1796720843.534076,
   "https://www.chinadaily.com.cn/a/202612/08/WS6b17cecce4b03ebf851a0fe1.html": 1796724082.3121626,
   "https://www.msn.com/en-xl/news/other/alibaba-s-happywan-model-stretches-ai-video-clips-to-45-seconds-topping-rivals/ar-AA2j5kET": 1796724082.3121626,
   "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html": 1796724082.3121626,
@@ -472,30 +471,12 @@
   "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/": 1797584574.2690916,
   "https://www.msn.com/en-us/news/other/tiktoks-chinese-owner-is-trying-to-turn-the-ai-fication-of-movie-stars-into-a-legit-business/ar-AA2jLh06": 1797584574.2690916,
   "https://mashable.com/tech/meta-muse-image-videos": 1797584574.2690916,
-  "https://seekingalpha.com/article/4978233-warner-music-group-stock-turning-ai-from-threat-into-royalty": 1797584574.2690916
+  "https://seekingalpha.com/article/4978233-warner-music-group-stock-turning-ai-from-threat-into-royalty": 1797584574.2690916,
+  "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12": 1797588081.9245265,
+  "https://www.theinformation.com/topics/ai-video": 1797588081.9245265
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797239172.9057193,
-   "title": "ByteDance reportedly readies Seedance 2.6 with longer video generation",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797239172.9057193,
-   "title": "Half The New Songs On Some Music Apps Are Now Made By AI, And Most Listeners Have No Idea",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797239172.9057193,
-   "title": "ElevenLabs opens office in Bengaluru and signs second MOU with Government of Karnataka",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797242463.8087752,
-   "title": "Alibaba’s $12 AI video model could pressure ByteDance and Google",
-   "soha": "AI video"
-  },
   {
    "t": 1797246305.595135,
    "title": "Uzbekistan awards 85 startups US$6 million in prizes",
@@ -1600,6 +1581,16 @@
    "t": 1797584574.2690916,
    "title": "Warner Music Group: Turning AI From A Threat Into A Royalty",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797588081.9245265,
+   "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797588081.9245265,
+   "title": "Ai Video",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1607,204 +1598,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797411786.7277317,
-   "title": "Busan AI kinofestivalini Semipalatinsk haqidagi film ochib berdi",
-   "text": "Busan AI kinofestivalida Semipalatinsk yadro poligoniga bag'ishlangan, sun'iy intellekt yordamida yaratilgan film namoyish etildi.",
-   "orig_title": "AI-Assisted Film on Semipalatinsk Opens Busan AI Film Festival",
-   "link": "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/",
-   "source": "astanatimes.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun’iy intellekt vositalaridan foydalangan holda mualliflik animatsion filmlarini yaratish xarajatlari kamayishi va festivallarda yangi mustaqil ijodkorlar ko‘payishi mumkin.",
-   "image": "http://astanatimes.com/wp-content/uploads/2026/12/IMG_3236.jpeg",
-   "domains": [
-    "astanatimes.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/",
-    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=oOVVefBPxQU",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=t3TBDnP1TCc",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797411786.7277317,
-   "title": "Fujifilm AI vositalarida yozilgan norasmiy dasturiy ta'minotdan ogohlantirdi",
-   "text": "Kompaniya foydalanuvchilarni AI kodlash vositalari orqali yaratilgan norasmiy proshivkalarni kameralarga o'rnatmaslikka chaqirib, rasmiy dasturlardan foydalanishni talab qildi.",
-   "orig_title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Foydalanuvchilarning norasmiy AI dasturlarini o‘rnatishi fototexnikalarning ommaviy buzilishiga va Fujifilm servis markazlarida kafolat bilan bog‘liq nizolarning ortishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-    "https://finance.yahoo.com/news/anthropic-ceo-dario-amodei-20-182551685.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797411786.7277317,
-   "title": "Microsoft sobiq rahbari turli AI chatlarini birlashtiruvchi Galileo ilovasini yaratdi",
-   "text": "Joe Belfiore ChatGPT, Claude va Gemini kabi platformalardagi yozishmalarni yagona ma'lumotlar bazasiga jamlovchi Galileo eksperimental chat ilovasini taqdim etdi.",
-   "orig_title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Bir nechta neyrotarmoqlardan bir vaqtda foydalanuvchilar uchun qidiruv va ma’lumotlarni boshqarish osonlashishi, neyrotarmoqlar o‘rtasidagi raqobat esa yanada kuchayishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200",
-   "domains": [
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "https://www.cnbc.com/select/best-buy-now-pay-later-apps/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=54bR8sd6s9c",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797411786.7277317,
-   "title": "AI dasturlash agentlariga qaratilgan yangi turdagi kiberhujum aniqlandi",
-   "text": "Yangi virus dasturlash bilan shug'ullanuvchi AI agentlari har sessiyada o'qiydigan konfiguratsiya fayllarini o'zgartirish orqali tizimga hujum qiladi.",
-   "orig_title": "A new kind of cyberattack is targeting coding agents",
-   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AI agentlariga asoslangan dasturiy ta’minot ishlab chiqish jarayonlarida xavfsizlik xatarlari oshib, IT kompaniyalarni konfiguratsiya fayllari uchun qat’iy tekshiruv standartlarini joriy etishga majbur qilishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "https://www.yahoo.com/news/world/articles/nestl-cyberattack-probe-latest-growing-021310109.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797411786.7277317,
-   "title": "OpenAI GPT-6 Cyber yordamida NGINX zaifliklarini sinovdan o'tkazdi",
-   "text": "OpenAI GPT-6 Cyber modeli orqali NGINX HTTP/2 zaifliklarini o'rganib, ayrim kamchiliklardan foydalanish xavfi kutilganidan yuqori ekanligini aniqladi.",
-   "orig_title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AI tizimlari murakkab zaifliklarni mustaqil buzib kira olishi tufayli an’anaviy kiberxavfsizlik choralari samarasiz bo‘lib qolishi va kompaniyalar CVSS baholarini qayta ko‘rib chiqishga majbur bo‘lishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://openai.com/index/dynamic-weird-machine-programming",
-    "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797411786.7277317,
-   "title": "Public brokeri sun'iy intellektga asoslangan Public Pro savdo platformasini chiqardi",
-   "text": "Public kompaniyasi treyderlarga aksiyalarni tahlil qilish va maxsus instrumentlar yaratishda ovozli AI yordamchisidan foydalanish imkonini beruvchi tizimni ishga tushirdi.",
-   "orig_title": "Public’s new trading platform is built around AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Chakana investorlar uchun murakkab tahliliy instrumentlar va avtomatlashtirilgan savdo strategiyalaridan foydalanish osonlashib, brokerlik platformalari o‘rtasidagi raqobat AI imkoniyatlari hisobiga kuchayishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0%2C3.4815841800901%2C100%2C93.03683163982&w=1200",
-   "domains": [
-    "theverge.com",
-    "markets.businessinsider.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-    "https://markets.businessinsider.com/news-release/2026/12/16/3422368/0/en/21shares-launches-the-21shares-openai-synthetic-etp-chat-s6j66i"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797415281.057956,
-   "title": "O‘zbekiston sun’iy intellektga tayyorlik reytingida 52-o‘ringa ko‘tarildi",
-   "text": "Oxford Insights ma'lumotlariga ko'ra, O'zbekiston Government AI Readiness Index 2026 reytingida 196 ta davlat orasida 52-o'rinni egallab, 10 pog'ona yuqoriladi.",
-   "orig_title": "Uzbekistan Rises to 52nd in Government AI Readiness Index",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga tayyorgarlik reytingidagi o'sish O'zbekistonda raqamli texnologiyalar va davlat boshqaruvi sohasidagi islohotlarni yanada tezlashtirishi, shuningdek, mamlakatning xalqaro investitsiyaviy jozibadorligini oshirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/93/04/9304cb82-3db8-4352-8717-29d46c5f1d57/shermatov1202_20260613102736.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/",
-    "https://finance.yahoo.com/quote/VWOB/",
-    "https://finance.yahoo.com/quote/VWOB/performance/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797415281.057956,
-   "title": "Google Lyria 4 musiqiy modeli taqdim etildi",
-   "text": "Google DeepMind foydalanuvchilarga matnli so‘rovlar va gitara kuylaridan foydalangan holda qo‘shiq qismlarini tahrirlash imkonini beruvchi Lyria 4 sun’iy intellekt modelini chiqardi.",
-   "orig_title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "source": "The Decoder",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Yangi musiqiy modelning taqdim etilishi ijodkorlar uchun kontent yaratish jarayonini soddalashtirib, sun'iy intellekt yordamida yaratilgan musiqalar hajmi va raqobatni oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
-   "domains": [
-    "the-decoder.com",
-    "sg.style.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-    "https://sg.style.yahoo.com/millennials-share-theyre-grateful-everything-001601025.html",
-    "https://techcrunch.com/2023/11/16/deepmind-and-youtube-release-lyria-a-gen-ai-model-for-music-and-dream-track-to-build-ai-tunes/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=7xRooahzm-8",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1797419246.6057577,
    "title": "GPT-6.3 Astra qirqib tashlangan hujjatlarni 20 daqiqada qayta tikladi",
@@ -4494,6 +4287,52 @@
    ],
    "urls": [
     "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-rise-1-39-185750429.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797588081.9245265,
+   "title": "Koyal ssenariylarni AI yordamida filmga aylantirmoqda",
+   "text": "Y Combinator ko‘magidagi Koyal videostartapi ijodkorlarga ssenariylarni to‘g‘ridan-to‘g‘ri film va videolarga aylantirish imkonini beruvchi vositalarni taqdim etmoqda.",
+   "orig_title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
+   "link": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
+   "source": "businessinsider.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video platformalar kino va reklama ishlab chiqarish xarajatlarini sezilarli darajada kamaytirishi mumkin. Shuningdek, bu sohada raqobat kuchayib, yangi vositalar bozori yanada gavjumlashish ehtimoli bor.",
+   "image": "https://i.insider.com/6b2357a64ded2f4fadf42d9b?width=1200&format=jpeg",
+   "domains": [
+    "businessinsider.com",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
+    "https://tech.yahoo.com/science/articles/built-3d-model-data-center-110000097.html",
+    "https://finance.yahoo.com/sectors/technology/articles/y-combinators-guide-being-ai-090101596.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797588081.9245265,
+   "title": "Jeffrey Katzenberg va Sora sobiq rahbari yangi AI video kompaniya ochmoqda",
+   "text": "Hollywood namoyandasi Jeffrey Katzenberg va OpenAI Sora ilovasining sobiq rahbari o‘z video modellarini o‘qituvchi yangi AI стартап asos solmoqda.",
+   "orig_title": "Ai Video",
+   "link": "https://www.theinformation.com/topics/ai-video",
+   "source": "theinformation.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt kompaniyalari o'zlarining kommunikatsiya va marketing strategiyasida an'anaviy yondashuvlardan voz kechib, media resurslarni bevosita nazorat qilishga o'tishi mumkin. Bu esa kompaniyalarga jamoatchilik fikrini boshqarishda ko'proq imkoniyatlar berishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "es-us.noticias.yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/openai-acquires-tbpn-tech-talk-show-in-media-push-2026-4",
+    "https://es-us.noticias.yahoo.com/katzenberg-prepara-ia-video-cineastas-064443660.html"
    ],
    "videos": []
   }
