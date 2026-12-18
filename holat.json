@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.digitaltrends.com/home-theater/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/": 1796709693.5404356,
-  "https://daryo.uz/2026/12/08/youtube-suniy-intellekt-yordamida-yaratilgan-qoshiqlar-uchun-tolov-tartibini-ozgartirmoqda/": 1796709693.5404356,
-  "https://www.marketscreener.com/news/fal-announces-availability-of-alibaba-happywan-ai-video-model-ce7851d3df8df222": 1796709693.5404356,
-  "https://www.msn.com/en-in/entertainment/music/suno-to-introduce-new-label-for-ai-generated-music-to-distinguish-human-assisted-tracks/ar-AA2j4xFr": 1796709693.5404356,
-  "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": 1796709693.5404356,
-  "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/": 1796709693.5404356,
-  "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": 1796713355.1146107,
-  "https://www.unite.ai/pretrained-ai-image-models-any-order-editing/": 1796713355.1146107,
-  "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/": 1796713355.1146107,
   "https://ru.apa.az/ikt/uzbekistan-predlozil-sozdat-edinuyu-model-ii-dlya-audita-v-tyurkskix-gosudarstvax-688635": 1796716872.7155917,
   "https://www.jsonline.com/press-release/story/277388/magicshot-offers-free-ai-video-photo-and-voice-tools-with-no-card-required/": 1796716872.7155917,
   "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/": 1796716872.7155917,
@@ -476,7 +467,9 @@
   "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": 1797570216.5856428,
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": 1797570216.5856428,
   "https://www.msn.com/en-xl/technology/artificial-intelligence/alibaba-s-happywan-model-powers-ai-revenue-as-chinese-tech-giant-surpasses-growth-target/ar-AA2jPBPR": 1797573669.63044,
-  "https://www.unite.ai/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape/": 1797573669.63044
+  "https://www.unite.ai/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape/": 1797573669.63044,
+  "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/": 1797577375.5679998,
+  "https://openai.com/index/global-post-election-report": 1797577375.5679998
  },
  "fails": 0,
  "sent": [
@@ -1564,6 +1557,16 @@
    "t": 1797573669.63044,
    "title": "Suno Launches Spin, a Mobile AI Music Stream Users Can Shape",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797577375.5679998,
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1797577375.5679998,
+   "title": "Global post-election report",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1571,116 +1574,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797400883.982422,
-   "title": "Meta’s personal AI agent Muse becomes available in India",
-   "text": "Meta has launched its personal AI agent Muse in India, making the world’s first personal AI agent available for everyday users on iOS.",
-   "orig_title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-   "link": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-   "source": "Meta Newsroom",
-   "soha": "AI",
-   "baho": 10,
-   "experts": [],
-   "effect": "Metaning shaxsiy sun'iy intellekt agenti Hindistonda ishga tushishi raqobatni kuchaytirishi va mahalliy startaplar faoliyatiga ta'sir qilishi mumkin. Foydalanuvchilar kundalik vazifalarni avtomatlashtirishda yangi imkoniyatlarga ega bo'lishi ehtimoli bor.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?w=1200",
-   "domains": [
-    "about.fb.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797400883.982422,
-   "title": "ByteDance's DouBao Work surpasses 12 million daily active users",
-   "text": "ByteDance CEO Liang Ruibo announced that the DouBao Work platform has exceeded 12 million daily active users within four months of launch.",
-   "orig_title": "ByteDance's DouPao Work surpasses 12 million daily active users in four months",
-   "link": "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months",
-   "source": "kucoin.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Xitoy texnologiya gigantlarining AQSh cheklovlari sababli mahalliy chip va muqobil xizmatlarga o'tishi texnologik mustaqillikni tezlashtirishi, biroq sun'iy intellekt modellarini rivojlantirish jarayonini sekinlashtirishi mumkin.",
-   "image": "https://assets.staticimg.com/@kudos/runtime/1.0.2/assets/tw-ea52b6f9440e857c.jpg",
-   "domains": [
-    "kucoin.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months",
-    "https://finance.yahoo.com/technology/ai/articles/exclusive-tencent-alibaba-bytedance-shift-041900551.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797400883.982422,
-   "title": "AI agent swarm startup All Purpose raises $180M",
-   "text": "Artificial intelligence startup All Purpose Inc. has secured $180 million in funding at a valuation exceeding $1 billion.",
-   "orig_title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
-   "link": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
-   "source": "siliconangle.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlari va qidiruv tarmoqlariga ixtisoslashgan startaplarning yirik mablag' jalb qilishi bozor ishtirokchilari o'rtasidagi raqobatni keskin oshirishi mumkin. Yangi texnologiyalar korxonalarga o'z brendlarini yanada samarali targ'ib qilish imkonini berishi ehtimoli bor.",
-   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/All-Purpose.png",
-   "domains": [
-    "siliconangle.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
-    "https://techcrunch.com/2026/09/15/aeo-startup-profound-hits-unicorn-valuation-raises-180m-series-d-7-months-after-last-round/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797400883.982422,
-   "title": "Nvidia releases its first open weight decision model",
-   "text": "Nvidia has launched its first decision model, adding to its expanding lineup of open weight artificial intelligence products.",
-   "orig_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Nvidia tomonidan ochiq vaznli qaror qabul qilish modelining chiqarilishi dasturchilar va kompaniyalar uchun muqobil vositalar ko'lamini kengaytirishi mumkin. Bu holat bozordagi mavjud qaror modellariga bo'lgan talabni o'zgartirishi va raqobatni kuchaytirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "https://finance.yahoo.com/markets/stocks/articles/nvidia-week-chaos-explained-222805745.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797400883.982422,
-   "title": "OpenAI reports top enterprises generate more AI tokens",
-   "text": "According to OpenAI, the top 10 percent of companies generate 8.1 times as many output tokens per user, with AI agents driving the growth.",
-   "orig_title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kompaniyalarning sun'iy intellekt texnologiyalaridan foydalanish hajmi oshishi yetakchilar va o'rtamiyona ishtirokchilar orasidagi tafovutni yanada kengaytirishi mumkin. Korxonalar kelgusi yilda AI xarajatlarini sezilarli darajada oshirishi va agentlik tizimlariga o'tishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-    "https://finance.yahoo.com/technology/ai/articles/deutsche-bank-says-aws-reasserting-221700917.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797404629.5741596,
    "title": "O‘zbekiston AI tayyorgarligi bo‘yicha dunyoda 52-o‘ringa ko‘tarildi",
@@ -4703,6 +4596,61 @@
     "https://www.unite.ai/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape/",
     "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
     "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797577375.5679998,
+   "title": "AI tadqiqotchilari sun’iy intellekt modellarini tekshirishni taklif qilmoqda",
+   "text": "OpenAI va Anthropic xodimlari kompaniyalar ichida kuchli modellar xavfsizligini nazorat qilish uchun ishonchli sun’iy intellekt agentlarini o‘rnatishni taklif qilishdi.",
+   "orig_title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Michiel Bakker",
+     "lavozim": "kompyuter olimi",
+     "fikr": "Lablar tadqiqot va ishlanmalarni avtomatlashtirar ekan, hokimiyat juda kichik guruh qo'lida to'planadi. Audit ehtimol demokratik nazoratni saqlash uchun eng muhim mexanizmdir.",
+     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt lablarini avtomatlashtirilgan agentlar yordamida audit qilish va yangi sertifikatlash dasturlarining joriy etilishi kelgusida xavfsizlik standartlari kuchayishiga hamda kompaniyalar faoliyatining shaffofligi oshishiga olib kelishi mumkin.",
+   "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/191:100/w_1280,c_limit/Audit-Frontier-Labs-Business.jpg",
+   "domains": [
+    "wired.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+    "https://markets.businessinsider.com/ec-council-launches-industrys-first-hands-on-ai-audit-certification-as-white-house-accord-backs-independent-ai-audits-2/89213478-zd7z55",
+    "https://markets.businessinsider.com/2026/12/17/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on-l1pn8k"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797577375.5679998,
+   "title": "OpenAI saylov davrida ChatGPT faoliyati haqida hisobot e’lon qildi",
+   "text": "OpenAI 2026 yilgi saylovlarda saylovchilarga ishonchli ma’lumot topishda yordam bergani va sun’iy intellektdan noto‘g‘ri foydalanishning oldini olgani haqida global hisobot taqdim etdi.",
+   "orig_title": "Global post-election report",
+   "link": "https://openai.com/index/global-post-election-report",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Global saylovlar jarayonida sun'iy intellekt vositalaridan foydalanish va xavfsizlik choralarining kuchaytirilishi saylovchilar uchun aniq ma'lumotlar taqdim etilishini yaxshilashi hamda dezinformatsiya tarqalish xavfini kamaytirishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "cnbc.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/global-post-election-report",
+    "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
+    "https://www.yahoo.com/news/politics/articles/healey-says-ai-development-gone-121238674.html"
    ],
    "videos": []
   }
