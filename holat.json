@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/nalogovyi-komitet-uzbekistana-izuchaet-primenenie-ii-v-iaponii/": 1796752926.7499077,
-  "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": 1796752926.7499077,
-  "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": 1796752926.7499077,
-  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": 1796752926.7499077,
-  "https://www.msn.com/en-us/entertainment/music/suno-sparks-user-backlash-after-app-says-it-supports-youtube-s-ai-music-ban/ar-AA2j71iS": 1796752926.7499077,
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": 1796756783.8251207,
   "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": 1796756783.8251207,
   "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": 1796756783.8251207,
@@ -479,40 +474,15 @@
   "https://openai.com/index/introducing-gpt-live-1-2": 1797613620.5583627,
   "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/": 1797616877.2789652,
   "https://www.goshennews.com/news/national_news/musicful-introduces-ai-music-agent-for-music-generation-and-audio-editing/article_5be65391-5f69-5759-b260-e1a77539b8df.html": 1797616877.2789652,
-  "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/": 1797616877.2789652
+  "https://www.musicbusinessworldwide.com/suno-rolls-out-v6-1-ai-music-models-after-users-complain-of-muffled-audio/": 1797616877.2789652,
+  "https://anons.uz/uz/news/v-tashkente-nachali-testirovat-svetofory-s-iskusstvennym-intellektom": 1797620771.1241214,
+  "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/": 1797620771.1241214,
+  "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": 1797620771.1241214,
+  "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325": 1797620771.1241214,
+  "https://cbsaustin.com/features/we-are-austin/suno-puts-a-personalized-twist-on-holiday-classics-with-ai-powered-music": 1797620771.1241214
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797271313.2886841,
-   "title": "Decentralize AI Hackathon: First Round Winners Announced",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797271313.2886841,
-   "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "ADC 106th Annual Awards Announces New CapCut AI Filmmaking Category; free to enter and offers a total of US$36,000 in cash prizes",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "Uzbekistan sets out plan to expand AI use in education",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797274966.5445957,
-   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-   "soha": "AI"
-  },
   {
    "t": 1797303686.250183,
    "title": "Google DeepMind finds video models can learn visual tasks from a few prompt examples",
@@ -1652,6 +1622,31 @@
    "t": 1797616877.2789652,
    "title": "Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Toshkentda sun’iy intellektga ega svetoforlar sinovdan o‘tkazila boshlandi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "soha": "AI"
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "soha": "AI"
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI‑generated tracks",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Suno puts a personalized twist on holiday classics with AI-powered music",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1659,105 +1654,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797444083.5139325,
-   "title": "ByteDance Seedance 2.6 bilan 4K videolarni taqdim etdi",
-   "text": "ByteDance kompaniyasi CapCut platformasida ishlaydigan Seedance 2.6 modelini chiqardi. Yangi versiya 4K formatdagi sun'iy intellekt videolarini yaratishni qo'llab-quvvatlaydi.",
-   "orig_title": "ByteDance Releases Seedance 2.6 With Native 4K AI Video Creation Support on CapCut",
-   "link": "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/",
-   "source": "techgenyz.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish va tahrirlash jarayonlari yanada soddalashishi, shuningdek professional loyihalar va reklama kampaniyalarida foydalanish imkoniyatlari kengayishi mumkin.",
-   "image": "https://techgenyz.com/wp-content/uploads/2026/12/image-29-3.webp",
-   "domains": [
-    "techgenyz.com",
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/",
-    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
-    "https://www.cnbc.com/2026/03/31/huawei-annual-report-2025-cloud-computing-revenue.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/capcutapp/status/2133170054439313533",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797447870.3490286,
-   "title": "O‘zbekiston sun’iy intellektga tayyorlik reytingida 52-o‘ringa ko‘tarildi",
-   "text": "O‘zbekiston Government AI Readiness Index reytingida 196 ta mamlakat orasida 52-o‘rinni egallab, bir yilda 10 pog‘ona yuqoriladi.",
-   "orig_title": "Özbekiston sun’iy intellektga tayyorlik reytingida 52-öringa kötarildi",
-   "link": "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellektga-tayyorlik-reytingida-52-%C3%B6ringa-k%C3%B6tarildi/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu yangilik mamlakatda raqamli texnologiyalar va raqobat muhitini yaxshilashga xizmat qilishi mumkin. Shuningdek, xorijiy investorlar e'tiborini oshirishi va sohada yangi loyihalar boshlanishiga turtki bo'lishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/markets/indices/nasdaq_composite",
-    "https://finance.yahoo.com/quote/KOID/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797447870.3490286,
-   "title": "Photoshop va Lightroom generative AI funksiyalarini o‘chirish imkonini beradi",
-   "text": "Adobe foydalanuvchilarga Photoshop va Lightroom ilovalarida barcha generativ sun’iy intellekt xususiyatlarini butunlay o‘chirib qo‘yish imkonini beruvchi yangi sozlamani joriy qilmoqda.",
-   "orig_title": "Photoshop and Lightroom will let you disable generative AI",
-   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "source": "The Verge AI",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt funksiyalarini o'chirib qo'yish imkoniyati foydalanuvchilarga kontent ustidan to'liq nazoratni taqdim etishi mumkin. Bu esa dizaynerlar va fotograflar o'rtasida sun'iy intellekt vositalaridan foydalanish bo'yicha ishonchni qayta tiklash ehtimolini oshiradi.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200",
-   "domains": [
-    "theverge.com",
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "https://tech.yahoo.com/ai/meta-ai/articles/adobe-photoshop-now-ai-killswitch-171053121.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797447870.3490286,
-   "title": "Devin yaratuvchisi Zellic kiberxavfsizlik startapini sotib oldi",
-   "text": "Sun’iy intellektga asoslangan kodlash agenti Devin’ni ishlab chiqaruvchi Cognition kompaniyasi kiberxavfsizlik sohasidagi xizmatlarini kengaytirish maqsadida yana bir startapni sotib oldi.",
-   "orig_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kiberxavfsizlik bo'yicha xaridlar va birlashuvlar bozordagi raqobatni kuchaytirishi mumkin. Bu esa kompaniyalarga sun'iy intellekt orqali sodir etiladigan kiberhujumlarga qarshi samaraliroq himoya vositalarini yaratish imkonini berishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
-   "domains": [
-    "techcrunch.com",
-    "sports.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "https://sports.yahoo.com/mlb/live/mlb-lockout-news-live-updates-free-agency-best-available-181745136.html",
-    "https://finance.yahoo.com/technology/ai/articles/spacex-held-talks-acquire-ai-195535936.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797476555.8711977,
    "title": "O‘zbekiston va AWS sun’iy intellekt sohasida hamkorlikni muhokama qildi",
@@ -4479,6 +4375,154 @@
    "urls": [
     "https://malaysia.news.yahoo.com/youtube-plans-demonetize-ai-music-214311783.html",
     "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Toshkentda sun’iy intellektga ega svetoforlar sinovdan o‘tkazilmoqda",
+   "text": "O‘zbekistonda ilk bor Toshkent shahridagi chorrahada svetoforlarni sun’iy intellekt yordamida boshqarish tizimi sinovdan o‘tkazila boshlandi.",
+   "orig_title": "Toshkentda sun’iy intellektga ega svetoforlar sinovdan o‘tkazila boshlandi",
+   "link": "https://anons.uz/uz/news/v-tashkente-nachali-testirovat-svetofory-s-iskusstvennym-intellektom",
+   "source": "anons.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan svetoforlar va chekka qurilmalarda ishlovchi kichik modellar hisob-kitob xarajatlarini kamaytirib, transport oqimini yaxshilashi va ma'lumotlar xavfsizligini oshirishi mumkin.",
+   "image": "https://anons.uz/storage/uploads/2026/12/17/1797518750_8DA46E61-19CE-4FEE-882D-B253FCDA90F1.jpg",
+   "domains": [
+    "anons.uz",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://anons.uz/uz/news/v-tashkente-nachali-testirovat-svetofory-s-iskusstvennym-intellektom",
+    "https://techcrunch.com/2026/03/19/multiverse-computing-pushes-its-compressed-ai-models-into-the-mainstream/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Google launches Gemini Helium, a fast new AI model",
+   "text": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel.",
+   "orig_title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi sun'iy intellekt modellarining tezligi va arzonligi dasturchilar uchun xarajatlarni qisqartirib, bozorda raqobatni yanada kuchaytirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=D_KMlyXzBtQ",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=ZDYE_WrlS0M",
+     "YouTube"
+    ],
+    [
+     "https://x.com/ArtificialAnlys/status/2133972228161327373",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "text": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories.",
+   "orig_title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Wendy Hall",
+     "lavozim": "kompyuter fanlari professori va BMT maslahatchisi",
+     "fikr": "Agar sun'iy intellekt nazoratdan chiqib ketishining oldini olmoqchi bo'lsak, boshqaruv eng muhim omil hisoblanadi.",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+     "domain": "theguardian.com"
+    }
+   ],
+   "effect": "Hukumatlar tomonidan chip xavfsizligi va eksport nazorati qoidalarining kuchaytirilishi global texnologiya ta'minot zanjirlariga ta'sir ko'rsatishi mumkin.",
+   "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+   "domains": [
+    "wired.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Streaming platforms implement AI music bans",
+   "text": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks.",
+   "orig_title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI‑generated tracks",
+   "link": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+   "source": "theconversation.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Streaming platformalarining sun'iy intellekt musiqasini taqiqlashi mualliflik huquqini himoya qilib, inson ijodiga asoslangan kontent qiymatini oshirishi mumkin.",
+   "image": "https://images.theconversation.com/files/779669/original/file-20261218-76-9h149i.jpg?ixlib=rb-4.1.1&rect=0%2C644%2C5200%2C2600&q=45&auto=format&w=1356&h=668&fit=crop",
+   "domains": [
+    "theconversation.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+    "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=gJLIiF15wjQ",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=VcjzHMhBtf0",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=tkOr12AQpnU",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=x-P2fILsLH8",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797620771.1241214,
+   "title": "Suno puts a personalized twist on holiday classics",
+   "text": "Suno introduces personalized AI-powered music features for holiday classics, enhancing user music generation.",
+   "orig_title": "Suno puts a personalized twist on holiday classics with AI-powered music",
+   "link": "https://cbsaustin.com/features/we-are-austin/suno-puts-a-personalized-twist-on-holiday-classics-with-ai-powered-music",
+   "source": "cbsaustin.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Musiqa yaratish vositalarining shaxsiylashtirilishi va monetizatsiya qoidalarining o'zgarishi foydalanuvchilar ijodkorligini rag'batlantirib, inson mehnatini qadrlashga olib kelishi mumkin.",
+   "image": "https://cbsaustin.com/resources/media2/16x9/1280/1320/center/90/d08b7117-d252-49b9-9f5c-f7e870483c55-6135c0cae0cf442cad607daab3d169af.png",
+   "domains": [
+    "cbsaustin.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://cbsaustin.com/features/we-are-austin/suno-puts-a-personalized-twist-on-holiday-classics-with-ai-powered-music",
+    "https://www.yahoo.com/entertainment/music/articles/suno-endorses-youtube-move-demonetize-200000344.html"
    ],
    "videos": []
   }
