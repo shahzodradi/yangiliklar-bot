@@ -474,7 +474,9 @@
   "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": 1797570216.5856428,
   "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": 1797570216.5856428,
   "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": 1797570216.5856428,
-  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": 1797570216.5856428
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": 1797570216.5856428,
+  "https://www.msn.com/en-xl/technology/artificial-intelligence/alibaba-s-happywan-model-powers-ai-revenue-as-chinese-tech-giant-surpasses-growth-target/ar-AA2jPBPR": 1797573669.63044,
+  "https://www.unite.ai/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape/": 1797573669.63044
  },
  "fails": 0,
  "sent": [
@@ -1552,6 +1554,16 @@
    "t": 1797570216.5856428,
    "title": "Introducing EmbeddingGemma for Biomedicine",
    "soha": "AI"
+  },
+  {
+   "t": 1797573669.63044,
+   "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797573669.63044,
+   "title": "Suno Launches Spin, a Mobile AI Music Stream Users Can Shape",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -4646,6 +4658,51 @@
    "urls": [
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
     "https://finance.yahoo.com/quote/ZURA/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797573669.63044,
+   "title": "Alibaba HappyWan modeli daromadni oshirdi",
+   "text": "HappyWan modelidan olinadigan kundalik daromadning keskin o'sishi Xitoyning texnologiya gigantiga sun'iy intellekt mahsulotlari bo'yicha yillik maqsadiga uch oy oldin erishishga yordam berdi.",
+   "orig_title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+   "link": "https://www.msn.com/en-xl/technology/artificial-intelligence/alibaba-s-happywan-model-powers-ai-revenue-as-chinese-tech-giant-surpasses-growth-target/ar-AA2jPBPR",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt infratuzilmasiga qilingan yirik xarajatlar bulutli iste'mol orqali daromadga aylanishi va moliyaviy hamda video generator xizmatlari kengayishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/alibaba-nyse-baba-unveils-qwen4-151237586.html",
+    "https://finance.yahoo.com/markets/stocks/articles/alibaba-stocks-rise-1-48-181930547.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797573669.63044,
+   "title": "Suno yangi Spin mobil funksiyasini taqdim etdi",
+   "text": "Suno foydalanuvchilarga yangi treklarni shakllantirish imkonini beruvchi doimiy ravishda yangi sun'iy intellekt qo'shiqlarini yaratuvchi Spin mobil ilovasini ishga tushirdi.",
+   "orig_title": "Suno Launches Spin, a Mobile AI Music Stream Users Can Shape",
+   "link": "https://www.unite.ai/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape/",
+   "source": "unite.ai",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Musiqa striming platformalarining sun'iy intellekt treklariga qarshi choralari kuchayishi va foydalanuvchilar ijodida inson ishtirokini baholovchi yangi yorliqlar joriy etilishi mumkin.",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape.webp",
+   "domains": [
+    "unite.ai",
+    "yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.unite.ai/suno-launches-spin-a-mobile-ai-music-stream-users-can-shape/",
+    "https://www.yahoo.com/entertainment/music/articles/ai-music-generator-suno-fine-201911075.html",
+    "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
    ],
    "videos": []
   }
