@@ -472,7 +472,12 @@
   "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/": 1797602526.614772,
   "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": 1797602526.614772,
   "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": 1797602526.614772,
-  "https://www.msn.com/en-gb/news/other/openais-gpt-63-astra-goes-viral-over-claims-it-can-read-lips-guess-pins-and-rebuild-shredded-documents/ar-AA2jSbB9": 1797602526.614772
+  "https://www.msn.com/en-gb/news/other/openais-gpt-63-astra-goes-viral-over-claims-it-can-read-lips-guess-pins-and-rebuild-shredded-documents/ar-AA2jSbB9": 1797602526.614772,
+  "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/": 1797606402.6691642,
+  "https://petapixel.com/2026/12/18/photographers-case-against-ai-image-company-referred-to-europes-highest-court/": 1797606402.6691642,
+  "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": 1797606402.6691642,
+  "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/": 1797606402.6691642,
+  "https://kapital.kz/tehnology/156988/v-top-50-stran-mira-po-gotovnosti-k-vnedreniyu-ii-voshel-kazahstan.html": 1797606402.6691642
  },
  "fails": 0,
  "sent": [
@@ -1620,6 +1625,31 @@
    "t": 1797602526.614772,
    "title": "OpenAI's GPT-6.3 Astra goes viral over claims it can read lips, guess PINs and rebuild shredded documents",
    "soha": "AI"
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Photographer’s Case Against AI Image Company Referred to Europe’s Highest Court",
+   "soha": "AI"
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "soha": "AI"
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "soha": "AI"
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "В топ-50 стран мира по готовности к внедрению ИИ вошел Казахстан",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1627,134 +1657,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797429761.4297645,
-   "title": "Abujada sun'iy intellekt asosidagi musiqiy tanlov va platforma e'lon qilindi",
-   "text": "Reepeet kompaniyasi Abujada 1.25 million naira mukofot jamg'armasiga ega AI asosidagi jonli musiqiy tanlov va platformani ishga tushirmoqda.",
-   "orig_title": "Reepeet to launch AI-powered music platform with ₦1.25 million live competition in Abuja",
-   "link": "https://techpoint.africa/coverage/reepeet-ai-powered-music-platform/",
-   "source": "techpoint.africa",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "O'zbekiston va Amazon Web Services bulutli hisoblash va sun'iy intellekt bo'yicha hamkorlikni kengaytirmoqda",
-   "text": "O'zbekiston va Amazon Web Services (AWS) bulutli texnologiyalar hamda sun'iy intellekt yo'nalishlarida hamkorlikni rivojlantirish masalalarini muhokama qildi.",
-   "orig_title": "Uzbekistan, Amazon Web eye expanding cooperation in cloud computing and AI",
-   "link": "https://www.trend.az/casia/uzbekistan/4258353.html",
-   "source": "trend.az",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://www.trend.az/media/2026/12/16/uzbekistan_amazon_web_01.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "O'zbekistonda 85 ta texnologik startapga 6 million dollar ajratildi",
-   "text": "O'zbekistonda o'tkazilgan Milliy mukofot dasturlari doirasida 1,800 dan ortiq arizalar orasidan tanlab olingan 85 ta texnologiya va AI startaplariga 6 million dollar ajratildi.",
-   "orig_title": "Uzbekistan allocates $6M to 85 technology startups",
-   "link": "https://technode.global/2026/12/16/uzbekistan-allocates-6m-technology-startups/",
-   "source": "technode.global",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://technode.global/wp-content/uploads/2026/12/uzbekistan-vydelil-6-millionov-na-podderzhku-85-tehnologicheskih-startapov-the-tech-media.jpeg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "IT Park Uzbekistan AQSh universitetlari bilan tadqiqot hamkorligini boshladi",
-   "text": "O'zbekiston tadqiqot infratuzilmasini mustahkamlash maqsadida UC Berkeley va USC kabi yetakchi AQSh universitetlari bilan akademik hamkorlikni yo'lga qo'ymoqda.",
-   "orig_title": "IT Park Uzbekistan forges research partnership with top US universities",
-   "link": "https://qazinform.com/news/it-park-uzbekistan-forges-research-partnership-with-top-us-universities-16dd9c",
-   "source": "qazinform.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://img.inform.kz/kazinform-photobank/media/2026-12-15/47cbcfd8-a29e-42ca-b10f-ff24ee8aaf64.jpeg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "Google Lyria 4 musiqiy AI artisti qism tahririni taqdim etdi",
-   "text": "Google kompaniyasi Lyria 4 sun'iy intellekt musiqa modelini chiqardi. Yangi model qo'shiqlarni boshidan yozmasdan turib, qismma-qism tahrirlash va besh daqiqagacha treklar yaratish imkonini beradi.",
-   "orig_title": "Google’s Lyria 4 music AI lets artists edit songs without rebuilding them",
-   "link": "https://en.cryptonomist.ch/2026/12/16/google-lyria-4-music-ai/",
-   "source": "en.cryptonomist.ch",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://cryptonomist.ch/wp-content/uploads/2026/12/google-lyria-4-music-ai.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "Kuaishou Kling 4.5 Preview versiyasini ishga tushirdi",
-   "text": "Kuaishou kompaniyasi Kling 4.5 Preview versiyasini obunachilar uchun ochdi. Yangi model 45 soniyagacha video generatsiya qilish va ko'p tilli muloqot imkoniyatlarini taqdim etadi.",
-   "orig_title": "Kuaishou opens Kling 4.5 Preview to subscribers",
-   "link": "https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/",
-   "source": "technode.global",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://technode.global/wp-content/uploads/2026/12/Kling-Preview.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "To'rtta shtat yirik sun'iy intellekt kompaniyalarini sudga berdi",
-   "text": "To'rtta shtat OpenAI, Anthropic, Google, Meta va SpaceX kabi yirik sun'iy intellekt kompaniyalarini xavfsizlikka tahdid solayotgan qudratli modellar yaratilishini to'xtatish talabi bilan sudga berdi.",
-   "orig_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797429761.4297645,
-   "title": "Black Forest Labs zavod robotlari uchun Mimic Robotics kompaniyasini sotib oldi",
-   "text": "Black Forest Labs kompaniyasi fabrikalar uchun robototexnika sohasiga kirish maqsadida Mimic Robotics'ni sotib oldi va 60 dan ortiq xodimni o'z safiga qo'shib oldi.",
-   "orig_title": "Black Forest Labs buys Mimic Robotics in a major bet on factory robots",
-   "link": "https://www.therundown.ai/news/black-forest-labs-acquires-mimic-robotics",
-   "source": "therundown.ai",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://www.therundown.ai/news/images/7be16589cf52b12ea7be485414c552599b91ab21e5e11304c3015fb4a1630225.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1797433734.9559972,
    "title": "Short Shorts Film Festival & Asia tanlovi kengaytirilgan kiber-agent nominatsiyasini ochdi",
@@ -4420,6 +4322,95 @@
    "urls": [
     "https://www.theverge.com/tech/1035483/openai-releases-its-updated-gpt-6-2-astra-model"
    ],
+   "videos": []
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Higgsfield feshn-vizuallar uchun Soul 2.0 AI modelini taqdim etdi",
+   "text": "Higgsfield kompaniyasi brendlar, ijodiy agentliklar va dizaynerlar uchun personajlar qiyofasini izchil saqlovchi Soul 2.0 tasvir yaratish modelini chiqardi.",
+   "orig_title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
+   "link": "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/",
+   "source": "unite.ai",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery.webp",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Suratchining LAION AI datasetiga qarshi da’vosi Yevropa Oliy sudiga oshirildi",
+   "text": "Germaniyalik fotosuratchining LAION o‘quv bazasiga qarshi mualliflik huquqi bo‘yicha da’vosi Yevropa Ittifoqi Oliy sudida ko‘rib chiqiladigan bo‘ldi.",
+   "orig_title": "Photographer’s Case Against AI Image Company Referred to Europe’s Highest Court",
+   "link": "https://petapixel.com/2026/12/18/photographers-case-against-ai-image-company-referred-to-europes-highest-court/",
+   "source": "petapixel.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://petapixel.com/assets/uploads/2026/12/Legal-Case-Against-AI.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Mercor xavfsizlik hodisasi tufayli mijozlar loyihalarni to‘xtatganini tasdiqladi",
+   "text": "Mercor rahbari startapning Xitoy bilan aloqalari haqidagi ayblovlar va xavfsizlik muammolaridan so‘ng ayrim mijozlar loyihalarni pauza qilganini bildirdi.",
+   "orig_title": "Mercor acknowledges customers paused projects after security incident",
+   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://x.com/BrendanFoody/status/2133639566049583109",
+     "X"
+    ],
+    [
+     "https://x.com/ai_insider_leak/status/2132957186200682722",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Duolingo AI integratsiyasi sababli faol foydalanuvchilar e’tiroziga uchramoqda",
+   "text": "Duolingo ilovasi sun’iy intellektga to‘liq o‘tishi ortidan xatoliklar ko‘paygani sababli ayrim foydalanuvchilar platformani tark etishni boshladi.",
+   "orig_title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": null,
+   "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/191:100/w_1280,c_limit/Duolingo-Mass-Exodus-Business.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797606402.6691642,
+   "title": "Qozog‘iston sun’iy intellektga tayyorlik bo‘yicha top-50 talikka kirdi",
+   "text": "Government AI Readiness Index 2026 reytingida Qozog‘iston 10 pog‘ona yuqorilab, AI joriy etishga eng tayyor dunyoning 50 ta davlati qatoriga kirdi.",
+   "orig_title": "В топ-50 стран мира по готовности к внедрению ИИ вошел Казахстан",
+   "link": "https://kapital.kz/tehnology/156988/v-top-50-stran-mira-po-gotovnosti-k-vnedreniyu-ii-voshel-kazahstan.html",
+   "source": "kapital.kz",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
