@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/money/general/deepfake-videos-cost-a-us-teacher-her-job/vi-AA2j78UM": 1796814208.636803,
-  "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/": 1796814208.636803,
-  "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/": 1796814208.636803,
   "https://huggingface.co/blog/allenai/specter3": 1796817710.6574888,
   "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
   "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829,
@@ -468,25 +465,11 @@
   "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj": 1797663754.5611548,
   "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548,
   "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215,
-  "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": 1797678176.6465018
+  "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": 1797678176.6465018,
+  "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": 1797681680.6297102
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797332793.8616128,
-   "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797336063.021915,
-   "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
-   "soha": "AI"
-  },
-  {
-   "t": 1797336063.021915,
-   "title": "Adobe and Amazon Ads bring ad checks into Firefly before submission",
-   "soha": "AI rasm"
-  },
   {
    "t": 1797340100.829137,
    "title": "OpenAI’s GPT-image-2.6 Flare and Sunburst models land in Microsoft Foundry with faster image generation and SVG export",
@@ -1616,6 +1599,11 @@
    "t": 1797678176.6465018,
    "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
    "soha": "AI"
+  },
+  {
+   "t": 1797681680.6297102,
+   "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1623,58 +1611,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797508876.5273495,
-   "title": "ByteDance Seedance yangi litsenziyalangan kinoyulduzlarni taqdim etadi",
-   "text": "ByteDance Seedance xizmatini kengaytirib, taxminan 100 ta litsenziyalangan ko'ngilochar mulkni taqdim etadi, bu kinoijodkorlarga raqamli mashhurlar ishtiroki uchun soniyasiga to'lash imkonini beradi.",
-   "orig_title": "ByteDance wants you to rent movie stars by the second for your AI-generated films",
-   "link": "https://www.digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/",
-   "source": "digitaltrends.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Mualliflik huquqi buzilishi va huquq egalarining noroziligi sababli kompaniya sun'iy intellekt vositalaridagi xavfsizlik choralarini kuchaytirishga va muammolarni bartaraf etishga majbur bo'lishi mumkin.",
-   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Jet-Li-on-a-Beijing-billboard.jpeg?resize=1200%2C630&ssl=1",
-   "domains": [
-    "digitaltrends.com",
-    "yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/",
-    "https://www.yahoo.com/entertainment/celebrity/articles/8-celebrity-book-club-picks-054627490.html",
-    "https://www.cnbc.com/2026/02/16/bytedance-safegaurds-seedance-ai-copyright-disney-mpa-netflix-paramount-sony-universal.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/CuiMao/status/2133056097275797732",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797508876.5273495,
-   "title": "OpenAI GPT-6.3 Astra maydalangan hujjatlarni tiklashi mumkin",
-   "text": "Viral namoyishlar OpenAI GPT-6.3 Astra maydalangan hujjatlarni tiklash va labdan o'qish qobiliyatiga ega ekanligini da'vo qilmoqda, bu esa maxfiylik xavotirlarini keltirib chiqarmoqda.",
-   "orig_title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears",
-   "link": "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/",
-   "source": "cryptobriefing.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Maxfiylik va shaxsiy ma'lumotlar xavfsizligi borasida jiddiy xavotirlar ortib, kelgusida qog'oz hujjatlarni yo'q qilish va ma'lumotlarni himoya qilish amaliyotini o'zgartirish zarurati tug'ilishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/17050615/library-openai-s-gpt-6-3-astra-reportedly-reconstructs-shredded-.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/",
-    "https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-model-reconstructs-shredded-documents-205517677.html",
-    "https://tech.yahoo.com/science/articles/sandia-national-laboratories-scientists-create-224542458.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797512749.7790835,
    "title": "GPT-6.3 Astra helps build attack on Bitcoin encryption",
@@ -4208,6 +4144,47 @@
     ],
     [
      "https://x.com/ArtificialAnlys/status/2134039175263662298",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797681680.6297102,
+   "title": "Google Deepmind tadqiqotchisi lavozimidan ketdi va xavf haqida ogohlantirdi",
+   "text": "Google Deepmind interpretatsiya guruhi rahbari Neel Nanda sun’iy intellekt ustidan nazoratni yo‘qotishimiz mumkinligini aytib iste’foga chiqdi.",
+   "orig_title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+   "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt sohasidagi xavfsizlik tadqiqotlari texnologiya rivojidan ortda qolishi va sun'iy intellektni nazoratdan chiqib ketish xavfi ortishi mumkin. Bu holat hukumatlarning sohaga aralashuvi va sun'iy intellekt laboratoriyalariga qattiqroq cheklovlar qo'yilishiga olib kelishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models-1200x678.png",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+    "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+    "https://www.businessinsider.com/deepmind-ceo-demis-hassabis-predicts-ai-singularity-google-io-2026-5"
+   ],
+   "videos": [
+    [
+     "https://x.com/NeelNanda5/status/2134011578966216936",
+     "X"
+    ],
+    [
+     "https://x.com/saprmarks/status/2133660330526228907",
+     "X"
+    ],
+    [
+     "https://x.com/NeelNanda5/status/2134011590790008958",
+     "X"
+    ],
+    [
+     "https://x.com/NeelNanda5/status/2134011602773201112",
      "X"
     ]
    ]
