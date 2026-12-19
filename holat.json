@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7": 1796832490.4716647,
-  "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/": 1796832490.4716647,
-  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/": 1796832490.4716647,
-  "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": 1796832490.4716647,
-  "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/": 1796832490.4716647,
-  "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/": 1796832490.4716647,
   "https://www.msn.com/en-us/news/other/ai-feature-films-test-the-limits-of-model-consistency/ar-AA2jd0tx": 1796836189.0452,
   "https://cxotoday.com/media-coverage/inmobi-and-up-governments-ai-kaushal-hackathon-unveils-five-winning-ai-solutions-for-public-good/": 1796839514.95788,
   "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/": 1796839514.95788,
@@ -474,7 +468,8 @@
   "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/": 1797692601.5787337,
   "https://zamin.uz/uz/ozbekiston/230235-toshkentda-svetoforlar-endi-suniy-intellekt-orqali-tirbandlikni-boshqaradi.html": 1797696073.5206063,
   "https://zamin.uz/uz/texnologiya/230238-chatgpt-mushuklarning-tilini-ham-tushunadimi-noodatiy-tajriba-internetda-muhokamalarga-sabab-boldi.html": 1797696073.5206063,
-  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 1797696073.5206063
+  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 1797696073.5206063,
+  "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/": 1797699799.4179537
  },
  "fails": 0,
  "sent": [
@@ -1647,6 +1642,11 @@
    "t": 1797696073.5206063,
    "title": "The year AI got better, and the backlash got worse",
    "soha": "AI"
+  },
+  {
+   "t": 1797699799.4179537,
+   "title": "Uzbekistan develops AI-powered digital twins for farms",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1654,86 +1654,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797523337.9744146,
-   "title": "Dobogó 30 ming dollar mukofotli AI drama tanlovini e'lon qildi",
-   "text": "Fanaai kompaniyasining Dobogó striming platformasi 30 000 dollarlik mukofot jamg'armasiga ega 2027 AI Series Awards tanlovini boshladi.",
-   "orig_title": "Dobogó Launches AI Drama Contest with $30,000 in Prizes, Open to Previously Published Series",
-   "link": "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ijodkorlarning o'z ishlarini keng auditoriyaga yetkazishi va qo'shimcha daromad topishi uchun yangi imkoniyatlar ochilishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/51335fec4183db28d5a3bd91f955ed5dcabdaf901bb2b8c3923e7093384848a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F79122bd9bbc7663f1a489dfb4b97d405.jpg_up.jpg",
-   "domains": [
-    "finance.yahoo.com",
-    "yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html",
-    "https://www.yahoo.com/entertainment/blue-dragon-series-awards-2024-145754350.html",
-    "https://www.theverge.com/news/849144/indie-game-awards-game-of-the-year-expedition-33-generative-ai-chantey-modretro"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797523337.9744146,
-   "title": "AI modellari 1593-yilgi Shakespeare hujjatini topdi",
-   "text": "Claude va GPT yordamida tadqiqotchi Glyph Machina ma'lumotlar bazasidan William Shakespeare haqidagi noma'lum hujjatni topdi.",
-   "orig_title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-   "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Daniel Starza Smith",
-     "lavozim": "erta davr ingliz adabiyoti o'qituvchisi",
-     "fikr": "Topilgan qo'lyozma Shekspir o'z hayotidayoq axloqiy va intellektual avtoritet hamda yangi ingliz tili qismi sifatida ko'rilganini ko'rsatadi.",
-     "url": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day",
-     "domain": "theguardian.com"
-    }
-   ],
-   "effect": "Tarixiy va huquqiy arxivlarni o'rganish tezligi keskin oshib, yangi ilmiy kashfiyotlar qilinishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797523337.9744146,
-   "title": "Physical Intelligence yangi robototexnika modelini taqdim etdi",
-   "text": "Physical Intelligence kompaniyasi harakatni til, tasvir va video bilan birlashtirgan yangi pi1 robot modelini namoyish etdi.",
-   "orig_title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-   "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Robotlarning murakkab ko'p bosqichli vazifalarni bajarish qobiliyati oshib, ularni sanoatdan tashqari kundalik hayot va xizmat ko'rsatish sohalarida qo'llash imkoniyatini kengaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-    "https://finance.yahoo.com/quote/KOID/",
-    "https://www.wired.com/story/when-robots-have-their-chatgpt-moment-remember-these-pincers/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797527048.3901496,
    "title": "O‘zbekistonda svetoforlarni sun’iy intellekt boshqarish tizimi joriy etildi",
@@ -4355,6 +4275,28 @@
     "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
     "https://finance.yahoo.com/technology/ai/articles/ai-shopping-agents-hand-power-190732646.html",
     "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797699799.4179537,
+   "title": "O‘zbekistonda fermalar uchun AI raqamli egizaklar tizimi ishlab chiqildi",
+   "text": "Uzagrostar Holding bog‘ va issiqxonalarni masofadan kuzatish hamda boshqarish imkonini beruvchi sun’iy intellektga asoslangan tizim yaratdi.",
+   "orig_title": "Uzbekistan develops AI-powered digital twins for farms",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kompaniyalarda raqamli sun’iy intellekt yordamchilarining joriy etilishi xodimlarning operatsion yuklamasini kamaytirishi va korporativ muhitda ish unumdorligini sezilarli darajada oshirishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "ca.style.yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/millennium-employees-productivity-ai-digital-twin-2026-9",
+    "https://ca.style.yahoo.com/donkey-twins-born-farm-one-225216557.html"
    ],
    "videos": []
   }
