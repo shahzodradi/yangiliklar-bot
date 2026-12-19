@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
-  "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829,
-  "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/": 1796824955.5887423,
   "https://daryo.uz/2026/12/09/yuqori-baholar-sayoz-bilimlar-va-fosh-qiluvchi-imtihon-suniy-intellekt-oquvchilarni-savodsiz-qiladimi/": 1796828801.9604583,
   "https://markets.businessinsider.com/news-release/2026/12/09/3418475/0/en/team-from-china-wins-first-international-aigc-hackathon-finals-atf-2026-py7tt7": 1796832490.4716647,
   "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/": 1796832490.4716647,
@@ -469,40 +466,14 @@
   "https://tbreak.com/memory-639-carmen-lebbos-ai-short-film/": 1797685525.9295032,
   "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/": 1797685525.9295032,
   "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/": 1797685525.9295032,
-  "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/": 1797685525.9295032
+  "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/": 1797685525.9295032,
+  "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/": 1797689032.58694,
+  "https://www.msn.com/en-us/technology/tech-companies/openai-skydive-mistral-5-and-all-the-other-ai-releases-from-this-week/ar-AA2jUK6Q": 1797689032.58694,
+  "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/": 1797689032.58694,
+  "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027": 1797689032.58694
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797340100.829137,
-   "title": "OpenAI’s GPT-image-2.6 Flare and Sunburst models land in Microsoft Foundry with faster image generation and SVG export",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "soha": "AI"
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-   "soha": "AI"
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "soha": "AI"
-  },
-  {
-   "t": 1797340100.829137,
-   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-   "soha": "AI"
-  },
   {
    "t": 1797357699.9704947,
    "title": "AI filmmaking competition brings Vietnamese cultural stories to new audiences",
@@ -1627,6 +1598,26 @@
    "t": 1797685525.9295032,
    "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
    "soha": "AI"
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "What Is Muse Video 2? A Guide to Meta’s AI Video Generator and Its Creative Applications",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+   "soha": "AI"
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "Write It, Sing It, Stem It: Which AI Music Generator Actually Writes Singable Lyrics in 2026?",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "7 Powerful AI Image Generators to Use Instead of Canva in 2027",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -1634,69 +1625,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797512749.7790835,
-   "title": "GPT-6.3 Astra helps build attack on Bitcoin encryption",
-   "text": "Tsinghua universiteti matematigi OpenAI GPT-6.3 Astra yordamida Bitcoin va veb-trafik xavfsizligini ta'minlovchi elliptik egri chiziq shifrlashiga qarshi nazariy hujum ishlab chiqdi.",
-   "orig_title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-   "link": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Chris Peikert",
-     "lavozim": "University of Michigan olimi",
-     "fikr": "Natija nazariy jihatdan juda kuchli, biroq sun'iy intellekt amaliy hujumlar uchun yondashuvni optimallashtirishga yordam berishi mumkin.",
-     "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Kriptografik himoya tizimlariga tahdidlar tufayli Bitcoin va boshqa kriptovalyutalar kursining keskin tushishi vaqtinchalik davom etishi mumkin. Tashkilotlar o'z xavfsizlik standartlarini tezkorlik bilan yangi post-kvant shifrlash usullariga o'tkazishga majbur bo'ladi.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-    "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
-    "https://www.businessinsider.com/bitcoin-price-crashes-ai-encryption-breakthrough-fears-crypto-2026-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797512749.7790835,
-   "title": "Taiwan pipeline funnels banned Nvidia chips to China",
-   "text": "Ichki AQSh hujjatlariga ko'ra, smuglik tarmog'i taqiqlangan Nvidia Blackwell Ultra chiplarini Tayvan orqali 1.2 milliard dollarga Xitoyga olib o'tgan.",
-   "orig_title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
-   "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Brian Andersen",
-     "lavozim": "Tesari bosh razvedka xodimi",
-     "fikr": "Eksport nazorati ilg'or Amerikan texnologiyalaridan raqiblar o'z manfaatlari yo'lida foydalanishining oldini olish uchun milliy xavfsizlik masalasidir.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "AQSh rasmiylari va Savdo vazirligi eksport qoidalarini yanada qattiqlashtirishi hamda Osiyo orqali amalga oshiriladigan noqonuniy chiplar savdosiga qarshi qo'shimcha tekshiruvlar boshlashi mumkin. Bu esa kompaniyalarning ta'minot zanjirlariga ta'sir ko'rsatib, Xitoyning sun'iy intellekt bo'yicha ishlanmalarini sekinlashtirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
-    "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-    "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797516582.6950185,
    "title": "Google FTC bilan 1 milliard dollarlik kelishuvga erishdi",
@@ -4312,6 +4240,107 @@
     "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
     "https://finance.yahoo.com/news/revelen-deploys-ai-powered-ballistics-153000328.html",
     "https://finance.yahoo.com/sectors/technology/articles/sussex-county-chiefs-launch-countywide-133000789.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "Meta kompaniyasi Muse Video 2 AI video generatorini chiqardi",
+   "text": "Meta kompaniyasi matn, rasm, video va audio manbalari asosida kliplar yaratuvchi Muse Video 2 modelini taqdim etdi.",
+   "orig_title": "What Is Muse Video 2? A Guide to Meta’s AI Video Generator and Its Creative Applications",
+   "link": "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/",
+   "source": "pctechmag.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Mark Mahaney",
+     "lavozim": "Evercore boshqaruvchi direktori",
+     "fikr": "U yirik texnologik aksiyalarga, jumladan Metaga optimistik qaraydi, sun’iy intellektga talab kuchli ekanini va 2027-yilda investitsiyalar daromad keltirishini kutmoqda.",
+     "url": "https://malaysia.news.yahoo.com/more-bullish-ve-years-tech-212617951.html",
+     "domain": "malaysia.news.yahoo.com"
+    }
+   ],
+   "effect": "Kichik biznes va mustaqil kontent yaratuvchilari uchun qimmatbaho videotasvir xarajatlari kamayishi, an’anaviy video ishlab chiqarish xizmatlariga talab pasayishi mumkin.",
+   "image": "https://pctechmag.com/wp-content/uploads/2026/12/What-Is-Muse-Video-2-A-Guide-to-Metas-AI-Video-Generator-and-Its-Creative-Applications.jpeg",
+   "domains": [
+    "pctechmag.com",
+    "finance.yahoo.com",
+    "malaysia.news.yahoo.com"
+   ],
+   "urls": [
+    "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/",
+    "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html",
+    "https://malaysia.news.yahoo.com/more-bullish-ve-years-tech-212617951.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "OpenAI va Mistral yangi sun’iy intellekt modellarini taqdim etdi",
+   "text": "Yetakchi AI kompaniyalari yil yakunigacha o‘zlarining OpenAI Skydive va Mistral 5 kabi yangi modellarini namoyish etdi.",
+   "orig_title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+   "link": "https://www.msn.com/en-us/technology/tech-companies/openai-skydive-mistral-5-and-all-the-other-ai-releases-from-this-week/ar-AA2jUK6Q",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Keng jamoatchilik uchun ilg‘or sun’iy intellekt vositalarining ochilishi dasturlash va ilmiy sohalarda samaradorlikni oshirishi hamda AQSH hukumatining AI ustidan nazoratini yanada kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/small-business/articles/openai-offering-small-businesses-free-190424906.html",
+    "https://www.cnbc.com/2026/07/08/openai-expanding-gpt-5point6-ai-model-release-ending-government-limits.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "AI musiqa generatorlarining qo‘shiq matnlarini yozish imkoniyatlari tahlil qilindi",
+   "text": "Zamonaviy sun’iy intellekt musiqa generatorlari hip-hop va pop janrlarida ritmga mos keluvchi qo‘shiq matnlarini qanday yaratishi o‘rganildi.",
+   "orig_title": "Write It, Sing It, Stem It: Which AI Music Generator Actually Writes Singable Lyrics in 2026?",
+   "link": "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/",
+   "source": "thesource.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Musiqachilar va kontent yaratuvchilar uchun to‘liq musiqiy treklar va kliplarni tayyorlash xarajatlari hamda vaqti sezilarli darajada qisqarishi, media bozorida mustaqil mualliflar ulushi ortishi mumkin.",
+   "image": "https://thesource.com/wp-content/uploads/2026/12/image-16-600x337.png",
+   "domains": [
+    "thesource.com",
+    "finance.yahoo.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/",
+    "https://finance.yahoo.com/technology/ai/articles/beatmelo-expands-ai-music-creation-143000158.html",
+    "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797689032.58694,
+   "title": "Professional tasvirlar yaratish uchun 7 ta sun’iy intellekt rasm generatori",
+   "text": "Mutaxassislar uchun fotorealistik tasvirlar va posterlar yaratishda yordam beruvchi eng yaxshi AI rasm generatorlari keltirildi.",
+   "orig_title": "7 Powerful AI Image Generators to Use Instead of Canva in 2027",
+   "link": "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027",
+   "source": "analyticsinsight.net",
+   "soha": "AI rasm",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ixtisoslashgan AI generatorlarining rivojlanishi Canva kabi an’anaviy dizayn platformalariga bo‘lgan ehtiyojni kamaytirishi va raqamli marketingda dizayn yaratish jarayonini tezlashtirishi mumkin.",
+   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-17%2Fqpj84hal%2FBest-Powerful-AI-Tools-to-Create-Images-Without-Canva-in-2027.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "domains": [
+    "analyticsinsight.net",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027",
+    "https://finance.yahoo.com/markets/stocks/articles/apple-amazon-far-best-performing-102502478.html",
+    "https://finance.yahoo.com/technology/ai/articles/dip-2-ai-power-stocks-112002424.html"
    ],
    "videos": []
   }
