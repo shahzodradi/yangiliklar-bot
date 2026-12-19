@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/news/other/ai-feature-films-test-the-limits-of-model-consistency/ar-AA2jd0tx": 1796836189.0452,
   "https://cxotoday.com/media-coverage/inmobi-and-up-governments-ai-kaushal-hackathon-unveils-five-winning-ai-solutions-for-public-good/": 1796839514.95788,
   "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/": 1796839514.95788,
   "https://www.extremetech.com/internet/as-music-platforms-deny-ai-tracks-revenue-suno-offers-a-new-way-for-ai": 1796839514.95788,
@@ -469,7 +468,10 @@
   "https://zamin.uz/uz/ozbekiston/230235-toshkentda-svetoforlar-endi-suniy-intellekt-orqali-tirbandlikni-boshqaradi.html": 1797696073.5206063,
   "https://zamin.uz/uz/texnologiya/230238-chatgpt-mushuklarning-tilini-ham-tushunadimi-noodatiy-tajriba-internetda-muhokamalarga-sabab-boldi.html": 1797696073.5206063,
   "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 1797696073.5206063,
-  "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/": 1797699799.4179537
+  "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/": 1797699799.4179537,
+  "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/": 1797703282.122634,
+  "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/": 1797703282.122634,
+  "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/": 1797703282.122634
  },
  "fails": 0,
  "sent": [
@@ -1647,6 +1649,21 @@
    "t": 1797699799.4179537,
    "title": "Uzbekistan develops AI-powered digital twins for farms",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797703282.122634,
+   "title": "AI Detection Is The Breakout Music Technology Of 2026",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797703282.122634,
+   "title": "Zidan va Materatssi o‘rtasidagi JCH-2006 finalidagi suhbat sun’iy intellekt orqali “tiklandi”: bu haqiqatmi yoki navbatdagi feyk?",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797703282.122634,
+   "title": "GPTProto Launches GPT-6.3 Astra vs GPT-6.2 Astra Guide for API Developers",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1654,217 +1671,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797527048.3901496,
-   "title": "O‘zbekistonda svetoforlarni sun’iy intellekt boshqarish tizimi joriy etildi",
-   "text": "Toshkentdagi chorrahalardan birida sinov tariqasida svetoforlarni sun’iy intellekt yordamida adaptiv boshqarish tizimi ishga tushirildi va dastlabki natijalar olindi.",
-   "orig_title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
-   "link": "https://daryo.uz/2026/12/17/ozbekistonda-ilk-bor-chorrahadagi-svetoforlarni-suniy-intellekt-yordamida-boshqarish-tizimi-joriy-etildi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://gocdn.daryo.uz/large/2026/12/17/8f52ba39df5b5edaa0b6d48b9693c5df925dc8b0925dba9ae1a54b0ee60df089.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "O‘zbekiston o‘qituvchilari ta’limda sun’iy intellektni o‘rganmoqda",
-   "text": "O‘zbekiston bo‘ylab 400 dan ortiq ustozlar raqamli texnologiyalar va sun’iy intellekt yordamida o‘qitish jarayonini yaxshilash ko‘nikmalarini egallamoqda.",
-   "orig_title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
-   "link": "https://www.unesco.org/en/articles/technology-users-digital-leaders-uzbekistans-teachers-embrace-ai-better-learning",
-   "source": "unesco.org",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "O‘zbekiston va Meta sun’iy intellekt bo‘yicha hamkorlikni muhokama qildi",
-   "text": "Toshkent shahri hududiy texnologik markazga aylanish intilishida O‘zbekiston va Meta kompaniyasi o‘zbek tilidagi texnologiyalar hamda startablarni qo‘llab-quvvatlashni muhokama qildi.",
-   "orig_title": "Uzbekistan eyes Meta AI partnership in push to become regional tech hub",
-   "link": "https://anewz.tv/region/central-asia/28220/uzbekistan-and-meta-explore-strategic-ai-partnership/news",
-   "source": "anewz.tv",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://anewz.tv/data/images/2026-12-16/41263_mirz-and-pow_gd.jpeg?t=1797439663",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Shavkat Mirziyoyev Meta vakili bilan Llama va startablarni muhokama qildi",
-   "text": "Prezident Shavkat Mirziyoyev Meta kompaniyasi vakili bilan Llama til modelini o‘zbek tiliga moslashtirish, startablarni qo‘llab-quvvatlash va ma’lumotlar markazlarini tashkil etishni muhokama qildi.",
-   "orig_title": "Мирзиеев обсудил с создателем Llama ИИ-партнерство и стартапы",
-   "link": "https://ru.beincrypto.com/uzbekistan-meta-ii-partnerstvo/",
-   "source": "ru.beincrypto.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Meta Muse Video 2 va Muse Image 2 modellarini taqdim etdi",
-   "text": "Meta kompaniyasi matnli so‘rovlar asosida 30 soniyali videolar va yuqori sifatli rasmlar yaratish imkonini beruvchi yangi Muse Video 2 hamda Muse Image 2 sun’iy intellekt modellarini chiqardi.",
-   "orig_title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "link": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-   "source": "The Decoder",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/ArtificialAnlys/status/2133359406905761985",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Meta Muse Video 2 reytinglarda yetakchilik qilmoqda",
-   "text": "Meta Muse Video 2 modeli ovozli va ko‘p kadrli, 30 soniyagacha bo‘lgan AI videolarni yaratish qobiliyati bilan matndan video yaratish reytinglarida birinchi o‘rinni egalladi.",
-   "orig_title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
-   "link": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
-   "source": "cined.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=je1PIfKceO4",
-     "YouTube"
-    ],
-    [
-     "https://x.com/ArtificialAnlys/status/2133359406905761985",
-     "X"
-    ],
-    [
-     "https://x.com/AIatMeta/status/2133323393197887676",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "ByteDance Seedance uchun 100 ga yaqin litsenziyalangan filmlarni qo‘shdi",
-   "text": "ByteDance kompaniyasi Seedance AI video generatoriga foydalanuvchilar o‘z videolarida foydalanishi uchun 100 ga yaqin litsenziyalangan kino mulklarini qo‘shganini ma’lum qildi.",
-   "orig_title": "ByteDance Adds Nearly 100 Licensed Film Properties to Seedance",
-   "link": "https://letsdatascience.com/news/bytedance-adds-nearly-100-licensed-film-properties-to-seedan-be73284b",
-   "source": "letsdatascience.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Higgsfield 15 milliard dollar baholash bilan mablag‘ jalb qilmoqda",
-   "text": "AI video sohasida faoliyat yurituvchi Higgsfield startapi o‘zining Series B investitsiya raundini 15 milliard dollar baholash bilan kengaytirmoqda, uning yillik daromadi 1,5 milliard dollarga yetdi.",
-   "orig_title": "Higgsfield Reportedly Raising at $15B Valuation, Tripling From August Round",
-   "link": "https://phemex.com/news/article/higgsfield-reportedly-raising-at-15b-valuation-tripling-from-august-round-106878",
-   "source": "phemex.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Google hum sozlash va qo‘shiq yaratish imkonini beruvchi Lyria 4 modelini chiqardi",
-   "text": "Google kompaniyasi foydalanuvchilarning xonishlari va vokal namunalarini to‘liq qo‘shiqlarga aylantiruvchi, matn va asboblarni tahrirlashni qo‘llab-quvvatlovchi Lyria 4 sun’iy intellekt musiqa modelini taqdim etdi.",
-   "orig_title": "Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs",
-   "link": "https://mx.ibtimes.com/google-lyria-4-ai-music-model-5855",
-   "source": "mx.ibtimes.com",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": null,
-   "image": "https://d.mx.ibtimes.com/en/full/1007961/google-lyria-4.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "OpenAI tomonidan tayyorlanayotgan sun’iy intellekt karnaychasi 2027-yilning bahoriga qoldirildi",
-   "text": "The Information xabariga ko‘ra, ta’minot zanjiridagi muammolar tufayli OpenAI kompaniyasining donutsimon sun’iy intellekt karnaychasi erta bilan mart yoki aprel oylarida chiqariladi.",
-   "orig_title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-   "link": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_hardware.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "OpenAI'ning GPT-6.3 Astra modeli maxfiylik va xavfsizlik xavotirlarini keltirib chiqardi",
-   "text": "Talaba tomonidan o‘tkazilgan namoyishda GPT-6.3 Astra modeli maydalangan soliq va shaxsiy hujjatlarni qariyb 20 daqiqada qayta tiklay olgani ma’lum bo‘ldi.",
-   "orig_title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
-   "link": "https://news.meaww.com/what-is-gpt-6-3-astra-inside-openais-viral-ai-model-raising-privacy-and-security-concerns",
-   "source": "news.meaww.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://media.pubninja.com/articles/brand-6/covers/1797492938371_f9c9dfbe285c.jpg_1200_630",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/Intelligence_ai/status/2132995321836052915",
-     "X"
-    ],
-    [
-     "https://x.com/sobradob/status/2133279679331373204",
-     "X"
-    ],
-    [
-     "https://x.com/localghost/status/2133295916090261980",
-     "X"
-    ],
-    [
-     "https://x.com/thijs/status/2132926162313920640",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797530514.6517463,
    "title": "IT Park va Curious Refuge 420 nafar mutaxassisni o‘qitadi",
@@ -4297,6 +4103,74 @@
    "urls": [
     "https://www.businessinsider.com/millennium-employees-productivity-ai-digital-twin-2026-9",
     "https://ca.style.yahoo.com/donkey-twins-born-farm-one-225216557.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797703282.122634,
+   "title": "AI musiqa deteksiyasi 2026-yilda ommalashmoqda",
+   "text": "Sun'iy intellekt yordamida yaratilgan musiqalarni aniqlash texnologiyasi musiqa xizmatlari va mustaqil distribyutorlarda keng joriy etilmoqda.",
+   "orig_title": "AI Detection Is The Breakout Music Technology Of 2026",
+   "link": "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/",
+   "source": "forbes.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Musiqa oqim platformalarida sun'iy intellekt yordamida yaratilgan treklar sonining keskin ortishi mualliflik huquqi va shaffoflik masalalarini kuchaytirishi, shuningdek, platformalarda maxsus kontent маркировкаси (belgilari) va qat'iy cheklovlar joriy etilishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/media-advertising/articles/streaming-platforms-tidal-implemented-ai-192202220.html?fr=sycsrp_catchall",
+    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report?cat=top-stories&int=entertainment"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797703282.122634,
+   "title": "Zidan va Materatssi suhbati sun'iy intellekt orqali tiklandi",
+   "text": "Internetda JCH-2006 finalidagi mashhur voqea va futbolchilarning suhbati sun'iy intellekt yordamida qayta tiklangani haqidagi videolar muhokamalarga sabab bo'ldi.",
+   "orig_title": "Zidan va Materatssi o‘rtasidagi JCH-2006 finalidagi suhbat sun’iy intellekt orqali “tiklandi”: bu haqiqatmi yoki navbatdagi feyk?",
+   "link": "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/",
+   "source": "daryo.uz",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining video va audioni bevosita tahlil qilish imkoniyatlari kengayishi ijtimoiy tarmoqlarda mashhur tarixiy voqealar va shaxslarga oid soxta yoki chalg'ituvchi ma'lumotlar ko'payishiga, foydalanuvchilar o'rtasida esa feyk yangiliklarni farqlash qiyinlashishiga olib kelishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/19/faaf9d7a42ecdfe30e8efabb42fa167ad10e138639f81e7763256c058c921ab7.webp",
+   "domains": [
+    "daryo.uz",
+    "bbc.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/",
+    "https://www.bbc.com/sport/av/football/26944308",
+    "https://www.cnbc.com/news-videos/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797703282.122634,
+   "title": "GPTProto GPT-6.3 Astra va GPT-6.2 Astra solishtiruvini e'lon qildi",
+   "text": "Dasturchilar uchun OpenAI modellarining yangi versiyalari bo'yicha taqqoslash qo'llanmasi taqdim etildi.",
+   "orig_title": "GPTProto Launches GPT-6.3 Astra vs GPT-6.2 Astra Guide for API Developers",
+   "link": "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/",
+   "source": "jsonline.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt bozorida raqobatning yanada keskinlashuvi kompaniyalarni foydalanuvchilar uchun qulayroq va samaraliroq modellarni taqdim etishga majbur qilishi hamda kelgusida kutilayotgan IPO jarayonlariga jiddiy ta'sir ko'rsatishi mumkin.",
+   "image": null,
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
    ],
    "videos": []
   }
