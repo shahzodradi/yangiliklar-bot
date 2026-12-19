@@ -467,35 +467,11 @@
   "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html": 1797660068.61086,
   "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj": 1797663754.5611548,
   "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548,
-  "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215
+  "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215,
+  "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": 1797678176.6465018
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797329018.6562011,
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-   "soha": "AI"
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "soha": "AI"
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Is insurance the answer?",
-   "soha": "AI"
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Preserving human understanding in the age of superintelligence",
-   "soha": "AI"
-  },
-  {
-   "t": 1797329018.6562011,
-   "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-   "soha": "AI"
-  },
   {
    "t": 1797332793.8616128,
    "title": "MVLAND Launches “Cinema Mode”, Turning Written Stories Into Full-Length AI Music Videos",
@@ -1635,6 +1611,11 @@
    "t": 1797671000.58215,
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
    "soha": "AI"
+  },
+  {
+   "t": 1797678176.6465018,
+   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1642,83 +1623,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797501679.352062,
-   "title": "1 Billion Followers Summit e'lon qilgan 10 ta film AI Film Award uchun kurashmoqda",
-   "text": "1 Billion Followers Summit dunyodagi eng yirik 1 million dollarlik mukofot uchun kurashayotgan 10 ta qisqa metrajli AI filmini e'lon qildi.",
-   "orig_title": "1 Billion Followers Summit announces 10 shortlisted films competing for world’s largest $1 million AI Film Award",
-   "link": "https://www.wam.ae/en/article/c3spu3l-billion-followers-summit-announces-shortlisted",
-   "source": "wam.ae",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "San’at va sun’iy intellekt yo‘nalishidagi mukofotlar va tanlovlar ushbu texnologiyaning ijodiy sohalardagi mavqeini yanada oshirishi hamda yangi iste’dodlarni qo‘llab-quvvatlashga xizmat qilishi mumkin.",
-   "image": "https://www.wam.ae/assets/images/logo/logo.png",
-   "domains": [
-    "businessinsider.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/tech-startup-founders-larp-definition-garry-tan-ai-2026-9",
-    "https://www.forbes.com/connect/event/2026-forbes-power-womens-summit/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797501679.352062,
-   "title": "ByteDance Seedance 2.6 modelini taqdim etdi",
-   "text": "ByteDance raqobat kuchaygan bir paytda kengaytirilgan tahrirlash funksiyalariga ega Seedance 2.6 video modelini chiqardi.",
-   "orig_title": "ByteDance Launches Seedance 2.6 as AI Video Price War Heats Up",
-   "link": "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html",
-   "source": "caixinglobal.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Tai Hui",
-     "lavozim": "APAC bosh bozor strategi",
-     "fikr": "Sohadagi sun’iy intellekt pufakchasi haqidagi gaplar biroz erta bo‘lib, bozorda puxta fundamental ko‘rsatkichlarga ega sifatli kompaniyalar yetarli.",
-     "url": "https://www.cnbc.com/2026/02/12/chinese-ai-stocks-new-model-and-agent-releases-zhipu-minimax.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "Sun’iy intellekt video generatorlari bozorida narxlarning keskin tushishi va raqobatning kuchayishi kompaniyalarning foydaliligiga ta’sir ko‘rsatishi hamda foydalanuvchilar uchun xizmatlarni arzonlashtirishi mumkin.",
-   "image": "https://img.caixin.com/2026-12-16/179739796636679_560_373.jpg",
-   "domains": [
-    "caixinglobal.com",
-    "cnbc.com",
-    "markets.ft.com"
-   ],
-   "urls": [
-    "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html",
-    "https://www.cnbc.com/2026/02/12/chinese-ai-stocks-new-model-and-agent-releases-zhipu-minimax.html",
-    "https://markets.ft.com/data/announce/detail?dockey=600-202611100901BIZWIRE_USPRX____20261110_BW476316-1"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797501679.352062,
-   "title": "Meta's Muse arrives on Meta AI glasses in the US",
-   "text": "Meta brings its Muse AI platform to smart glasses in the US, allowing users to access connected apps and voice features.",
-   "orig_title": "Muse arrives on Meta AI glasses in the US",
-   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt yordamchilarining taqiladigan qurilmalar va maxsus gadjetlarga integratsiya qilinishi foydalanuvchilarning an’anaviy mobil platformalarga bo‘lgan qaramligini kamaytirishi hamda bozorda yangi raqobat muhitini keltirib chiqarishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "https://finance.yahoo.com/technology/articles/meta-wants-ai-beyond-phone-121657278.html",
-    "https://finance.yahoo.com/technology/ai/articles/meta-brings-299-muse-charm-154812267.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797508876.5273495,
    "title": "ByteDance Seedance yangi litsenziyalangan kinoyulduzlarni taqdim etadi",
@@ -4274,6 +4178,39 @@
     "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797678176.6465018,
+   "title": "Meta Muse Glimmer 1.5 ochiq modelini taqdim etdi",
+   "text": "Meta 30 milliard parametrli Muse Glimmer 1.5 modelini chiqardi. U 24 GB xotirali bitta videokartada mahalliy ishlaydi va ochiq modellar orasida yuqori natija ko‘rsatmoqda.",
+   "orig_title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+   "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Dasturchilar kuchli AI kodlash vositalarini bulutga bog‘lanmasdan, mahalliy shaxsiy kompyuterlarda ishlatish imkoniga ega bo‘ladi. Bu o‘z navbatida 24 GB va undan yuqori xotiraga ega videokartalarga bo‘lgan talabni oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+    "https://www.theverge.com/tech/1059549/meta-announced-a-new-version-of-its-open-weight-model",
+    "https://tech.yahoo.com/ai/articles/openai-skydive-mistral-5-other-221358856.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/alexandr_wang/status/2134033542409601057",
+     "X"
+    ],
+    [
+     "https://x.com/ArtificialAnlys/status/2134039175263662298",
+     "X"
+    ]
+   ]
   }
  ]
 }
