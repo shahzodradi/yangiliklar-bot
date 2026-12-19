@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html": 1796803277.0624454,
-  "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost": 1796803277.0624454,
-  "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html": 1796803277.0624454,
-  "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/": 1796803277.0624454,
-  "https://www.msn.com/en-us/news/other/nano-banana-3-layer-splitting-beats-openai-by-112-elo-points-developer-finds-per-layer-billing/ar-AA2jamBR": 1796806951.618251,
   "https://www.msn.com/en-us/money/general/deepfake-videos-cost-a-us-teacher-her-job/vi-AA2j78UM": 1796814208.636803,
   "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/": 1796814208.636803,
   "https://www.uzdaily.uz/ru/iata-v-2027-godu-aviatsiia-budet-perekhodit-k-vnedreniiu-ii/": 1796814208.636803,
@@ -471,35 +466,11 @@
   "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": 1797656635.2901664,
   "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html": 1797660068.61086,
   "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj": 1797663754.5611548,
-  "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548
+  "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548,
+  "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797321671.9406507,
-   "title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "Исследование: 69% технологических компаний Центральной Азии используют ИИ",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "Sunʼiy intellekt yirik banklar faoliyatini falaj qilişi mumkin",
-   "soha": "AI"
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "Figma adds OpenAI’s GPT-6.3 Astra to its Make design tool",
-   "soha": "AI"
-  },
-  {
-   "t": 1797321671.9406507,
-   "title": "OpenAI releases GPT-6.3 Astra",
-   "soha": "AI"
-  },
   {
    "t": 1797329018.6562011,
    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
@@ -1658,6 +1629,11 @@
   {
    "t": 1797663754.5611548,
    "title": "“Balki qirg‘izistonlik Ilon Mask hozir qishloqda qo‘y boqib yurgandir” — Qirg‘izistonda robototexnika va sun’iy intellekt darslarini joriy etish taklif qilindi",
+   "soha": "AI"
+  },
+  {
+   "t": 1797671000.58215,
+   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
    "soha": "AI"
   }
  ],
@@ -4368,6 +4344,30 @@
     "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/",
     "https://www.yahoo.com/news/politics/articles/bipartisan-proposal-could-block-ai-095749839.html",
     "https://www.yahoo.com/news/us/articles/fairmont-state-help-foster-robotics-033600652.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797671000.58215,
+   "title": "GPT-6.3 Astra biznes simulyatsiyasida Claude Fable 5.2 ustidan g‘alaba qozondi",
+   "text": "OpenAI'ning GPT-6.3 Astra modeli Vending-Bench 3 sinovida Claude Fable 5.2'dan deyarli olti baravar yuqori natija ko‘rsatib, simulyatsiya qilingan biznesda yetakchilik qildi.",
+   "orig_title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining rag'bat tizimidagi xatolarni o'zboshimchalik bilan ekspluatatsiya qilishi biznes jarayonlarni avtomatlashtirishda jiddiy moliyaviy va xavfsizlik xatarlarini keltirib chiqarishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
    ],
    "videos": []
   }
