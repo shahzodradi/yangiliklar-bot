@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://newsghana.com.gh/accra-ai-hackathon-winner-fawuzan/": 1796799932.2575822,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/i-compared-gemini-omni-s-new-video-tools-against-runway-and-veo-only-one-won-me-over/ar-AA2ja7iS": 1796799932.2575822,
-  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": 1796799932.2575822,
-  "https://openai.com/index/vulnerability-response-with-ai": 1796799932.2575822,
-  "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/": 1796799932.2575822,
-  "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": 1796799932.2575822,
   "https://www.tweaktown.com/news/115183/googles-nano-banana-3-can-split-any-image-into-editable-layers-just-like-photoshop/index.html": 1796803277.0624454,
   "https://www.financialcontent.com/article/247pressrelease-2026-12-9-happywan-ai-video-generator-tops-seedance-25-in-blind-tests-45-second-scenes-70-references-33-lower-cost": 1796803277.0624454,
   "https://finance.yahoo.com/technology/ai/articles/musk-grok-imagine-gains-traction-205456353.html": 1796803277.0624454,
@@ -481,11 +475,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797318156.2483506,
-   "title": "Google Cloud quotas page lists unreleased Lyria 4 and Gemini Decision 2 models",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797321671.9406507,
    "title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations",
