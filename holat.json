@@ -475,15 +475,11 @@
   "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/": 1797656635.2901664,
   "https://openai.com/index/human-oversight-of-ai-research": 1797656635.2901664,
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": 1797656635.2901664,
-  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": 1797656635.2901664
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": 1797656635.2901664,
+  "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html": 1797660068.61086
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797311175.3143764,
-   "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
-   "soha": "AI video"
-  },
   {
    "t": 1797314483.550588,
    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -1673,6 +1669,11 @@
    "t": 1797656635.2901664,
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
    "soha": "AI"
+  },
+  {
+   "t": 1797660068.61086,
+   "title": "Maktablarda virtual o‘qituvchilar paydo bo‘ladi: ular o‘quvchilarga qanday yordam beradi?",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -4490,6 +4491,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797660068.61086,
+   "title": "O‘zbekiston maktablarida sun’iy intellektga asoslangan virtual o‘qituvchilar joriy etiladi",
+   "text": "O‘zbekiston maktablarida sun’iy intellektga asoslangan virtual o‘qituvchilar ish boshlaydi. Ular o‘quvchilarning bilim darajasini tahlil qilib, testlar orqali yordam beradi.",
+   "orig_title": "Maktablarda virtual o‘qituvchilar paydo bo‘ladi: ular o‘quvchilarga qanday yordam beradi?",
+   "link": "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "O‘zbekiston maktablarida sun’iy intellektga asoslangan virtual o‘qituvchilarning joriy etilishi olis va chekka hududlardagi o‘quvchilarning bilim olish sifatini oshirishi hamda ta’limdagi tafovutlarni kamaytirishi mumkin. Shuningdek, bu pedagoglarning yukini yengillashtirib, o‘quvchilarning o‘zlashtirish darajasini individual tahlil qilish imkonini berishi ehtimoli bor.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/1a9f5d37b6_2786a46f-810e-4537-825a-d0df8de92220.webp",
+   "domains": [
+    "zamin.uz",
+    "cnbc.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html",
+    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+    "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
+   ],
+   "videos": []
   }
  ]
 }
