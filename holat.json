@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai": 1796796073.4890418,
   "https://newsghana.com.gh/accra-ai-hackathon-winner-fawuzan/": 1796799932.2575822,
   "https://www.msn.com/en-us/technology/artificial-intelligence/i-compared-gemini-omni-s-new-video-tools-against-runway-and-veo-only-one-won-me-over/ar-AA2ja7iS": 1796799932.2575822,
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": 1796799932.2575822,
@@ -476,25 +475,12 @@
   "https://openai.com/index/human-oversight-of-ai-research": 1797656635.2901664,
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": 1797656635.2901664,
   "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": 1797656635.2901664,
-  "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html": 1797660068.61086
+  "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html": 1797660068.61086,
+  "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj": 1797663754.5611548,
+  "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797314483.550588,
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "soha": "AI"
-  },
-  {
-   "t": 1797314483.550588,
-   "title": "Meet Skydive",
-   "soha": "AI"
-  },
-  {
-   "t": 1797314483.550588,
-   "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-   "soha": "AI"
-  },
   {
    "t": 1797318156.2483506,
    "title": "Google Cloud quotas page lists unreleased Lyria 4 and Gemini Decision 2 models",
@@ -1674,6 +1660,16 @@
    "t": 1797660068.61086,
    "title": "Maktablarda virtual o‘qituvchilar paydo bo‘ladi: ular o‘quvchilarga qanday yordam beradi?",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797663754.5611548,
+   "title": "Kling 4.5 Preview Introduces 45-Second AI Video and 480p Draft Mode",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797663754.5611548,
+   "title": "“Balki qirg‘izistonlik Ilon Mask hozir qishloqda qo‘y boqib yurgandir” — Qirg‘izistonda robototexnika va sun’iy intellekt darslarini joriy etish taklif qilindi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1681,182 +1677,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797487292.5877469,
-   "title": "Meta Muse Image 2 va Video 2 modellarini taqdim etdi",
-   "text": "Meta yanada realistik tasvirlar va 30 soniyagacha bo'lgan HD videolarni yaratish imkonini beruvchi Muse Video 2 hamda Image 2 modellarini chiqardi.",
-   "orig_title": "Meta launches Muse Image 2 and Video 2 AI models: 30-second videos to improved realism, check all enhancements",
-   "link": "https://www.msn.com/en-in/news/other/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements/ar-AA2jIZgZ",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Meta kompaniyasining yangi sun'iy intellekt modellari kichik biznes va kontent yaratuvchilarga reklama va videolarni tezroq tayyorlash imkonini berib, bozor raqobatini kuchaytirishi mumkin. Shuningdek, bu turli platformalarda foydalanuvchilar e'tiborini jalb qilish uchun mo'ljallangan kontent hajmining keskin oshishiga olib kelishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "Higgsfield sun'iy intellekt videostartapi 15 milliard dollarlik baholash bilan investitsiya jalb qilmoqda",
-   "text": "AI video sohasida faoliyat yurituvchi Higgsfield o'z qiymatini to'rt oy ichida deyarli uch baravarga oshirib, 15 milliard dollarlik baholash bilan yangi moliyalashtirish raundini yakunlamoqda.",
-   "orig_title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
-   "link": "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/",
-   "source": "cryptobriefing.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt video yaratish startapining qimmatlashishi va daromadlari o'sishi sohadagi moliyaviy faollikni yanada oshirishi mumkin. Professional video ishlab chiqarish jarayonlarini avtomatlashtirish vositalari kelgusida an'anaviy studiyalar bilan raqobatni kuchaytirishi va bozor narxlariga ta'sir ko'rsatishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/16235709/library-ai-video-startup-higgsfield-reportedly-prepares-funding-.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/",
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "Blacklight Science ilmiy maqolalardagi soxta ma'lumotlarni aniqladi",
-   "text": "Blacklight Science sun'iy intellekt yordamida tasodifiy raqamlar generatori ma'lumotlarini real o'lchovlar sifatida ko'rsatgan 500 dan ortiq ilmiy maqolani aniqladi.",
-   "orig_title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-   "link": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ilmiy tadqiqotlarda soxta ma'lumotlarni aniqlovchi vositalarning joriy etilishi ilmiy jurnallar va nashrlarning shaffofligini oshirishi mumkin. Bu holat tadqiqotchilarni ma'lumotlarni e'lon qilishda ehtiyotkorroq bo'lishga majbur qilib, soxta tadqiqotlar ko'lamini qisqartirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2025/03/AI-scientist-2-title-1200x673.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
-    "https://www.businessinsider.com/openai-jack-clark-anthropic-ai-billionaire-2025-1"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "AI agentlarining foydalanuvchi ehtiyojlarini oldindan sezish qobiliyati o'smoqda",
-   "text": "Sun'iy intellekt agentlari yanada aqlli va tashabbuskor bo'lib borayotgani sababli, ularning harakatlarini nazorat qilish masalasi dolzarb ahamiyat kasb etmoqda.",
-   "orig_title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-   "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Proaktiv sun'iy intellekt agentlarining ommalashuvi foydalanuvchilarning kundalik ishlarini avtomatlashtirishni tezlashtirishi mumkin. Shu bilan birga, shaxsiy ma'lumotlarning xavfsizligi va maxfiyligi borasidagi xavotirlar kuchayib, foydalanuvchilar ustidan nazoratni ta'minlovchi muqobil startaplarga talab ortishi mumkin.",
-   "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/191:100/w_1280,c_limit/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-    "https://finance.yahoo.com/technology/ai/articles/zocks-launches-mcp-server-agentexchange-140000363.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "Google maktablar uchun qidiruv tizimidagi sun'iy intellekt xulosalaridan foydalanish majburiyatidan voz kechdi",
-   "text": "Google AQSh Federal savdo komissiyasi (FTC) bilan tuzilgan kelishuv doirasida ta'lim muassasalariga qidiruvdagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishga majbur bo'ldi.",
-   "orig_title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Google kompaniyasining maktablar uchun sun'iy intellekt xususiyatlarini cheklashga majbur bo'lishi ta'lim muassasalari va ota-onalarga bolalarning raqamli xavfsizligini nazorat qilishda katta imkoniyatlar beradi. Yirik jarima va kelishuvlar texnologiya gigantlarini voyaga yetmaganlar ma'lumotlarini yig'ishda ehtiyotkorroq siyosat yuritishga majbur qilishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-   "domains": [
-    "theverge.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "Anthropic sun'iy intellekt AQShda ish o'rinlariga ta'sir qilmayotganini bildirdi",
-   "text": "Anthropic tomonidan o'tkazilgan iqtisodiy tahlil shuni ko'rsatdiki, sun'iy intellekt yuqori bo'lgan tarmoqlarda unumdorlik o'smoqda, biroq ishsizlik darajasi o'zgarishsiz qolmoqda.",
-   "orig_title": "AI isn't killing US jobs yet, Anthropic says",
-   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt ta'sir yuqori bo'lgan sohalarda qisqa muddatli unumdorlikni oshirgani bilan, yosh bitiruvchilar uchun ish o'rinlarining qisqarishi soliq tushumlarining kamayishiga olib kelishi mumkin. Bu holat mahalliy biznes va davlat xizmatlariga salbiy ta'sir ko'rsatib, iqtisodiyotning boshqa tarmoqlarida ham qo'shimcha ish o'rinlari yo'qolishiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-    "https://finance.yahoo.com/economy/articles/believe-economy-undergoing-structural-change-180500952.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797490946.873173,
-   "title": "Midjourney rami san'at tanlovida birinchi o'rinni egalladi",
-   "text": "Sun'iy intellekt yordamida yaratilgan tasvir an'anaviy ijodiy sohalarni o'zgartirib, Midjourney orqali ishlangan rasm tanlovda birinchi o'rinni qo'lga kiritdi.",
-   "orig_title": "How artificial intelligence is redefining modern art",
-   "link": "https://www.msn.com/en-us/entertainment/general/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu o‘zgarish Nobel qo‘mitasining mustaqilligiga putur yetkazishi va xalqaro miqyosda uning siyosiy nazorat ostida ekanligi haqidagi tanqidlarni kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "bbc.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/quote/ROBT/performance/",
-    "https://www.bbc.com/news/articles/cw987n7qrqnyo"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797490946.873173,
-   "title": "O'zbekiston va Meta Llama'ni o'zbek tiliga moslashtirishni muhokama qildi",
-   "text": "O'zbekiston sun'iy intellekt va raqamli rivojlanish yo'nalishida Meta bilan hamkorlikni chuqurlashtirib, Llama modelini o'zbek tiliga moslashtirish va qo'shma startap dasturini boshlash masalalarini muhokama qildi.",
-   "orig_title": "Uzbekistan and Meta discuss adapting Llama for Uzbek language and launching joint startup program",
-   "link": "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Llama modelining o‘zbek tiliga moslashtirilishi va qo‘shma dasturning ishga tushirilishi mahalliy startaplar uchun xalqaro bozorga chiqish imkoniyatlarini kengaytirishi hamda sun'iy intellekt ekotizimini rivojlantirishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/16/4c971267b18bad48ebbd1dcdf9def9d8b9dcf8e8c1276dd1f5d9a1994972ea3c.webp",
-   "domains": [
-    "daryo.uz",
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/16/uzbekistan-and-meta-discuss-adapting-llama-for-uzbek-language-and-launching-joint-startup-program/",
-    "https://finance.yahoo.com/news/metas-ai-pioneer-yann-lecun-121358965.html",
-    "https://techcrunch.com/2025/05/21/meta-launches-program-to-encourage-startups-to-use-its-llama-ai-models/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797498405.4770055,
    "title": "LA Film Festivali sun’iy intellekt filmlarini rad etdi",
@@ -4513,6 +4333,52 @@
     "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html",
     "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
     "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797663754.5611548,
+   "title": "Kling 4.5 Preview taqdim etildi: 45 soniyagacha video va 480p qoralama rejimi",
+   "text": "Kuaishou Kling 4.5 Preview versiyasini chiqardi. U uzluksiz video generatsiyasini 45 soniyagacha uzaytirdi hamda 480p qoralama rejimini qo‘shdi.",
+   "orig_title": "Kling 4.5 Preview Introduces 45-Second AI Video and 480p Draft Mode",
+   "link": "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj",
+   "source": "markets.businessinsider.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Arzon qoralama rejimi va 45 soniyalik uzluksiz generatsiya studiyalar xarajatlarini pasaytirib, AI video bozorida narxlar raqobatini kuchaytirishi mumkin.",
+   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+   "domains": [
+    "markets.businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj",
+    "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html",
+    "https://finance.yahoo.com/technology/ai/articles/kling-ai-launches-kling-4-155100732.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797663754.5611548,
+   "title": "Qirg‘izistonda maktablarga sun’iy intellekt va robototexnika darslarini kiritish taklif qilindi",
+   "text": "Xalq qurultoyida delegat maktab dasturlariga robototexnika, dron yasash va sun’iy intellekt asoslarini o‘qitishni taklif qildi.",
+   "orig_title": "“Balki qirg‘izistonlik Ilon Mask hozir qishloqda qo‘y boqib yurgandir” — Qirg‘izistonda robototexnika va sun’iy intellekt darslarini joriy etish taklif qilindi",
+   "link": "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Tashabbus qabul qilinsa, hududlardagi maktablarda zamonaviy texnologik ta’lim kuchayib, malakali yosh muhandislar yetishib chiqishi va migratsiya kamayishi mumkin.",
+   "image": "https://gocdn.daryo.uz/og/2026/12/19/63f752692431708f34286946dd2adece1635a2af2649b9640c28d1cdb80502b5.webp",
+   "domains": [
+    "daryo.uz",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/",
+    "https://www.yahoo.com/news/politics/articles/bipartisan-proposal-could-block-ai-095749839.html",
+    "https://www.yahoo.com/news/us/articles/fairmont-state-help-foster-robotics-033600652.html"
    ],
    "videos": []
   }
