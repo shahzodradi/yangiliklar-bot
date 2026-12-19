@@ -471,7 +471,9 @@
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": 1797649450.2401886,
   "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": 1797649450.2401886,
   "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": 1797649450.2401886,
-  "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": 1797649450.2401886
+  "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": 1797649450.2401886,
+  "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/": 1797652869.507263,
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": 1797652869.507263
  },
  "fails": 0,
  "sent": [
@@ -1639,6 +1641,16 @@
    "t": 1797649450.2401886,
    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
    "soha": "AI"
+  },
+  {
+   "t": 1797652869.507263,
+   "title": "Sea and OpenAI Bring Codex Hackathon to Malaysia With 40 Teams Building AI Prototypes",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797652869.507263,
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -4512,6 +4524,53 @@
    "urls": [
     "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
     "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797652869.507263,
+   "title": "Sea va OpenAI Malayziyada Codex xakatonini o‘tkazdi",
+   "text": "Malayziyada bo‘lib o‘tgan xakatonda 147 nafar dasturchi, talaba va startap asoschilari sun’iy intellekt prototiplarini yaratishdi.",
+   "orig_title": "Sea and OpenAI Bring Codex Hackathon to Malaysia With 40 Teams Building AI Prototypes",
+   "link": "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/",
+   "source": "techent.tv",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Mintaqada sun'iy intellekt texnologiyalarining qo'llanilishi kengayib, mahalliy dasturchilar va tadbirkorlar uchun yangi yechimlar yaratish imkoniyati oshishi mumkin.",
+   "image": null,
+   "domains": [
+    "techent.tv",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/",
+    "https://finance.yahoo.com/quote/SE/chart/",
+    "https://finance.yahoo.com/quote/%5EKLSE/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797652869.507263,
+   "title": "OpenAI ChatGPT’ga jonli video suhbat funksiyasini qo‘shdi",
+   "text": "Foydalanuvchilar o‘z telefoni kamerasi orqali atrofdagi muhitni ChatGPT’ga ko‘rsatib, ko‘rgan narsalari asosida javob olishlari mumkin.",
+   "orig_title": "OpenAI adds live video chat to ChatGPT",
+   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source": "TechCrunch AI",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Raqobat kuchayib, foydalanuvchilar o'z qurilmalari ekranini ulashish va real vaqt rejimida video orqali ovozli yordamchidan foydalanish imkoniyatiga ega bo'lishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html",
+    "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
    ],
    "videos": []
   }
