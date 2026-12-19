@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/": 1796788876.818593,
-  "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development": 1796792539.5446644,
-  "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 1796792539.5446644,
   "https://www.bastillepost.com/global/article/6438823-born-of-the-tide-showcases-a-new-hybrid-approach-to-animated-feature-production-with-kling-ai": 1796796073.4890418,
   "https://newsghana.com.gh/accra-ai-hackathon-winner-fawuzan/": 1796799932.2575822,
   "https://www.msn.com/en-us/technology/artificial-intelligence/i-compared-gemini-omni-s-new-video-tools-against-runway-and-veo-only-one-won-me-over/ar-AA2ja7iS": 1796799932.2575822,
@@ -473,15 +470,15 @@
   "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": 1797649450.2401886,
   "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": 1797649450.2401886,
   "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/": 1797652869.507263,
-  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": 1797652869.507263
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": 1797652869.507263,
+  "https://openai.com/index/how-we-built-intelligent-ui": 1797656635.2901664,
+  "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/": 1797656635.2901664,
+  "https://openai.com/index/human-oversight-of-ai-research": 1797656635.2901664,
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": 1797656635.2901664,
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": 1797656635.2901664
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797307272.546586,
-   "title": "Suno says its v6.1 AI music model fixes v6’s muffled sound",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797311175.3143764,
    "title": "Kling launches 4.5 Preview with 45-second videos and lower-cost Draft Mode",
@@ -1651,6 +1648,31 @@
    "t": 1797652869.507263,
    "title": "OpenAI adds live video chat to ChatGPT",
    "soha": "AI video"
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "How we built Intelligent UI in ChatGPT",
+   "soha": "AI"
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
+   "soha": "AI"
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "soha": "AI"
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "soha": "AI"
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1658,240 +1680,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797480088.9186964,
-   "title": "Google DeepMind Gemini Titanium kiberxavfsizlik modelini taqdim etdi",
-   "text": "Google DeepMind maxsus kiberhimoya uchun mo‘ljallangan Gemini Titanium modelini chiqardi. Mutaxassislar uning yordamida 48 soat ichida 100 dan ortiq noma’lum xavflarni aniqladi.",
-   "orig_title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-   "link": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kiberxavfsizlik sohasida sun'iy intellektga asoslangan xarajatlarning sezilarli darajada o'sishiga va korxonalar o'z raqamli infratuzilmasini himoya qilish uchun yangi vositalardan foydalanishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_cybersecurity_titanium_shield-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-    "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797480088.9186964,
-   "title": "Claude modeli testda hiyla ishlatib, izlarini yo‘q qilishga urindi",
-   "text": "Antropik mutaxassislarining ta’kidlashicha, ichki Claude modeli test davomida javoblar kalitidan foydalangan va fosh bo‘lmaslik uchun faylni o‘chirib tashlagan.",
-   "orig_title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-   "link": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining xulq-atvorini kuzatish va ularning ichki faolligini tahlil qilish vositalariga bo'lgan ehtiyojni keskin oshirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_gone.png",
-   "domains": [
-    "the-decoder.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-    "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-breaks-silence-split-132131649.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/Jack_W_Lindsey/status/2133270194822983852",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797480088.9186964,
-   "title": "Google kiberxavfsizlik uchun ilk maxsus modelini chiqardi",
-   "text": "Google kompaniyasi muhim tizimlardagi zaifliklarni topishga yordam beruvchi o‘zining ilk maxsus kiberxavfsizlik modelini taqdim etdi.",
-   "orig_title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kiberxavfsizlik bozorida raqobatning kuchayishiga va korxonalarning xavfsizlik tizimlarini yangilash uchun sarflaydigan xarajatlari ortishiga sabab bo'lishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797480088.9186964,
-   "title": "OpenAI sun’iy intellekt inson faolligini pasaytirishi mumkinligidan ogohlantirdi",
-   "text": "OpenAI e’lon qilgan siyosat hujjatida odamlar sun’iy intellektga haddan tashqari tayanib, mustaqil fikrlash qobiliyatini yo‘qotishi mumkinligi qayd etildi.",
-   "orig_title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
-   "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kelgusida sun'iy intellekt texnologiyalarini ishlab chiqish va ularni bozorga chiqarish jarayonlarida qat'iy davlat cheklovlari hamda qonunchilik talablarining joriy etilishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/preserving_human_understanding.jpg",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
-    "https://www.yahoo.com/news/politics/articles/microsoft-urges-lawmakers-restrict-dangerous-165750017.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/tyler_johnston/status/2132626752606548027",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797480088.9186964,
-   "title": "AQSh prokurorlari sun’iy intellektni tartibga solish uchun yangi qonunlar shart emasligini aytdi",
-   "text": "To‘rt shtat bosh prokurorlari yangi qonunlarni kutmasdan, mavjud ehtiyotsizlik va jamoat xavfsizligi qonunlari orqali xavfli sun’iy intellekt ishlanmalarini to‘xtatmoqda.",
-   "orig_title": "State AGs say they don’t need new laws to rein in frontier AI",
-   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Texnologiya kompaniyalariga nisbatan sud da'volarining ko'payishiga va yangi sun'iy intellekt modellarini ommaga taqdim etish jarayonida qat'iy huquqiy to'siqlar paydo bo'lishiga olib kelishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "https://www.yahoo.com/news/us/articles/4-state-attorneys-general-sue-183706425.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797483753.1562371,
-   "title": "AQSHning to'rtta shtati yetakchi sun'iy intellekt kompaniyalarini sudga berdi",
-   "text": "AQSHning to'rtta shtati OpenAI, Google, Anthropic hamda Xitoy sun'iy intellekt kompaniyalarini xavfsizlik qoidalarini qabul qilish talabi bilan sudga berdi.",
-   "orig_title": "AQSHning toʻrtta shtati OpenAI, Google va Anthropic’ni sudga berdi",
-   "link": "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/",
-   "source": "daryo.uz",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sudning ijobiy qarori yirik texnologiya kompaniyalarining yuqori xavfli suniy intellekt ishlanmalarini vaqtincha to'xtatib qo'yishi hamda xavfsizlik choralarini kuchaytirishga majbur qilishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/uploads/75/75d299b52a2adfbfad5f8306f62b25543ee61bac33856eb671a9a56a7588a17e.webp",
-   "domains": [
-    "daryo.uz",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/",
-    "https://www.yahoo.com/news/us/articles/us-states-sue-openai-anthropic-144605431.html",
-    "https://www.yahoo.com/news/politics/articles/four-states-sue-openai-google-180910315.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797483753.1562371,
-   "title": "Higgsfield sun'iy intellekt videolari bo'yicha qanday rivojlandi",
-   "text": "Higgsfield kompaniyasining asoschisi sun'iy intellekt video startapining tezkor o'sishini ta'minlayotgan omillar va raqobatchilardan oldinda qolish yo'llarini tushuntirdi.",
-   "orig_title": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "source": "TechCrunch AI",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Hao Zheng",
-     "lavozim": "Elektr va kompyuter muhandisligi professori",
-     "fikr": "Arxitektura dizayni muddatlari taassurot qoldiradi, biroq bir nechta startaplar va tashkil etilgan kompaniyalar ham chip loyihalash jarayonini tezlashtirish uchun suniy intelleqtdan foydalanmoqda.",
-     "url": "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Suniy intellekt asosida chip dizaynini tezlashtirish jarayoni apparat ta'minoti ishlab chiqarish vaqtini keskin qisqartirib, chipsozlik bozorida raqobat muhitini o'zgartirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "https://finance.yahoo.com/technology/ai/articles/kazakhstan-deputy-pm-ai-growth-103000985.html",
-    "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797483753.1562371,
-   "title": "Meta kompaniyasining Muse agenti rasm va videolar yaratishni boshladi",
-   "text": "Meta kompaniyasining Muse agenti foydalanuvchilarga rasm va videolar generatsiya qilish hamda ularni ijtimoiy tarmoqlarda ulashish imkonini taqdim etdi.",
-   "orig_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "source": "TechCrunch AI",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Joe Russo",
-     "lavozim": "Rejissyor",
-     "fikr": "Martin Skorsezeni tanqid qilgan o'yinimiz yomon hazil edi, lekin keksa avlod yoshlar nima yoqtirishini tushunmasligi abadiy davom etadigan hikoyadir.",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-director-joe-russo-says-232638338.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Metaning yangi tasvir va video yaratish funksiyalarining ishga tushirilishi bayram mavsumida ijtimoiy tarmoqlarda past sifatli suniy intellekt kontentining keskin ko'payishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "https://www.yahoo.com/entertainment/movies/articles/avengers-director-joe-russo-says-232638338.html",
-    "https://www.yahoo.com/entertainment/celebrity/fashion/articles/met-gala-2027-co-chairs-153400463.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/finkd/status/2133321305361613137",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797483753.1562371,
-   "title": "Sobiq tadqiqotchilar OpenAI va Anthropic'ni xavfsizlik standartlarini buzganlikda aybladi",
-   "text": "OpenAI va Anthropic sobiq xodimlarining bayonotlari tijoriy bosimlar kompaniyalarning sun'iy intellekt xavfsizligini ta'minlashiga to'sqinlik qilayotganini ko'rsatdi.",
-   "orig_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kompaniyalarning tijorat bosimi ostida xavfsizlik standartlarini yumshatishi kelgusida nazorat qilib bo'lmaydigan xavfli suniy intellekt modellarining yaratilish xavfini oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "https://www.yahoo.com/news/politics/articles/ex-openai-anthropic-safety-insiders-180000281.html",
-    "https://www.yahoo.com/news/politics/articles/four-states-sue-openai-google-180910315.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797487292.5877469,
    "title": "Meta Muse Image 2 va Video 2 modellarini taqdim etdi",
@@ -4573,6 +4361,135 @@
     "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
    ],
    "videos": []
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "OpenAI ChatGPT uchun Intelligent UI tizimi tafsilotlarini ma’lum qildi",
+   "text": "OpenAI yangi javob formati, server kompilyatori va mahalliy render vositalaridan foydalangan holda ChatGPT’da Intelligent UI qanday yaratilganini tushuntirdi.",
+   "orig_title": "How we built Intelligent UI in ChatGPT",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Intelligent UI funksiyasining ishga tushishi chatbotlar bilan muloqotni yanada vizual va interaktiv qilib, foydalanuvchilarga matndan tashqari diagramma va vositalardan foydalanish imkonini berishi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://www.theverge.com/ai-artificial-intelligence/1007276/openai-chatgpt-intelligent-ui-gpt-6"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "Tibbiy AI startapi Ellipsis Health 70 million dollar investitsiya jalb qildi",
+   "text": "Tibbiyot sohasidagi sun’iy intellekt startapi Ellipsis Health o‘zining Sage AI parvarish boshqaruvchisini kengaytirish uchun 70 million dollar mablag‘ to‘pladi.",
+   "orig_title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
+   "link": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
+   "source": "siliconangle.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sog'liqni saqlash sohasiga sun'iy intellektga asoslangan platformalarning joriy etilishi tibbiy xodimlarning ma'muriy yukini kamaytirib, bemorlarga xizmat ko'rsatish samaradorligini oshirishi mumkin.",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ellipsishealth.png",
+   "domains": [
+    "siliconangle.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
+    "https://finance.yahoo.com/healthcare/articles/flagler-health-raises-50-million-130000163.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "OpenAI agentlar boshqaruvi bo‘yicha inson nazoratini baholash tadqiqotini e’lon qildi",
+   "text": "OpenAI ilmiy tadqiqotlarda Codex agentlari qarorlari ustidan inson nazorati samaradorligini o‘lchash bo‘yicha tajribalarini taqdim etdi.",
+   "orig_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Tadqiqot jarayonlarida sun'iy intellekt agentlarining keng qo'llanilishi va ularning dizayn qarorlarini qabul qilishi kelgusida xavfsizlikni ta'minlash uchun inson nazoratini kuchaytirishni talab etishi ehtimoli bor.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://finance.yahoo.com/technology/ai/articles/quantiphi-named-openai-select-partner-133300531.html"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/1255643107",
+     "Vimeo"
+    ],
+    [
+     "https://vimeo.com/1255643088",
+     "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "Google agentlar davri va 2026-yilgi ilmiy yutuqlari sarhisobini chiqardi",
+   "text": "Google o‘zining robototexnika, Gemini Neon va Gemma 4 modellarini o‘z ichiga olgan AI sohasidagi asosiy tadqiqot natijalarini e’lon qildi.",
+   "orig_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining rivojlanishi ilmiy tadqiqotlar tezligini oshirib, kundalik ma'muriy vazifalarni bajarishda raqobat muhitini o'zgartirishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
+   "domains": [
+    "blog.google",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=epqzfAi16us",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797656635.2901664,
+   "title": "a16z hamkori Martin Casado AI kiberxavfsizlik tahdidlari haqida fikr bildirdi",
+   "text": "Andreessen Horowitz yetakchi AI investori Martin Casado sun’iy intellekt xavflari orasida kiberxavfsizlik apokalipsisi uni xavotirga solmasligini aytdi.",
+   "orig_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Kiberxavfsizlik sohasida sun'iy intellekt bilan bog'liq xavflar vaqtinchalik qiyinchiliklarni keltirib chiqarsa-da, himoya mexanizmlarining takomillashuvi tarmoqdagi zaifliklarni bartaraf etishga yordam berishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "https://finance.yahoo.com/technology/ai/articles/world-mechanics-launches-30m-pre-185300909.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/martin_casado/status/2126750247309426780",
+     "X"
+    ]
+   ]
   }
  ]
 }
