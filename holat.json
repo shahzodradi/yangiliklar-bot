@@ -1,19 +1,5 @@
 {
  "seen": {
-  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": 1796756783.8251207,
-  "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": 1796756783.8251207,
-  "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": 1796756783.8251207,
-  "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": 1796756783.8251207,
-  "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": 1796756783.8251207,
-  "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": 1796756783.8251207,
-  "https://menafn.com/1112082146/Uzbekistans-Fergana-Bulgaria-Discuss-Cooperation-In-AI-And-IT": 1796785376.2724185,
-  "https://english.mathrubhumi.com/technology/google-launches-nano-banana-3-ai-image-model-layer-editing-8k-upscaling-svg-ji5z7ru1": 1796785376.2724185,
-  "https://www.forbes.com/sites/jonmarkman/2026/12/08/first-fully-ai-feature-film-hits-us-theaters-with-a-team-of-31-people/": 1796785376.2724185,
-  "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": 1796785376.2724185,
-  "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/": 1796785376.2724185,
-  "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": 1796785376.2724185,
-  "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj": 1796785376.2724185,
-  "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": 1796785376.2724185,
   "https://www.cnet.com/tech/services-and-software/google-nano-banana-3-launch-ai-news/": 1796788876.818593,
   "https://www.straitstimes.com/business/bytedance-reshuffles-leadership-to-quicken-ai-development": 1796792539.5446644,
   "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 1796792539.5446644,
@@ -479,40 +465,16 @@
   "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/": 1797620771.1241214,
   "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": 1797620771.1241214,
   "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325": 1797620771.1241214,
-  "https://cbsaustin.com/features/we-are-austin/suno-puts-a-personalized-twist-on-holiday-classics-with-ai-powered-music": 1797620771.1241214
+  "https://cbsaustin.com/features/we-are-austin/suno-puts-a-personalized-twist-on-holiday-classics-with-ai-powered-music": 1797620771.1241214,
+  "https://www.adgully.com/post/25107/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category": 1797649450.2401886,
+  "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors": 1797649450.2401886,
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": 1797649450.2401886,
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": 1797649450.2401886,
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": 1797649450.2401886,
+  "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": 1797649450.2401886
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797303686.250183,
-   "title": "Google DeepMind finds video models can learn visual tasks from a few prompt examples",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "soha": "AI"
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "soha": "AI"
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "soha": "AI"
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "soha": "AI"
-  },
-  {
-   "t": 1797303686.250183,
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "soha": "AI"
-  },
   {
    "t": 1797307272.546586,
    "title": "Suno says its v6.1 AI music model fixes v6’s muffled sound",
@@ -1647,6 +1609,36 @@
    "t": 1797620771.1241214,
    "title": "Suno puts a personalized twist on holiday classics with AI-powered music",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "ADC 106th Annual Awards announces new CapCut AI filmmaking category",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "ByteDance steps up sales of AI videos licensed for films and actors",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "soha": "AI"
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "soha": "AI"
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "soha": "AI"
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1654,150 +1646,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797476555.8711977,
-   "title": "O‘zbekiston va AWS sun’iy intellekt sohasida hamkorlikni muhokama qildi",
-   "text": "O‘zbekiston rasmiylari va Amazon Web Services vakillari bulutli texnologiyalar, IT mutaxassislarini tayyorlash va startablarni qo‘llab-quvvatlash masalalarini muhokama qildilar.",
-   "orig_title": "Узбекистан и AWS обсудили расширение сотрудничества в сфере ИИ",
-   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Mazkur hamkorlik O‘zbekistonda bulutli texnologiyalar va sun'iy intellekt xizmatlarini rivojlantirish hamda mahalliy startaplarni qo‘llab-quvvatlash imkoniyatlarini kengaytirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/8e/f6/8ef6737e-9154-456f-a04a-dd5ecb509d70/awsshermatov1612_20261216144925.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/",
-    "https://finance.yahoo.com/quote/AIQ/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "Kling 4.5 Preview 45 soniyali AI videolarni taqdim etdi",
-   "text": "Kuaishou kompaniyasi Kling 4.5 Preview versiyasini chiqarib, uzunroq videolarni yaratish imkoniyatini va arzonroq qoralama narxlarini e'lon qildi.",
-   "orig_title": "Kuaishou’s Kling hits 45-second AI video, six days after Alibaba",
-   "link": "https://www.thestreet.com/technology/kuaishous-kling-hits-45-second-ai-video-six-days-after-alibaba",
-   "source": "thestreet.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video va tasvir yaratish bo‘zorida raqobat kuchayib, xizmat ko‘rsatuvchi kompaniyalar yangi funksiyalar va qulay tariflarni taklif etish ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://malaysia.news.yahoo.com/kuaishou-kling-launches-8k-image-020300597.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "Meta yangi Muse Image 2 va Muse Video 2 funksiyalarini chiqardi",
-   "text": "Meta kompaniyasi foydalanuvchilarga yanada kengroq imkoniyatlar beruvchi yangi rasm va video yaratish vositalarini taqdim etdi.",
-   "orig_title": "Tell Your Story With New Muse Image and Video Features",
-   "link": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-   "source": "Meta Newsroom",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "iste'molchilar uchun mo‘ljallangan yangi turdagi sun'iy intellekt qurilmalari bozori kengayishi va ularga qiziqish ortishi mumkin, biroq xarid qilish jarayonidagi cheklovlar talabga ta'sir ko‘rsatishi ehtimoli bor.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
-   "domains": [
-    "about.fb.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-    "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "ElevenLabs ChatGPT va Claude uchun ElevenCreative MCP'ni ishga tushirdi",
-   "text": "ElevenLabs ovoz, musiqa va tovush effektlarini ChatGPT hamda Claude ilovalariga integratsiya qilish imkonini beruvchi vositani taqdim etdi.",
-   "orig_title": "ElevenLabs launches ElevenCreative MCP to bring voices, music and sound into ChatGPT",
-   "link": "https://cryptobriefing.com/elevenlabs-launches-elevencreative-mcp-chatgpt/",
-   "source": "cryptobriefing.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Dasturchilar va ilova yaratuvchilar uchun sun'iy intellekt yordamchilariga ovoz va musiqa kabi media elementlarini bevosita ulash imkoniyati kengayib, ish jarayonlari tezlashishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/16192114/library-elevenlabs-launches-elevencreative-mcp-to-bring-voices-m.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/elevenlabs-launches-elevencreative-mcp-chatgpt/",
-    "https://finance.yahoo.com/technology/ai/articles/ipacket-launches-mcp-connector-chatgpt-130000777.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/testingcatalog/status/2133355866254463480",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "AI kinematografiya startapi Koyal 3.35 million dollar investitsiya jalb qildi",
-   "text": "Ssenariylarni to‘liq metrajli filmlarga aylantiruvchi Koyal startapi o‘zining ilk moliyalashtirish raundida 3.35 million dollar mablag‘ to‘pladi.",
-   "orig_title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
-   "link": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
-   "source": "siliconangle.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kino sanoatida ssenariylardan to‘liq metrajli filmlar yaratish jarayoni avtomatlashib, xarajatlar qisqarishi va sun'iy intellekt vositalariga bo‘lgan talab oshishi mumkin.",
-   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-14-08-12-55.png",
-   "domains": [
-    "siliconangle.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
-    "https://www.businessinsider.com/millennium-employees-productivity-ai-digital-twin-2026-9"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=uowv6SCVhOw",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=A184Jh3p6Yg",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "Agent xavfsizligiga ixtisoslashgan Cyera startapi 1 milliard dollar yig‘di",
-   "text": "Kompaniyalarga sun'iy intellekt agentlari xatti-harakatlarini nazorat qilishda yordam beruvchi Cyera startapi 20 milliard dollarlik baholashga erishdi.",
-   "orig_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlari xavfsizligini ta'minlash va ularning harakatlarini nazorat qilish platformalariga bo‘lgan korporativ talab keskin ortishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "https://finance.yahoo.com/technology/ai/articles/kora-security-raises-20-million-124500994.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797480088.9186964,
    "title": "Google DeepMind Gemini Titanium kiberxavfsizlik modelini taqdim etdi",
@@ -4523,6 +4371,147 @@
    "urls": [
     "https://cbsaustin.com/features/we-are-austin/suno-puts-a-personalized-twist-on-holiday-classics-with-ai-powered-music",
     "https://www.yahoo.com/entertainment/music/articles/suno-endorses-youtube-move-demonetize-200000344.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "ADC 106-mukofoti CapCut AI kino yo'nalishini e'lon qildi",
+   "text": "Art Directors Club va CapCut AI hamkorlikda bu yilgi 106-mukofot doirasida yangi AI kino yaratish yo'nalishini ochdi.",
+   "orig_title": "ADC 106th Annual Awards announces new CapCut AI filmmaking category",
+   "link": "https://www.adgully.com/post/25107/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category",
+   "source": "adgully.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kichik ijodkorlar va mustaqil mualliflarga yirik byudjetlarsiz to‘liq metrajli filmlar yaratish imkoniyati berilishi media bozorida raqobatni kuchaytirishi mumkin.",
+   "image": "https://erp.adgully.com/artical_image/04fee541434ee834a4997b69639529a0.jpeg",
+   "domains": [
+    "adgully.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.adgully.com/post/25107/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category",
+    "https://finance.yahoo.com/news/aruliden-material-company-named-adc-171500621.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=8zwtbTqBQuk",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=c27AwLSrQag",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "ByteDance litsenziyalangan AI videolar savdosini oshirmoqda",
+   "text": "ByteDance Seedance generatori yordamida foydalanuvchilarga filmlar va aktyorlar obrazlaridan qonuniy foydalanish imkonini beruvchi litsenziyalash biznesini kengaytirdi.",
+   "orig_title": "ByteDance steps up sales of AI videos licensed for films and actors",
+   "link": "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors",
+   "source": "digitaltoday.co.kr",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Litsenziyalash modellari rivojlanishi tufayli aktyorlar va studiyalar o‘z qiyofalaridan daromad olishi osonlashadi, biroq noqonuniy foydalanish bo‘yicha yirik sud jarayonlari ko‘payishi mumkin.",
+   "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/723749_670847_5934.jpg",
+   "domains": [
+    "digitaltoday.co.kr",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors",
+    "https://www.yahoo.com/entertainment/movies/articles/disney-hits-bytedance-cease-desist-004039698.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "FT va DOJ antimonopol tekshiruvlarni kuchaytirmoqda",
+   "text": "Federal savdo komissiyasi va Adliya vazirligi sun'iy intellekt sohasidagi startaplar ustidan tuziladigan yangi turdagi bitimlar bo'yicha siyosat bayonotini e'lon qildi.",
+   "orig_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Big Tech kompaniyalari tomonidan startap mutaxassislari va texnologiyalarini norasmiy xarid qilish amaliyoti sekinlashishi hamda AI bozoridagi bitimlar davlat nazorati ostiga olinishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "https://tech.yahoo.com/ai/articles/exclusive-ftc-seeking-details-amazon-123310169.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "EFF Google qidiruvidagi sun'iy intellektni o'chirishni talab qildi",
+   "text": "Raqamli huquqlar tashkiloti Google va Bing qidiruv natijalaridan AI xulosalarini olib tashlaydigan bepul brauzer kengaytmasini taqdim etdi.",
+   "orig_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "AI xulosalarini o‘chirish vositalarining tarqalishi veb-saytlar trafigini tiklashi, qidiruv tizimlari orasida maxfiylik va nazoratga asoslangan raqobatni kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+   "domains": [
+    "techcrunch.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "https://sports.yahoo.com/articles/packers-reportedly-turn-attention-tucker-160017908.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "Anthropic va investorlar sun'iy intellekt tezligi borasida bahslashmoqda",
+   "text": "Vol-strit Anthropic uchun trillionlab daromad bashorat qilmoqda, kompaniya va tadqiqotchilar esa sun'iy intellektni rivojlantirish tezligini cheklashni talab qilmoqda.",
+   "orig_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Yirik hisoblash quvvatlariga qilinayotgan ulkan investitsiyalar kompaniya daromadlarini oshirishi mumkin, ammo qat’iy davlat cheklovlari va sud da’volari AI modellarini chiqarish muddatlarini kechiktirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "https://finance.yahoo.com/technology/ai/articles/self-improving-ai-investment-risk-002802603.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797649450.2401886,
+   "title": "Microsoft xavfsizlik muddatini 2027 yilgacha o'zgartirdi",
+   "text": "Microsoft sun'iy intellekt xavf-xatarlari tufayli muhim mahsulotlarni kvantga chidamli shifrlashga o'tkazish muddatini 2027 yil oxirigacha ko'chirdi.",
+   "orig_title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kiberxavfsizlik tahdidlari tufayli IT tashkilotlari o‘z shifrlash protokollarini zudlik bilan yangilashga majbur bo‘ladi, bu esa infratuzilma xarajatlarining keskin oshishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+    "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
    ],
    "videos": []
   }
