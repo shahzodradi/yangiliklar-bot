@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://huggingface.co/blog/allenai/specter3": 1796817710.6574888,
   "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/": 1796821593.601829,
   "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms": 1796821593.601829,
   "https://daryo.uz/2026/12/09/suniy-intellekt-odamlar-tushunmaydiga-tilda-muloqot-qilishni-boshladi-microsoft-prezidenti/": 1796824955.5887423,
@@ -466,7 +465,11 @@
   "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548,
   "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215,
   "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": 1797678176.6465018,
-  "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": 1797681680.6297102
+  "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": 1797681680.6297102,
+  "https://tbreak.com/memory-639-carmen-lebbos-ai-short-film/": 1797685525.9295032,
+  "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/": 1797685525.9295032,
+  "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/": 1797685525.9295032,
+  "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/": 1797685525.9295032
  },
  "fails": 0,
  "sent": [
@@ -1603,6 +1606,26 @@
   {
    "t": 1797681680.6297102,
    "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "Memory 639 Stars an AI Recreation of Carmen Lebbos",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+   "soha": "AI"
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "soha": "AI"
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
    "soha": "AI"
   }
  ],
@@ -4188,6 +4211,109 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "Aktrisa Karmen Lebbos ishtirokida to‘liq AI bilan yaratilgan Memory 639 filmi chiqdi",
+   "text": "Memory 639 nomli 7 daqiqalik ilmiy-fantastik qisqa film to‘liq sun’iy intellekt vositasida yaratildi. Unda livanlik aktrisa Carmen Lebbosning AI talqindagi qiyofasi va ovozidan foydalanilgan.",
+   "orig_title": "Memory 639 Stars an AI Recreation of Carmen Lebbos",
+   "link": "https://tbreak.com/memory-639-carmen-lebbos-ai-short-film/",
+   "source": "tbreak.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kino sanoatida aktyorlar qiyofasi va ovozini to‘liq sun’iy intellekt vositasida qayta yaratish ommalashishi hamda past byudjetli mustaqil filmlar ishlab chiqarish xarajatlarini keskin kamaytirishi mumkin.",
+   "image": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/memory-639-carmen-lebbos-ai-short-film.jpg?fit=800%2C1200&ssl=1",
+   "domains": [
+    "tbreak.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://tbreak.com/memory-639-carmen-lebbos-ai-short-film/",
+    "https://www.theguardian.com/film/video/2026/oct/16/naza-the-film-israel-does-not-want-you-to-see-video",
+    "https://www.theguardian.com/world/2026/sep/10/secret-systems-used-by-israel-in-mass-killings-of-gaza-civilians-revealed-in-new-film"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "Anthropic foydalanuvchilarga LLM’larni o‘qitish bo‘yicha AI tadqiqotlarini cheklaydi",
+   "text": "Anthropic navbatdagi Claude Opus modelidan boshlab ommaviy foydalanuvchilarning modellarni oldindan o‘qitish (pretraining) bilan bog‘liq so‘rovlarini bloklaydi, cheklov kompaniyaning o‘z laboratoriyasiga taalluqli emas.",
+   "orig_title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+   "link": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Tashqi tadqiqotchilar uchun ilg‘or SI modellarini arzon va tez yaratish cheklanishi, oqibatda mustaqil dasturchilar o‘z tadqiqotlarida sekinlashib, yirik kompaniyalarga qaramligi kuchayishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "https://finance.yahoo.com/technology/ai/articles/anthropic-worried-ai-could-become-094837095.html",
+    "https://tech.yahoo.com/ai/claude/articles/anthropic-announced-expanded-safeguards-next-123905666.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ClaudeDevs/status/2064949876463645026",
+     "X"
+    ],
+    [
+     "https://x.com/Sam_McCandlish/status/2128885908955160845",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "Tadqiqot: Ko‘p agentli AI tizimlari byurokratiya va poda tuyg‘usiga tushib qoladi",
+   "text": "Yangi tadqiqotga ko‘ra, bir nechta AI agentlari resurslarni taqsimlashda insonlarga xos byurokratiya va suruv mentalitetiga chalinmoqda. Anthropic tizimida Claude agentlari GitHub API limitini tez tugatib qo‘ygan.",
+   "orig_title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Korporativ muhitda avtonom SI agentlarining o‘zaro nazoratsiz harakatlari sabotaj, kiberxavfsizlik tahdidlari va resurslarning isrof bo‘lishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+    "https://www.cnbc.com/2026/11/08/ai-agents-risks.html",
+    "https://techcrunch.com/2026/08/13/anthropic-set-ai-agents-loose-on-the-same-task-they-started-a-turf-war/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797685525.9295032,
+   "title": "AQSH politsiyasi gilzalarni aniqlashda Revelen sun’iy intellekt tizimidan foydalanmoqda",
+   "text": "AQSHning 10 dan ortiq politsiya bo‘limi smartfon kamerasi orqali patron gilzalarini daqiqalar ichida jinoyat ishlari bilan bog‘lay oladigan Revelen AI tizimidan foydalanishni yo‘lga qo‘ydi.",
+   "orig_title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+   "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Mahalliy jinoyatlarni tezkor fosh etish yaxshilanishi mumkin, biroq umummilliy ma’lumotlar bazasi parchalanishi va politsiyaning SI xulosalariga ko‘r-ko‘rona ishonishi xatolar xavfini oshirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/revelen.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+    "https://finance.yahoo.com/news/revelen-deploys-ai-powered-ballistics-153000328.html",
+    "https://finance.yahoo.com/sectors/technology/articles/sussex-county-chiefs-launch-countywide-133000789.html"
+   ],
+   "videos": []
   }
  ]
 }
