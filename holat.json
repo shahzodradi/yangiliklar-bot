@@ -470,7 +470,9 @@
   "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/": 1797689032.58694,
   "https://www.msn.com/en-us/technology/tech-companies/openai-skydive-mistral-5-and-all-the-other-ai-releases-from-this-week/ar-AA2jUK6Q": 1797689032.58694,
   "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/": 1797689032.58694,
-  "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027": 1797689032.58694
+  "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027": 1797689032.58694,
+  "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films": 1797692601.5787337,
+  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/": 1797692601.5787337
  },
  "fails": 0,
  "sent": [
@@ -1618,6 +1620,16 @@
    "t": 1797689032.58694,
    "title": "7 Powerful AI Image Generators to Use Instead of Canva in 2027",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1797692601.5787337,
+   "title": "$1 million up for grabs as Dubai unveils top 10 AI-generated films",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797692601.5787337,
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1625,70 +1637,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797516582.6950185,
-   "title": "Google FTC bilan 1 milliard dollarlik kelishuvga erishdi",
-   "text": "Google bolalar maxfiyligini buzganlik bo‘yicha 1 milliard dollar to‘lashga va maktablarga AI qidiruvsiz versiyani tanlash imkonini berishga rozi bo‘ldi.",
-   "orig_title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-   "link": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797516582.6950185,
-   "title": "Banklar AI agentlar keltirgan moliyaviy zararga javob bermasligini bildirdi",
-   "text": "Citibank, Bank of America va JPMorgan mijozlarni ogohlantirib, AI agentlarga hisob raqamlariga ruxsat berilganda yuzaga keladigan zararlar uchun javobgarlikni o‘z zimmalariga olmasligini aytdi.",
-   "orig_title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797516582.6950185,
-   "title": "Ramp sun’iy intellekt vositalarini kengaytirish uchun 3 milliard dollar jalb qildi",
-   "text": "Moliyaviy operatsiyalar va AI vositalarini rivojlantirayotgan Ramp startapi 78 milliard dollarlik baholashda 3 milliard dollar investitsiya oldi.",
-   "orig_title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797516582.6950185,
-   "title": "Orange Collective AI tadqiqotlariga tayangan 56 million dollarlik fond ochdi",
-   "text": "Orange Collective venchur fondi sun’iy intellektga asoslangan tahlil va erta bosqichdagi investitsiyalar uchun 56 million dollar jalb qildi.",
-   "orig_title": "Orange Collective has a new playbook for AI-native venture capital",
-   "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-   "source": "TechCrunch Venture",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/image-3.png?resize=1200,800",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1797520132.9048233,
    "title": "Signal rahbari Meredith Whittaker AI xavfidan ogohlantirdi",
@@ -4341,6 +4289,53 @@
     "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027",
     "https://finance.yahoo.com/markets/stocks/articles/apple-amazon-far-best-performing-102502478.html",
     "https://finance.yahoo.com/technology/ai/articles/dip-2-ai-power-stocks-112002424.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797692601.5787337,
+   "title": "Dubayda 1 million dollarlik AI film tanlovi finalistlari e’lon qilindi",
+   "text": "Dubay 1 million dollarlik AI filmlar tanlovining eng yaxshi 10 ta finalistini e’lon qildi. Mazkur nufuzli tanlovga 138 ta davlatdan 8 000 dan ortiq ijodiy ish kelib tushgan.",
+   "orig_title": "$1 million up for grabs as Dubai unveils top 10 AI-generated films",
+   "link": "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films",
+   "source": "samaa.tv",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Katta mukofot jamg'armasiga ega tanlovlar sun'iy intellekt yordamida kino yaratish texnologiyalarini rivojlantirib, an'anaviy kino sanoatida kontent ishlab chiqarish xarajatlarini kamaytirishi mumkin.",
+   "image": "https://images.samaa.tv/images/dubaifilmAI.jpg",
+   "domains": [
+    "samaa.tv",
+    "ca.news.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films",
+    "https://ca.news.yahoo.com/review-look-events-may-2026-082002094.html",
+    "https://sports.yahoo.com/college-football/articles/shannon-dawson-named-2026-broyles-193519084.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797692601.5787337,
+   "title": "Anthropic AI kod xavfsizligini tekshiruvchi Rattle tilini yaratdi",
+   "text": "Anthropic kompaniyasi Rust asosida yaratilgan yangi Rattle dasturlash tilini taqdim etdi. U kelajakda sun’iy intellekt yozgan kodlarning to‘g‘riligi va xavfsizligini mashina kodigacha tekshirish uchun mo‘ljallangan.",
+   "orig_title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Dasturiy ta'minot xavfsizligini matematik darajada tekshirish imkoniyati kelajakda sun'iy intellekt yozgan kodlardagi xatoliklar va xakerlik zaifliklarini keskin kamaytirishiga zamin yaratishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+    "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
+    "https://www.businessinsider.com/markets/stocks/ant-stock"
    ],
    "videos": []
   }
