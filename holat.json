@@ -445,25 +445,11 @@
   "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": 1797771866.9780715,
   "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": 1797771866.9780715,
   "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": 1797775274.643325,
-  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": 1797775274.643325
+  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": 1797775274.643325,
+  "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/": 1797782489.7640579
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797433734.9559972,
-   "title": "Oscar®-Qualifying SSFF & ASIA 2027 Launches Expanded \"CyberAgent Vertical Award for Creators & Cast\"",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797433734.9559972,
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797433734.9559972,
-   "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
-   "soha": "AI"
-  },
   {
    "t": 1797440758.1477764,
    "title": "No Camera, No Editing: Remipop Launches AI Video Generator and Opens Its First Christmas Challenge",
@@ -1358,6 +1344,11 @@
    "t": 1797775274.643325,
    "title": "Maybe your AI setup doesn't need a whole team of agents after all",
    "soha": "AI"
+  },
+  {
+   "t": 1797782489.7640579,
+   "title": "Tech companies are using terms of service to block independent AI tests",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1365,95 +1356,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797606402.6691642,
-   "title": "Higgsfield feshn-vizuallar uchun Soul 2.0 AI modelini taqdim etdi",
-   "text": "Higgsfield kompaniyasi brendlar, ijodiy agentliklar va dizaynerlar uchun personajlar qiyofasini izchil saqlovchi Soul 2.0 tasvir yaratish modelini chiqardi.",
-   "orig_title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
-   "link": "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/",
-   "source": "unite.ai",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://www.unite.ai/wp-content/uploads/2026/12/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Suratchining LAION AI datasetiga qarshi da’vosi Yevropa Oliy sudiga oshirildi",
-   "text": "Germaniyalik fotosuratchining LAION o‘quv bazasiga qarshi mualliflik huquqi bo‘yicha da’vosi Yevropa Ittifoqi Oliy sudida ko‘rib chiqiladigan bo‘ldi.",
-   "orig_title": "Photographer’s Case Against AI Image Company Referred to Europe’s Highest Court",
-   "link": "https://petapixel.com/2026/12/18/photographers-case-against-ai-image-company-referred-to-europes-highest-court/",
-   "source": "petapixel.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://petapixel.com/assets/uploads/2026/12/Legal-Case-Against-AI.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Mercor xavfsizlik hodisasi tufayli mijozlar loyihalarni to‘xtatganini tasdiqladi",
-   "text": "Mercor rahbari startapning Xitoy bilan aloqalari haqidagi ayblovlar va xavfsizlik muammolaridan so‘ng ayrim mijozlar loyihalarni pauza qilganini bildirdi.",
-   "orig_title": "Mercor acknowledges customers paused projects after security incident",
-   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": null,
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/BrendanFoody/status/2133639566049583109",
-     "X"
-    ],
-    [
-     "https://x.com/ai_insider_leak/status/2132957186200682722",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Duolingo AI integratsiyasi sababli faol foydalanuvchilar e’tiroziga uchramoqda",
-   "text": "Duolingo ilovasi sun’iy intellektga to‘liq o‘tishi ortidan xatoliklar ko‘paygani sababli ayrim foydalanuvchilar platformani tark etishni boshladi.",
-   "orig_title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": null,
-   "image": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/191:100/w_1280,c_limit/Duolingo-Mass-Exodus-Business.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Qozog‘iston sun’iy intellektga tayyorlik bo‘yicha top-50 talikka kirdi",
-   "text": "Government AI Readiness Index 2026 reytingida Qozog‘iston 10 pog‘ona yuqorilab, AI joriy etishga eng tayyor dunyoning 50 ta davlati qatoriga kirdi.",
-   "orig_title": "В топ-50 стран мира по готовности к внедрению ИИ вошел Казахстан",
-   "link": "https://kapital.kz/tehnology/156988/v-top-50-stran-mira-po-gotovnosti-k-vnedreniyu-ii-voshel-kazahstan.html",
-   "source": "kapital.kz",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": null,
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1797609736.5728867,
    "title": "Future Shock Film Festivali AI ijodkorligini o'rganmoqda",
@@ -3107,6 +3009,30 @@
     "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
     "https://finance.yahoo.com/news/ai-agents-company-evaluation-report-104000650.html",
     "https://finance.yahoo.com/technology/ai/articles/google-gemini-agent-launch-signals-141145107.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797782489.7640579,
+   "title": "Texnologiya kompaniyalari mustaqil AI testlarini cheklamoqda",
+   "text": "Stanford tadqiqotchilari 30 000 dan ortiq xizmat ko'rsatish shartlarini tahlil qilishdi. 2019-2026 yillar oralig'ida test sinovlarini cheklovchi kelishuvlar ulushi taxminan 70 foizga oshdi.",
+   "orig_title": "Tech companies are using terms of service to block independent AI tests",
+   "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyalar xizmat ko'rsatish shartlari orqali mustaqil testlarni cheklashi sun'iy intellekt xavfsizligini baholashni qiyinlashtirishi mumkin. Shuningdek, kriptografik zaifliklar tufayli texnologiya gigantlari xavfsizlik choralarini tezlashtirib, post-kvant shifrlash standartlariga o'tishni muddatidan oldin amalga oshirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+    "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+    "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html"
    ],
    "videos": []
   }
