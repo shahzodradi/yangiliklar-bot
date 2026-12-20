@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.gazeta.uz/oz/2026/12/10/huquqiy-axborot/": 1796889689.204105,
-  "https://daryo.uz/2026/12/09/sherzod-asadov-ozbekiston-mahallalari-uyushmasining-media-markazi-faoliyati-bilan-tanishdi/": 1796889689.204105,
-  "https://www.wired.com/story/openai-power-users-water-and-energy-use/": 1796889689.204105,
-  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": 1796889689.204105,
-  "https://time.com/branded-content/apg/truthscan-detects-ai-generated-images-at-scale/": 1796889689.204105,
   "https://markets.businessinsider.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment-q0vr4v": 1796893356.56811,
   "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": 1796893356.56811,
   "https://www.providencejournal.com/press-release/story/156082/protoface-launches-the-cheapest-kling-4-api-at-all-resolutions-starting-at-0-12-per-second-for-720p/": 1796896897.5024698,
@@ -453,40 +448,11 @@
   "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S": 1797739267.8979383,
   "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes": 1797742999.7695293,
   "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html": 1797742999.7695293,
-  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797742999.7695293
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797742999.7695293,
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": 1797757296.8552668
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797408082.8224096,
-   "title": "Canva Dream Lab gets AI makeover: Create videos, images and music in one place",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797408082.8224096,
-   "title": "Musician is suing the RIAA, A2IM, Suno, YouTube, and others",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797408082.8224096,
-   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-   "soha": "AI"
-  },
-  {
-   "t": 1797408082.8224096,
-   "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-   "soha": "AI"
-  },
-  {
-   "t": 1797408082.8224096,
-   "title": "In 2026, AI entertainment was still too sloppy for its own good",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797408082.8224096,
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "soha": "AI"
-  },
   {
    "t": 1797411786.7277317,
    "title": "AI-Assisted Film on Semipalatinsk Opens Busan AI Film Festival",
@@ -1486,6 +1452,11 @@
    "t": 1797742999.7695293,
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "soha": "AI"
+  },
+  {
+   "t": 1797757296.8552668,
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1493,30 +1464,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797580872.5808952,
-   "title": "Toshkentda chorrahadagi svetoforlar sun’iy intellekt orqali boshqarilmoqda",
-   "text": "Katta halqa avtomobil yo'li va Amir Temur shohko'chasi kesishmasida sun’iy intellekt yordamida svetoforlarni adaptiv boshqarish tizimi sinovdan o'tkazilmoqda.",
-   "orig_title": "В Ташкенте светофорами на перекрестке управляет ИИ",
-   "link": "https://www.uzdaily.uz/ru/v-tashkente-svetoforami-na-perekrestke-upravliaet-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Toshkent shahridagi chorrahalarda sun'iy intellekt asosida harakatni boshqarish tizimining joriy etilishi transport vositalarining o'tkazish qobiliyatini oshirishi va tirbandliklarni kamaytirishi mumkin. Kelgusida bunday texnologiyaning boshqa ko'chalarga ham tatbiq etilishi poytaxtda umumiy yo'l harakati xavfsizligi va tezligini yaxshilash ehtimolini tug'diradi.",
-   "image": "https://www.uzdaily.uz/media/filer_public/2b/3d/2b3d777f-54ca-447d-b38c-bc2c3f0dad14/dorogazima1_20260613102709.webp",
-   "domains": [
-    "uzdaily.uz",
-    "bbc.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/v-tashkente-svetoforami-na-perekrestke-upravliaet-ii/",
-    "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-    "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch"
-   ],
-   "videos": []
-  },
   {
    "t": 1797584574.2690916,
    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
@@ -3499,6 +3446,46 @@
     "https://www.yahoo.com/news/us/articles/faa-whistleblower-ai-air-traffic-231002047.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797757296.8552668,
+   "title": "Anthropic AI tadqiqotlarini cheklash siyosati tufayli tanqidlarga uchramoqda",
+   "text": "Anthropic kompaniyasi o‘z modellaridan AI tadqiqotlarida foydalanishni chekladi. Ekspertlar buni xavfsizlik chorasi emas, balki raqobatchilarga to‘sqinlik qilish urinishi deb baholamoqda.",
+   "orig_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Anthropic чекlovlari tadqiqotchilarning boshqa ochiq va cheklovsiz modellarga o‘tishiga sabab bo‘lishi, shuningdek, AQSh va Xitoy o‘rtasidagi texnologik poygada raqobat muvozanatini o‘zgartirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "https://www.yahoo.com/news/politics/articles/kevin-mccarthy-warns-democrat-led-161352336.html",
+    "https://www.yahoo.com/news/politics/articles/microsoft-president-joins-industry-calls-160554948.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/TimSweeneyEpic/status/2134307728604484042",
+     "X"
+    ],
+    [
+     "https://x.com/TimSweeneyEpic/status/2134306571178139792",
+     "X"
+    ],
+    [
+     "https://x.com/mark_k/status/2134189805395120497",
+     "X"
+    ],
+    [
+     "https://x.com/DavidSacks/status/2134348402674766170",
+     "X"
+    ]
+   ]
   }
  ]
 }
