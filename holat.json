@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.kucoin.com/news/flash/ideogram-opens-developer-weights-for-version-4-6-with-commercial-restrictions": 1796843028.2155142,
-  "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/": 1796843028.2155142,
-  "https://openai.com/index/mazda-openai-automotive-design-astra": 1796843028.2155142,
-  "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/": 1796843028.2155142,
-  "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/": 1796843028.2155142,
-  "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/": 1796843028.2155142,
   "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/": 1796875274.474143,
   "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": 1796875274.474143,
   "https://daryo.uz/2026/12/10/tashabbusli-byudjetga-2027-yildan-suniy-intellekt-joriy-etilishi-rejalashtirilmoqda/": 1796879016.6523564,
@@ -466,80 +460,11 @@
   "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/": 1797703282.122634,
   "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/": 1797703282.122634,
   "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/": 1797703282.122634,
-  "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": 1797706899.5787976
+  "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": 1797706899.5787976,
+  "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html": 1797735955.3548546
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797361473.3262782,
-   "title": "Google DeepMind Launches Lyria 4 with Multi-Turn Music Editing",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "BeatMelo Expands Its AI Music Creation Ecosystem to Streamline Songwriting, Stem Production, and Visual Storytelling for Independent Creators",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Suno user sues the music industry over AI-music labels and bans",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "soha": "AI"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Muse AI now has a Windows app",
-   "soha": "AI"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "soha": "AI"
-  },
-  {
-   "t": 1797361473.3262782,
-   "title": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist",
-   "soha": "AI"
-  },
-  {
-   "t": 1797390345.9087632,
-   "title": "Shavkat Mirziyoyev Meta kompaniyasi prezidenti bilan Llama’ni o‘zbek tiliga moslashtirish va startaplar uchun qo‘shma dasturni muhokama qildi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797390345.9087632,
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797390345.9087632,
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "soha": "AI"
-  },
-  {
-   "t": 1797390345.9087632,
-   "title": "Google opens background Computer Use to free Gemini Mac users",
-   "soha": "AI"
-  },
-  {
-   "t": 1797390345.9087632,
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "soha": "AI"
-  },
-  {
-   "t": 1797390345.9087632,
-   "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-   "soha": "AI"
-  },
   {
    "t": 1797393672.076152,
    "title": "Deeper creative control with Lyria 4 in Google Flow Music",
@@ -1624,6 +1549,11 @@
    "t": 1797706899.5787976,
    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
    "soha": "AI"
+  },
+  {
+   "t": 1797735955.3548546,
+   "title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1631,183 +1561,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797534335.09926,
-   "title": "Meta ishlab chiquvchilar uchun Muse ovozli modelini taqdim etdi",
-   "text": "Meta Muse ovozli interaksiyalarini ta'minlovchi modelini dasturchilar uchun ochiqladi. Endi bu ovozli imkoniyatlarni istalgan ilovalarga integratsiya qilish mumkin.",
-   "orig_title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Suniy intellekt bozorida ovozli boshqaruv va mustaqil agentlar poygasi kuchayishi, kompaniyalar o‘rtasida foydalanuvchilarning vaqti va puli uchun raqobat yanada keskinlashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Anthropic AI yaratgan biologik gipotezalarni sinash uchun 120 ming dollar ajratadi",
-   "text": "Anthropic 'Claude Conjectures' dasturi doirasida AI agentlar yaratgan biologik gipotezalarni e'lon qildi va ularni sinovdan o'tkazish uchun olimlarga $120,000 grant taklif etmoqda.",
-   "orig_title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-   "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Michael Fischbach",
-     "lavozim": "bioinjeneriya professori",
-     "fikr": "Odamlar buni muhim o‘zgarish yuz bergan payt sifatida eslashadi. Suniy intellekt yangi g‘oyalar generatsiya qila olmaydi degan shubhalarni bu taxminlar yo‘qqa chiqarmoqda.",
-     "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Ilmiy tadqiqotlarda suniy intellektning imkoniyatlari kengayib, biologiya va matematika sohalarida yangi kashfiyotlar tezlashishi hamda ilmiy tajribalarni boshlash uchun qulay zamin yaratilishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_bio_engineering_ai_agents-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-    "https://finance.yahoo.com/video/how-engineers-used-anthropics-claude-to-crack-8-complex-math-problems-161426946.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=mY9lemOtqmU",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=1tyywaRhWck",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Mistral Xitoy modellariga raqobatchi ikkita yangi ochiq AI modelini chiqardi",
-   "text": "Fransiyaning Mistral startapi Xitoyning yetakchi ochiq modellariga narx va samaradorlik bo'yicha raqobat qiluvchi ikkita ixcham modelini taqdim etdi.",
-   "orig_title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yevropa kompaniyalari uchun ma'lumotlar xavfsizligi va maxfiyligini ta'minlagan holda Xitoyning ochiq modellariga qaramlik kamayishi hamda suniy intellekt bozorida narxlar arzonlashishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "https://finance.yahoo.com/markets/stocks/articles/docusign-docu-q3-2027-earnings-152827365.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Claude ish stoli ilovasida boshqa dasturlarga to'g'ridan-to'g'ri yozish funksiyasi qo'shildi",
-   "text": "Claude desktop ilovasida yangi beta funksiya ishga tushdi: u ovoz bilan aytilgan gaplarni to'g'ridan-to'g'ri boshqa dasturlar yoki veb-sayt matn maydonlariga kiritib beradi.",
-   "orig_title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Foydalanuvchilar uchun matn kiritish va moliyaviy amallarni bajarish jarayonlari sezilarli darajada qulaylashib, bizneslarda mijozlarni jalb qilish va xizmatlarga ulanish ko‘rsatkichlari ortishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "https://finance.yahoo.com/technology/ai/articles/intuit-brings-quickbooks-claude-ai-143100450.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Lovable ilovasi orqali iOS va Android uchun ilovalar yaratish imkoni ochildi",
-   "text": "AI yordamida ilova yasovchi Lovable servisi veb-ilovalardan kengayib, App Store va Google Play uchun to'laqonli mobil ilovalarni kodlash va yuborish imkoniyatini taqdim etdi.",
-   "orig_title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Dasturlashni bilmaydigan foydalanuvchilar uchun mobil ilovalar yaratish osonlashishi, natijada ilovalar do‘konlariga dasturlar oqimi ko‘payib, ularni tekshirish vaqtining sekinlashishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-    "https://tech.yahoo.com/science/articles/why-airplane-windows-round-design-171729253.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797563145.87791,
-   "title": "OpenAI hints at new image model for ChatGPT",
-   "text": "OpenAI reposted a teaser resembling its GPT Image 2 preview, hinting that a new ChatGPT image model may arrive soon.",
-   "orig_title": "OpenAI hints a new image model may be coming soon to ChatGPT",
-   "link": "https://cryptobriefing.com/openai-hints-new-chatgpt-image-model/",
-   "source": "cryptobriefing.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Yangi tasvir va multimedia modellari ChatGPT foydalanuvchilarining faolligini oshirib, Google va Anthropic bilan raqobatni kuchaytirishi hamda OpenAI daromadlari o‘sishini qayta tiklashga yordam berishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/17183507/library-openai-hints-a-new-image-model-may-be-coming-soon-to-cha.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/openai-hints-new-chatgpt-image-model/",
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "https://finance.yahoo.com/technology/ai/articles/openai-makes-big-move-win-023700942.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/testingcatalog/status/2133702062273675666",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797563145.87791,
-   "title": "Suno hires Suzana Carlos for policy and government affairs",
-   "text": "AI music startup Suno has hired longtime music policy executive Suzana Carlos as its first head of public policy and government affairs.",
-   "orig_title": "Suno hires YouTube vet to lead policy and government affairs",
-   "link": "https://www.msn.com/en-us/money/general/suno-hires-youtube-vet-to-lead-policy-and-government-affairs/ar-AA2jOybm",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Suno musiqiy leyblar bilan mualliflik huquqi bo‘yicha nizolarni yumshatishi hamda generativ sun’iy intellekt sohasidagi qonunchilikni o‘z manfaatlariga moslashtirish imkoniyatini oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/suno-hires-youtube-vet-lead-223205362.html",
-    "https://finance.yahoo.com/economy/policy/articles/metlife-names-jordan-canter-head-201500234.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797566584.9505334,
    "title": "Thinking Machines real-time AI modeli taqdim etildi",
@@ -4035,6 +3788,30 @@
     "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
     "https://finance.yahoo.com/technology/ai/articles/quantiphi-named-openai-select-partner-133300531.html",
     "https://markets.businessinsider.com/news-release/2026/12/08/3417128/0/en/actava-launches-agent-cloud-to-accelerate-enterprise-ai-deployment-l7bzby"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797735955.3548546,
+   "title": "ByteDance va uning Seedance video modeli ortidagi muhandis",
+   "text": "Besh yil ichida oddiy muhandisdan ByteDance kompaniyasining Seedance AI video modeli yetakchi tadqiqotchisiga aylangan Zeng Yan Xitoyning qisqa metrajli drama sanoatini o‘zgartirmoqda.",
+   "orig_title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
+   "link": "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html",
+   "source": "e.vnexpress.net",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Bu yangilik sun'iy intellekt va video yaratish bozorida raqobatni yanada kuchaytirishi, shuningdek, mualliflik huquqi va litsenziyalash masalalarini tartibga solishga yordam berishi mumkin.",
+   "image": "https://vcdn1-english.vnecdn.net/2026/12/15/medium9-1797323470-9732-1797324004.png?w=680&h=0&q=100&dpr=1&fit=crop&s=IEWbD0_GQUqd1JHfO8io9g",
+   "domains": [
+    "e.vnexpress.net",
+    "businessinsider.com",
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html",
+    "https://www.businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12",
+    "https://uk.finance.yahoo.com/news/bytedance-reshuffles-leadership-quicken-ai-024408777.html"
    ],
    "videos": []
   }
