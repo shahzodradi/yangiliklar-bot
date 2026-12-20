@@ -451,26 +451,6 @@
  "fails": 0,
  "sent": [
   {
-   "t": 1797419246.6057577,
-   "title": "Hundreds of paper scraps, four documents, 20 minutes: OpenAI's GPT-6.3 Astra pulls off a shocker",
-   "soha": "AI"
-  },
-  {
-   "t": 1797419246.6057577,
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "soha": "AI"
-  },
-  {
-   "t": 1797419246.6057577,
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "soha": "AI"
-  },
-  {
-   "t": 1797419246.6057577,
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "soha": "AI"
-  },
-  {
    "t": 1797422514.653197,
    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
    "soha": "AI"
@@ -1436,59 +1416,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797591873.5006146,
-   "title": "Perplexity kod yozish bozoriga kirdi",
-   "text": "Perplexity kompaniyasi Claude Code va OpenAI'ning Codex tizimlariga raqobat sifatida \"Perplexity for Engineering\" kod yozish agentlarini taqdim etdi.",
-   "orig_title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-   "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kompaniyaning dasturlash bozoriga kirishi va qidiruv biznesidan chetlanishi raqobatni kuchaytirishi, shuningdek, 2027-yilda IPO o'tkazish imkoniyatini oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-    "https://finance.yahoo.com/video/perplexity-ceo-on-new-coding-agent-enterprise-expansions-220432367.html",
-    "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=fzC8oLRmit4",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797591873.5006146,
-   "title": "Nous Research Hermes agenti uchun mobil ilova chiqardi",
-   "text": "Nous Research o'ning ochiq kodli Hermes agenti uchun iPhone va Android qurilmalariga mo'ljallangan rasmiy ilovani ishga tushirdi, biroq ilova do'konidagi obuna narxi qimmatroq.",
-   "orig_title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-   "link": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ilova do'konlarida obuna narxlarining qimmatroq bo'lishi foydalanuvchilarning ko'proq veb-sayt orqali xarid qilishiga olib kelishi va startapning korxona yo'nalishini kengaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-    "https://finance.yahoo.com/quote/FHI/",
-    "https://techcrunch.com/2026/07/13/hermes-agent-maker-nous-research-in-talks-for-new-funding-at-1-5b-valuation/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797595563.2711248,
    "title": "Meta introduced Muse Realtime Voice model",
