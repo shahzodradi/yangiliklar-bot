@@ -461,7 +461,9 @@
   "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/": 1797703282.122634,
   "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/": 1797703282.122634,
   "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": 1797706899.5787976,
-  "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html": 1797735955.3548546
+  "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html": 1797735955.3548546,
+  "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership": 1797739267.8979383,
+  "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S": 1797739267.8979383
  },
  "fails": 0,
  "sent": [
@@ -1554,6 +1556,16 @@
    "t": 1797735955.3548546,
    "title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
    "soha": "AI video"
+  },
+  {
+   "t": 1797739267.8979383,
+   "title": "JiMeng Launches Seedance 2.6, ByteDance's Video AI Reclaims Global Leadership",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797739267.8979383,
+   "title": "Google’s new Lyria 4 AI model can turn hummed melodies into songs, swap instruments, and rewrite lyrics",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -3812,6 +3824,52 @@
     "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html",
     "https://www.businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12",
     "https://uk.finance.yahoo.com/news/bytedance-reshuffles-leadership-quicken-ai-024408777.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797739267.8979383,
+   "title": "ByteDance Seedance 2.6 video modeli chiqarildi",
+   "text": "Ji Meng kompaniyasi ByteDance'ning Seedance 2.6 video modelini taqdim etdi, u 720p dan to 4K gacha bo'lgan o'lchamlarni qo'llab-quvvatlaydi.",
+   "orig_title": "JiMeng Launches Seedance 2.6, ByteDance's Video AI Reclaims Global Leadership",
+   "link": "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership",
+   "source": "kucoin.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Inson qiyofasidagi robotlar bozorida raqobat yanada kuchayishi hamda kelgusida ushbu qurilmalarni ishlab chiqarish xarajatlari kamayishi mumkin.",
+   "image": "https://assets.staticimg.com/@kudos/runtime/2.0.0/assets/tw-ea52b6f9440e857c.jpg",
+   "domains": [
+    "kucoin.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership",
+    "https://finance.yahoo.com/technology/ai/articles/genspark-unveils-ai-workspace-6-150700549.html",
+    "https://www.cnbc.com/2024/02/29/robot-startup-figure-valued-at-2point6-billion-by-bezos-amazon-nvidia.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797739267.8979383,
+   "title": "Google'ning yangi Lyria 4 modeli musiqa yaratish imkoniyatlarini kengaytirdi",
+   "text": "Google kompaniyasi xirgoyi qilingan ohanglarni qo'shiqqa aylantira oladigan, asboblarni almashtiruvchi va matnni qayta yozuvchi Lyria 4 modelini taqdim etdi.",
+   "orig_title": "Google’s new Lyria 4 AI model can turn hummed melodies into songs, swap instruments, and rewrite lyrics",
+   "link": "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 10,
+   "experts": [],
+   "effect": "Musiqa industriyasida sun'iy intellekt yordamida yaratilgan kontentni tahrirlash va boshqarish imkoniyatlari kengayishi, shuningdek, mualliflik huquqi va inson ijodini rag'batlantirish masalalari yanada muhim ahamiyat kasb etishi mumkin.",
+   "image": null,
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "https://www.yahoo.com/entertainment/music/articles/suno-endorses-youtube-move-demonetize-200000344.html"
    ],
    "videos": []
   }
