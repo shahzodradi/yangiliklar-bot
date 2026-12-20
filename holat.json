@@ -443,30 +443,12 @@
   "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": 1797764647.2306898,
   "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/": 1797764647.2306898,
   "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": 1797771866.9780715,
-  "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": 1797771866.9780715
+  "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": 1797771866.9780715,
+  "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": 1797775274.643325,
+  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": 1797775274.643325
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797426457.4784799,
-   "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
-   "soha": "AI"
-  },
-  {
-   "t": 1797426457.4784799,
-   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-   "soha": "AI"
-  },
-  {
-   "t": 1797426457.4784799,
-   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-   "soha": "AI"
-  },
-  {
-   "t": 1797426457.4784799,
-   "title": "AI agents are running into a busywork problem",
-   "soha": "AI"
-  },
   {
    "t": 1797429761.4297645,
    "title": "Reepeet to launch AI-powered music platform with ₦1.25 million live competition in Abuja",
@@ -1406,6 +1388,16 @@
    "t": 1797771866.9780715,
    "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
    "soha": "AI"
+  },
+  {
+   "t": 1797775274.643325,
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "soha": "AI"
+  },
+  {
+   "t": 1797775274.643325,
+   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1413,105 +1405,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797599076.5826218,
-   "title": "O‘zbekiston maktablarida sun’iy intellekt boshlang‘ich sinflardan o‘qitiladi",
-   "text": "O‘zbekistonda 2027/2028 o‘quv yilidan boshlab maktab, kollej va oliygohlarda sun’iy intellekt fan sifatida o‘qitila boshlaydi. 2030 yilgacha 13 mingta kompyuter sinflari jihozlanishi rejalashtirilmoqda.",
-   "orig_title": "Искусственный интеллект начнут изучать в Узбекистане с начальных классов",
-   "link": "https://www.gazeta.uz/ru/2026/12/18/artificial-intelligence/",
-   "source": "gazeta.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Maktab o‘quvchilarining raqamli savodxonligi oshishi va IT sohasiga qiziqishi kuchayishi mumkin, shuningdek, noutbuklar hamda kompyuter jihozlari yetkazib beruvchi texnologiya kompaniyalari uchun talab oshishi ehtimoli bor.",
-   "image": "https://www.gazeta.uz/media/img/2025/09/O41NG617591496874032_213183_og.webp?r=1797597398",
-   "domains": [
-    "gazeta.uz",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.gazeta.uz/ru/2026/12/18/artificial-intelligence/",
-    "https://www.yahoo.com/news/us/articles/maryland-wants-schools-change-ai-151605794.html",
-    "https://finance.yahoo.com/quote/AIQ/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797599076.5826218,
-   "title": "HBO Max Turkey Spongeworthy studiyasining 3 ta AI filmini sotib oldi",
-   "text": "HBO Max platformasi Turkiyaning Spongeworthy studiyasi tomonidan to‘liq AI yordamida yaratilgan uchta ingliz tilidagi filmni namoyish etish bo‘yicha eksklyuziv striming huquqlarini sotib oldi.",
-   "orig_title": "HBO Max Turkey Picks Up Three AI-Generated Films From Pioneering Studio Spongeworthy (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/global/hbo-max-ai-generated-movies-turkey-1236973675/",
-   "source": "variety.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "To‘liq sun’iy intellekt orqali film yaratish oqimi striming platformalariga kirib borishi, an’anaviy kino ishlab chiqarish xarajatlarini sezilarli darajada pasaytirishi va studiyalar o‘rtasida AI-kontentga talabni oshirishi mumkin.",
-   "image": "https://variety.com/wp-content/uploads/2026/12/awomanasleep.jpg?w=1000&h=563&crop=1",
-   "domains": [
-    "variety.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://variety.com/2026/film/global/hbo-max-ai-generated-movies-turkey-1236973675/",
-    "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html",
-    "https://www.yahoo.com/entertainment/movies/articles/biggest-ai-stories-hollywood-2026-194513725.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797599076.5826218,
-   "title": "AQSh Senatida Nvidia chiplari kontrabandasi bo‘yicha tinglov o‘tkazildi",
-   "text": "Savdo vaziri Howard Lutnick Senat qo‘mitasida Xitoyga noqonuniy Nvidia chiplari o‘tayotgani va Megaspeed firmasining qora ro‘yxatga olinishi kechikkani bo‘yicha senatorlar savollariga javob berdi.",
-   "orig_title": "Congress found a guy they’re madder at than Jensen Huang",
-   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "AQSh hukumati tomonidan AI chiplari eksporti ustidan nazorat va jazo choralari yanada kuchayishi, bu esa Nvidia kabi kompaniyalarning chet el bozorlaridagi daromadlariga va ta’minot zanjirlariga jiddiy zarba berishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "https://www.yahoo.com/news/politics/articles/howard-lutnick-grilled-senate-over-151455019.html",
-    "https://www.yahoo.com/news/politics/articles/lutnick-shifts-blame-failure-limit-212623298.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/howardlutnick/status/2128254757085057301",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797599076.5826218,
-   "title": "AI laboratoriyalari chat-botlarning xavfsizlik sinovlariga ruxsat bermayapti",
-   "text": "AI tadqiqotchilari yetakchi laboratoriyalar model imkoniyatlarini yetarlicha taqdim etmayotgani sababli neyrotarmoqlarning inson ruhiyatiga ta’sirini tekshirishning iloji bo‘lmayotganidan shikoyat qilmoqda.",
-   "orig_title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Mustaqil tekshiruvlar cheklangani sababli foydalanuvchilar ruhiy salomatligiga zarar yetkazuvchi xavflar o‘z vaqtida aniqlanmasligi, bu esa AI laboratoriyalariga qarshi huquqiy va me’yoriy bosimni oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "https://www.yahoo.com/news/politics/articles/states-sue-openai-anthropic-other-120033540.html",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-stuffed-animal-loving-daniela-222308718.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797602526.614772,
    "title": "Meta’s Muse Video 2 Artificial Analysis reytingida birinchi o'rinni egalladi",
@@ -3335,6 +3228,53 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1797775274.643325,
+   "title": "OpenAI models demonstrate rapid self-optimization capabilities",
+   "text": "OpenAI models wrote inference code for Etched chips in 28 hours without prior training data, reaching 97 percent of estimated performance ceiling and speeding up output generation.",
+   "orig_title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Maxsus chiplar va sun'iy intellekt infratuzilmasining rivojlanishi hisob-kitob xarajatlarini kamaytirib, kompaniyaning foydaliligini oshirishi mumkin. Shuningdek, poyga va boshqa sohalarda ma'lumotlarni tahlil qilish hamda qaror qabul qilish jarayonini yanada tezlashtirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+   "domains": [
+    "the-decoder.com",
+    "sports.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+    "https://sports.yahoo.com/articles/indycar-chip-ganassi-racing-openai-222147185.html",
+    "https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797775274.643325,
+   "title": "Optimized single agents match multi-agent system performance",
+   "text": "Researchers at the University of Cambridge and Google Cloud AI Research found that optimized single agents matched or beat multi-agent systems while costing significantly less.",
+   "orig_title": "Maybe your AI setup doesn't need a whole team of agents after all",
+   "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ko'p agentli tizimlar o'rniga yaxshi optimallashtirilgan yagona agentdan foydalanish xarajatlarni qisqartirishi mumkin. Korporativ texnologiyalar bozorida yagona interfeys va vositalarning joriy etilishi boshqaruv murakkabligini kamaytirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+    "https://finance.yahoo.com/news/ai-agents-company-evaluation-report-104000650.html",
+    "https://finance.yahoo.com/technology/ai/articles/google-gemini-agent-launch-signals-141145107.html"
+   ],
+   "videos": []
   }
  ]
 }
