@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.providencejournal.com/press-release/story/156082/protoface-launches-the-cheapest-kling-4-api-at-all-resolutions-starting-at-0-12-per-second-for-720p/": 1796896897.5024698,
-  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/": 1796896897.5024698,
-  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": 1796896897.5024698,
-  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": 1796896897.5024698,
   "https://www.devdiscourse.com/article/business/4019366-escape-velocity-20-evocs-engages-250-builders-in-agentic-ai-hackathon-at-abes-engineering-college": 1796904090.5175936,
   "https://daryo.uz/2026/12/10/bryus-lining-qizi-otasining-obrazini-suniy-intelekt-yordamida-qayta-yaratmoqchi/": 1796907774.6815016,
   "https://www.detroitnews.com/press-release/story/209653/microters-llc-releases-movids-an-ai-motion-graphics-video-generator-on-web-android-and-windows/": 1796907774.6815016,
@@ -447,7 +443,10 @@
   "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes": 1797742999.7695293,
   "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html": 1797742999.7695293,
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797742999.7695293,
-  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": 1797757296.8552668
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": 1797757296.8552668,
+  "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 1797764647.2306898,
+  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": 1797764647.2306898,
+  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/": 1797764647.2306898
  },
  "fails": 0,
  "sent": [
@@ -1414,6 +1413,21 @@
   {
    "t": 1797757296.8552668,
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "soha": "AI"
+  },
+  {
+   "t": 1797764647.2306898,
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "soha": "AI"
+  },
+  {
+   "t": 1797764647.2306898,
+   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "soha": "AI"
+  },
+  {
+   "t": 1797764647.2306898,
+   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
    "soha": "AI"
   }
  ],
@@ -3287,6 +3301,90 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797764647.2306898,
+   "title": "OpenAI Skydive agenti iPhone smartfonida mustaqil harakatlarni sinovdan o‘tkazdi",
+   "text": "OpenAI ishlab chiqqan yangi Skydive avtonom agenti smartfonda xabarlarga javob berish, o‘yin o‘ynash va xaridlarda mustaqil savdolashish qobiliyatini namoyish etdi.",
+   "orig_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Shunga o'xshash ovozli interfeyslar va kompyuterni avtomat boshqaruvchi agentlar shaxsiy kompyuterlar bilan ishlash uslubini tubdan o'zgartirishi, qidiruv va qurilmalar bozorida yangi raqobat to'lqinini keltirib chiqarishi mumkin.",
+   "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/191:100/w_1280,c_limit/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+    "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html",
+    "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=-rDTRuCOs9g",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797764647.2306898,
+   "title": "Anthropic tadqiqoti: Claude agentlari murakkab tahlil vositalaridan ustun chiqdi",
+   "text": "Anthropic e'lon qilgan tadqiqotga ko‘ra, Claude asosidagi sodda AI agentlar macOS va Linux tizimlaridagi yangi dasturiy xatolarni an'anaviy vositalardan tezroq aniqlagan.",
+   "orig_title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kiberxavfsizlik sohasida avtomatlashtirilgan tahdidlar kuchayib, kompaniyalar va davlat idoralari o'z himoya tizimlarini yanada kuchaytirishga hamda qat'iy xavfsizlik cheklovlarini joriy etishga majbur bo'lishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "malaysia.news.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "https://malaysia.news.yahoo.com/anthropic-ceo-warning-jensen-huang-030300908.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797764647.2306898,
+   "title": "Shanxayda Butunjahon sun’iy intellekt hamkorlik tashkiloti ish boshladi",
+   "text": "Xitoyda 300 ga yaqin delegat ishtirokida yangi xalqaro AI tashkiloti ish boshladi. U a'zo mamlakatlarga AI modellarini o‘rgatish va ochiq ekotizim yaratishda ko‘maklashadi.",
+   "orig_title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+   "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "James Kynge",
+     "lavozim": "Xitoy va dunyo dasturi katta ilmiy xodimi",
+     "fikr": "Xitoy sun'iy intellekt sohasida ochiq manbali va ochiq vaznli modellarni butun dunyoda ommalashtirib bormoqda.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/g20-summit-china-calls-deeper-105300073.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Global Janub mamlakatlarining sun'iy intellekt salohiyati oshishi va Xitoy texnologiyalarining keng tarqalishi G'arb davlatlarining eksport nazorati va texnologik ustunligiga qarshi muvozanatni yuzaga keltirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+    "https://finance.yahoo.com/technology/ai/articles/g20-summit-china-calls-deeper-105300073.html",
+    "https://www.yahoo.com/news/politics/articles/georgia-ratifies-chinese-led-ai-073615283.html"
+   ],
+   "videos": []
   }
  ]
 }
