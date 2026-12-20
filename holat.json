@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://nuz.uz/2026/12/10/v-uzbekistane-iskusstvennyj-intellekt-budet-opredelyat-kakie-semi-nuzhdayutsya-v-soczialnoj-pomoshhi/": 1796918515.2167997,
-  "https://daryo.uz/2026/12/10/ozbekistonda-talim-dasturlariga-suniy-intellekt-boyicha-mavzular-kiritilishi-rejalashtirilmoqda/": 1796918515.2167997,
-  "https://www.wired.com/story/flora-ai-ivy-agent/": 1796918515.2167997,
-  "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/": 1796918515.2167997,
   "https://www.i-scoop.eu/ideogram-4-6-dev/": 1796925675.1601858,
   "https://www.msn.com/en-us/money/general/michael-burry-defends-adobe-even-as-he-admits-to-creating-ai-images-with-ease/ar-AA2jhNhC": 1796925675.1601858,
   "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/": 1796925675.1601858,
@@ -446,7 +442,10 @@
   "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": 1797771866.9780715,
   "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": 1797775274.643325,
   "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": 1797775274.643325,
-  "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/": 1797782489.7640579
+  "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/": 1797782489.7640579,
+  "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/": 1797786170.5604599,
+  "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/": 1797786170.5604599,
+  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": 1797786170.5604599
  },
  "fails": 0,
  "sent": [
@@ -1349,6 +1348,21 @@
    "t": 1797782489.7640579,
    "title": "Tech companies are using terms of service to block independent AI tests",
    "soha": "AI"
+  },
+  {
+   "t": 1797786170.5604599,
+   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+   "soha": "AI"
+  },
+  {
+   "t": 1797786170.5604599,
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "soha": "AI"
+  },
+  {
+   "t": 1797786170.5604599,
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1356,52 +1370,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797609736.5728867,
-   "title": "Future Shock Film Festivali AI ijodkorligini o'rganmoqda",
-   "text": "Tel-Aviv Cinematheque'da bo'lib o'tayotgan Future Shock Film Festivali sun'iy intellekt inson ijodkorligi, shaxsiylik va munosabatlarini qanday o'zgartirayotganini muhokama qilmoqda.",
-   "orig_title": "Future Shock Film Festival explores what it means to be human in the age of AI",
-   "link": "https://www.yahoo.com/entertainment/movies/articles/future-shock-film-festival-explores-231252561.html",
-   "source": "yahoo.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "San'at va madaniyat sohasida sun'iy intellekt texnologiyalarining inson shaxsiyati, maxfiyligi va ijodiga ta'siri bo'yicha muhokamalar yanada kuchayishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/8b4e6580621115c7677f1855b2597f46f1a85b7b7833881c27edbf65ff6e0211/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjerusalem_post_articles_818%2F83729819e76a38d330896151e8e5d066.jpg",
-   "domains": [
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/future-shock-film-festival-explores-231252561.html",
-    "https://www.theguardian.com/film/2026/sep/10/naza-review-israel-gaza",
-    "https://www.theguardian.com/film/2026/sep/11/naza-directors-film-israeli-intelligence-rachel-szor-yuval-abraham-"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797609736.5728867,
-   "title": "Buyuk Britaniya parlamenti Anthropic xavfsizlik hisobotini talab qilmoqda",
-   "text": "Buyuk Britaniya parlamenti qo'mitasi Anthropic kompaniyasidan METR'ning yashirin xavfsizlik hisobotini taqdim etishni talab qilib, bosimni oshirmoqda.",
-   "orig_title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-   "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt kompaniyalari ustidan parlament nazorati kuchayishi va texnologik xavfsizlik hamda tijorat sirlarini saqlash borasidagi qoidalar qattiqlashishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-    "https://www.yahoo.com/news/politics/articles/anthropic-refuses-uk-parliament-demand-052710325.html",
-    "https://www.yahoo.com/news/politics/articles/anthropic-refuses-share-full-ai-194603974.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797613620.5583627,
    "title": "Japanese AI-Native Original Universe Tomorrow Factory Launches on YouTube",
@@ -3035,6 +3003,94 @@
     "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797786170.5604599,
+   "title": "Kreditorlar OpenAI uchun besh yillik kredit berishni cheklamoqda",
+   "text": "Kreditorlar OpenAI kompaniyasiga besh yillik o‘rniga uch yillik qarz taklif qilmoqda. Kompaniya 2026-yilda qariyb 85 milliard dollar sarflashi kutilmoqda va u obligatsiyalar bozoriga chiqa olmagan.",
+   "orig_title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+   "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kredit shartlarining qattiqlashuvi va daromadlarga nisbatan xarajatlarning oshishi kompaniyalarning sun'iy intellekt infratuzilmasiga investitsiyalarini sekinlashtirishi hamda keyingi moliyalashtirish xarajatlarini oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+    "https://finance.yahoo.com/markets/stocks/articles/coreweave-slips-3-cheaper-4-203011726.html",
+    "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-sinks-14-week-130001656.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797786170.5604599,
+   "title": "Satya Nadella: Sun’iy intellekt kiberhujumchilarga ko‘proq ustunlik bermoqda",
+   "text": "Microsoft rahbari Satya Nadella sun’iy intellekt laboratoriyalarini kiberxavfsizlik himoyasini kuchaytirishga va mutaxassislarga yangi modellarni erta taqdim etishga chaqirdi.",
+   "orig_title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Tom Wheeler",
+     "lavozim": "Federal Aloqa Komissiyasining sobiq rahbari va Brookings tadqiqotchisi",
+     "fikr": "Kompaniyalar o'zlarini o'zlari samarali tartibga sola olmaydi, chunki sanoat nazorati bo'yicha so'nggi takliflar juda mavhum bo'lib, bo'sh idishni eslatadi.",
+     "url": "https://www.cnbc.com/2026/09/15/trump-opposition-to-ai-rules-undercuts-industrys-calls-for-a-slowdown.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt sohasida xavfsizlik va mudofaa choralariga yetarlicha e'tibor berilmasligi kiberhujumlarning keskin ko'payishiga hamda kompaniyalar uchun xavfsizlik xarajatlarining oshishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+    "https://www.cnbc.com/2026/09/15/trump-opposition-to-ai-rules-undercuts-industrys-calls-for-a-slowdown.html",
+    "https://www.businessinsider.com/leaked-microsoft-organizational-chart-shows-top-16-execs-under-nadella-2025-11"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797786170.5604599,
+   "title": "a16z hamkori Martin Casado sun’iy intellekt asosida o‘z dunyosini yaratmoqda",
+   "text": "a16z venchur fondi hamkori Martin Casado Westworld uslubidagi doimiy virtual dunyo qurmoqda va o‘z uyini boshqarishni Grokbot AI tizimiga topshirdi.",
+   "orig_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Startaplarning 'vibe coding' va gorizontal sun'iy intellekt vositalariga xarajatlarini oshirishi dasturiy ta'minot yaratish jarayonini soddalashtirib, uni muhandis bo'lmagan xodimlar uchun ham ommalashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "https://www.businessinsider.com/a16z-startup-bank-mercury-data-spend-vibe-coding-tools-2025-10",
+    "https://finance.yahoo.com/technology/ai/articles/a16z-sees-ai-agents-hiring-155000506.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/martin_casado/status/2126750247309426780",
+     "X"
+    ],
+    [
+     "https://x.com/martin_casado/status/2132271882594635948",
+     "X"
+    ]
+   ]
   }
  ]
 }
