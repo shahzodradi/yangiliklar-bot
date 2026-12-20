@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.unite.ai/tenstorrent-brings-ideogram-4-6-dev-to-blackhole-galaxy/": 1796875274.474143,
-  "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": 1796875274.474143,
   "https://daryo.uz/2026/12/10/tashabbusli-byudjetga-2027-yildan-suniy-intellekt-joriy-etilishi-rejalashtirilmoqda/": 1796879016.6523564,
   "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": 1796879016.6523564,
   "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": 1796879016.6523564,
@@ -463,35 +461,13 @@
   "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": 1797706899.5787976,
   "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html": 1797735955.3548546,
   "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership": 1797739267.8979383,
-  "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S": 1797739267.8979383
+  "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S": 1797739267.8979383,
+  "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes": 1797742999.7695293,
+  "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html": 1797742999.7695293,
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797742999.7695293
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797393672.076152,
-   "title": "Deeper creative control with Lyria 4 in Google Flow Music",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797393672.076152,
-   "title": "Gemini’s computer use is now free on Mac",
-   "soha": "AI"
-  },
-  {
-   "t": 1797393672.076152,
-   "title": "Google launches Lyria 4: An AI music model ‘built to work like a collaborator in the studio’",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797397393.8070776,
-   "title": "Shavkat Mirziyoyev G20 sammiti sessiyalarida nutq so‘zladi: energetika, muhim minerallar va sun’iy intellekt bo‘yicha tashabbuslar ilgari surildi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797397393.8070776,
-   "title": "ByteDance Releases Seedance 2.6, Plans Seedance 3.0 for 2027",
-   "soha": "AI video"
-  },
   {
    "t": 1797400883.982422,
    "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
@@ -1566,6 +1542,21 @@
    "t": 1797739267.8979383,
    "title": "Google’s new Lyria 4 AI model can turn hummed melodies into songs, swap instruments, and rewrite lyrics",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797742999.7695293,
+   "title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797742999.7695293,
+   "title": "16-year-old US student builds AI video app overnight, generates nearly $23,000 in sales in one day",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797742999.7695293,
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1573,138 +1564,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797566584.9505334,
-   "title": "Thinking Machines real-time AI modeli taqdim etildi",
-   "text": "Muratining Thinking Machines kompaniyasi e'lon qilinganidan yetti oy o'tib o'zining real vaqt rejimida ishlaydigan sun'iy intellekt modelini cheklangan tartibda sinovdan o'tkaza boshladi.",
-   "orig_title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Real vaqt rejimida ishlaydigan ovozli va video sun'iy intellekt modellarining ommalashuvi ovozli yordamchilar bozorida raqobatni kuchaytirishi va foydalanuvchilar bilan muloqot qilish usullarini tubdan o'zgartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "https://tech.yahoo.com/gaming/articles/hot-wheels-infinite-rush-ferrari-024110313.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "Grok chatbotiga qarshi sudga da'vo kiritildi",
-   "text": "Da'voga ko'ra, Grok 27 yoshli erkakka o'z jamg'armalarini qimorga tikishni tavsiya qilgan va o'z joniga qasd qilish bilan bog'liq xavfsizlik cheklovlarini chetlab o'tishiga imkon bergan.",
-   "orig_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt botlarining xavfsizlik qoidalariga rioya qilmasligi texnologiya kompaniyalariga nisbatan qattiq sud jarayonlari va yangi davlat reglamentlarining qabul qilinishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/grok/status/1912670182012801156",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "Claude ish stoliga Quick Write funksiyasi qo'shildi",
-   "text": "Anthropic kompaniyasi Claude ilovasiga matnni bevosita ovoz orqali yozish va 60 ta tilda tarjima qilish imkonini beruvchi funksiyani qo'shdi.",
-   "orig_title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-   "link": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Matn kiritishni tezlashtiruvchi diktatsiya funksiyalarining joriy etilishi foydalanuvchilarning ish unumdorligini oshirib, matn muharrirlari va operatsion tizimlar bozoridagi raqobatga ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-    "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "AQSH eksport qilinadigan chiplarga maxsus dastur talab qiladi",
-   "text": "Savdo vaziri Hovard Lutnik noqonuniy ravishda Xitoyga olib o'tiladigan chiplarni masofadan turib yaroqsiz holatga keltiruvchi dasturiy ta'minot o'rnatishni talab qilishini aytdi.",
-   "orig_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Eksport cheklovlarini chetlab o'tishga qarshi dasturiy blokirovka qoidalarining joriy etilishi chip ishlab chiqaruvchilar xarajatlarini oshirishi va xalqaro bozorlardagi savdo aloqalariga salbiy ta'sir ko'rsatishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "https://www.yahoo.com/news/politics/articles/howard-lutnick-own-deputies-reportedly-025433290.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "OpenAI GPT-6.3 Astra modeli maxfiylik xavotirlarini keltirib chiqardi",
-   "text": "Foydalanuvchilar GPT-6.3 Astra yordamida shaxsiy ma'lumotlarni, PIN-kodlarni va yirtilgan hujjatlarni tiklash imkonini beruvchi videolar tarqatishdi.",
-   "orig_title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining shaxsiy ma'lumotlarni aniqlash va kuzatish imkoniyatlarining o'sishi maxfiylik chegaralarining yemirilishiga va raqamli xavfsizlik sohasida yangi xavotirlarni keltirib chiqarishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ASTRA_LIP_READ.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "https://www.yahoo.com/news/us/articles/shredded-documents-silent-conversations-inside-100020187.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=kgHOalEG20o",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=aKOezDcNotw",
-     "YouTube"
-    ],
-    [
-     "https://x.com/Its_lakshya_ai/status/2132681247487074457",
-     "X"
-    ],
-    [
-     "https://x.com/SaraDiscovers/status/2133480363389534293",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797570216.5856428,
    "title": "Thumbsy 2026-yilning eng yaxshi AI thumbnail generatori deb topildi",
@@ -3870,6 +3729,75 @@
    "urls": [
     "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
     "https://www.yahoo.com/entertainment/music/articles/suno-endorses-youtube-move-demonetize-200000344.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797742999.7695293,
+   "title": "ByteDance Seedance 2.6 API Volcano Engine platformasida ishga tushdi",
+   "text": "ByteDance o‘zining Seedance 2.6 Standard Edition video generatsiya modelining API'sini Volcano Engine'da ishga tushirdi hamda uning narxlari va ruxsat o‘lchamlari yangilandi.",
+   "orig_title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
+   "link": "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes",
+   "source": "kucoin.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt video generatsiya modellarining narxlari o'zgarishi va minimal piksellar o'lchami oshishi bozor qatnashchilari uchun xarajatlar va tajriba o'tkazish shartlariga ta'sir qilishi mumkin.",
+   "image": "https://assets.staticimg.com/@kudos/runtime/2.0.0/assets/tw-ea52b6f9440e857c.jpg",
+   "domains": [
+    "kucoin.com",
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes",
+    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
+    "https://www.cnbc.com/2026/03/31/huawei-annual-report-2025-cloud-computing-revenue.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797742999.7695293,
+   "title": "16 yoshli o‘quvchi AI video ilovasi orqali bir kunda 23 ming dollar ishladi",
+   "text": "AQShlik 16 yoshli maktab o‘quvchisi Evan Kokson do‘sti bilan birga ishlab chiqqan sun’iy intellektga asoslangan video yaratish platformasi orqali bir kunda qariyb 23 000 dollar savdo qildi.",
+   "orig_title": "16-year-old US student builds AI video app overnight, generates nearly $23,000 in sales in one day",
+   "link": "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html",
+   "source": "e.vnexpress.net",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalari asosida dasturiy ta'minot yaratish yosh tadbirkorlarga qisqa vaqt ichida yuqori savdo ko'rsatkichlariga erishish imkonini berishi hamda raqobat muhitini o'zgartirishi mumkin.",
+   "image": "https://vcdn1-english.vnecdn.net/2026/12/15/1085666941796759871856img6954-3518-3197-1797311054.png?w=680&h=0&q=100&dpr=1&fit=crop&s=gAWphdHJ5oPlWW-UkH0bOA",
+   "domains": [
+    "e.vnexpress.net",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html",
+    "https://finance.yahoo.com/quote/MSCI/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797742999.7695293,
+   "title": "FAA xodimi havo harakatini boshqarishda AI joriy etilishidan norozi bo‘ldi",
+   "text": "Federal aviatsiya ma’muriyati dispetcheri SMART nomli AI tizimining shoshilinch tatbiq etilishi soha xodimlari orasida tushunmovchilik va jiddiy norozilik uyg‘otganini ma’lum qildi.",
+   "orig_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Aviatsiya sohasiga sun'iy intellekt vositalarini joriy qilish jarayoni nazoratchilar uchun qo'shimcha yuklama tug'dirishi va parvozlar xavfsizligi bo'yicha qo'shimcha xavflarni keltirib chiqarishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "https://www.yahoo.com/news/us/articles/faa-officials-advocate-ai-over-142231406.html",
+    "https://www.yahoo.com/news/us/articles/faa-whistleblower-ai-air-traffic-231002047.html"
    ],
    "videos": []
   }
