@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/": 1797004941.144997,
-  "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/": 1797004941.144997,
   "https://biz.heraldcorp.com/article/10966418": 1797008657.3799932,
   "https://www.msn.com/en-xl/entertainment/general/5060-generation-jumps-into-ai-drama-and-music-creation/ar-AA2iLaCU": 1797008657.3799932,
   "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": 1797008657.3799932,
@@ -418,38 +416,8 @@
   "https://openai.com/index/gpt-ada-physics": 1797865391.2442465,
   "https://openai.com/index/voyager": 1797865391.2442465
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
-  {
-   "t": 1797520132.9048233,
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "soha": "AI"
-  },
-  {
-   "t": 1797520132.9048233,
-   "title": "These 10 charts show what changed in AI in 2026",
-   "soha": "AI"
-  },
-  {
-   "t": 1797520132.9048233,
-   "title": "Chinese AI video models roll out flurry of new releases; expert credit R&D, application strengths",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797523337.9744146,
-   "title": "Dobogó Launches AI Drama Contest with $30,000 in Prizes, Open to Previously Published Series",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797523337.9744146,
-   "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-   "soha": "AI"
-  },
-  {
-   "t": 1797523337.9744146,
-   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-   "soha": "AI"
-  },
   {
    "t": 1797527048.3901496,
    "title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
@@ -1261,132 +1229,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797692601.5787337,
-   "title": "Dubayda 1 million dollarlik AI film tanlovi finalistlari e’lon qilindi",
-   "text": "Dubay 1 million dollarlik AI filmlar tanlovining eng yaxshi 10 ta finalistini e’lon qildi. Mazkur nufuzli tanlovga 138 ta davlatdan 8 000 dan ortiq ijodiy ish kelib tushgan.",
-   "orig_title": "$1 million up for grabs as Dubai unveils top 10 AI-generated films",
-   "link": "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films",
-   "source": "samaa.tv",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Katta mukofot jamg'armasiga ega tanlovlar sun'iy intellekt yordamida kino yaratish texnologiyalarini rivojlantirib, an'anaviy kino sanoatida kontent ishlab chiqarish xarajatlarini kamaytirishi mumkin.",
-   "image": "https://images.samaa.tv/images/dubaifilmAI.jpg",
-   "domains": [
-    "samaa.tv",
-    "ca.news.yahoo.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films",
-    "https://ca.news.yahoo.com/review-look-events-may-2026-082002094.html",
-    "https://sports.yahoo.com/college-football/articles/shannon-dawson-named-2026-broyles-193519084.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797692601.5787337,
-   "title": "Anthropic AI kod xavfsizligini tekshiruvchi Rattle tilini yaratdi",
-   "text": "Anthropic kompaniyasi Rust asosida yaratilgan yangi Rattle dasturlash tilini taqdim etdi. U kelajakda sun’iy intellekt yozgan kodlarning to‘g‘riligi va xavfsizligini mashina kodigacha tekshirish uchun mo‘ljallangan.",
-   "orig_title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-   "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Dasturiy ta'minot xavfsizligini matematik darajada tekshirish imkoniyati kelajakda sun'iy intellekt yozgan kodlardagi xatoliklar va xakerlik zaifliklarini keskin kamaytirishiga zamin yaratishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-    "https://www.businessinsider.com/anthropic-levent-alpoe-riemann-hypothesis-page-length-joke-angers-mathematicians-2026-11",
-    "https://www.businessinsider.com/markets/stocks/ant-stock"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797696073.5206063,
-   "title": "Toshkentda svetoforlar sun’iy intellekt orqali tirbandlikni boshqaradi",
-   "text": "Toshkentda sun’iy intellekt boshqaradigan yangi svetoforlar sinov tariqasida foydalanishga topshirildi.",
-   "orig_title": "Toshkentda svetoforlar endi sun’iy intellekt orqali tirbandlikni boshqaradi",
-   "link": "https://zamin.uz/uz/ozbekiston/230235-toshkentda-svetoforlar-endi-suniy-intellekt-orqali-tirbandlikni-boshqaradi.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun’iy intellektga asoslangan yo‘nalish va tirbandlikni boshqarish tizimlari kelgusida shahar transportida harakat vaqtini sezilarli qisqartirishi hamda haydovchilar uchun muqobil yo‘llarni topishni yanada osonlashtirishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/4fe31c16bb_15.webp",
-   "domains": [
-    "zamin.uz",
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/ozbekiston/230235-toshkentda-svetoforlar-endi-suniy-intellekt-orqali-tirbandlikni-boshqaradi.html",
-    "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "https://tech.yahoo.com/ai/gemini/articles/google-maps-uses-ai-forecast-211500289.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797696073.5206063,
-   "title": "ChatGPT mushuklar tilini tushunishi haqidagi tajriba muhokamalarga sabab bo‘ldi",
-   "text": "Sun’iy intellekt texnologiyalari yordamida foydalanuvchilar uy hayvonlarining tovushlarini tahlil qilishga harakat qilmoqda.",
-   "orig_title": "ChatGPT mushuklarning \"tili\"ni ham tushunadimi? Noodatiy tajriba internetda muhokamalarga sabab bo‘ldi",
-   "link": "https://zamin.uz/uz/texnologiya/230238-chatgpt-mushuklarning-tilini-ham-tushunadimi-noodatiy-tajriba-internetda-muhokamalarga-sabab-boldi.html",
-   "source": "zamin.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Pascale Fung",
-     "lavozim": "Sun’iy intellekt tadqiqot markazi direktori",
-     "fikr": "Chatbotlar ingliz tilidan boshqa tillarda yomonroq ishlaydi va bu global savdodagi mavjud tengsizlik hamda biasni kuchaytirishi mumkin.",
-     "url": "https://www.wired.com/story/chatgpt-non-english-languages-ai-revolution/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Uy hayvonlarining tovushlarini sun’iy intellekt orqali tushunishga urinishlar kelgusida uy hayvonlari egalari uchun yangi qiziqarli ilovalar va xizmatlar paydo bo‘lishiga olib kelishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/3dc6e40f7a_2026-12-19t173452-761.webp",
-   "domains": [
-    "zamin.uz",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/texnologiya/230238-chatgpt-mushuklarning-tilini-ham-tushunadimi-noodatiy-tajriba-internetda-muhokamalarga-sabab-boldi.html",
-    "https://www.businessinsider.com/ai-chatgpt-not-smart-dogs-cats-yet-yan-lecun-meta-2023-6",
-    "https://www.wired.com/story/chatgpt-non-english-languages-ai-revolution/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797696073.5206063,
-   "title": "Yil yakunlari: sun’iy intellekt agentlari va modellarning rivojlanishi",
-   "text": "Mutaxassislar o‘tgan yilda sun’iy intellekt modellarining chat-botlardan avtonom agentlarga o‘tgani va imkoniyatlari kengayganini muhokama qilmoqda.",
-   "orig_title": "The year AI got better, and the backlash got worse",
-   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun’iy intellekt agentlarining ommalashuvi chakana savdo bozorida raqobatni keskinlashtirib, yirik kompaniyalarni o‘z strategiyalarini o‘zgartirishga majbur qilishi va xaridorlarga qulayliklar yaratishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "https://finance.yahoo.com/technology/ai/articles/ai-shopping-agents-hand-power-190732646.html",
-    "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797699799.4179537,
    "title": "O‘zbekistonda fermalar uchun AI raqamli egizaklar tizimi ishlab chiqildi",
