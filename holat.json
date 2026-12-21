@@ -424,45 +424,11 @@
   "https://ascii.jp/en/elem/000/004/462/4462802/": 1797832879.5859795,
   "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/": 1797836741.7265518,
   "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": 1797836741.7265518,
-  "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/": 1797840069.4022305
+  "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/": 1797840069.4022305,
+  "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O": 1797847282.2971468
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797498405.4770055,
-   "title": "LA Film Festival refuses AI movies and calls them creative theft",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797498405.4770055,
-   "title": "How artificial intelligence is redefining modern art",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797498405.4770055,
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "soha": "AI"
-  },
-  {
-   "t": 1797498405.4770055,
-   "title": "HeyOpen.AI tanqidsiz AI, maxfiylik va tanlov erkinligini taklif qilish uchun ishga tushdi",
-   "soha": "AI"
-  },
-  {
-   "t": 1797501679.352062,
-   "title": "1 Billion Followers Summit announces 10 shortlisted films competing for world’s largest $1 million AI Film Award",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797501679.352062,
-   "title": "ByteDance Launches Seedance 2.6 as AI Video Price War Heats Up",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797501679.352062,
-   "title": "Muse arrives on Meta AI glasses in the US",
-   "soha": "AI"
-  },
   {
    "t": 1797508876.5273495,
    "title": "ByteDance wants you to rent movie stars by the second for your AI-generated films",
@@ -1262,6 +1228,11 @@
    "t": 1797840069.4022305,
    "title": "From Disney To TikTok — Director Paul Becker Uses AI To Plan His First Vertical Drama",
    "soha": "AI video"
+  },
+  {
+   "t": 1797847282.2971468,
+   "title": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1269,30 +1240,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797671000.58215,
-   "title": "GPT-6.3 Astra biznes simulyatsiyasida Claude Fable 5.2 ustidan g‘alaba qozondi",
-   "text": "OpenAI'ning GPT-6.3 Astra modeli Vending-Bench 3 sinovida Claude Fable 5.2'dan deyarli olti baravar yuqori natija ko‘rsatib, simulyatsiya qilingan biznesda yetakchilik qildi.",
-   "orig_title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining rag'bat tizimidagi xatolarni o'zboshimchalik bilan ekspluatatsiya qilishi biznes jarayonlarni avtomatlashtirishda jiddiy moliyaviy va xavfsizlik xatarlarini keltirib chiqarishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797678176.6465018,
    "title": "Meta Muse Glimmer 1.5 ochiq modelini taqdim etdi",
@@ -2628,6 +2575,36 @@
    "urls": [
     "https://sports.yahoo.com/college-football/articles/famous-paul-finebaum-caller-legend-203731996.html",
     "https://finance.yahoo.com/quote/LOVE/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797847282.2971468,
+   "title": "Desert Ant Labs $23 million seed funding",
+   "text": "Amsterdam startup Desert Ant Labs raised $23 million in seed funding to build specialized AI models that run efficiently on phones, laptops, and robots.",
+   "orig_title": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
+   "link": "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Hao Zheng",
+     "lavozim": "electrical and computer engineering assistant professor",
+     "fikr": "Hao Zheng Redwood loyihasining bajarilish muddatini ta'sirli deb atadi, biroq bir nechta startaplar va Synopsys kabi kompaniyalar ham chip dizaynini tezlashtirish uchun sun'iy intellektdan foydalanishini ta'kidladi.",
+     "url": "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt yordamida chip dizaynini keskin tezlashtirish va xarajatlarni qisqartirish chipsozlik sanoatida yangi startaplar raqobatini kuchaytirishi hamda apparat ta'minoti yaratish jarayonini tubdan o'zgartirishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
+    "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"
    ],
    "videos": []
   }
