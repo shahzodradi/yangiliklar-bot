@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/": 1796972522.0235684,
-  "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": 1796972522.0235684,
-  "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": 1796972522.0235684,
-  "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/": 1796972522.0235684,
   "https://searchengineland.com/google-ads-asset-studio-now-supports-human-faces-in-ai-generated-videos-504156": 1796979750.7849247,
   "https://www.newsbytesapp.com/news/science/openai-s-gpt-6-2-astra-turns-raw-microscope-data-into-3d-protein-maps/story": 1796979750.7849247,
   "https://www.analyticsinsight.net/startups/weekly-funding-roundup-ai-startups-raise-us118b-exa-leads-with-us500m-capital": 1796979750.7849247,
@@ -431,50 +427,12 @@
   "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": 1797825680.6777349,
   "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": 1797825680.6777349,
   "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta": 1797832879.5859795,
-  "https://ascii.jp/en/elem/000/004/462/4462802/": 1797832879.5859795
+  "https://ascii.jp/en/elem/000/004/462/4462802/": 1797832879.5859795,
+  "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/": 1797836741.7265518,
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": 1797836741.7265518
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797487292.5877469,
-   "title": "Meta launches Muse Image 2 and Video 2 AI models: 30-second videos to improved realism, check all enhancements",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-   "soha": "AI"
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-   "soha": "AI"
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "soha": "AI"
-  },
-  {
-   "t": 1797487292.5877469,
-   "title": "AI isn't killing US jobs yet, Anthropic says",
-   "soha": "AI"
-  },
-  {
-   "t": 1797490946.873173,
-   "title": "How artificial intelligence is redefining modern art",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797490946.873173,
-   "title": "Uzbekistan and Meta discuss adapting Llama for Uzbek language and launching joint startup program",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797498405.4770055,
    "title": "LA Film Festival refuses AI movies and calls them creative theft",
@@ -1294,6 +1252,16 @@
    "t": 1797832879.5859795,
    "title": "AI Tool \"Anime Studio\" Lets You Create Anime From Just a Single Idea",
    "soha": "AI video"
+  },
+  {
+   "t": 1797836741.7265518,
+   "title": "Sun'iy intellekt rasmingizga qarab qachon o'lishingizni aytadi",
+   "soha": "AI"
+  },
+  {
+   "t": 1797836741.7265518,
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1301,52 +1269,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797663754.5611548,
-   "title": "Kling 4.5 Preview taqdim etildi: 45 soniyagacha video va 480p qoralama rejimi",
-   "text": "Kuaishou Kling 4.5 Preview versiyasini chiqardi. U uzluksiz video generatsiyasini 45 soniyagacha uzaytirdi hamda 480p qoralama rejimini qo‘shdi.",
-   "orig_title": "Kling 4.5 Preview Introduces 45-Second AI Video and 480p Draft Mode",
-   "link": "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj",
-   "source": "markets.businessinsider.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Arzon qoralama rejimi va 45 soniyalik uzluksiz generatsiya studiyalar xarajatlarini pasaytirib, AI video bozorida narxlar raqobatini kuchaytirishi mumkin.",
-   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-   "domains": [
-    "markets.businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj",
-    "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html",
-    "https://finance.yahoo.com/technology/ai/articles/kling-ai-launches-kling-4-155100732.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797663754.5611548,
-   "title": "Qirg‘izistonda maktablarga sun’iy intellekt va robototexnika darslarini kiritish taklif qilindi",
-   "text": "Xalq qurultoyida delegat maktab dasturlariga robototexnika, dron yasash va sun’iy intellekt asoslarini o‘qitishni taklif qildi.",
-   "orig_title": "“Balki qirg‘izistonlik Ilon Mask hozir qishloqda qo‘y boqib yurgandir” — Qirg‘izistonda robototexnika va sun’iy intellekt darslarini joriy etish taklif qilindi",
-   "link": "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/",
-   "source": "daryo.uz",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Tashabbus qabul qilinsa, hududlardagi maktablarda zamonaviy texnologik ta’lim kuchayib, malakali yosh muhandislar yetishib chiqishi va migratsiya kamayishi mumkin.",
-   "image": "https://gocdn.daryo.uz/og/2026/12/19/63f752692431708f34286946dd2adece1635a2af2649b9640c28d1cdb80502b5.webp",
-   "domains": [
-    "daryo.uz",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/",
-    "https://www.yahoo.com/news/politics/articles/bipartisan-proposal-could-block-ai-095749839.html",
-    "https://www.yahoo.com/news/us/articles/fairmont-state-help-foster-robotics-033600652.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797671000.58215,
    "title": "GPT-6.3 Astra biznes simulyatsiyasida Claude Fable 5.2 ustidan g‘alaba qozondi",
@@ -2636,6 +2558,54 @@
     "https://ascii.jp/en/elem/000/004/462/4462802/",
     "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "https://finance.yahoo.com/media-advertising/articles/supercent-takes-hit-making-formula-130000669.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797836741.7265518,
+   "title": "Daniya olimlari yuz orqali o‘lim xavfini aniqlovchi AI yaratdi",
+   "text": "Daniya tadqiqotchilari insonning bitta fotosuratini tahlil qilish orqali uning o‘lim xavfini baholaydigan sun’iy intellekt modelini ishlab chiqdi.",
+   "orig_title": "Sun'iy intellekt rasmingizga qarab qachon o'lishingizni aytadi",
+   "link": "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/",
+   "source": "modern.az",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kasalxonalarda xavfli kasalliklarni yillar oldin bashorat qilish tezlashishi va shoshilinch yordam ko‘rsatish samaradorligi oshishi mumkin.",
+   "image": "https://files.modern.az/photo/orginal/2026/12/21/1797830482_6b286aaf2e7646b286aaf2e76517978108636b286aaf2e7626b286aaf2e763.webp",
+   "domains": [
+    "modern.az",
+    "sports.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/",
+    "https://sports.yahoo.com/articles/olympic-mens-hockey-predicting-qualification-003124085.html",
+    "https://www.yahoo.com/news/articles/scientists-develop-groundbreaking-ai-tool-003500349.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797836741.7265518,
+   "title": "Hindistonda AI tufayli munajjimlik ilovalari tanishuv ilovalaridan o‘zib ketdi",
+   "text": "Hindistonda sun’iy intellekt imkoniyatlari kiritilgan astrologiya ilovalari yuklab olinishi bir yilda 100 foizdan oshdi, tanishuv ilovalari esa 15 foizga kamaydi.",
+   "orig_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 4,
+   "experts": [],
+   "effect": "Tanishuv ilovalari foydalanuvchilarni yo‘qotishda davom etishi, sun’iy intellektli munajjimlik platformalariga esa yangi investitsiyalar oqimi kuchayishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "androguider.com",
+    "freepressjournal.in"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "https://www.androguider.com/2026/12/astrology-apps-overtake-dating-apps-in.html",
+    "https://www.freepressjournal.in/tech/astrology-apps-overtake-dating-apps-in-india-for-first-time-as-ai-fuels-growth"
    ],
    "videos": []
   }
