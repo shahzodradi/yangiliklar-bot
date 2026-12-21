@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial": 1796990479.9761872,
   "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/": 1796994272.8398354,
   "https://www.msn.com/en-xl/entertainment/general/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796994272.8398354,
   "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/": 1796994272.8398354,
@@ -418,20 +417,14 @@
   "https://www.analyticsinsight.net/artificial-intelligence/seedance-30-vs-leading-ai-video-models-a-2027-outlook": 1797850996.892716,
   "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/": 1797850996.892716,
   "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": 1797850996.892716,
-  "https://daryo.uz/2026/12/21/gpt-6-3-astra-parollarni-topa-oladi-xiralashtirilgan-matnlarni-oqiydi-va-nima-yozayotganingizni-korib-turadi-bunday-suniy-intellektni-aldash-mumkinmi-undan-qanday-himoyalanish-kerak/": 1797850996.892716
+  "https://daryo.uz/2026/12/21/gpt-6-3-astra-parollarni-topa-oladi-xiralashtirilgan-matnlarni-oqiydi-va-nima-yozayotganingizni-korib-turadi-bunday-suniy-intellektni-aldash-mumkinmi-undan-qanday-himoyalanish-kerak/": 1797850996.892716,
+  "https://www.dubaieye1038.com/news/entertainment/1-billion-followers-summit-unveils-shortlist-for-1-million-ai-film-award/": 1797854481.1819322,
+  "https://www.msn.com/en-us/entertainment/general/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO": 1797854481.1819322,
+  "https://www.analyticsinsight.net/artificial-intelligence/inside-metas-muse-video-2-how-joint-audio-visual-synthesis-and-20-asset-multimodal-conditioning-redefine-ai-video-generation": 1797854481.1819322,
+  "https://www.etnet.com.hk/www/eng/warrants/realtime/quote_news.php?code=65347": 1797854481.1819322
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797508876.5273495,
-   "title": "ByteDance wants you to rent movie stars by the second for your AI-generated films",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797508876.5273495,
-   "title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears",
-   "soha": "AI"
-  },
   {
    "t": 1797512749.7790835,
    "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
@@ -1246,6 +1239,26 @@
    "t": 1797850996.892716,
    "title": "GPT 6.3 Astra parollarni topa oladi, xiralashtirilgan matnlarni o‘qiydi va nima yozayotganingizni ko‘rib turadi. Bunday sun’iy intellektni aldash mumkinmi? Undan qanday ...",
    "soha": "AI"
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "1 Billion Followers Summit unveils shortlist for $1 million AI Film Award",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "Inside Meta’s Muse Video 2: How Joint Audio-Visual Synthesis and 20-Asset Multimodal Conditioning Redefine AI Video Generation",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "Kuaishou | Kling Model Tops Higgsfield Arena Animation Blind Test Ranking, Stock Surges Over 10%, Should Investors Join In?",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1253,47 +1266,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797681680.6297102,
-   "title": "Google Deepmind tadqiqotchisi lavozimidan ketdi va xavf haqida ogohlantirdi",
-   "text": "Google Deepmind interpretatsiya guruhi rahbari Neel Nanda sun’iy intellekt ustidan nazoratni yo‘qotishimiz mumkinligini aytib iste’foga chiqdi.",
-   "orig_title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-   "link": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt sohasidagi xavfsizlik tadqiqotlari texnologiya rivojidan ortda qolishi va sun'iy intellektni nazoratdan chiqib ketish xavfi ortishi mumkin. Bu holat hukumatlarning sohaga aralashuvi va sun'iy intellekt laboratoriyalariga qattiqroq cheklovlar qo'yilishiga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "theguardian.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-    "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-    "https://www.businessinsider.com/deepmind-ceo-demis-hassabis-predicts-ai-singularity-google-io-2026-5"
-   ],
-   "videos": [
-    [
-     "https://x.com/NeelNanda5/status/2134011578966216936",
-     "X"
-    ],
-    [
-     "https://x.com/saprmarks/status/2133660330526228907",
-     "X"
-    ],
-    [
-     "https://x.com/NeelNanda5/status/2134011590790008958",
-     "X"
-    ],
-    [
-     "https://x.com/NeelNanda5/status/2134011602773201112",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797685525.9295032,
    "title": "Aktrisa Karmen Lebbos ishtirokida to‘liq AI bilan yaratilgan Memory 639 filmi chiqdi",
@@ -2708,6 +2680,104 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "1 Billion Followers Summit AI Film Award finalchilari e'lon qilindi",
+   "text": "1 Billion Followers Summit 1 million dollarlik mukofot jamg'armasiga ega 2-AI Film Award tanlovi uchun saralangan 10 ta qisqa filmni e'lon qildi.",
+   "orig_title": "1 Billion Followers Summit unveils shortlist for $1 million AI Film Award",
+   "link": "https://www.dubaieye1038.com/news/entertainment/1-billion-followers-summit-unveils-shortlist-for-1-million-ai-film-award/",
+   "source": "dubaieye1038.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan film mukofotlari kontent industriyasida yangi iste'dodlarni kashf etishga hamda global auditoriyaga chiqish uchun imkoniyatlarni kengaytirishga xizmat qilishi mumkin.",
+   "image": "https://mmo.aiircdn.com/265/5ecc135fa11fc.jpg",
+   "domains": [
+    "dubaieye1038.com",
+    "forbes.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.dubaieye1038.com/news/entertainment/1-billion-followers-summit-unveils-shortlist-for-1-million-ai-film-award/",
+    "https://www.forbes.com/connect/event/2026-forbes-power-womens-summit/",
+    "https://finance.yahoo.com/technology/ai/articles/cognition-ai-hits-1-billion-155008652.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/1billionsummit/status/2133472753969987992",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "Ohio State Fair plakatlar tanlovida sun'iy intellekt taqiqlandi",
+   "text": "O'tgan safar AI yutib chiqqan tanqidiy holatlardan so'ng, Ohio State Fair o'zining plakatlar tanlovida sun'iy intellektdan foydalanishni taqiqladi.",
+   "orig_title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
+   "link": "https://www.msn.com/en-us/entertainment/general/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kelgusidagi tanlovlarda sun'iy intellektga qarshi cheklovlarning o'rnatilishi an'anaviy rassomlar va ijodkorlar uchun adolatli raqobat muhitini shakllantirishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/portfolios/",
+    "https://www.yahoo.com/news/us/articles/ai-poster-causes-controversy-ohio-212225281.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "Meta Muse Video 2 va Muse Image 2 modellarini taqdim etdi",
+   "text": "Meta audio va video sintezini birlashtirgan hamda multimodal imkoniyatlarga ega yangi Muse Video 2 modelini chiqarishdi.",
+   "orig_title": "Inside Meta’s Muse Video 2: How Joint Audio-Visual Synthesis and 20-Asset Multimodal Conditioning Redefine AI Video Generation",
+   "link": "https://www.analyticsinsight.net/artificial-intelligence/inside-metas-muse-video-2-how-joint-audio-visual-synthesis-and-20-asset-multimodal-conditioning-redefine-ai-video-generation",
+   "source": "analyticsinsight.net",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Ochiq kodli sun'iy intellekt modellarining taqdim etilishi Xitoy kompaniyalari bilan raqobatni kuchaytirishi va shaxsiy qurilmalarda AI xarajatlarini kamaytirishi mumkin.",
+   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-21%2Fxyhr7q0v%2FInside-Meta%E2%80%99s-Muse-Video-2-How-Joint-Audio-Visual-Synthesis-and-20-Asset-Multimodal-Conditioning-Redefine-AI-Video-Generation-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "domains": [
+    "analyticsinsight.net",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.analyticsinsight.net/artificial-intelligence/inside-metas-muse-video-2-how-joint-audio-visual-synthesis-and-20-asset-multimodal-conditioning-redefine-ai-video-generation",
+    "https://www.cnbc.com/2026/07/07/meta-ai-muse-image.html",
+    "https://www.cnbc.com/2026/08/10/meta-muse-glimmer-open-weight-ai.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797854481.1819322,
+   "title": "Kling modeli Higgsfield arena reytingida birinchi o'rinni egalladi",
+   "text": "Kuaishou kompaniyasining Kling modeli Higgsfield animatsiya testlarida yetakchilikni qo'lga kiritdi va kompaniya aksiyalari o'sdi.",
+   "orig_title": "Kuaishou | Kling Model Tops Higgsfield Arena Animation Blind Test Ranking, Stock Surges Over 10%, Should Investors Join In?",
+   "link": "https://www.etnet.com.hk/www/eng/warrants/realtime/quote_news.php?code=65347",
+   "source": "etnet.com.hk",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Professional video va rasm ishlab chiqarish vositalarining rivojlanishi reklama va moda sohasidagi brendlarga kontent yaratish jarayonini sezilarli darajada o'zgartirishi mumkin.",
+   "image": null,
+   "domains": [
+    "etnet.com.hk",
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.etnet.com.hk/www/eng/warrants/realtime/quote_news.php?code=65347",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://finance.yahoo.com/technology/ai/articles/higgsfields-showcases-soul-2-0-140000562.html"
+   ],
+   "videos": []
   }
  ]
 }
