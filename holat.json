@@ -429,7 +429,8 @@
   "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta": 1797832879.5859795,
   "https://ascii.jp/en/elem/000/004/462/4462802/": 1797832879.5859795,
   "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/": 1797836741.7265518,
-  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": 1797836741.7265518
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": 1797836741.7265518,
+  "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/": 1797840069.4022305
  },
  "fails": 0,
  "sent": [
@@ -1262,6 +1263,11 @@
    "t": 1797836741.7265518,
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
    "soha": "AI"
+  },
+  {
+   "t": 1797840069.4022305,
+   "title": "From Disney To TikTok — Director Paul Becker Uses AI To Plan His First Vertical Drama",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -2606,6 +2612,28 @@
     "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "https://www.androguider.com/2026/12/astrology-apps-overtake-dating-apps-in.html",
     "https://www.freepressjournal.in/tech/astrology-apps-overtake-dating-apps-in-india-for-first-time-as-ai-fuels-growth"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797840069.4022305,
+   "title": "Paul Becker Disney va TikTok uchun AI yordamida vertikal drama yaratdi",
+   "text": "Rejissyor Paul Becker 81 qismli \"To Die For Love\" musiqiy drama loyihasini tayyorlash uchun sun'iy intellekt yordamida maxsus yordamchi qurdi.",
+   "orig_title": "From Disney To TikTok — Director Paul Becker Uses AI To Plan His First Vertical Drama",
+   "link": "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/",
+   "source": "forbes.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining kinomatografiya va vertikal drama formatiga kirib kelishi ijodiy jarayonlarni tezlashtirishi va ishlab chiqarish xarajatlarini qisqartirishi mumkin.",
+   "image": null,
+   "domains": [
+    "sports.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://sports.yahoo.com/college-football/articles/famous-paul-finebaum-caller-legend-203731996.html",
+    "https://finance.yahoo.com/quote/LOVE/"
    ],
    "videos": []
   }
