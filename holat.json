@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": 1796965412.022663,
-  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": 1796965412.022663,
-  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 1796965412.022663,
-  "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/": 1796965412.022663,
-  "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/": 1796965412.022663,
-  "https://daryo.uz/en/2026/12/11/uzbekistan-plans-to-integrate-artificial-intelligence-into-educational-curricula/": 1796968870.9894853,
   "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/": 1796972522.0235684,
   "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": 1796972522.0235684,
   "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": 1796972522.0235684,
@@ -435,7 +429,9 @@
   "https://www.asiae.co.kr/en/article/2026122108375428227": 1797822192.472467,
   "https://kathmandupost.com/art-culture/2026/12/21/how-three-retired-indian-men-are-taking-on-ai-and-making-their-way-to-the-oscars": 1797825680.6777349,
   "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": 1797825680.6777349,
-  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": 1797825680.6777349
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": 1797825680.6777349,
+  "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta": 1797832879.5859795,
+  "https://ascii.jp/en/elem/000/004/462/4462802/": 1797832879.5859795
  },
  "fails": 0,
  "sent": [
@@ -1288,6 +1284,16 @@
    "t": 1797825680.6777349,
    "title": "US Senate passes new chip export controls",
    "soha": "AI"
+  },
+  {
+   "t": 1797832879.5859795,
+   "title": "В Узбекистане начали управлять теплицами с помощью искусственного интеллекта",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797832879.5859795,
+   "title": "AI Tool \"Anime Studio\" Lets You Create Anime From Just a Single Idea",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1295,159 +1301,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797656635.2901664,
-   "title": "OpenAI ChatGPT uchun Intelligent UI tizimi tafsilotlarini ma’lum qildi",
-   "text": "OpenAI yangi javob formati, server kompilyatori va mahalliy render vositalaridan foydalangan holda ChatGPT’da Intelligent UI qanday yaratilganini tushuntirdi.",
-   "orig_title": "How we built Intelligent UI in ChatGPT",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Intelligent UI funksiyasining ishga tushishi chatbotlar bilan muloqotni yanada vizual va interaktiv qilib, foydalanuvchilarga matndan tashqari diagramma va vositalardan foydalanish imkonini berishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://openai.com/index/how-we-built-intelligent-ui",
-    "https://www.theverge.com/ai-artificial-intelligence/1007276/openai-chatgpt-intelligent-ui-gpt-6"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "Tibbiy AI startapi Ellipsis Health 70 million dollar investitsiya jalb qildi",
-   "text": "Tibbiyot sohasidagi sun’iy intellekt startapi Ellipsis Health o‘zining Sage AI parvarish boshqaruvchisini kengaytirish uchun 70 million dollar mablag‘ to‘pladi.",
-   "orig_title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-   "link": "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
-   "source": "siliconangle.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sog'liqni saqlash sohasiga sun'iy intellektga asoslangan platformalarning joriy etilishi tibbiy xodimlarning ma'muriy yukini kamaytirib, bemorlarga xizmat ko'rsatish samaradorligini oshirishi mumkin.",
-   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/ellipsishealth.png",
-   "domains": [
-    "siliconangle.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/",
-    "https://finance.yahoo.com/healthcare/articles/flagler-health-raises-50-million-130000163.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "OpenAI agentlar boshqaruvi bo‘yicha inson nazoratini baholash tadqiqotini e’lon qildi",
-   "text": "OpenAI ilmiy tadqiqotlarda Codex agentlari qarorlari ustidan inson nazorati samaradorligini o‘lchash bo‘yicha tajribalarini taqdim etdi.",
-   "orig_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Tadqiqot jarayonlarida sun'iy intellekt agentlarining keng qo'llanilishi va ularning dizayn qarorlarini qabul qilishi kelgusida xavfsizlikni ta'minlash uchun inson nazoratini kuchaytirishni talab etishi ehtimoli bor.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/human-oversight-of-ai-research",
-    "https://finance.yahoo.com/technology/ai/articles/quantiphi-named-openai-select-partner-133300531.html"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1255643107",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1255643088",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "Google agentlar davri va 2026-yilgi ilmiy yutuqlari sarhisobini chiqardi",
-   "text": "Google o‘zining robototexnika, Gemini Neon va Gemma 4 modellarini o‘z ichiga olgan AI sohasidagi asosiy tadqiqot natijalarini e’lon qildi.",
-   "orig_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining rivojlanishi ilmiy tadqiqotlar tezligini oshirib, kundalik ma'muriy vazifalarni bajarishda raqobat muhitini o'zgartirishi mumkin.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
-   "domains": [
-    "blog.google",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=epqzfAi16us",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "a16z hamkori Martin Casado AI kiberxavfsizlik tahdidlari haqida fikr bildirdi",
-   "text": "Andreessen Horowitz yetakchi AI investori Martin Casado sun’iy intellekt xavflari orasida kiberxavfsizlik apokalipsisi uni xavotirga solmasligini aytdi.",
-   "orig_title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 5,
-   "experts": [],
-   "effect": "Kiberxavfsizlik sohasida sun'iy intellekt bilan bog'liq xavflar vaqtinchalik qiyinchiliklarni keltirib chiqarsa-da, himoya mexanizmlarining takomillashuvi tarmoqdagi zaifliklarni bartaraf etishga yordam berishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "https://finance.yahoo.com/technology/ai/articles/world-mechanics-launches-30m-pre-185300909.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/martin_casado/status/2126750247309426780",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797660068.61086,
-   "title": "O‘zbekiston maktablarida sun’iy intellektga asoslangan virtual o‘qituvchilar joriy etiladi",
-   "text": "O‘zbekiston maktablarida sun’iy intellektga asoslangan virtual o‘qituvchilar ish boshlaydi. Ular o‘quvchilarning bilim darajasini tahlil qilib, testlar orqali yordam beradi.",
-   "orig_title": "Maktablarda virtual o‘qituvchilar paydo bo‘ladi: ular o‘quvchilarga qanday yordam beradi?",
-   "link": "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "O‘zbekiston maktablarida sun’iy intellektga asoslangan virtual o‘qituvchilarning joriy etilishi olis va chekka hududlardagi o‘quvchilarning bilim olish sifatini oshirishi hamda ta’limdagi tafovutlarni kamaytirishi mumkin. Shuningdek, bu pedagoglarning yukini yengillashtirib, o‘quvchilarning o‘zlashtirish darajasini individual tahlil qilish imkonini berishi ehtimoli bor.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/1a9f5d37b6_2786a46f-810e-4537-825a-d0df8de92220.webp",
-   "domains": [
-    "zamin.uz",
-    "cnbc.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html",
-    "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-    "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797663754.5611548,
    "title": "Kling 4.5 Preview taqdim etildi: 45 soniyagacha video va 480p qoralama rejimi",
@@ -2735,6 +2588,54 @@
     "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
     "https://www.yahoo.com/news/politics/articles/us-senate-passes-chip-export-014628027.html",
     "https://www.yahoo.com/news/politics/articles/us-senate-passes-export-control-195511093.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797832879.5859795,
+   "title": "O‘zbekistonda issiqxonalar sun’iy intellekt yordamida boshqarila boshlandi",
+   "text": "O‘zbekistonda issiqxonalar va bog‘larni dunyoning istalgan nuqtasidan turib boshqarish imkonini beruvchi texnologiya joriy etildi. Sun’iy intellekt shart-sharoitlarni tahlil qiladi.",
+   "orig_title": "В Узбекистане начали управлять теплицами с помощью искусственного интеллекта",
+   "link": "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta",
+   "source": "24.kg",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt va raqamli egizaklar texnologiyasining qishloq xo'jaligiga joriy etilishi suv, elektr energiyasi va o'g'itlar sarfini sezilarli darajada kamaytirish hamda resurslardan foydalanish samaradorligini oshirish imkonini berishi mumkin. Smart issiqxonalar bozorining o'sishi qishloq xo'jaligida avtomatlashtirilgan boshqaruv va aniq dehqonchilik texnologiyalariga talabni yanada kuchaytirishi ehtimoli bor.",
+   "image": "https://24kgr2.bemint.pro/assets/1781257285734-0345e0d9-57e5-41ea-b7fd-ddd66c0db1c6-teplica-1-mshjpg-optimized.webp",
+   "domains": [
+    "24.kg",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta",
+    "https://finance.yahoo.com/technology/articles/smart-greenhouse-market-size-shares-154700624.html",
+    "https://www.yahoo.com/news/videos/ai-data-center-greenhouse-gas-142526828.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797832879.5859795,
+   "title": "Higgsfield anime yaratish uchun Anime Studio vositasini chiqardi",
+   "text": "Higgsfield video AI xizmati foydalanuvchilarga faqat bitta g‘oya asosida original anime yaratish imkonini beruvchi Anime Studio vositasini taqdim etdi.",
+   "orig_title": "AI Tool \"Anime Studio\" Lets You Create Anime From Just a Single Idea",
+   "link": "https://ascii.jp/en/elem/000/004/462/4462802/",
+   "source": "ascii.jp",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Animatorlar va ijodkorlar uchun mo'ljallangan yangi sun'iy intellekt vositalarining paydo bo'lishi hikoyaga asoslangan animatsion asarlar yaratish jarayonini tezlashtirishi va xarajatlarni qisqartirishi mumkin. Mikro-dramalar va sun'iy intellekt yordamida video yaratish bozorida raqobat yanada kuchayib, foydalanuvchilar va ijodkorlar sonining jadal o'sishiga olib kelishi ehtimoli bor.",
+   "image": "https://ascii.jp/img/2026/12/21/4568389/x/84dbefb04a2b9734.png",
+   "domains": [
+    "ascii.jp",
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://ascii.jp/en/elem/000/004/462/4462802/",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://finance.yahoo.com/media-advertising/articles/supercent-takes-hit-making-formula-130000669.html"
    ],
    "videos": []
   }
