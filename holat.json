@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/news/other/higgsfield-is-nearing-a-15-billion-valuation-its-next-bet-isn-t-just-on-video/ar-AA2jjfnw": 1797001390.4956772,
-  "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/": 1797001390.4956772,
-  "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": 1797001390.4956772,
-  "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/": 1797001390.4956772,
   "https://www.eweek.com/news/openai-fine-tuning-api-december-2026-shutdown/": 1797004941.144997,
   "https://www.usatoday.com/press-release/story/62055/insmelo-introduces-ai-powered-text-to-video-and-image-to-video-generation-capabilities/": 1797004941.144997,
   "https://biz.heraldcorp.com/article/10966418": 1797008657.3799932,
@@ -417,30 +413,13 @@
   "https://www.etnet.com.hk/www/eng/warrants/realtime/quote_news.php?code=65347": 1797854481.1819322,
   "https://www.msn.com/en-us/entertainment/general/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/ar-AA2jZ225": 1797858531.5187826,
   "https://www.adgully.com/post/25324/drunkenn-gurus-films-pushes-ai-led-entertainment-with-kukus-magic-kid-rules-the-world": 1797858531.5187826,
-  "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/": 1797858531.5187826
+  "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/": 1797858531.5187826,
+  "https://www.geeky-gadgets.com/midjourney-v9-live-preview-features/": 1797865391.2442465,
+  "https://openai.com/index/gpt-ada-physics": 1797865391.2442465,
+  "https://openai.com/index/voyager": 1797865391.2442465
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
-  {
-   "t": 1797516582.6950185,
-   "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-   "soha": "AI"
-  },
-  {
-   "t": 1797516582.6950185,
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "soha": "AI"
-  },
-  {
-   "t": 1797516582.6950185,
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "soha": "AI"
-  },
-  {
-   "t": 1797516582.6950185,
-   "title": "Orange Collective has a new playbook for AI-native venture capital",
-   "soha": "AI"
-  },
   {
    "t": 1797520132.9048233,
    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -1260,6 +1239,21 @@
    "t": 1797858531.5187826,
    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
    "soha": "AI"
+  },
+  {
+   "t": 1797865391.2442465,
+   "title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1797865391.2442465,
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "soha": "AI"
+  },
+  {
+   "t": 1797865391.2442465,
+   "title": "Introducing OpenAI Voyager",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1267,107 +1261,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797689032.58694,
-   "title": "Meta kompaniyasi Muse Video 2 AI video generatorini chiqardi",
-   "text": "Meta kompaniyasi matn, rasm, video va audio manbalari asosida kliplar yaratuvchi Muse Video 2 modelini taqdim etdi.",
-   "orig_title": "What Is Muse Video 2? A Guide to Meta’s AI Video Generator and Its Creative Applications",
-   "link": "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/",
-   "source": "pctechmag.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Mark Mahaney",
-     "lavozim": "Evercore boshqaruvchi direktori",
-     "fikr": "U yirik texnologik aksiyalarga, jumladan Metaga optimistik qaraydi, sun’iy intellektga talab kuchli ekanini va 2027-yilda investitsiyalar daromad keltirishini kutmoqda.",
-     "url": "https://malaysia.news.yahoo.com/more-bullish-ve-years-tech-212617951.html",
-     "domain": "malaysia.news.yahoo.com"
-    }
-   ],
-   "effect": "Kichik biznes va mustaqil kontent yaratuvchilari uchun qimmatbaho videotasvir xarajatlari kamayishi, an’anaviy video ishlab chiqarish xizmatlariga talab pasayishi mumkin.",
-   "image": "https://pctechmag.com/wp-content/uploads/2026/12/What-Is-Muse-Video-2-A-Guide-to-Metas-AI-Video-Generator-and-Its-Creative-Applications.jpeg",
-   "domains": [
-    "pctechmag.com",
-    "finance.yahoo.com",
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/",
-    "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html",
-    "https://malaysia.news.yahoo.com/more-bullish-ve-years-tech-212617951.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797689032.58694,
-   "title": "OpenAI va Mistral yangi sun’iy intellekt modellarini taqdim etdi",
-   "text": "Yetakchi AI kompaniyalari yil yakunigacha o‘zlarining OpenAI Skydive va Mistral 5 kabi yangi modellarini namoyish etdi.",
-   "orig_title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
-   "link": "https://www.msn.com/en-us/technology/tech-companies/openai-skydive-mistral-5-and-all-the-other-ai-releases-from-this-week/ar-AA2jUK6Q",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Keng jamoatchilik uchun ilg‘or sun’iy intellekt vositalarining ochilishi dasturlash va ilmiy sohalarda samaradorlikni oshirishi hamda AQSH hukumatining AI ustidan nazoratini yanada kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/small-business/articles/openai-offering-small-businesses-free-190424906.html",
-    "https://www.cnbc.com/2026/07/08/openai-expanding-gpt-5point6-ai-model-release-ending-government-limits.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797689032.58694,
-   "title": "AI musiqa generatorlarining qo‘shiq matnlarini yozish imkoniyatlari tahlil qilindi",
-   "text": "Zamonaviy sun’iy intellekt musiqa generatorlari hip-hop va pop janrlarida ritmga mos keluvchi qo‘shiq matnlarini qanday yaratishi o‘rganildi.",
-   "orig_title": "Write It, Sing It, Stem It: Which AI Music Generator Actually Writes Singable Lyrics in 2026?",
-   "link": "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/",
-   "source": "thesource.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Musiqachilar va kontent yaratuvchilar uchun to‘liq musiqiy treklar va kliplarni tayyorlash xarajatlari hamda vaqti sezilarli darajada qisqarishi, media bozorida mustaqil mualliflar ulushi ortishi mumkin.",
-   "image": "https://thesource.com/wp-content/uploads/2026/12/image-16-600x337.png",
-   "domains": [
-    "thesource.com",
-    "finance.yahoo.com",
-    "markets.businessinsider.com"
-   ],
-   "urls": [
-    "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/",
-    "https://finance.yahoo.com/technology/ai/articles/beatmelo-expands-ai-music-creation-143000158.html",
-    "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797689032.58694,
-   "title": "Professional tasvirlar yaratish uchun 7 ta sun’iy intellekt rasm generatori",
-   "text": "Mutaxassislar uchun fotorealistik tasvirlar va posterlar yaratishda yordam beruvchi eng yaxshi AI rasm generatorlari keltirildi.",
-   "orig_title": "7 Powerful AI Image Generators to Use Instead of Canva in 2027",
-   "link": "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027",
-   "source": "analyticsinsight.net",
-   "soha": "AI rasm",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ixtisoslashgan AI generatorlarining rivojlanishi Canva kabi an’anaviy dizayn platformalariga bo‘lgan ehtiyojni kamaytirishi va raqamli marketingda dizayn yaratish jarayonini tezlashtirishi mumkin.",
-   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-17%2Fqpj84hal%2FBest-Powerful-AI-Tools-to-Create-Images-Without-Canva-in-2027.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "domains": [
-    "analyticsinsight.net",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027",
-    "https://finance.yahoo.com/markets/stocks/articles/apple-amazon-far-best-performing-102502478.html",
-    "https://finance.yahoo.com/technology/ai/articles/dip-2-ai-power-stocks-112002424.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797692601.5787337,
    "title": "Dubayda 1 million dollarlik AI film tanlovi finalistlari e’lon qilindi",
@@ -2763,6 +2656,64 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797865391.2442465,
+   "title": "Midjourney V9 yangi imkoniyatlar bilan tanishtirdi",
+   "text": "Midjourney V9 jonli uslub preveylari va yangi rasm muharririni taqdim etdi. Shuningdek, Select vositasi orqali eski versiya rasmlariga 4K upscaler qo'llash mumkin.",
+   "orig_title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
+   "link": "https://www.geeky-gadgets.com/midjourney-v9-live-preview-features/",
+   "source": "geeky-gadgets.com",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/midjourney-v9-features.jpg",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=H_7TGeUZ7yI",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797865391.2442465,
+   "title": "GPT-Ada fiziklar uchun yechilmagan muammolarni hal qilishda yordam bermoqda",
+   "text": "Fiziklar GPT-Ada tezlashib borayotgan koinotni modellashtirish va Standart modelni real vaqtda simulyatsiya qilishga yaqinlashishda yordam berganini ma'lum qilishdi.",
+   "orig_title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://vimeo.com/1256873648",
+     "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1797865391.2442465,
+   "title": "OpenAI yangi Voyager dasturini taqdim etdi",
+   "text": "OpenAI Voyager kompaniyalar va tadqiqotchilarga sun'iy intellekt imkoniyatlaridagi yangi yutuqlardan foydalanish imkonini beruvchi yangi dastur hisoblanadi.",
+   "orig_title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+   "domains": [],
+   "urls": [],
+   "videos": []
   }
  ]
 }
