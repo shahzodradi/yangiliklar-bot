@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": 1796961670.7601652,
-  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": 1796961670.7601652,
-  "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796961670.7601652,
   "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": 1796965412.022663,
   "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": 1796965412.022663,
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 1796965412.022663,
@@ -435,7 +432,10 @@
   "https://markets.businessinsider.com/news-release/2026/12/16/3422883/0/en/no-camera-no-editing-remipop-launches-ai-video-generator-and-opens-its-first-christmas-challenge-qfo3sd": 1797793790.2412736,
   "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 1797793790.2412736,
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": 1797822192.472467,
-  "https://www.asiae.co.kr/en/article/2026122108375428227": 1797822192.472467
+  "https://www.asiae.co.kr/en/article/2026122108375428227": 1797822192.472467,
+  "https://kathmandupost.com/art-culture/2026/12/21/how-three-retired-indian-men-are-taking-on-ai-and-making-their-way-to-the-oscars": 1797825680.6777349,
+  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": 1797825680.6777349,
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": 1797825680.6777349
  },
  "fails": 0,
  "sent": [
@@ -1318,6 +1318,21 @@
    "t": 1797822192.472467,
    "title": "Polaris Office Partners with Global AI Video Platform Higgsfield...Targets Enterprise Market",
    "soha": "AI video"
+  },
+  {
+   "t": 1797825680.6777349,
+   "title": "How three retired Indian men are taking on AI and making their way to the Oscars",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797825680.6777349,
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "soha": "AI"
+  },
+  {
+   "t": 1797825680.6777349,
+   "title": "US Senate passes new chip export controls",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1325,194 +1340,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797649450.2401886,
-   "title": "ADC 106-mukofoti CapCut AI kino yo'nalishini e'lon qildi",
-   "text": "Art Directors Club va CapCut AI hamkorlikda bu yilgi 106-mukofot doirasida yangi AI kino yaratish yo'nalishini ochdi.",
-   "orig_title": "ADC 106th Annual Awards announces new CapCut AI filmmaking category",
-   "link": "https://www.adgully.com/post/25107/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category",
-   "source": "adgully.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kichik ijodkorlar va mustaqil mualliflarga yirik byudjetlarsiz to‘liq metrajli filmlar yaratish imkoniyati berilishi media bozorida raqobatni kuchaytirishi mumkin.",
-   "image": "https://erp.adgully.com/artical_image/04fee541434ee834a4997b69639529a0.jpeg",
-   "domains": [
-    "adgully.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.adgully.com/post/25107/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category",
-    "https://finance.yahoo.com/news/aruliden-material-company-named-adc-171500621.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=8zwtbTqBQuk",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=c27AwLSrQag",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797649450.2401886,
-   "title": "ByteDance litsenziyalangan AI videolar savdosini oshirmoqda",
-   "text": "ByteDance Seedance generatori yordamida foydalanuvchilarga filmlar va aktyorlar obrazlaridan qonuniy foydalanish imkonini beruvchi litsenziyalash biznesini kengaytirdi.",
-   "orig_title": "ByteDance steps up sales of AI videos licensed for films and actors",
-   "link": "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors",
-   "source": "digitaltoday.co.kr",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Litsenziyalash modellari rivojlanishi tufayli aktyorlar va studiyalar o‘z qiyofalaridan daromad olishi osonlashadi, biroq noqonuniy foydalanish bo‘yicha yirik sud jarayonlari ko‘payishi mumkin.",
-   "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/723749_670847_5934.jpg",
-   "domains": [
-    "digitaltoday.co.kr",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors",
-    "https://www.yahoo.com/entertainment/movies/articles/disney-hits-bytedance-cease-desist-004039698.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797649450.2401886,
-   "title": "FT va DOJ antimonopol tekshiruvlarni kuchaytirmoqda",
-   "text": "Federal savdo komissiyasi va Adliya vazirligi sun'iy intellekt sohasidagi startaplar ustidan tuziladigan yangi turdagi bitimlar bo'yicha siyosat bayonotini e'lon qildi.",
-   "orig_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Big Tech kompaniyalari tomonidan startap mutaxassislari va texnologiyalarini norasmiy xarid qilish amaliyoti sekinlashishi hamda AI bozoridagi bitimlar davlat nazorati ostiga olinishi ehtimoli bor.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "https://tech.yahoo.com/ai/articles/exclusive-ftc-seeking-details-amazon-123310169.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797649450.2401886,
-   "title": "EFF Google qidiruvidagi sun'iy intellektni o'chirishni talab qildi",
-   "text": "Raqamli huquqlar tashkiloti Google va Bing qidiruv natijalaridan AI xulosalarini olib tashlaydigan bepul brauzer kengaytmasini taqdim etdi.",
-   "orig_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "AI xulosalarini o‘chirish vositalarining tarqalishi veb-saytlar trafigini tiklashi, qidiruv tizimlari orasida maxfiylik va nazoratga asoslangan raqobatni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-   "domains": [
-    "techcrunch.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "https://sports.yahoo.com/articles/packers-reportedly-turn-attention-tucker-160017908.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797649450.2401886,
-   "title": "Anthropic va investorlar sun'iy intellekt tezligi borasida bahslashmoqda",
-   "text": "Vol-strit Anthropic uchun trillionlab daromad bashorat qilmoqda, kompaniya va tadqiqotchilar esa sun'iy intellektni rivojlantirish tezligini cheklashni talab qilmoqda.",
-   "orig_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Yirik hisoblash quvvatlariga qilinayotgan ulkan investitsiyalar kompaniya daromadlarini oshirishi mumkin, ammo qat’iy davlat cheklovlari va sud da’volari AI modellarini chiqarish muddatlarini kechiktirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "https://finance.yahoo.com/technology/ai/articles/self-improving-ai-investment-risk-002802603.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797649450.2401886,
-   "title": "Microsoft xavfsizlik muddatini 2027 yilgacha o'zgartirdi",
-   "text": "Microsoft sun'iy intellekt xavf-xatarlari tufayli muhim mahsulotlarni kvantga chidamli shifrlashga o'tkazish muddatini 2027 yil oxirigacha ko'chirdi.",
-   "orig_title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kiberxavfsizlik tahdidlari tufayli IT tashkilotlari o‘z shifrlash protokollarini zudlik bilan yangilashga majbur bo‘ladi, bu esa infratuzilma xarajatlarining keskin oshishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-    "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797652869.507263,
-   "title": "Sea va OpenAI Malayziyada Codex xakatonini o‘tkazdi",
-   "text": "Malayziyada bo‘lib o‘tgan xakatonda 147 nafar dasturchi, talaba va startap asoschilari sun’iy intellekt prototiplarini yaratishdi.",
-   "orig_title": "Sea and OpenAI Bring Codex Hackathon to Malaysia With 40 Teams Building AI Prototypes",
-   "link": "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/",
-   "source": "techent.tv",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Mintaqada sun'iy intellekt texnologiyalarining qo'llanilishi kengayib, mahalliy dasturchilar va tadbirkorlar uchun yangi yechimlar yaratish imkoniyati oshishi mumkin.",
-   "image": null,
-   "domains": [
-    "techent.tv",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/",
-    "https://finance.yahoo.com/quote/SE/chart/",
-    "https://finance.yahoo.com/quote/%5EKLSE/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797652869.507263,
-   "title": "OpenAI ChatGPT’ga jonli video suhbat funksiyasini qo‘shdi",
-   "text": "Foydalanuvchilar o‘z telefoni kamerasi orqali atrofdagi muhitni ChatGPT’ga ko‘rsatib, ko‘rgan narsalari asosida javob olishlari mumkin.",
-   "orig_title": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source": "TechCrunch AI",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Raqobat kuchayib, foydalanuvchilar o'z qurilmalari ekranini ulashish va real vaqt rejimida video orqali ovozli yordamchidan foydalanish imkoniyatiga ega bo'lishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
-   ],
-   "videos": []
-  },
   {
    "t": 1797656635.2901664,
    "title": "OpenAI ChatGPT uchun Intelligent UI tizimi tafsilotlarini ma’lum qildi",
@@ -2884,6 +2711,75 @@
     "https://www.asiae.co.kr/en/article/2026122108375428227",
     "https://finance.yahoo.com/quote/SHAZ/",
     "https://finance.yahoo.com/news/higgsfield-announces-50m-series-propel-133000532.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797825680.6777349,
+   "title": "Hindistonlik ijodkorlarning sun’iy intellekt haqidagi qisqa metrajli filmi Oskarga da'vogar bo'ldi",
+   "text": "Pranav Bhasinning sun'iy intellekt keltirib chiqaradigan ish joyi qo'rquvlarini o'rganuvchi 'We Were Here' filmi Oskar qisqa metrajli filmlar ro'yxatiga kirdi.",
+   "orig_title": "How three retired Indian men are taking on AI and making their way to the Oscars",
+   "link": "https://kathmandupost.com/art-culture/2026/12/21/how-three-retired-indian-men-are-taking-on-ai-and-making-their-way-to-the-oscars",
+   "source": "kathmandupost.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu qisqa metrajli film Oskar mukofotiga nomzodlik uchun kurashni davom ettirishi va xalqaro miqyosda sun'iy intellekt hamda inson qadri haqidagi global muhokamalarga e'tiborni yanada kuchaytirishi mumkin.",
+   "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/postermain-1797815257.jpg",
+   "domains": [
+    "kathmandupost.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://kathmandupost.com/art-culture/2026/12/21/how-three-retired-indian-men-are-taking-on-ai-and-making-their-way-to-the-oscars",
+    "https://www.yahoo.com/entertainment/movies/articles/taika-waititi-kal-penn-sign-113000805.html",
+    "https://www.yahoo.com/entertainment/movies/articles/oscars-shortlists-announced-12-categories-190335102.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797825680.6777349,
+   "title": "Rejissyor Deni Vilynev filmlarida sun’iy intellektdan foydalanilmasligini aytdi",
+   "text": "Taniqli rejissyor inson ijodiyoti o'rnini sun'iy intellekt egallashi kelajakda katta muammo tug'dirishini ta'kidladi.",
+   "orig_title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Rejissyorning sun'iy intellektdan foydalanmagani kinoijodkorlar o'rtasida inson ijodiyoti va jarayonning muhimligini saqlab qolish bo'yicha muhokamalarni yanada jonlantirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "https://www.yahoo.com/entertainment/movies/articles/denis-villeneuve-says-doesn-t-201816852.html",
+    "https://www.yahoo.com/entertainment/movies/articles/denis-villeneuve-says-dune-3-010840831.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797825680.6777349,
+   "title": "AQSh Senati chiplar eksporti bo'yicha yangi cheklovlarni ma'qulladi",
+   "text": "Qonun loyihasi yaqin kunlarda Vakillar palatasida ko'rib chiqilishi va eksport nazoratini kuchaytirishi kutilmoqda.",
+   "orig_title": "US Senate passes new chip export controls",
+   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Qonun loyihasining qabul qilinishi Xitoyning ilg'or chip texnologiyalaridan foydalanishini cheklashi va AQShning texnologik ustunligini saqlab qolishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "https://www.yahoo.com/news/politics/articles/us-senate-passes-chip-export-014628027.html",
+    "https://www.yahoo.com/news/politics/articles/us-senate-passes-export-control-195511093.html"
    ],
    "videos": []
   }
