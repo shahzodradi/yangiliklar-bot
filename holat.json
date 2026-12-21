@@ -1,16 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-senate-approves-law-on-proactive-legal-information/": 1796983285.2959056,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/reddit-is-tearing-google-s-new-ai-image-generator-apart-so-i-put-it-to-the-test-against-chatgpt/ar-AA2jdiL1": 1796983285.2959056,
-  "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/": 1796983285.2959056,
-  "https://greekcitytimes.com/2026/12/08/greek-turkish-hackathon-awards-e35000-to-three-ai-startups/": 1796986971.814992,
-  "https://talimxabarlari.uz/85080/": 1796986971.814992,
-  "https://uzreport.news/society/o-zbekistonda-5-million-nafar-sun-iy-intellekt-yetakchisi-tayyorlanadi": 1796986971.814992,
-  "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling": 1796986971.814992,
-  "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece": 1796986971.814992,
-  "https://www.nme.com/news/music/carl-craig-joins-class-action-lawsuit-against-ai-software-suno-3978415": 1796986971.814992,
-  "https://lapaasvoice.com/perfect-secures-70-million-seed-funding-to-generate-personalized-ai-videos/": 1796986971.814992,
-  "https://aniq.uz/uz/yangiliklar/microsoft-suniy-intellektning-insonlar-tushunmaydigan-tilda-muloqot-qilishi-haqida-ogohlantirdi": 1796986971.814992,
   "https://www.unesco.org/en/articles/call-nominations-2027-unesco-uzbekistan-beruniy-prize-scientific-research-ethics-artificial": 1796990479.9761872,
   "https://www.geeky-gadgets.com/google-gemini-creating-brand-styles/": 1796994272.8398354,
   "https://www.msn.com/en-xl/entertainment/general/director-chu-chang-min-joins-ai-film-creation/ar-AA2iX4D4": 1796994272.8398354,
@@ -425,7 +414,11 @@
   "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/": 1797836741.7265518,
   "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": 1797836741.7265518,
   "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/": 1797840069.4022305,
-  "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O": 1797847282.2971468
+  "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O": 1797847282.2971468,
+  "https://www.analyticsinsight.net/artificial-intelligence/seedance-30-vs-leading-ai-video-models-a-2027-outlook": 1797850996.892716,
+  "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/": 1797850996.892716,
+  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": 1797850996.892716,
+  "https://daryo.uz/2026/12/21/gpt-6-3-astra-parollarni-topa-oladi-xiralashtirilgan-matnlarni-oqiydi-va-nima-yozayotganingizni-korib-turadi-bunday-suniy-intellektni-aldash-mumkinmi-undan-qanday-himoyalanish-kerak/": 1797850996.892716
  },
  "fails": 0,
  "sent": [
@@ -1233,6 +1226,26 @@
    "t": 1797847282.2971468,
    "title": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
    "soha": "AI"
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "Seedance 3.0 vs Leading AI Video Models: A 2027 Outlook",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+   "soha": "AI"
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+   "soha": "AI"
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "GPT 6.3 Astra parollarni topa oladi, xiralashtirilgan matnlarni o‘qiydi va nima yozayotganingizni ko‘rib turadi. Bunday sun’iy intellektni aldash mumkinmi? Undan qanday ...",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1240,39 +1253,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797678176.6465018,
-   "title": "Meta Muse Glimmer 1.5 ochiq modelini taqdim etdi",
-   "text": "Meta 30 milliard parametrli Muse Glimmer 1.5 modelini chiqardi. U 24 GB xotirali bitta videokartada mahalliy ishlaydi va ochiq modellar orasida yuqori natija ko‘rsatmoqda.",
-   "orig_title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-   "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Dasturchilar kuchli AI kodlash vositalarini bulutga bog‘lanmasdan, mahalliy shaxsiy kompyuterlarda ishlatish imkoniga ega bo‘ladi. Bu o‘z navbatida 24 GB va undan yuqori xotiraga ega videokartalarga bo‘lgan talabni oshirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-    "https://www.theverge.com/tech/1059549/meta-announced-a-new-version-of-its-open-weight-model",
-    "https://tech.yahoo.com/ai/articles/openai-skydive-mistral-5-other-221358856.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/alexandr_wang/status/2134033542409601057",
-     "X"
-    ],
-    [
-     "https://x.com/ArtificialAnlys/status/2134039175263662298",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797681680.6297102,
    "title": "Google Deepmind tadqiqotchisi lavozimidan ketdi va xavf haqida ogohlantirdi",
@@ -2607,6 +2587,127 @@
     "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "Seedance 3.0 va yetakchi AI video modellari taqqoslandi",
+   "text": "Seedance 3.0 modeli generativ video bozorida raqobatchilari bilan qiyoslanib, uning vizual effektlar va aniqlik bo‘yicha imkoniyatlari tahlil qilindi.",
+   "orig_title": "Seedance 3.0 vs Leading AI Video Models: A 2027 Outlook",
+   "link": "https://www.analyticsinsight.net/artificial-intelligence/seedance-30-vs-leading-ai-video-models-a-2027-outlook",
+   "source": "analyticsinsight.net",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video yaratish va robototexnika sohasidagi yangi yutuqlar bozorda raqobatni keskinlashtirishi, ishlab chiqarish samaradorligini oshirishi hamda dasturiy ta'minot infratuzilmasiga bo'lgan talabni o'zgartirishi mumkin.",
+   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-21%2Fk14ax5qe%2FSeedance-3.0-vs-Leading-AI-Video-Models-A-2027-Outlook?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "domains": [
+    "analyticsinsight.net",
+    "tech.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.analyticsinsight.net/artificial-intelligence/seedance-30-vs-leading-ai-video-models-a-2027-outlook",
+    "https://tech.yahoo.com/ai/meta-ai/articles/alibaba-ai-video-model-fixes-114915202.html",
+    "https://www.cnbc.com/2026/02/14/new-china-ai-models-alibaba-bytedance-seedance-kuaishou-kling.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "Huawei Nvidia bilan raqobatlashuvchi Atlas 950 chipini taqdim etdi",
+   "text": "Huawei sun’iy intellekt poygasida yetakchilik qilish uchun Atlas 950 uskunasini va kompaniyalar undan foydalanishiga yordam beruvchi maxsus AI modelini ishlab chiqdi.",
+   "orig_title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+   "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Rui Ma",
+     "lavozim": "Xitoy texnologiyalari tahlilchisi",
+     "fikr": "AQSh cheklovlari Xitoyning yarimo'tkazgichlar sohasidagi rivojlanishini to'xtata olmaydi, chunki texnologik mustaqillik uchun stavkalar juda baland.",
+     "url": "https://techcrunch.com/2026/09/17/huawei-plans-q1-2027-launch-of-new-ai-chip-as-it-takes-on-nvidia/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "AQSh sanksiyalariga qaramay, Xitoy kompaniyalari o'zlarining maxsus chiplari va klaster xizmatlarini kengaytirish orqali sun'iy intellekt infratuzilmasida G'arb texnologiyalariga bo'lgan qaramlikni kamaytirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/191:100/w_1280,c_limit/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+   "domains": [
+    "wired.com",
+    "tech.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "https://tech.yahoo.com/computing/articles/huawei-now-renting-most-advanced-011500438.html",
+    "https://techcrunch.com/2026/09/17/huawei-plans-q1-2027-launch-of-new-ai-chip-as-it-takes-on-nvidia/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "Google xodimlari AI qidiruvi internet modelini buzayotganini tan oldi",
+   "text": "Google Cloud xodimlari o‘chirilgan postda AI javoblari saytlarga havola berish o‘rniga kontentni to‘g‘ridan-to‘g‘ri olib, qidiruv tizimlarining an’anaviy qoidalarini buzayotganini bildirdi.",
+   "orig_title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+   "link": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellektning shifrlash va kiberxavfsizlik tizimlariga ta'siri kuchayishi korxonalardan himoya choralarini qayta ko'rib chiqishni talab qilishi va kiberxavfsizlik xizmatlariga bo'lgan talab hamda xarajatlarni keskin oshirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+   "domains": [
+    "the-decoder.com",
+    "sports.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+    "https://sports.yahoo.com/nfl/articles/panthers-hc-dave-canales-admits-011341424.html",
+    "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797850996.892716,
+   "title": "GPT-6.3 Astra xavfsizlik va parollarni aniqlash imkoniyatlari bilan muhokamada",
+   "text": "GPT-6.3 Astra modeli parollarni topish, matnlarni tiklash va lab harakatlaridan so‘zlarni ilg‘ash qobiliyatlari orqali foydalanuvchilar xavfsizligiga doir savollarni keltirib chiqardi.",
+   "orig_title": "GPT 6.3 Astra parollarni topa oladi, xiralashtirilgan matnlarni o‘qiydi va nima yozayotganingizni ko‘rib turadi. Bunday sun’iy intellektni aldash mumkinmi? Undan qanday ...",
+   "link": "https://daryo.uz/2026/12/21/gpt-6-3-astra-parollarni-topa-oladi-xiralashtirilgan-matnlarni-oqiydi-va-nima-yozayotganingizni-korib-turadi-bunday-suniy-intellektni-aldash-mumkinmi-undan-qanday-himoyalanish-kerak/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Yangi sun'iy intellekt modellarining shaxsiy ma'lumotlarni aniqlash va tahlil qilish imkoniyatlari kengayishi axborot xavfsizligi va maxfiylikni ta'minlash borasida foydalanuvchilar va tashkilotlar uchun yangi xavf-xatarlarni keltirib chiqarishi mumkin.",
+   "image": "https://gocdn.daryo.uz/og/2026/12/21/dc220ee44329c4ada875c594dc41050525f925b3d2e41134701ab2366ae2684b.webp",
+   "domains": [
+    "daryo.uz",
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/21/gpt-6-3-astra-parollarni-topa-oladi-xiralashtirilgan-matnlarni-oqiydi-va-nima-yozayotganingizni-korib-turadi-bunday-suniy-intellektni-aldash-mumkinmi-undan-qanday-himoyalanish-kerak/",
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/thijs/status/2132926162313920640",
+     "X"
+    ],
+    [
+     "https://x.com/Intelligence_ai/status/2132995321836052915",
+     "X"
+    ],
+    [
+     "https://x.com/techguyver/status/2131599554143510807",
+     "X"
+    ],
+    [
+     "https://x.com/DoctorYev/status/2132540568379220366",
+     "X"
+    ]
+   ]
   }
  ]
 }
