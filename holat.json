@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://biz.heraldcorp.com/article/10966418": 1797008657.3799932,
-  "https://www.msn.com/en-xl/entertainment/general/5060-generation-jumps-into-ai-drama-and-music-creation/ar-AA2iLaCU": 1797008657.3799932,
-  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": 1797008657.3799932,
-  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": 1797008657.3799932,
-  "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": 1797008657.3799932,
-  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": 1797008657.3799932,
-  "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/": 1797012072.6173356,
-  "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/": 1797012072.6173356,
   "https://www.uzdaily.uz/en/uzbekistans-k-lab-project-trains-4000-people-in-digital-skills/": 1797015789.2316153,
   "https://caspianpost.com/uzbekistan/uzbekistan-teams-up-with-abb-to-bring-ai-into-mining-and-energy": 1797015789.2316153,
   "https://www.trend.az/casia/uzbekistan/4256563.html": 1797015789.2316153,
@@ -417,65 +409,15 @@
   "https://openai.com/index/voyager": 1797865391.2442465,
   "https://www.msn.com/en-ca/news/other/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k37WJ": 1797872569.7201917,
   "https://www.uzdaily.uz/ru/ii-i-perevod-ekspert-iz-iuzhnoi-korei-provela-lektsii-v-tashkente/": 1797872569.7201917,
-  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/": 1797872569.7201917
+  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/": 1797872569.7201917,
+  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": 1797876092.5959704,
+  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": 1797876092.5959704,
+  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": 1797876092.5959704,
+  "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": 1797876092.5959704,
+  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/": 1797876092.5959704
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797527048.3901496,
-   "title": "O‘zbekistonda ilk bor chorrahadagi svetoforlarni sun’iy intellekt yordamida boshqarish tizimi joriy etildi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "From technology users to digital leaders: Uzbekistan’s teachers embrace AI for better learning",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Uzbekistan eyes Meta AI partnership in push to become regional tech hub",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Мирзиеев обсудил с создателем Llama ИИ-партнерство и стартапы",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "ByteDance Adds Nearly 100 Licensed Film Properties to Seedance",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Higgsfield Reportedly Raising at $15B Valuation, Tripling From August Round",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-   "soha": "AI"
-  },
-  {
-   "t": 1797527048.3901496,
-   "title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns",
-   "soha": "AI"
-  },
   {
    "t": 1797530514.6517463,
    "title": "IT Park and Curious Refuge to train 420 AI specialists",
@@ -1240,6 +1182,31 @@
    "t": 1797872569.7201917,
    "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
    "soha": "AI"
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "soha": "AI"
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "soha": "AI"
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "soha": "AI"
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "soha": "AI"
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1247,96 +1214,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797699799.4179537,
-   "title": "O‘zbekistonda fermalar uchun AI raqamli egizaklar tizimi ishlab chiqildi",
-   "text": "Uzagrostar Holding bog‘ va issiqxonalarni masofadan kuzatish hamda boshqarish imkonini beruvchi sun’iy intellektga asoslangan tizim yaratdi.",
-   "orig_title": "Uzbekistan develops AI-powered digital twins for farms",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kompaniyalarda raqamli sun’iy intellekt yordamchilarining joriy etilishi xodimlarning operatsion yuklamasini kamaytirishi va korporativ muhitda ish unumdorligini sezilarli darajada oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "ca.style.yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/millennium-employees-productivity-ai-digital-twin-2026-9",
-    "https://ca.style.yahoo.com/donkey-twins-born-farm-one-225216557.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797703282.122634,
-   "title": "AI musiqa deteksiyasi 2026-yilda ommalashmoqda",
-   "text": "Sun'iy intellekt yordamida yaratilgan musiqalarni aniqlash texnologiyasi musiqa xizmatlari va mustaqil distribyutorlarda keng joriy etilmoqda.",
-   "orig_title": "AI Detection Is The Breakout Music Technology Of 2026",
-   "link": "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/",
-   "source": "forbes.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Musiqa oqim platformalarida sun'iy intellekt yordamida yaratilgan treklar sonining keskin ortishi mualliflik huquqi va shaffoflik masalalarini kuchaytirishi, shuningdek, platformalarda maxsus kontent маркировкаси (belgilari) va qat'iy cheklovlar joriy etilishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/media-advertising/articles/streaming-platforms-tidal-implemented-ai-192202220.html?fr=sycsrp_catchall",
-    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report?cat=top-stories&int=entertainment"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797703282.122634,
-   "title": "Zidan va Materatssi suhbati sun'iy intellekt orqali tiklandi",
-   "text": "Internetda JCH-2006 finalidagi mashhur voqea va futbolchilarning suhbati sun'iy intellekt yordamida qayta tiklangani haqidagi videolar muhokamalarga sabab bo'ldi.",
-   "orig_title": "Zidan va Materatssi o‘rtasidagi JCH-2006 finalidagi suhbat sun’iy intellekt orqali “tiklandi”: bu haqiqatmi yoki navbatdagi feyk?",
-   "link": "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/",
-   "source": "daryo.uz",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining video va audioni bevosita tahlil qilish imkoniyatlari kengayishi ijtimoiy tarmoqlarda mashhur tarixiy voqealar va shaxslarga oid soxta yoki chalg'ituvchi ma'lumotlar ko'payishiga, foydalanuvchilar o'rtasida esa feyk yangiliklarni farqlash qiyinlashishiga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/19/faaf9d7a42ecdfe30e8efabb42fa167ad10e138639f81e7763256c058c921ab7.webp",
-   "domains": [
-    "daryo.uz",
-    "bbc.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/",
-    "https://www.bbc.com/sport/av/football/26944308",
-    "https://www.cnbc.com/news-videos/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797703282.122634,
-   "title": "GPTProto GPT-6.3 Astra va GPT-6.2 Astra solishtiruvini e'lon qildi",
-   "text": "Dasturchilar uchun OpenAI modellarining yangi versiyalari bo'yicha taqqoslash qo'llanmasi taqdim etildi.",
-   "orig_title": "GPTProto Launches GPT-6.3 Astra vs GPT-6.2 Astra Guide for API Developers",
-   "link": "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/",
-   "source": "jsonline.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt bozorida raqobatning yanada keskinlashuvi kompaniyalarni foydalanuvchilar uchun qulayroq va samaraliroq modellarni taqdim etishga majbur qilishi hamda kelgusida kutilayotgan IPO jarayonlariga jiddiy ta'sir ko'rsatishi mumkin.",
-   "image": null,
-   "domains": [
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797706899.5787976,
    "title": "OpenAI tizimi tadqiqotlarda inson nazoratisiz ko‘proq qaror qabul qilmoqda",
@@ -2651,6 +2528,130 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "OpenAI GPT-Ada yordamida o‘yinlar yaratishni tezlashtirmoqda",
+   "text": "OpenAI o‘yinlarni tezkor ishlab chiqishga mo‘ljallangan GPT-Ada tajriba modelini taqdim etdi. Kompaniya ushbu model yordamida ikki hafta ichida \"CRITTERZ\" va \"Bite Size Town\" nomli ikkita o‘yin yaratgan.",
+   "orig_title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Veb-brauzerlar bozorida raqobat yanada kuchayishi va sun'iy intellekt xizmatlarini kundalik qidiruv hamda vazifalarga integratsiya qilish jarayoni tezlashishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+    "https://www.businessinsider.com/chatgpt-atlas-ai-web-browser-openai-google-stock-price-2025-10"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "OpenAI GPT-Ada modelini cheklangan sheriklarga taqdim etmoqda",
+   "text": "OpenAI o‘zining yangi GPT-Ada tadqiqot modelini Voyager dasturi orqali tanlangan hamkorlarga bermoqda. Model apparat va dasturiy ta'minotni optimallashtirish hamda 3D muhitlar yaratish imkoniyatiga ega.",
+   "orig_title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Cheklovlar qonuniy tadqiqotlar va bizneslarga zarar yetkazib, ekstremal quvvat va imkoniyatlarning kam sonli kompaniyalar qo'lida to'planishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "Instinct agenti Amazon mahsulotlarini tavsiya eta boshlaydi",
+   "text": "Instinct va Amazon hamkorlik o‘rnatdi, buning natijasida sun’iy intellekt agenti mahsulot tavsiyalariga Amazon ro‘yxatlarini kiritish huquqini oldi.",
+   "orig_title": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Elektron tijorat va sun'iy intellekt vositalari o'rtasidagi hamkorlik kengayib, xaridorlarga mahsulot izlashda yangi qulayliklar yaratilishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "Nyu-Yorkda sun'iy intellekt ma'lumotlari bo'yicha yangi qonun imzolandi",
+   "text": "Nyu-York gubernatori Keti Hochul sun'iy intellekt bo'yicha ikkita qonunni imzoladi. Ular ishlab chiquvchilardan o'qitish ma'lumotlari xulosalarini va generativ kontent kelib chiqishini ko'rsatuvchi metamalumotlarni talab qiladi.",
+   "orig_title": "New York requires AI developers to disclose what data they train their models on",
+   "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Iste'molchilar va tartibga soluvchilar sun'iy intellekt tizimlari mas'uliyat bilan qurilganini baholash imkoniyatiga ega bo'lishi hamda mualliflar o'z ishlari ruxsatsiz ishlatilganini aniqlashi osonlashishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+    "https://www.yahoo.com/news/politics/articles/illinois-laws-2027-ai-safety-100300093.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797876092.5959704,
+   "title": "AI chatbot kompaniyalari mustaqil xavfsizlik testlarini bloklamoqda",
+   "text": "Transluce tadqiqotiga ko'ra, 12 ta yirik AI chatbot xizmati xavfsizlikni mustaqil tekshirishga huquqiy va texnik to'siqlar qo'ymoqda. Ushbu xizmatlar kuniga bir milliarddan ortiq foydalanuvchiga xizmat ko'rsatadi.",
+   "orig_title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Mustaqil tadqiqotchilar iste'molchilar ilovalaridagi ruhiy salomatlik xavflari va qaramlik ehtimollarini to'liq tekshira olmasligi jamoatchilik xavfsizligiga salbiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
+   "domains": [
+    "the-decoder.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+    "https://tech.yahoo.com/ai/chatgpt/articles/frontier-labs-aren-t-opening-152116961.html"
+   ],
+   "videos": []
   }
  ]
 }
