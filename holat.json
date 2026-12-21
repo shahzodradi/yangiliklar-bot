@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://propakistani.pk/2026/12/09/pakistanis-can-now-use-googles-best-ai-image-generator-for-free/": 1796997717.556149,
   "https://www.msn.com/en-us/news/other/higgsfield-is-nearing-a-15-billion-valuation-its-next-bet-isn-t-just-on-video/ar-AA2jjfnw": 1797001390.4956772,
   "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/": 1797001390.4956772,
   "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": 1797001390.4956772,
@@ -420,7 +419,7 @@
   "https://www.adgully.com/post/25324/drunkenn-gurus-films-pushes-ai-led-entertainment-with-kukus-magic-kid-rules-the-world": 1797858531.5187826,
   "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/": 1797858531.5187826
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
   {
    "t": 1797516582.6950185,
