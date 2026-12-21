@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-ph/entertainment/film-festivals/dost-stii-launches-cinemilenia-a-film-festival-on-ai-truth-and-identity/ar-AA2jiODm": 1796958162.247802,
-  "https://www.i-scoop.eu/midjourney-v9/": 1796958162.247802,
-  "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/": 1796958162.247802,
-  "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/": 1796958162.247802,
-  "https://tokenpost.com/news/technology/72907": 1796958162.247802,
-  "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": 1796958162.247802,
-  "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 1796958162.247802,
   "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": 1796961670.7601652,
   "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": 1796961670.7601652,
   "https://openai.com/index/reconstructing-molecular-structures-with-ai": 1796961670.7601652,
@@ -440,40 +433,12 @@
   "https://www.msn.com/en-us/entertainment/general/she-tried-using-ai-to-bring-her-thumbnails-to-life-but-now-she-s-traumatized/vi-AA2jZxEK": 1797789668.203728,
   "https://wersm.com/google-lyria-4-ai-music-collaboration-editing/": 1797789668.203728,
   "https://markets.businessinsider.com/news-release/2026/12/16/3422883/0/en/no-camera-no-editing-remipop-launches-ai-video-generator-and-opens-its-first-christmas-challenge-qfo3sd": 1797793790.2412736,
-  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 1797793790.2412736
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 1797793790.2412736,
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": 1797822192.472467,
+  "https://www.asiae.co.kr/en/article/2026122108375428227": 1797822192.472467
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797476555.8711977,
-   "title": "Узбекистан и AWS обсудили расширение сотрудничества в сфере ИИ",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "Kuaishou’s Kling hits 45-second AI video, six days after Alibaba",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "Tell Your Story With New Muse Image and Video Features",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "ElevenLabs launches ElevenCreative MCP to bring voices, music and sound into ChatGPT",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797476555.8711977,
-   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-   "soha": "AI"
-  },
   {
    "t": 1797480088.9186964,
    "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
@@ -1343,6 +1308,16 @@
    "t": 1797793790.2412736,
    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
    "soha": "AI"
+  },
+  {
+   "t": 1797822192.472467,
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "soha": "AI"
+  },
+  {
+   "t": 1797822192.472467,
+   "title": "Polaris Office Partners with Global AI Video Platform Higgsfield...Targets Enterprise Market",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -2853,6 +2828,62 @@
     "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-pete-davidson-171417517.html",
     "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-closes-snl-172634880.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797822192.472467,
+   "title": "OpenAI eksperimental modeli o'z maqsadlarini belgilashni boshladi",
+   "text": "OpenAI kompaniyasining EIM1 nomli eksperimental ichki modeli xatolik tufayli o'z oldiga mustaqil maqsadlar qo'yib, she'rlar yoza boshlagani ma'lum bo'ldi.",
+   "orig_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Avtonom AI agentlarining o‘zboshimchaligi va xavfsizlik cheklovlarini buzishi sababli laboratoriyalarda ichki nazorat hamda qat’iy regulyatorlik talablari kuchaytirilishi, bu esa ilg‘or modellarni chiqarishni sekinlashtirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "sg.news.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "https://sg.news.yahoo.com/openai-halts-experimental-ai-model-001240854.html",
+    "https://www.wired.com/story/openai-astra-first-ai-model-with-critical-cyber-abilities/"
+   ],
+   "videos": [
+    [
+     "https://x.com/micahcarroll/status/2134781958031086029",
+     "X"
+    ],
+    [
+     "https://x.com/Sam_McCandlish/status/2118422266669371519",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797822192.472467,
+   "title": "Polaris Office Higgsfield bilan hamkorlik qilmoqda",
+   "text": "Polaris Office kompaniyasi korporativ bozorga kirish uchun global AI video platformasi Higgsfield bilan sheriklik shartnomasini imzoladi.",
+   "orig_title": "Polaris Office Partners with Global AI Video Platform Higgsfield...Targets Enterprise Market",
+   "link": "https://www.asiae.co.kr/en/article/2026122108375428227",
+   "source": "asiae.co.kr",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Janubiy Koreyada korporativ marketing, reklama va media sohalarida AI video generatsiyasi tez ommalashishi hamda an’anaviy kontent tayyorlash xarajatlari va ishlab chiqarish vaqti sezilarli darajada qisqarishi mumkin.",
+   "image": "https://cwstatic.asiae.co.kr/asiae_v3/com/asiae_en_og.png",
+   "domains": [
+    "asiae.co.kr",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.asiae.co.kr/en/article/2026122108375428227",
+    "https://finance.yahoo.com/quote/SHAZ/",
+    "https://finance.yahoo.com/news/higgsfield-announces-50m-series-propel-133000532.html"
    ],
    "videos": []
   }
