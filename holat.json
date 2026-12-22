@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": 1797058956.745525,
-  "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": 1797058956.745525,
-  "https://www.euronews.com/video/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work": 1797058956.745525,
   "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/": 1797062460.592554,
   "https://memeburn.com/best-ai-video-generators-with-sound/": 1797069694.0649648,
   "https://businessmodelanalyst.com/black-forest-labs-mimic-robotics-factory-data/": 1797073316.505158,
@@ -419,7 +416,7 @@
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": 1797919294.037542,
   "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/": 1797919294.037542
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
   {
    "t": 1797577375.5679998,
