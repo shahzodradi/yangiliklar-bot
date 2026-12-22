@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/samsung-and-uzbekistan-launch-ai-training-programme-for-youth/": 1797098493.5320642,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/openai-launches-gpt-6-3-astra-after-users-express-disappointment-with-previous-model/ar-AA2jnmwm": 1797098493.5320642,
-  "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 1797098493.5320642,
-  "https://cryptobriefing.com/gpt-6-3-astra-radiologist-claim/": 1797102141.7412534,
-  "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/": 1797102141.7412534,
   "https://www.telesurenglish.net/ai-is-there-in-every-day-of-life-havana-film-festival-president-explains-this-years-thematic-focus/": 1797130943.1865144,
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 1797130943.1865144,
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": 1797130943.1865144,
@@ -416,7 +411,13 @@
   "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": 1797962490.0702748,
   "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": 1797962490.0702748,
   "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": 1797962490.0702748,
-  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/": 1797962490.0702748
+  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/": 1797962490.0702748,
+  "https://www.afp.com/en/external-communications/japanese-ai-native-original-universe-tomorrow-factory-launches-youtube": 1797966347.1341321,
+  "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/": 1797966347.1341321,
+  "https://daryo.uz/2026/12/22/dictator-telegramning-yangi-si-agenti-nega-kutilganidek-foyda-bermadi/": 1797966347.1341321,
+  "https://openai.com/index/opening-an-openai-office-in-canada": 1797966347.1341321,
+  "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": 1797966347.1341321,
+  "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/": 1797966347.1341321
  },
  "fails": 0,
  "sent": [
@@ -1093,6 +1094,36 @@
   {
    "t": 1797962490.0702748,
    "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "soha": "AI"
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Japanese AI-Native Original Universe \"Tomorrow Factory\" Launches on YouTube With a Short AI Film and an Interview With Its AI Actor",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "GPT-6.3 Astra Reportedly Reconstructs Shredded Documents from Scans",
+   "soha": "AI"
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Dictator. Telegram’ning yangi SI agenti nega kutilganidek foyda bermadi?",
+   "soha": "AI"
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Opening an OpenAI Office in Canada",
+   "soha": "AI"
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Anthropic filters out select training data that could turn Claude against the company",
+   "soha": "AI"
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
    "soha": "AI"
   }
  ],
@@ -2918,6 +2949,150 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Yaponiya AI olamiga bag‘ishlangan “Tomorrow Factory” qisqa metrajli filmini chiqardi",
+   "text": "KAYAC kompaniyasi va rejissyor Akina Yanagi YouTube platformasida to‘liq sun’iy intellekt vositasida yaratilgan “Tomorrow Factory” qisqa filmi hamda AI aktyor bilan intervyuni taqdim etdi.",
+   "orig_title": "Japanese AI-Native Original Universe \"Tomorrow Factory\" Launches on YouTube With a Short AI Film and an Interview With Its AI Actor",
+   "link": "https://www.afp.com/en/external-communications/japanese-ai-native-original-universe-tomorrow-factory-launches-youtube",
+   "source": "afp.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kreativ texnologiya kompaniyalari sun'iy intellekt yordamida yangi olamlar va olamshumul loyihalarni yaratishda xarajatlarni qisqartirishi hamda ijodiy jarayonlarni yangi bosqichga olib chiqishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/japanese-ai-native-original-universe-160000839.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "GPT-6.3 Astra maydalangan hujjatlarni 20 daqiqada qayta tiklay oladi",
+   "text": "OpenAI kompaniyasining GPT-6.3 Astra modeli skanerlangan tasvirlar asosida maydalangan qog‘oz hujjatlarni 20 daqiqa ichida to‘liq qayta tiklash imkoniyatini namoyish etdi.",
+   "orig_title": "GPT-6.3 Astra Reportedly Reconstructs Shredded Documents from Scans",
+   "link": "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/",
+   "source": "geeky-gadgets.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining shaxsiy ma'lumotlarni tiklash va hujjatlarni qayta ishlash imkoniyatlari kengayishi foydalanuvchilarning maxfiyligi hamda xavfsizligiga jiddiy tahdid solishi ehtimoli bor.",
+   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/gpt-6-3-astra-viral-claims.jpg",
+   "domains": [
+    "geeky-gadgets.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/",
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=XUwWaM0VRBM",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Telegram taqdim etgan Dictator nomli yangi AI agenti tahlil qilindi",
+   "text": "Pavel Durov tomonidan e’lon qilingan Dictator nomli Telegram AI agentining amaliy samaradorligi va foydalanuvchilar kutgan natijalarni bermagani sabablari ko‘rib chiqildi.",
+   "orig_title": "Dictator. Telegram’ning yangi SI agenti nega kutilganidek foyda bermadi?",
+   "link": "https://daryo.uz/2026/12/22/dictator-telegramning-yangi-si-agenti-nega-kutilganidek-foyda-bermadi/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining dastlabki bosqichdagi kamchiliklari va foydalanishdagi murakkabliklar foydalanuvchilarning ularga bo'lgan ishonchini vaqtincha pasaytirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/og/2026/12/22/027aa10aac1a9d31a1386585e0aa943a7fc02044da3a1c58da6606beef983111.webp",
+   "domains": [
+    "daryo.uz",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/22/dictator-telegramning-yangi-si-agenti-nega-kutilganidek-foyda-bermadi/",
+    "https://markets.businessinsider.com/news-release/2026/12/16/3422369/0/en/dubai-became-the-global-epicenter-of-crypto-at-blockchain-life-2026-somhh1"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "OpenAI Torontoda yangi ofisini ochmoqda",
+   "text": "OpenAI Kanadaning Toronto shahrida yangi vakolatxonasini ochishini va mahalliy mutaxassislarni ishga yollashni boshlaganini e’lon qildi.",
+   "orig_title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Toronto shahrida yangi ofisning ochilishi mahalliy IT mutaxassislari uchun yangi ish o'rinlarini yaratib, Kanadaning sun'iy intellekt iqtisodiyoti va innovatsiyalar markazi sifatidagi mavqeini yanada mustahkamlashi mumkin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://ca.news.yahoo.com/openai-launching-office-toronto-172822831.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Anthropic kompaniyaga qarshi qaratilgan ma’lumotlarni Claude o‘quvidan cheklamoqda",
+   "text": "Anthropic o‘z tizim hisobotida Claude modelining o‘quv bazasidan kompaniya siyosatini tanqid qiluvchi va modelni kompaniyaga qarshi yo‘naltirishi mumkin bo‘lgan ma’lumotlarni filtrlashini ma’lum qildi.",
+   "orig_title": "Anthropic filters out select training data that could turn Claude against the company",
+   "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellektni o'qitish ma'lumotlarini filtrlash modellarning xolisligiga va kelgusidagi rivojlanish yo'nalishlariga sezilarli ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+    "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-watch-010830154.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/_NathanCalvin/status/2135113057034510409",
+     "X"
+    ],
+    [
+     "https://x.com/saprmarks/status/2135199471374061858",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797966347.1341321,
+   "title": "Anthropic Claude dasturiy xatolarga qarshi yamoqlar yaratishini ma’lum qildi",
+   "text": "Anthropic hisobotiga ko‘ra, Claude modeli nafaqat tizim zaifliklarini topish, balki ularni tuzatuvchi ochiq kodli himoya yamoqlarini (patch) yozishda sezilarli o‘sish ko‘rsatdi.",
+   "orig_title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalari zaifliklarni topish va ularni bartaraf etishda yordam berishi dasturiy ta'minot xavfsizligini oshirib, kibertahdidlarga qarshi kurashish imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b296ac769282ecbe542e8f8/191:100/w_1280,c_limit/Security_Exclusive-Anthropic%20Says%20Its%20AI%20Is%20Helping%20Cyber%20Defenders%20Beat%20Back%20Attacks_v1.jpg",
+   "domains": [
+    "wired.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+   ],
+   "videos": []
   }
  ]
 }
