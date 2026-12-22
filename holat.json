@@ -414,20 +414,11 @@
   "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/": 1797908709.7028625,
   "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/": 1797908709.7028625,
   "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 1797908709.7028625,
-  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": 1797908709.7028625
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": 1797908709.7028625,
+  "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/": 1797912068.7851796
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797563145.87791,
-   "title": "OpenAI hints a new image model may be coming soon to ChatGPT",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797563145.87791,
-   "title": "Suno hires YouTube vet to lead policy and government affairs",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797566584.9505334,
    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -1202,6 +1193,11 @@
    "t": 1797908709.7028625,
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "soha": "AI"
+  },
+  {
+   "t": 1797912068.7851796,
+   "title": "IT Park and 500 Global agree terms for Eurasia venture fund",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1209,76 +1205,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797735955.3548546,
-   "title": "ByteDance va uning Seedance video modeli ortidagi muhandis",
-   "text": "Besh yil ichida oddiy muhandisdan ByteDance kompaniyasining Seedance AI video modeli yetakchi tadqiqotchisiga aylangan Zeng Yan Xitoyning qisqa metrajli drama sanoatini o‘zgartirmoqda.",
-   "orig_title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
-   "link": "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html",
-   "source": "e.vnexpress.net",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Bu yangilik sun'iy intellekt va video yaratish bozorida raqobatni yanada kuchaytirishi, shuningdek, mualliflik huquqi va litsenziyalash masalalarini tartibga solishga yordam berishi mumkin.",
-   "image": "https://vcdn1-english.vnecdn.net/2026/12/15/medium9-1797323470-9732-1797324004.png?w=680&h=0&q=100&dpr=1&fit=crop&s=IEWbD0_GQUqd1JHfO8io9g",
-   "domains": [
-    "e.vnexpress.net",
-    "businessinsider.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html",
-    "https://www.businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12",
-    "https://uk.finance.yahoo.com/news/bytedance-reshuffles-leadership-quicken-ai-024408777.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797739267.8979383,
-   "title": "ByteDance Seedance 2.6 video modeli chiqarildi",
-   "text": "Ji Meng kompaniyasi ByteDance'ning Seedance 2.6 video modelini taqdim etdi, u 720p dan to 4K gacha bo'lgan o'lchamlarni qo'llab-quvvatlaydi.",
-   "orig_title": "JiMeng Launches Seedance 2.6, ByteDance's Video AI Reclaims Global Leadership",
-   "link": "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership",
-   "source": "kucoin.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Inson qiyofasidagi robotlar bozorida raqobat yanada kuchayishi hamda kelgusida ushbu qurilmalarni ishlab chiqarish xarajatlari kamayishi mumkin.",
-   "image": "https://assets.staticimg.com/@kudos/runtime/2.0.0/assets/tw-ea52b6f9440e857c.jpg",
-   "domains": [
-    "kucoin.com",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership",
-    "https://finance.yahoo.com/technology/ai/articles/genspark-unveils-ai-workspace-6-150700549.html",
-    "https://www.cnbc.com/2024/02/29/robot-startup-figure-valued-at-2point6-billion-by-bezos-amazon-nvidia.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797739267.8979383,
-   "title": "Google'ning yangi Lyria 4 modeli musiqa yaratish imkoniyatlarini kengaytirdi",
-   "text": "Google kompaniyasi xirgoyi qilingan ohanglarni qo'shiqqa aylantira oladigan, asboblarni almashtiruvchi va matnni qayta yozuvchi Lyria 4 modelini taqdim etdi.",
-   "orig_title": "Google’s new Lyria 4 AI model can turn hummed melodies into songs, swap instruments, and rewrite lyrics",
-   "link": "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Musiqa industriyasida sun'iy intellekt yordamida yaratilgan kontentni tahrirlash va boshqarish imkoniyatlari kengayishi, shuningdek, mualliflik huquqi va inson ijodini rag'batlantirish masalalari yanada muhim ahamiyat kasb etishi mumkin.",
-   "image": null,
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "https://www.yahoo.com/entertainment/music/articles/suno-endorses-youtube-move-demonetize-200000344.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797742999.7695293,
    "title": "ByteDance Seedance 2.6 API Volcano Engine platformasida ishga tushdi",
@@ -2850,6 +2776,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1797912068.7851796,
+   "title": "IT Park va 500 Global Yevroosiyo venchur fondi shartlarini kelishib oldi",
+   "text": "IT Park Ventures tomonidan taklif etilayotgan 10 million dollarlik investitsiya Pre-Series A bosqichidagi texnologik startaplarga yo‘naltiriladigan fondning ankor investoriga aylanishi mumkin.",
+   "orig_title": "IT Park and 500 Global agree terms for Eurasia venture fund",
+   "link": "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Mazkur hamkorlik va venchur fondining tashkil etilishi Yevrosiyo mintaqasidagi texnologik startaplar uchun xalqaro investitsiyalarni jalb qilish hamda O'zbekistonning moliyaviy va texnologik markaz sifatidagi mavqeyini mustahkamlash imkonini berishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/70/95/7095eb25-2a8f-4ad7-b866-f9281a6e25e5/500globalitpark2112_20261221114531.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/",
+    "https://finance.yahoo.com/quote/VG/latest-news/",
+    "https://techcrunch.com/2026/09/11/central-eurasia-names-its-2026-road-to-battlefield-winners-cerberus-weglobal-ai-and-looq/"
+   ],
+   "videos": []
   }
  ]
 }
