@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/": 1797080523.456341,
-  "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/": 1797080523.456341,
-  "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/": 1797080523.456341,
-  "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/": 1797080523.456341,
-  "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/": 1797080523.456341,
-  "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/": 1797080523.456341,
   "https://openai.com/index/introducing-gpt-6-3-astra": 1797084080.7488992,
   "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": 1797087736.5020375,
   "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": 1797087736.5020375,
@@ -424,16 +418,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797595563.2711248,
-   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797595563.2711248,
-   "title": "Google’s Lyria 4 Can Rework One Part of a Song: What Happens to the Rest?",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797599076.5826218,
    "title": "Искусственный интеллект начнут изучать в Узбекистане с начальных классов",
