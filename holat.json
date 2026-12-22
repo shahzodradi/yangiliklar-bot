@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/introducing-gpt-6-3-astra": 1797084080.7488992,
-  "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": 1797087736.5020375,
-  "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": 1797087736.5020375,
   "https://www.msn.com/en-us/news/other/ai-music-platform-suno-will-let-creators-show-badges-to-flaunt-the-human-input/ar-AA2jiMMG": 1797095132.5903587,
   "https://www.manilatimes.net/2026/12/12/tmt-newswire/plentisoft/dreamina-adds-seedream-55-to-its-web-image-generator/2489006": 1797095132.5903587,
   "https://finance.yahoo.com/technology/ai/articles/hue-ai-launches-creative-studio-155100102.html": 1797095132.5903587,
@@ -414,35 +411,12 @@
   "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/": 1797937573.7155192,
   "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article": 1797937573.7155192,
   "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html": 1797940905.7659426,
-  "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html": 1797940905.7659426
+  "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html": 1797940905.7659426,
+  "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/": 1797951948.3635347,
+  "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/": 1797951948.3635347
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797602526.614772,
-   "title": "Meta’s Muse Video 2 ranks first on five of six Artificial Analysis video leaderboards",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797602526.614772,
-   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-   "soha": "AI"
-  },
-  {
-   "t": 1797602526.614772,
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "soha": "AI"
-  },
-  {
-   "t": 1797602526.614772,
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "soha": "AI"
-  },
-  {
-   "t": 1797602526.614772,
-   "title": "OpenAI's GPT-6.3 Astra goes viral over claims it can read lips, guess PINs and rebuild shredded documents",
-   "soha": "AI"
-  },
   {
    "t": 1797606402.6691642,
    "title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
@@ -1137,6 +1111,16 @@
    "t": 1797940905.7659426,
    "title": "Who Decides What A.I. Music Is?",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1797951948.3635347,
+   "title": "Wirral bar to screen nine short films made with AI",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797951948.3635347,
+   "title": "Узбекистан и Южная Корея расширяют сотрудничество в сфере ИИ",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1144,53 +1128,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797775274.643325,
-   "title": "OpenAI models demonstrate rapid self-optimization capabilities",
-   "text": "OpenAI models wrote inference code for Etched chips in 28 hours without prior training data, reaching 97 percent of estimated performance ceiling and speeding up output generation.",
-   "orig_title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-   "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Maxsus chiplar va sun'iy intellekt infratuzilmasining rivojlanishi hisob-kitob xarajatlarini kamaytirib, kompaniyaning foydaliligini oshirishi mumkin. Shuningdek, poyga va boshqa sohalarda ma'lumotlarni tahlil qilish hamda qaror qabul qilish jarayonini yanada tezlashtirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-   "domains": [
-    "the-decoder.com",
-    "sports.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-    "https://sports.yahoo.com/articles/indycar-chip-ganassi-racing-openai-222147185.html",
-    "https://techcrunch.com/2026/06/24/openai-unveils-its-first-custom-chip-built-by-broadcom/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797775274.643325,
-   "title": "Optimized single agents match multi-agent system performance",
-   "text": "Researchers at the University of Cambridge and Google Cloud AI Research found that optimized single agents matched or beat multi-agent systems while costing significantly less.",
-   "orig_title": "Maybe your AI setup doesn't need a whole team of agents after all",
-   "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ko'p agentli tizimlar o'rniga yaxshi optimallashtirilgan yagona agentdan foydalanish xarajatlarni qisqartirishi mumkin. Korporativ texnologiyalar bozorida yagona interfeys va vositalarning joriy etilishi boshqaruv murakkabligini kamaytirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-    "https://finance.yahoo.com/news/ai-agents-company-evaluation-report-104000650.html",
-    "https://finance.yahoo.com/technology/ai/articles/google-gemini-agent-launch-signals-141145107.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797782489.7640579,
    "title": "Texnologiya kompaniyalari mustaqil AI testlarini cheklamoqda",
@@ -2947,6 +2884,53 @@
    "urls": [
     "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
     "https://finance.yahoo.com/media-advertising/articles/15-questions-music-business-2027-170849205.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797951948.3635347,
+   "title": "Wirral kinoklubi sun'iy intellekt yordamida yaratilgan to'qqizta qisqa metrajli filmni namoyish etadi",
+   "text": "Mahalliy kengash a'zolari tomonidan ko'rib chiqilgan va tasniflangan sun'iy intellekt yordamida ishlangan filmlar maxsus kinoklubda namoyish qilinadi.",
+   "orig_title": "Wirral bar to screen nine short films made with AI",
+   "link": "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/",
+   "source": "wirralglobe.co.uk",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida qisqa metrajli filmlar yaratish va namoyish etish kinoteatrlar va mustaqil ijodkorlar uchun xarajatlarni sezilarli darajada kamaytirishi mumkin. Shu bilan birga, butun bozor bir nechta yetakchi sun'iy intellekt kompaniyalarining muvaffaqiyatiga haddan tashqari bog'lanib qolishi moliyaviy xatarlarni keltirib chiqarishi ehtimoli bor.",
+   "image": "https://www.wirralglobe.co.uk/resources/images/21874855/",
+   "domains": [
+    "wirralglobe.co.uk",
+    "businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/",
+    "https://www.businessinsider.com/anthropic-openai-ipo-ai-tech-stocks-china-kimik3-steve-eisman-2026-8",
+    "https://www.wired.com/story/cream-of-the-slop-an-ai-film-festival-screening-left-me-with-more-questions-than-answers/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797951948.3635347,
+   "title": "O'zbekiston va Janubiy Koreya sun'iy intellekt sohasida hamkorlikni kengaytirmoqda",
+   "text": "Toshkentdagi forumda sun'iy intellektni rivojlantirish, mutaxassislar tayyorlash, robototexnika va koreys texnologiyalarini joriy etish masalalari muhokama qilindi.",
+   "orig_title": "Узбекистан и Южная Корея расширяют сотрудничество в сфере ИИ",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "O'zbekiston va Janubiy Koreya o'rtasida sun'iy intellekt sohasidagi hamkorlikning kengayishi sanoat raqobatbardoshligini oshirish va davlat xizmatlarini takomillashtirishga olib kelishi mumkin. Yangi ilmiy institutlar va qo'shma ta'lim dasturlarining ochilishi esa mamlakatda yuqori malakali mutaxassislar tayyorlash jarayonini tezlashtirishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/9f/9e/9f9edb14-6c85-4262-be04-97356ec36cbf/uzbkoreaforum2212_20261222142034.webp",
+   "domains": [
+    "uzdaily.uz",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/",
+    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
+    "https://www.yahoo.com/news/world/articles/g20-miami-summit-attending-not-053151881.html"
    ],
    "videos": []
   }
