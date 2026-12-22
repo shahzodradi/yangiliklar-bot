@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://businessmodelanalyst.com/black-forest-labs-mimic-robotics-factory-data/": 1797073316.505158,
-  "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": 1797073316.505158,
   "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2": 1797076863.466962,
   "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/": 1797080523.456341,
   "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/": 1797080523.456341,
@@ -418,20 +416,13 @@
   "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": 1797930405.0134566,
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": 1797933714.170868,
   "https://www.msn.com/en-us/news/other/google-nano-banana-3-for-architectural-design/vi-AA2k6z0N": 1797933714.170868,
-  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1797933714.170868
+  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1797933714.170868,
+  "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/": 1797937573.7155192,
+  "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/": 1797937573.7155192,
+  "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article": 1797937573.7155192
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797591873.5006146,
-   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-   "soha": "AI"
-  },
-  {
-   "t": 1797591873.5006146,
-   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-   "soha": "AI"
-  },
   {
    "t": 1797595563.2711248,
    "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
@@ -1156,6 +1147,21 @@
    "t": 1797933714.170868,
    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
    "soha": "AI"
+  },
+  {
+   "t": 1797937573.7155192,
+   "title": "Nigerian startup Reepeet launches AI-powered music platform to make learning more competitive",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1797937573.7155192,
+   "title": "Mathame Teams Up With Google Flow Music in Milan to Test Lyria 4’s New AI Studio Tools",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1797937573.7155192,
+   "title": "South Korea sees surge in AI-generated films, but finding an audience has proven a challenge",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1163,90 +1169,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797764647.2306898,
-   "title": "OpenAI Skydive agenti iPhone smartfonida mustaqil harakatlarni sinovdan o‘tkazdi",
-   "text": "OpenAI ishlab chiqqan yangi Skydive avtonom agenti smartfonda xabarlarga javob berish, o‘yin o‘ynash va xaridlarda mustaqil savdolashish qobiliyatini namoyish etdi.",
-   "orig_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-   "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Shunga o'xshash ovozli interfeyslar va kompyuterni avtomat boshqaruvchi agentlar shaxsiy kompyuterlar bilan ishlash uslubini tubdan o'zgartirishi, qidiruv va qurilmalar bozorida yangi raqobat to'lqinini keltirib chiqarishi mumkin.",
-   "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/191:100/w_1280,c_limit/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-    "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html",
-    "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=-rDTRuCOs9g",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797764647.2306898,
-   "title": "Anthropic tadqiqoti: Claude agentlari murakkab tahlil vositalaridan ustun chiqdi",
-   "text": "Anthropic e'lon qilgan tadqiqotga ko‘ra, Claude asosidagi sodda AI agentlar macOS va Linux tizimlaridagi yangi dasturiy xatolarni an'anaviy vositalardan tezroq aniqlagan.",
-   "orig_title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kiberxavfsizlik sohasida avtomatlashtirilgan tahdidlar kuchayib, kompaniyalar va davlat idoralari o'z himoya tizimlarini yanada kuchaytirishga hamda qat'iy xavfsizlik cheklovlarini joriy etishga majbur bo'lishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-    "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "https://malaysia.news.yahoo.com/anthropic-ceo-warning-jensen-huang-030300908.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797764647.2306898,
-   "title": "Shanxayda Butunjahon sun’iy intellekt hamkorlik tashkiloti ish boshladi",
-   "text": "Xitoyda 300 ga yaqin delegat ishtirokida yangi xalqaro AI tashkiloti ish boshladi. U a'zo mamlakatlarga AI modellarini o‘rgatish va ochiq ekotizim yaratishda ko‘maklashadi.",
-   "orig_title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-   "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "James Kynge",
-     "lavozim": "Xitoy va dunyo dasturi katta ilmiy xodimi",
-     "fikr": "Xitoy sun'iy intellekt sohasida ochiq manbali va ochiq vaznli modellarni butun dunyoda ommalashtirib bormoqda.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/g20-summit-china-calls-deeper-105300073.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Global Janub mamlakatlarining sun'iy intellekt salohiyati oshishi va Xitoy texnologiyalarining keng tarqalishi G'arb davlatlarining eksport nazorati va texnologik ustunligiga qarshi muvozanatni yuzaga keltirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-    "https://finance.yahoo.com/technology/ai/articles/g20-summit-china-calls-deeper-105300073.html",
-    "https://www.yahoo.com/news/politics/articles/georgia-ratifies-chinese-led-ai-073615283.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797771866.9780715,
    "title": "OpenAI matematikadagi navbatdagi Mingyillik muammosini hal qilganini da'vo qilmoqda",
@@ -3000,6 +2922,68 @@
     "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "https://www.cnbc.com/video/2026/12/02/open-ai-chief-economist-on-ai-and-productivity.html",
     "https://tech.yahoo.com/ai/claude/articles/anthropic-vs-openai-actually-takes-170540705.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797937573.7155192,
+   "title": "Nigerian startup Reepeet launches AI-powered music platform",
+   "text": "Reepeet launched in Abuja with a live competition featuring musicians across five categories to demonstrate its AI music platform.",
+   "orig_title": "Nigerian startup Reepeet launches AI-powered music platform to make learning more competitive",
+   "link": "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/",
+   "source": "techpoint.africa",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan musiqa platformalarining ishga tushishi o'quv jarayonidagi raqobatni oshirishi va foydalanuvchilar uchun yangi imkoniyatlar yaratishi mumkin.",
+   "image": null,
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1797937573.7155192,
+   "title": "Mathame Teams Up With Google Flow Music in Milan",
+   "text": "Mathame collaborated with Google Flow Music in Milan to test the new studio tools of the Google Lyria 4 AI music model.",
+   "orig_title": "Mathame Teams Up With Google Flow Music in Milan to Test Lyria 4’s New AI Studio Tools",
+   "link": "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/",
+   "source": "edmtunes.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi sun'iy intellekt musiqa modellarining taqdim etilishi ijodiy jarayonlarni tezlashtirishi va musiqachilar uchun studiya xarajatlarini kamaytirishi mumkin.",
+   "image": "https://www.edmtunes.com/wp-content/uploads/2026/12/Mathame-1024x818.jpeg",
+   "domains": [
+    "edmtunes.com",
+    "ecosistemastartup.com"
+   ],
+   "urls": [
+    "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/",
+    "https://ecosistemastartup.com/lyria-4-la-ia-musical-de-google-que-edita-canciones/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797937573.7155192,
+   "title": "South Korea sees surge in AI-generated films",
+   "text": "High-profile Korean figures like director Yeon Sang-ho are experimenting with AI-generated films, though finding an audience remains a challenge.",
+   "orig_title": "South Korea sees surge in AI-generated films, but finding an audience has proven a challenge",
+   "link": "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article",
+   "source": "screendaily.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida to'liq metrajli filmlar ishlab chiqarish ko'payishi kinorejissyorlar uchun xarajatlarni keskin kamaytirishi, biroq keng ommaga manzur kelish va tomoshabin topish borasida qiyinchiliklar tug'dirishi mumkin.",
+   "image": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/8/2/0/1494820_raphaelmainimagecmbcciaicontentslab_238747_crop.jpg",
+   "domains": [
+    "screendaily.com",
+    "ca.news.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article",
+    "https://ca.news.yahoo.com/south-korean-director-yeon-sang-121535076.html",
+    "https://www.yahoo.com/entertainment/movies/articles/south-korean-director-yeon-sang-121403774.html"
    ],
    "videos": []
   }
