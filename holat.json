@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistans-k-lab-project-trains-4000-people-in-digital-skills/": 1797015789.2316153,
-  "https://caspianpost.com/uzbekistan/uzbekistan-teams-up-with-abb-to-bring-ai-into-mining-and-energy": 1797015789.2316153,
-  "https://www.trend.az/casia/uzbekistan/4256563.html": 1797015789.2316153,
-  "https://musictech.com/features/interviews/indie-labels-ai-music-licensing/": 1797015789.2316153,
-  "https://openai.com/business/customer-stories/mozilla-firefox-security": 1797015789.2316153,
-  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/": 1797044568.290086,
-  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 1797044568.290086,
-  "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/": 1797044568.290086,
-  "https://hackernoon.com/meet-the-hackathon-winner-pmb-and-the-quest-to-give-ai-coding-agents-a-memory": 1797044568.290086,
   "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/": 1797048079.581249,
   "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/": 1797048079.581249,
   "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR": 1797048079.581249,
@@ -416,35 +407,17 @@
   "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": 1797876092.5959704,
   "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/": 1797876092.5959704,
   "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/": 1797879761.230966,
-  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": 1797879761.230966
+  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": 1797879761.230966,
+  "https://www.jsonline.com/press-release/story/281969/mixvio-ai-adds-kling-4-5-preview-and-seedance-2-6-reaching-50-model-families/": 1797908709.7028625,
+  "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747": 1797908709.7028625,
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/": 1797908709.7028625,
+  "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/": 1797908709.7028625,
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/": 1797908709.7028625,
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 1797908709.7028625,
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": 1797908709.7028625
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797534335.09926,
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "soha": "AI"
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-   "soha": "AI"
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "soha": "AI"
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "soha": "AI"
-  },
-  {
-   "t": 1797534335.09926,
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "soha": "AI"
-  },
   {
    "t": 1797563145.87791,
    "title": "OpenAI hints a new image model may be coming soon to ChatGPT",
@@ -1193,6 +1166,41 @@
   {
    "t": 1797879761.230966,
    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "soha": "AI"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "MixVio AI Adds Kling 4.5 Preview and Seedance 2.6, Reaching 50 Model Families",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
+   "soha": "AI video"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "soha": "AI"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "soha": "AI"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Muse Network: Connect Your Muses and Get More Done Together",
+   "soha": "AI"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "soha": "AI"
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
    "soha": "AI"
   }
  ],
@@ -2670,6 +2678,175 @@
    "videos": [
     [
      "https://x.com/gavinlweinberg/status/2134801434210402358",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "MixVio AI platformasiga Kling 4.5 va Seedance 2.6 qo‘shildi",
+   "text": "MixVio platformasi Kling 4.5 Preview, Seedance 2.6, Meta Muse Video 2 va Alibaba HappyWan modellarini integratsiya qilib, 50 ta model oilasiga yetdi.",
+   "orig_title": "MixVio AI Adds Kling 4.5 Preview and Seedance 2.6, Reaching 50 Model Families",
+   "link": "https://www.jsonline.com/press-release/story/281969/mixvio-ai-adds-kling-4-5-preview-and-seedance-2-6-reaching-50-model-families/",
+   "source": "jsonline.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kreativ soha vakillari bitta obuna va interfeys orqali o‘nlab turli neyrotarmoqlardan foydalanish imkoniga ega bo‘ladi. Bu o‘z navbatida alohida AI servislariga bo‘lgan to‘g‘ridan-to‘g‘ri talabni pasaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "markets.financialcontent.com"
+   ],
+   "urls": [
+    "https://markets.financialcontent.com/startribune/article/abnewswire-2026-10-26-mixvio-ai-expands-creative-catalog-to-28-model-families-and-53-generation-routes"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Higgsfield AI videosi rassom konsepsiyasini o‘g‘irlashda ayblandi",
+   "text": "Higgsfield kompaniyasining o‘yinlar va vizual effektlar yaratish imkoniyatlarini ko‘rsatuvchi videosi konseptual san’atni ruxsatsiz ko‘chirishda ayblandi.",
+   "orig_title": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
+   "link": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
+   "source": "kotaku.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "AI videolarni boshqarish vositalarining takomillashishi media va reklama sohasida an’anaviy video ishlab chiqarish xarajatlarini sezilarli qisqartirishi hamda startaplar qiymatini oshirishi mumkin.",
+   "image": null,
+   "domains": [
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Anthropic Claude Opus 5.6 va Sonnet 5.6 modellarini chiqardi",
+   "text": "Yangi modellar agentlik dasturlash va 3D/fazoviy fikrlashda kuchaytirilgan bo‘lib, avvalgi narxlarda taklif etiladi. Sonnet 5.6 bepul foydalanuvchilarga taqdim etildi.",
+   "orig_title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Murakkab agentlik va tahliliy topshiriqlarni arzonroq narxda bajarish imkoniyati korporativ avtomatlashtirish xarajatlarini pasaytirishi hamda yetakchi AI modellari o‘rtasidagi narxlar raqobatini kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/"
+   ],
+   "videos": [
+    [
+     "https://x.com/ArtificialAnlys/status/2135099265554997386",
+     "X"
+    ],
+    [
+     "https://x.com/claudeai/status/2135097185549070631",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "OpenAI va Anthropic yangi modellarga eksklyuziv kirish bo‘yicha yirik bitimlar tayyorlamoqda",
+   "text": "Har ikki kompaniya chiqarilmagan ilg‘or AI modellariga erta va eksklyuziv kirish huquqini taqdim etish uchun to‘qqiz xonali (yuz millionlab dollar) shartnomalar tuzmoqda.",
+   "orig_title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Eng ilg‘or modellardan foydalanishning qimmatlashishi va cheklanishi texnologik ustunlikni faqat yirik korporatsiyalar qo‘lida jamlab, mustaqil tadqiqotchilar hamda kichik kompaniyalarni bozordan siqib chiqarishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+    "https://finance.yahoo.com/technology/ai/articles/scoop-openai-anthropic-float-multi-134522450.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Meta birgalikda ishlaydigan Muse Network tizimini taqdim etdi",
+   "text": "Yangi Muse Network foydalanuvchilarning AI agentlariga rejalarni muvofiqlashtirish va loyihalar ustida hamkorlik qilish imkonini beradi.",
+   "orig_title": "Muse Network: Connect Your Muses and Get More Done Together",
+   "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "source": "Meta Newsroom",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Shaxsiy AI yordamchilarining o‘zaro hamkorlik qilishi rejalashtirish va muloqot jarayonlarini osonlashtirishi, shuningdek, shaxsiy ma’lumotlar maxfiyligini saqlash bo‘yicha yangi talablarni yuzaga keltirishi mumkin.",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
+   "domains": [
+    "about.fb.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "https://finance.yahoo.com/technology/ai/articles/amazon-ends-ban-outside-ai-192222230.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "Earendil 25 million dollar investitsiya jalb qilib, Pi Roam OS chiqardi",
+   "text": "Coding vositalari yaratuvchisi Earendil $25 million investitsiya oldi va agentlar uchun ochiq manbali Pi Roam operatsion tizimini e’lon qildi.",
+   "orig_title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ochiq kodli agentlik operatsion tizimining tarqalishi korxonalarga mustaqil agentlarni arzon va xavfsiz boshqarish imkonini berib, yopiq ekotizimli dasturiy ta’minot ishlab chiquvchilariga bosimni oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "https://finance.yahoo.com/technology/ai/articles/pi-security-leads-way-shaping-153500337.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/tobi/status/2121672291511640297",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797908709.7028625,
+   "title": "OpenAI kiberxavfsizlik mutaxassislari uchun model cheklovlarini yumshatdi",
+   "text": "Korporativ talablarga javoban OpenAI tizim himoyachilariga xatoliklarni tezroq tuzatishda ko‘maklashuvchi yangi kiberxavfsizlik modelini taqdim etdi.",
+   "orig_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kiberxavfsizlik bo‘yicha cheklovlarning yumshatilishi tizim himoyachilariga zaifliklarni tezroq aniqlashga yordam beradi, biroq xakerlik hujumlari xavfini va himoyalanish xarajatlarini oshirib yuborishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "https://tech.yahoo.com/puzzles/connections/articles/todays-nyt-connections-hints-answer-020022917.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/satyanadella/status/2134674194805731805",
      "X"
     ]
    ]
