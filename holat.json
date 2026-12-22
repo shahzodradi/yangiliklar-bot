@@ -413,35 +413,11 @@
   "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html": 1797940905.7659426,
   "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html": 1797940905.7659426,
   "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/": 1797951948.3635347,
-  "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/": 1797951948.3635347
+  "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/": 1797951948.3635347,
+  "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/": 1797955288.6125507
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797606402.6691642,
-   "title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Photographer’s Case Against AI Image Company Referred to Europe’s Highest Court",
-   "soha": "AI"
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "soha": "AI"
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "soha": "AI"
-  },
-  {
-   "t": 1797606402.6691642,
-   "title": "В топ-50 стран мира по готовности к внедрению ИИ вошел Казахстан",
-   "soha": "AI"
-  },
   {
    "t": 1797609736.5728867,
    "title": "Future Shock Film Festival explores what it means to be human in the age of AI",
@@ -1120,6 +1096,11 @@
   {
    "t": 1797951948.3635347,
    "title": "Узбекистан и Южная Корея расширяют сотрудничество в сфере ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797955288.6125507,
+   "title": "Özbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
    "soha": "AI O'zbekiston"
   }
  ],
@@ -2929,6 +2910,29 @@
    ],
    "urls": [
     "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/",
+    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
+    "https://www.yahoo.com/news/world/articles/g20-miami-summit-attending-not-053151881.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797955288.6125507,
+   "title": "O‘zbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
+   "text": "Toshkentda O‘zbekiston va Janubiy Koreya sun’iy intellekt, robototexnika, raqamli hukumat va ilmiy tadqiqotlar sohasidagi hamkorlikni muhokama qildi.",
+   "orig_title": "Özbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
+   "link": "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu hamkorlik sun’iy intellekt va robototexnika sohasidagi ta’lim sifatini oshirishi, davlat xizmatlarini raqamlashtirishni tezlashtirishi hamda mamlakatning ushbu yo‘nalishdagi eksport salohiyatini kengaytirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/9f/9e/9f9edb14-6c85-4262-be04-97356ec36cbf/uzbkoreaforum2212_20261222142034.webp",
+   "domains": [
+    "uzdaily.uz",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/",
     "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
     "https://www.yahoo.com/news/world/articles/g20-miami-summit-attending-not-053151881.html"
    ],
