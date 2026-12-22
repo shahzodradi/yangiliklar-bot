@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.ndtv.com/video/india-canada-ties-jaishankar-at-ai-hackathon-ai-must-be-accessible-to-all-not-deepen-inequality-1207608": 1797055267.572269,
-  "https://www.freep.com/press-release/story/281659/trialnav-recognized-as-a-winner-at-the-women-in-tech-ai-global-awards-2026-impact-tech-startup-of-the-year/": 1797055267.572269,
-  "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html": 1797055267.572269,
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": 1797058956.745525,
   "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": 1797058956.745525,
   "https://www.euronews.com/video/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work": 1797058956.745525,
@@ -417,50 +414,13 @@
   "https://www.invenglobal.com/articles/30313/openais-gpt-ada-makes-a-playable-unreal-game-you-can-download-right-now": 1797915757.449115,
   "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": 1797915757.449115,
   "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": 1797915757.449115,
-  "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F": 1797915757.449115
+  "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F": 1797915757.449115,
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": 1797919294.037542,
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": 1797919294.037542,
+  "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/": 1797919294.037542
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797570216.5856428,
-   "title": "Top Brands Awards Names Thumbsy Best AI Thumbnail Generator Nationwide for 2026",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797570216.5856428,
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "soha": "AI"
-  },
-  {
-   "t": 1797570216.5856428,
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "soha": "AI"
-  },
-  {
-   "t": 1797570216.5856428,
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "soha": "AI"
-  },
-  {
-   "t": 1797570216.5856428,
-   "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-   "soha": "AI"
-  },
-  {
-   "t": 1797570216.5856428,
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "soha": "AI"
-  },
-  {
-   "t": 1797573669.63044,
-   "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797573669.63044,
-   "title": "Suno Launches Spin, a Mobile AI Music Stream Users Can Shape",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797577375.5679998,
    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
@@ -1200,6 +1160,21 @@
    "t": 1797915757.449115,
    "title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
    "soha": "AI"
+  },
+  {
+   "t": 1797919294.037542,
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "soha": "AI"
+  },
+  {
+   "t": 1797919294.037542,
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "soha": "AI"
+  },
+  {
+   "t": 1797919294.037542,
+   "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1207,75 +1182,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797742999.7695293,
-   "title": "ByteDance Seedance 2.6 API Volcano Engine platformasida ishga tushdi",
-   "text": "ByteDance o‘zining Seedance 2.6 Standard Edition video generatsiya modelining API'sini Volcano Engine'da ishga tushirdi hamda uning narxlari va ruxsat o‘lchamlari yangilandi.",
-   "orig_title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
-   "link": "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes",
-   "source": "kucoin.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt video generatsiya modellarining narxlari o'zgarishi va minimal piksellar o'lchami oshishi bozor qatnashchilari uchun xarajatlar va tajriba o'tkazish shartlariga ta'sir qilishi mumkin.",
-   "image": "https://assets.staticimg.com/@kudos/runtime/2.0.0/assets/tw-ea52b6f9440e857c.jpg",
-   "domains": [
-    "kucoin.com",
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes",
-    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/",
-    "https://www.cnbc.com/2026/03/31/huawei-annual-report-2025-cloud-computing-revenue.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797742999.7695293,
-   "title": "16 yoshli o‘quvchi AI video ilovasi orqali bir kunda 23 ming dollar ishladi",
-   "text": "AQShlik 16 yoshli maktab o‘quvchisi Evan Kokson do‘sti bilan birga ishlab chiqqan sun’iy intellektga asoslangan video yaratish platformasi orqali bir kunda qariyb 23 000 dollar savdo qildi.",
-   "orig_title": "16-year-old US student builds AI video app overnight, generates nearly $23,000 in sales in one day",
-   "link": "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html",
-   "source": "e.vnexpress.net",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt vositalari asosida dasturiy ta'minot yaratish yosh tadbirkorlarga qisqa vaqt ichida yuqori savdo ko'rsatkichlariga erishish imkonini berishi hamda raqobat muhitini o'zgartirishi mumkin.",
-   "image": "https://vcdn1-english.vnecdn.net/2026/12/15/1085666941796759871856img6954-3518-3197-1797311054.png?w=680&h=0&q=100&dpr=1&fit=crop&s=gAWphdHJ5oPlWW-UkH0bOA",
-   "domains": [
-    "e.vnexpress.net",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html",
-    "https://finance.yahoo.com/quote/MSCI/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797742999.7695293,
-   "title": "FAA xodimi havo harakatini boshqarishda AI joriy etilishidan norozi bo‘ldi",
-   "text": "Federal aviatsiya ma’muriyati dispetcheri SMART nomli AI tizimining shoshilinch tatbiq etilishi soha xodimlari orasida tushunmovchilik va jiddiy norozilik uyg‘otganini ma’lum qildi.",
-   "orig_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Aviatsiya sohasiga sun'iy intellekt vositalarini joriy qilish jarayoni nazoratchilar uchun qo'shimcha yuklama tug'dirishi va parvozlar xavfsizligi bo'yicha qo'shimcha xavflarni keltirib chiqarishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "https://www.yahoo.com/news/us/articles/faa-officials-advocate-ai-over-142231406.html",
-    "https://www.yahoo.com/news/us/articles/faa-whistleblower-ai-air-traffic-231002047.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797757296.8552668,
    "title": "Anthropic AI tadqiqotlarini cheklash siyosati tufayli tanqidlarga uchramoqda",
@@ -2911,6 +2817,94 @@
    ],
    "urls": [
     "https://uk.finance.yahoo.com/news/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797919294.037542,
+   "title": "Nvidia mojarrosidan keyin AQSh Kongressi chip eksportini chekladi",
+   "text": "Nvidiasidagi xavfsizlik mojarosidan so'ng Kongress prezident Donald Trampga uchta chip eksportini cheklash qonun loyihasini taqdim etdi.",
+   "orig_title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "AQShning sun'iy intellekt chiplari eksportini cheklashga qaratilgan yangi qonunlari Yevropa Ittifoqi bilan savdo ziddiyatlarini kuchaytirishi va ayniqsa Niderlandiyaning ASML kabi yetakchi kompaniyalari faoliyatiga jiddiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "https://www.yahoo.com/news/politics/articles/us-congress-passes-sweeping-ai-031831170.html",
+    "https://www.yahoo.com/news/politics/articles/us-congress-passes-export-control-214324955.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/HouseDailyPress/status/2135126730905886798",
+     "X"
+    ],
+    [
+     "https://x.com/SenatorAndyKim/status/2134660781484511421",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797919294.037542,
+   "title": "Satya Nadella sun'iy intellekt laboratoriyalarini tanqid qildi",
+   "text": "Microsoft bosh direktori Satya Nadella AI laboratoriyalarini kiberxavfsizlik inqirozini keltirib chiqarib, keyin undan pul topishda aybladi.",
+   "orig_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Tom Wheeler",
+     "lavozim": "visiting fellow at Brookings",
+     "fikr": "Kompaniyalar o'zlarini samarali tartibga sola olmaydi va sun'iy intellektni nazorat qilish bo'yicha so'nggi takliflar juda mavhum bo'lgani uchun bo'sh idishga o'xshaydi.",
+     "url": "https://www.cnbc.com/2026/09/15/trump-opposition-to-ai-rules-undercuts-industrys-calls-for-a-slowdown.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Yetakchi sun'iy intellekt laboratoriyalarining xavfsizlik va nazoratni kuchaytirish borasidagi munozaralari va federal qoidalar bo'yicha yuzaga kelayotgan tanglik kelgusida AQShda soha rivojiga va texnologik xavfsizlik standartlariga ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "https://finance.yahoo.com/technology/ai/articles/howard-lutnick-grilled-over-nvidia-123000200.html",
+    "https://www.cnbc.com/2026/09/15/trump-opposition-to-ai-rules-undercuts-industrys-calls-for-a-slowdown.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797919294.037542,
+   "title": "Micro1 AI agent startapi OpenHands'ni sotib oldi",
+   "text": "Sun'iy intellekt bo'yicha ma'lumotlar provayderi micro1 OpenHands kompaniyasini 100 million dollardan ortiq mablag'ga sotib olishga kelishdi.",
+   "orig_title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "link": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+   "source": "siliconangle.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "micro1 kompaniyasining OpenHands startapini sotib olishi va sun'iy intellekt agentlarini boshqarish texnologiyalarini o'z xizmatlariga integratsiya qilishi korxonalar uchun sun'iy intellekt agentlarini yaratish hamda ularni takomillashtirish jarayonini sezilarli darajada osonlashtirishi mumkin.",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/micro1.png",
+   "domains": [
+    "siliconangle.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+    "https://finance.yahoo.com/technology/ai/articles/micro1-acquires-openhands-164500686.html",
+    "https://www.businessinsider.com/micro1-challenges-google-bid-spirit-airlines-data-2026-8"
    ],
    "videos": []
   }
