@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/technology/artificial-intelligence/openai-takes-on-anthropic-and-google-with-gpt-6-3-astra-ceo-sam-altman-asks-for-forgiveness/ar-AA2joQh2": 1797076863.466962,
   "https://www.uzdaily.uz/ru/samsung-i-uzbekistan-zapustiat-obuchenie-molodiozhi-tekhnologiiam-ii/": 1797080523.456341,
   "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/": 1797080523.456341,
   "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/": 1797080523.456341,
@@ -419,7 +418,9 @@
   "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1797933714.170868,
   "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/": 1797937573.7155192,
   "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/": 1797937573.7155192,
-  "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article": 1797937573.7155192
+  "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article": 1797937573.7155192,
+  "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html": 1797940905.7659426,
+  "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html": 1797940905.7659426
  },
  "fails": 0,
  "sent": [
@@ -1162,6 +1163,16 @@
    "t": 1797937573.7155192,
    "title": "South Korea sees surge in AI-generated films, but finding an audience has proven a challenge",
    "soha": "AI video"
+  },
+  {
+   "t": 1797940905.7659426,
+   "title": "Sevinch Mo‘minova yuzidan ruxsatsiz foydalanib, sun’iy intellekt yordamida yoqimsiz videolar yasagan yigitni sudga berdi (video)",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797940905.7659426,
+   "title": "Who Decides What A.I. Music Is?",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -2984,6 +2995,52 @@
     "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article",
     "https://ca.news.yahoo.com/south-korean-director-yeon-sang-121535076.html",
     "https://www.yahoo.com/entertainment/movies/articles/south-korean-director-yeon-sang-121403774.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797940905.7659426,
+   "title": "Sevinch Mo‘minova sun’iy intellekt orqali yuzidan ruxsatsiz foydalangan yigitni sudga berdi",
+   "text": "O‘zbekistonlik xonanda Sevinch Mo‘minova sun’iy intellekt yordamida uning yuzidan ruxsatsiz foydalanib turli videolar tayyorlagan shaxsni sudga berdi.",
+   "orig_title": "Sevinch Mo‘minova yuzidan ruxsatsiz foydalanib, sun’iy intellekt yordamida yoqimsiz videolar yasagan yigitni sudga berdi (video)",
+   "link": "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida shaxsiy qiyofadan ruxsatsiz foydalanish va soxta videolar tarqalishi qonunchilikni kuchaytirish hamda raqamli makonda huquqiy javobgarlikni oshirish bo'yicha yangi federal qonunlar qabul qilinishiga olib kelishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/0d43e570ad_2026-12-22t155547-311.webp",
+   "domains": [
+    "zamin.uz",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html",
+    "https://finance.yahoo.com/quote/AIQ/",
+    "https://www.businessinsider.com/taylor-swift-nude-deepfake-artificial-intelligence-law-2024-1"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797940905.7659426,
+   "title": "Sun’iy intellekt yordamida yaratilgan musiqalarni markalash masalalari muhokama qilinmoqda",
+   "text": "Sun’iy intellekt yordamida yaratilgan musiqalar keng tarqalgani sari, leyblchilar, artistlar va striming platformalari ularni qanday belgilash borasida kelisha olmayapti.",
+   "orig_title": "Who Decides What A.I. Music Is?",
+   "link": "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html",
+   "source": "nytimes.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Striming platformalarida sun'iy intellekt yordamida yaratilgan musiqalarni markirovka qilish va tartibga solish kuchayishi, kelgusida mualliflik huquqlari va litsenziyalash bo'yicha yangi cheklovlar joriy etilishiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+    "https://finance.yahoo.com/media-advertising/articles/15-questions-music-business-2027-170849205.html"
    ],
    "videos": []
   }
