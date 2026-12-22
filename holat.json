@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/uzbekistan-na-karte-mirovogo-ii-novoe-issledovanie-mit-pokazyvaet-masshtab-tekhnologicheskogo-razvitiia/": 1797062460.592554,
   "https://memeburn.com/best-ai-video-generators-with-sound/": 1797069694.0649648,
   "https://businessmodelanalyst.com/black-forest-labs-mimic-robotics-factory-data/": 1797073316.505158,
   "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/": 1797073316.505158,
@@ -414,25 +413,11 @@
   "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F": 1797915757.449115,
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": 1797919294.037542,
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": 1797919294.037542,
-  "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/": 1797919294.037542
+  "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/": 1797919294.037542,
+  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/": 1797926505.339187
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
-  {
-   "t": 1797577375.5679998,
-   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-   "soha": "AI"
-  },
-  {
-   "t": 1797577375.5679998,
-   "title": "Global post-election report",
-   "soha": "AI"
-  },
-  {
-   "t": 1797580872.5808952,
-   "title": "В Ташкенте светофорами на перекрестке управляет ИИ",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797584574.2690916,
    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
@@ -1171,6 +1156,11 @@
   {
    "t": 1797919294.037542,
    "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+   "soha": "AI"
+  },
+  {
+   "t": 1797926505.339187,
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
    "soha": "AI"
   }
  ],
@@ -2902,6 +2892,30 @@
     "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
     "https://finance.yahoo.com/technology/ai/articles/micro1-acquires-openhands-164500686.html",
     "https://www.businessinsider.com/micro1-challenges-google-bid-spirit-airlines-data-2026-8"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797926505.339187,
+   "title": "AQSh Kongressi Xitoyga qarshi AI chiplar urushini kuchaytirdi",
+   "text": "Nvidia rahbari Jensen Huang faoliyati Kongressni Xitoyning ilg'or AI texnologiyalarini rivojlantirishini sekinlashtirishga qaratilgan keng qamrovli choralarni qabul qilishga undadi.",
+   "orig_title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Qonun loyihasi chip yetkazib beruvchilarga cheklovlar keltirib chiqarishi, Xitoyning sun'iy intellekt rivojlanishini sekinlashtirishi hamda Pekin tomonidan javob choralari va Yevropa ittifoqidan e'tirozlar tug'dirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/191:100/w_1280,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+   "domains": [
+    "wired.com",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "https://finance.yahoo.com/technology/ai/articles/congress-clears-sweeping-ai-chip-234048185.html",
+    "https://www.yahoo.com/news/politics/articles/kevin-mccarthy-warns-democrat-led-161352336.html"
    ],
    "videos": []
   }
