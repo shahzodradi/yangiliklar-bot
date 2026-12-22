@@ -414,35 +414,12 @@
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": 1797919294.037542,
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": 1797919294.037542,
   "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/": 1797919294.037542,
-  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/": 1797926505.339187
+  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/": 1797926505.339187,
+  "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": 1797930405.0134566,
+  "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": 1797930405.0134566
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797584574.2690916,
-   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-   "soha": "AI"
-  },
-  {
-   "t": 1797584574.2690916,
-   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
-   "soha": "AI"
-  },
-  {
-   "t": 1797584574.2690916,
-   "title": "TikTok's Chinese owner is trying to turn the AI-fication of movie stars into a legit business",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797584574.2690916,
-   "title": "Meta's Muse can now generate videos",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797584574.2690916,
-   "title": "Warner Music Group: Turning AI From A Threat Into A Royalty",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797588081.9245265,
    "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
@@ -1162,6 +1139,16 @@
    "t": 1797926505.339187,
    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
    "soha": "AI"
+  },
+  {
+   "t": 1797930405.0134566,
+   "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+   "soha": "AI"
+  },
+  {
+   "t": 1797930405.0134566,
+   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1169,46 +1156,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797757296.8552668,
-   "title": "Anthropic AI tadqiqotlarini cheklash siyosati tufayli tanqidlarga uchramoqda",
-   "text": "Anthropic kompaniyasi o‘z modellaridan AI tadqiqotlarida foydalanishni chekladi. Ekspertlar buni xavfsizlik chorasi emas, balki raqobatchilarga to‘sqinlik qilish urinishi deb baholamoqda.",
-   "orig_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Anthropic чекlovlari tadqiqotchilarning boshqa ochiq va cheklovsiz modellarga o‘tishiga sabab bo‘lishi, shuningdek, AQSh va Xitoy o‘rtasidagi texnologik poygada raqobat muvozanatini o‘zgartirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "https://www.yahoo.com/news/politics/articles/kevin-mccarthy-warns-democrat-led-161352336.html",
-    "https://www.yahoo.com/news/politics/articles/microsoft-president-joins-industry-calls-160554948.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/TimSweeneyEpic/status/2134307728604484042",
-     "X"
-    ],
-    [
-     "https://x.com/TimSweeneyEpic/status/2134306571178139792",
-     "X"
-    ],
-    [
-     "https://x.com/mark_k/status/2134189805395120497",
-     "X"
-    ],
-    [
-     "https://x.com/DavidSacks/status/2134348402674766170",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797764647.2306898,
    "title": "OpenAI Skydive agenti iPhone smartfonida mustaqil harakatlarni sinovdan o‘tkazdi",
@@ -2916,6 +2863,53 @@
     "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
     "https://finance.yahoo.com/technology/ai/articles/congress-clears-sweeping-ai-chip-234048185.html",
     "https://www.yahoo.com/news/politics/articles/kevin-mccarthy-warns-democrat-led-161352336.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797930405.0134566,
+   "title": "AI agentlar uchun mo‘ljallangan qariyb 9 100 ta zararli skill aniqlandi",
+   "text": "skills.sh katalogida xakerlar tomonidan joylashtirilgan qariyb 9 100 ta zararli skill aniqlandi. Ular soxta o‘rnatish ko‘rsatkichlari yordamida mashhur ro‘yxatlarga chiqarilgan.",
+   "orig_title": "Around 9,100 malicious skills trick AI agents into installing malware",
+   "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Dasturiy ta'minot va sun'iy intellekt agentlari bozorida xavfsizlik talablarining keskin oshishiga hamda kompaniyalar o'z ta'minot zanjirlarini qattiqroq nazorat qilishiga olib kelishi mumkin. Malumotlar sizib chiqishi va zararli dasturlar tarqalishi xavfi kuchayib, foydalanuvchilar va korxonalar uchun moliyaviy hamda operatsion yo'qotishlar ehtimolini oshiradi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+    "https://finance.yahoo.com/technology/ai/articles/zenity-labs-uncovers-1-7-130100616.html",
+    "https://finance.yahoo.com/sectors/technology/articles/jfrog-report-warns-ai-governance-200500156.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797930405.0134566,
+   "title": "Meta foydalanuvchilarning Muse AI agentlarini o‘zaro muloqotga kirishishiga imkon yaratdi",
+   "text": "Meta kompaniyasining yangi Muse Network funksiyasi foydalanuvchilarning Muse AI agentlarini rejalashtirish va uchrashuvlarni muvofiqlashtirish uchun o‘zaro bog‘laydi.",
+   "orig_title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+   "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Foydalanuvchilar o'rtasida rejalashtirish jarayonlarini soddalashtirishi bilan birga, maxfiylik va prompt-in'yeksiya kabi xavfsizlik xavflarini kuchaytirishi mumkin. Xizmatlardagi uzilishlar esa platformalar barqarorligiga bo'lgan ishonchga salbiy ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+   "domains": [
+    "the-decoder.com",
+    "tech.yahoo.com",
+    "ca.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+    "https://tech.yahoo.com/social-media/articles/meta-outage-hits-thousands-u-170000065.html",
+    "https://ca.finance.yahoo.com/research/stock-forecast/CPB/"
    ],
    "videos": []
   }
