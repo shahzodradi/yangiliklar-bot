@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/": 1797048079.581249,
-  "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/": 1797048079.581249,
-  "https://www.msn.com/en-in/news/world/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt-62/ar-AA2jn7cR": 1797048079.581249,
   "https://www.ndtv.com/video/india-canada-ties-jaishankar-at-ai-hackathon-ai-must-be-accessible-to-all-not-deepen-inequality-1207608": 1797055267.572269,
   "https://www.freep.com/press-release/story/281659/trialnav-recognized-as-a-winner-at-the-women-in-tech-ai-global-awards-2026-impact-tech-startup-of-the-year/": 1797055267.572269,
   "https://www.digit.in/news/general/openai-launches-gpt-63-astra-with-improved-coding-visual-reasoning-and-creative-skills-check-key-capabilities-and-availability.html": 1797055267.572269,
@@ -415,35 +412,15 @@
   "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/": 1797908709.7028625,
   "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 1797908709.7028625,
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": 1797908709.7028625,
-  "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/": 1797912068.7851796
+  "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/": 1797912068.7851796,
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": 1797915757.449115,
+  "https://www.invenglobal.com/articles/30313/openais-gpt-ada-makes-a-playable-unreal-game-you-can-download-right-now": 1797915757.449115,
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": 1797915757.449115,
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": 1797915757.449115,
+  "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F": 1797915757.449115
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797566584.9505334,
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "soha": "AI"
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "soha": "AI"
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-   "soha": "AI"
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "soha": "AI"
-  },
-  {
-   "t": 1797566584.9505334,
-   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-   "soha": "AI"
-  },
   {
    "t": 1797570216.5856428,
    "title": "Top Brands Awards Names Thumbsy Best AI Thumbnail Generator Nationwide for 2026",
@@ -1198,6 +1175,31 @@
    "t": 1797912068.7851796,
    "title": "IT Park and 500 Global agree terms for Eurasia venture fund",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "soha": "AI"
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "OpenAI's GPT-Ada makes a playable Unreal game you can download right now",
+   "soha": "AI"
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "soha": "AI"
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "soha": "AI"
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2798,6 +2800,117 @@
     "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/",
     "https://finance.yahoo.com/quote/VG/latest-news/",
     "https://techcrunch.com/2026/09/11/central-eurasia-names-its-2026-road-to-battlefield-winners-cerberus-weglobal-ai-and-looq/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "OpenAI yangi GPT-Ada modeli uchun hamkorlar qidirmoqda",
+   "text": "OpenAI hali ommaga taqdim etilmagan kuchli GPT-Ada modelini sinovdan o'tkazish uchun hamkorlarni taklif qilmoqda.",
+   "orig_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Cheklangan modelga kirish huquqini sotish va daromadlarni taqsimlash OpenAI kompaniyasining moliyaviy ko'rsatkichlarini yaxshilashi va daromadlar oqimini kengaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "https://finance.yahoo.com/technology/ai/articles/openai-unveils-gpt-ada-ai-193008017.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/polynoamial/status/2135017304492564807",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "OpenAI'ning GPT-Ada modeli Unreal Engine uchun o'yin yaratdi",
+   "text": "OpenAI kompaniyasining Voyager dasturidagi ilk modeli bo'lgan Ada yordamida ikki hafta ichida o'ynash mumkin bo'lgan o'yinlar yaratildi.",
+   "orig_title": "OpenAI's GPT-Ada makes a playable Unreal game you can download right now",
+   "link": "https://www.invenglobal.com/articles/30313/openais-gpt-ada-makes-a-playable-unreal-game-you-can-download-right-now",
+   "source": "invenglobal.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kiberxavfsizlik modellarining joriy etilishi tashkilotlarga zaifliklarni tezkor aniqlash va kiberhujumlarning oldini olish imkonini berib, xizmat uzilishlari xavfini kamaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/chatgpt/articles/openai-released-51-ai-models-203000975.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "Anthropic yangi modellarini bahsli cheklovlar bilan chiqardi",
+   "text": "Anthropic kompaniyasi Claude Opus 5.6 va Claude Sonnet 5.6 modellarini taqdim etdi, biroq ular tadqiqotlar bo'yicha cheklovlarga ega.",
+   "orig_title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt tadqiqotlariga qo'yilgan cheklovlar texnologiyaning o'z-o'zidan rivojlanish tezligini sekinlashtirishi, arzonroq agentik modellarning chiqarilishi esa kundalik avtomatlashtirish xarajatlarini kamaytirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "Google xodimi sun'iy intellekt xavfsizligi sababli iste'foga chiqdi",
+   "text": "Google DeepMind tadqiqotchisi Neel Nanda sun'iy intellektning tezkor rivojlanishidan xavotir bildirib, hukumat aralashuvini talab qildi.",
+   "orig_title": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yetakchi tadqiqotchilarning xavfsizlik borasidagi xavotirlar bilan iste'foga chiqishi hukumatlarning sun'iy intellekt sohasiga qattiqroq cheklovlar va tartibga solish choralarini kiritishini tezlashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+   "domains": [
+    "techcrunch.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797915757.449115,
+   "title": "OpenAI bir yilda 51 ta sun'iy intellekt modelini chiqardi",
+   "text": "OpenAI 2026-yilda deyarli har haftada bitta model taqdim etdi, ularning ayrimlari faqat maxsus tanlangan mijozlar uchungina mo'ljallangan.",
+   "orig_title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
+   "link": "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Yangi bayroqdor modellarning raqobatchilardan ustun va arzonroq narxlarda taqdim etilishi bozor ulushini qayta taqsimlashga hamda IPO oldidan kompaniyaning moliyaviy barqarorligini oshirishga yordam berishi mumkin.",
+   "image": null,
+   "domains": [
+    "uk.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://uk.finance.yahoo.com/news/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
    ],
    "videos": []
   }
