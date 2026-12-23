@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 1797141668.770183,
   "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/": 1797152529.4861097,
   "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/": 1797156110.5376809,
   "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652": 1797159749.8447793,
@@ -428,15 +427,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": 1797998475.4698436,
   "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797998475.4698436,
   "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/": 1798002564.8886185,
-  "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185
+  "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185,
+  "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797660068.61086,
-   "title": "Maktablarda virtual o‘qituvchilar paydo bo‘ladi: ular o‘quvchilarga qanday yordam beradi?",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797663754.5611548,
    "title": "Kling 4.5 Preview Introduces 45-Second AI Video and 480p Draft Mode",
@@ -1121,6 +1116,11 @@
    "t": 1798002564.8886185,
    "title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
    "soha": "AI"
+  },
+  {
+   "t": 1798005694.5533164,
+   "title": "An update on OpenAI’s approach to safety cases",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1128,54 +1128,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797832879.5859795,
-   "title": "O‘zbekistonda issiqxonalar sun’iy intellekt yordamida boshqarila boshlandi",
-   "text": "O‘zbekistonda issiqxonalar va bog‘larni dunyoning istalgan nuqtasidan turib boshqarish imkonini beruvchi texnologiya joriy etildi. Sun’iy intellekt shart-sharoitlarni tahlil qiladi.",
-   "orig_title": "В Узбекистане начали управлять теплицами с помощью искусственного интеллекта",
-   "link": "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta",
-   "source": "24.kg",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt va raqamli egizaklar texnologiyasining qishloq xo'jaligiga joriy etilishi suv, elektr energiyasi va o'g'itlar sarfini sezilarli darajada kamaytirish hamda resurslardan foydalanish samaradorligini oshirish imkonini berishi mumkin. Smart issiqxonalar bozorining o'sishi qishloq xo'jaligida avtomatlashtirilgan boshqaruv va aniq dehqonchilik texnologiyalariga talabni yanada kuchaytirishi ehtimoli bor.",
-   "image": "https://24kgr2.bemint.pro/assets/1781257285734-0345e0d9-57e5-41ea-b7fd-ddd66c0db1c6-teplica-1-mshjpg-optimized.webp",
-   "domains": [
-    "24.kg",
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://24.kg/article/v-uzbekistane-nachali-upravlyat-teplicami-s-pomoshyu-iskusstvennogo-intellekta",
-    "https://finance.yahoo.com/technology/articles/smart-greenhouse-market-size-shares-154700624.html",
-    "https://www.yahoo.com/news/videos/ai-data-center-greenhouse-gas-142526828.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797832879.5859795,
-   "title": "Higgsfield anime yaratish uchun Anime Studio vositasini chiqardi",
-   "text": "Higgsfield video AI xizmati foydalanuvchilarga faqat bitta g‘oya asosida original anime yaratish imkonini beruvchi Anime Studio vositasini taqdim etdi.",
-   "orig_title": "AI Tool \"Anime Studio\" Lets You Create Anime From Just a Single Idea",
-   "link": "https://ascii.jp/en/elem/000/004/462/4462802/",
-   "source": "ascii.jp",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Animatorlar va ijodkorlar uchun mo'ljallangan yangi sun'iy intellekt vositalarining paydo bo'lishi hikoyaga asoslangan animatsion asarlar yaratish jarayonini tezlashtirishi va xarajatlarni qisqartirishi mumkin. Mikro-dramalar va sun'iy intellekt yordamida video yaratish bozorida raqobat yanada kuchayib, foydalanuvchilar va ijodkorlar sonining jadal o'sishiga olib kelishi ehtimoli bor.",
-   "image": "https://ascii.jp/img/2026/12/21/4568389/x/84dbefb04a2b9734.png",
-   "domains": [
-    "ascii.jp",
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://ascii.jp/en/elem/000/004/462/4462802/",
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "https://finance.yahoo.com/media-advertising/articles/supercent-takes-hit-making-formula-130000669.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797836741.7265518,
    "title": "Daniya olimlari yuz orqali o‘lim xavfini aniqlovchi AI yaratdi",
@@ -3308,6 +3260,30 @@
    "urls": [
     "https://www.theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-now-respond-to-live-video",
     "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798005694.5533164,
+   "title": "OpenAI xavfsizlik holatlari va ularni baholash yondashuvini yangiladi",
+   "text": "OpenAI jamoalari mashg‘ulotlarni qachon boshlash yoki to‘xtatib turishni hal qilish uchun xavfsizlik holatlaridan qanday foydalanishini tushuntirdi.",
+   "orig_title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyaning tadqiqot tezligi pasayishi va xavfsizlik protokollari qat'iylashishi mumkin. Sun'iy intellekt xavfsizligini ta'minlashga qaratilgan bunday talablar kelgusida huquqiy va sud jarayonlariga sabab bo'lishi ehtimoli bor.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "domains": [
+    "openai.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://www.yahoo.com/news/us/articles/openai-researchers-caused-hugging-face-194310195.html",
+    "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html"
    ],
    "videos": []
   }
