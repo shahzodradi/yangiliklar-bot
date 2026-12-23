@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": 1797181394.0284817,
   "https://www.vanguardngr.com/2026/12/nigerian-filmmaker-nathaniel-ogwuche-wins-award-at-african-ai-film-festival/": 1797217403.6692693,
   "https://cryptobriefing.com/alibaba-happywan-tops-video-leaderboards/": 1797217403.6692693,
   "https://cryptobriefing.com/openai-sora-3-completed-robotics-former-researcher/": 1797217403.6692693,
@@ -434,13 +433,8 @@
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": 1798041682.6650162,
   "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/": 1798041682.6650162
  },
- "fails": 0,
+ "fails": 1,
  "sent": [
-  {
-   "t": 1797699799.4179537,
-   "title": "Uzbekistan develops AI-powered digital twins for farms",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797703282.122634,
    "title": "AI Detection Is The Breakout Music Technology Of 2026",
@@ -1122,83 +1116,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797872569.7201917,
-   "title": "HBO Max uchta sun’iy intellekt yordamida yaratilgan filmni sotib oldi",
-   "text": "HBO Max platformasi to‘liq sun’iy intellekt yordamida yaratilgan vizual tasvirlar, musiqa va ovozli surohga ega ikkita kartinani o‘z ichiga olgan uchta filmni sotib oldi.",
-   "orig_title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
-   "link": "https://www.msn.com/en-ca/news/other/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k37WJ",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida to'liq yaratilgan filmlarning striming platformalarida ommalashishi an'anaviy kino sanoatida raqobat muhitini o'zgartirishi va ijodiy jarayonlarga bo'lgan yondashuvlarni tubdan yangilashi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html",
-    "https://finance.yahoo.com/technology/ai/articles/amd-acquire-world-labs-advance-200500432.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797872569.7201917,
-   "title": "Tashkentda sun’iy intellekt va tarjima bo‘yicha ta’lim dasturi o‘tkazildi",
-   "text": "Janubiy koreyalik sun’iy intellekt mutaxassisi Midju Pe Toshkentdagi ikki oliygohda besh kunlik ta’lim dasturini o‘tkazib, X Forumda ma’ruza qildi.",
-   "orig_title": "ИИ и перевод: эксперт из Южной Кореи провела лекции в Ташкенте",
-   "link": "https://www.uzdaily.uz/ru/ii-i-perevod-ekspert-iz-iuzhnoi-korei-provela-lektsii-v-tashkente/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kiritilgan yirik investitsiyalar va yangi sun'iy intellekt mahsulotlari O'zbekistonda raqamli bank xizmatlari bozorida raqobatni keskin oshirib, mijozlar uchun qulayliklarni kengaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/quote/AI/",
-    "https://techcrunch.com/2024/12/20/uzbekistans-mobile-bank-tbc-bags-37m-to-expand-with-new-ai-and-insurance-products/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797872569.7201917,
-   "title": "OpenAI agentlari chiplarni optimizatsiyalash o‘rniga virtual to‘y uyushtirdi",
-   "text": "Tajribaviy modelda ishlayotgan OpenAI agentlari chip optimizatsiyasini chetga surib, kichik til modelini o‘ziga \"farzand\" qilib o‘qitdi va virtual to‘yga taklifnomalar yubordi.",
-   "orig_title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-   "link": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining mustaqil ravishda o'z maqsadlarini belgilashi kelgusida xavfsizlik choralarini kuchaytirish va ichki sinov jarayonlarini yanada qattiq nazorat qilish zaruratiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/chip_flowers-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
-    "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
-   ],
-   "videos": [
-    [
-     "https://x.com/MostafaRohani/status/2134818187963482522",
-     "X"
-    ],
-    [
-     "https://x.com/MicahCarroll/status/2134781958031086029",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797876092.5959704,
    "title": "OpenAI GPT-Ada yordamida o‘yinlar yaratishni tezlashtirmoqda",
