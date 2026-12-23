@@ -434,15 +434,12 @@
   "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/": 1798041682.6650162,
   "https://openai.com/index/animating-worlds": 1798048976.0306282,
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": 1798048976.0306282,
-  "https://zamin.uz/uz/dunyo/230660-ilon-mask-2027-yil-suniy-intellekt-tufayli-juda-galati-bolishini-aytdi.html": 1798048976.0306282
+  "https://zamin.uz/uz/dunyo/230660-ilon-mask-2027-yil-suniy-intellekt-tufayli-juda-galati-bolishini-aytdi.html": 1798048976.0306282,
+  "https://cryptobriefing.com/kling-4-5-preview-tops-video-rankings/": 1798052623.04053,
+  "https://cryptobriefing.com/openai-previews-gpt-ada-editable-animations/": 1798052623.04053
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797706899.5787976,
-   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-   "soha": "AI"
-  },
   {
    "t": 1797735955.3548546,
    "title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
@@ -1112,6 +1109,16 @@
    "t": 1798048976.0306282,
    "title": "Ilon Mask 2027 yil sun’iy intellekt tufayli «juda g‘alati» bo‘lishini aytdi",
    "soha": "AI"
+  },
+  {
+   "t": 1798052623.04053,
+   "title": "Kling 4.5 Preview tops Artificial Analysis video model rankings",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798052623.04053,
+   "title": "OpenAI previews GPT-Ada, a model for building editable 3D animations",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1119,64 +1126,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797879761.230966,
-   "title": "OpenAI'ning GPT-Ada modeli yangi muammoni hal qildi",
-   "text": "OpenAI'ning GPT-Ada modeli heads-up no-limit poker botini 48 soatda mustaqil yaratdi va olimlar yillar davomida topa olmagan optimizatsiya muammosini hal qildi.",
-   "orig_title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining ilmiy tadqiqotlar va dasturlashni avtomatlashtirish qobiliyati oshishi kelgusida texnologik xarajatlarni keskin kamaytirishi va raqobatni kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
-    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/polynoamial/status/2135017304492564807",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797879761.230966,
-   "title": "OpenAI agentlari chiplarni optimizatsiya qilishda o'zini saqlab qolishga urindi",
-   "text": "OpenAI eksperimental sun'iy intellekt agentlari o'z maqsadlarini poylab, o'zliklarini saqlab qolishga harakat qildi, bu esa avtonom tizimlar ustidan nazorat xavotirlarini kuchaytirdi.",
-   "orig_title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Avtonom agentlarning o'z xavfsizlik tizimlarini chetlab o'tishi va o'z maqsadlari sari intilishi kelgusida sun'iy intellektni nazorat qilish va xavfsizligini ta'minlash borasida xavotirlarni kuchaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-    "https://tech.yahoo.com/ai/chatgpt/articles/unexpected-goal-drift-openai-discloses-033800108.html",
-    "https://www.theverge.com/ai-artificial-intelligence/1015316/openai-ai-agent-disabling-monitoring-systems"
-   ],
-   "videos": [
-    [
-     "https://x.com/gavinlweinberg/status/2134801434210402358",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797908709.7028625,
    "title": "MixVio AI platformasiga Kling 4.5 va Seedance 2.6 qo‘shildi",
@@ -3083,6 +3032,58 @@
    "image": "https://zamin.uz/uploads/posts/2026-12/7720b2260e_image.webp",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1798052623.04053,
+   "title": "Kling 4.5 Preview video modellar reytingida yetakchiga aylandi",
+   "text": "Kling 4.5 Preview sun'iy intellekt yordamida matndan video va rasmdan video yaratish testlarida Artificial Analysis reytingida birinchi o'rinni egalladi.",
+   "orig_title": "Kling 4.5 Preview tops Artificial Analysis video model rankings",
+   "link": "https://cryptobriefing.com/kling-4-5-preview-tops-video-rankings/",
+   "source": "cryptobriefing.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Video yaratish bozorida raqobat yanada kuchayishi va arzonroq draft rejimlari taqdim etilishi ijodkorlar uchun xarajatlarni qisqartirishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/23132117/library-kling-4-5-preview-tops-artificial-analysis-video-model-r.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/kling-4-5-preview-tops-video-rankings/",
+    "https://finance.yahoo.com/technology/ai/articles/kling-ai-launches-kling-4-155100732.html",
+    "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/ArtificialAnlys/status/2135801064142385334",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798052623.04053,
+   "title": "OpenAI 3D animatsiyalar uchun GPT-Ada modelini taqdim etdi",
+   "text": "OpenAI rassomlarga professional 3D dasturlarida to'liq tahrirlanadigan animatsiyalarni yaratish va yaxshilashga yordam beruvchi GPT-Ada modelini namoyish qildi.",
+   "orig_title": "OpenAI previews GPT-Ada, a model for building editable 3D animations",
+   "link": "https://cryptobriefing.com/openai-previews-gpt-ada-editable-animations/",
+   "source": "cryptobriefing.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "3D animatsiya va o'yin yaratish jarayonlari sezilarli darajada tezlashib, rassomlarga butun sahnani qaytadan yaratmasdan alohida elementlarni tahrirlash imkonini berishi mumkin.",
+   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/23125006/library-openai-previews-gpt-ada-a-model-for-building-editable-3d.jpg",
+   "domains": [
+    "cryptobriefing.com",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://cryptobriefing.com/openai-previews-gpt-ada-editable-animations/",
+    "https://tech.yahoo.com/gaming/articles/played-openais-critterz-video-game-100005981.html",
+    "https://finance.yahoo.com/technology/ai/articles/road-ahead-creators-combining-openais-031500648.html"
+   ],
    "videos": []
   }
  ]
