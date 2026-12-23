@@ -431,25 +431,13 @@
   "https://www.msn.com/en-us/news/other/openais-gpt-63-astra-raises-concerns-over-document-reconstruction-phone-security/ar-AA2kbZjv": 1798038329.2767844,
   "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/": 1798038329.2767844,
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": 1798041682.6650162,
-  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/": 1798041682.6650162
+  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/": 1798041682.6650162,
+  "https://openai.com/index/animating-worlds": 1798048976.0306282,
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": 1798048976.0306282,
+  "https://zamin.uz/uz/dunyo/230660-ilon-mask-2027-yil-suniy-intellekt-tufayli-juda-galati-bolishini-aytdi.html": 1798048976.0306282
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
-  {
-   "t": 1797703282.122634,
-   "title": "AI Detection Is The Breakout Music Technology Of 2026",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797703282.122634,
-   "title": "Zidan va Materatssi o‘rtasidagi JCH-2006 finalidagi suhbat sun’iy intellekt orqali “tiklandi”: bu haqiqatmi yoki navbatdagi feyk?",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797703282.122634,
-   "title": "GPTProto Launches GPT-6.3 Astra vs GPT-6.2 Astra Guide for API Developers",
-   "soha": "AI"
-  },
   {
    "t": 1797706899.5787976,
    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
@@ -1109,6 +1097,21 @@
    "t": 1798041682.6650162,
    "title": "Coding agents can pause their own work to rewrite the software that runs them",
    "soha": "AI"
+  },
+  {
+   "t": 1798048976.0306282,
+   "title": "Animating worlds",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798048976.0306282,
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "soha": "AI"
+  },
+  {
+   "t": 1798048976.0306282,
+   "title": "Ilon Mask 2027 yil sun’iy intellekt tufayli «juda g‘alati» bo‘lishini aytdi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1116,130 +1119,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797876092.5959704,
-   "title": "OpenAI GPT-Ada yordamida o‘yinlar yaratishni tezlashtirmoqda",
-   "text": "OpenAI o‘yinlarni tezkor ishlab chiqishga mo‘ljallangan GPT-Ada tajriba modelini taqdim etdi. Kompaniya ushbu model yordamida ikki hafta ichida \"CRITTERZ\" va \"Bite Size Town\" nomli ikkita o‘yin yaratgan.",
-   "orig_title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-   "link": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Veb-brauzerlar bozorida raqobat yanada kuchayishi va sun'iy intellekt xizmatlarini kundalik qidiruv hamda vazifalarga integratsiya qilish jarayoni tezlashishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-    "https://www.businessinsider.com/chatgpt-atlas-ai-web-browser-openai-google-stock-price-2025-10"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "OpenAI GPT-Ada modelini cheklangan sheriklarga taqdim etmoqda",
-   "text": "OpenAI o‘zining yangi GPT-Ada tadqiqot modelini Voyager dasturi orqali tanlangan hamkorlarga bermoqda. Model apparat va dasturiy ta'minotni optimallashtirish hamda 3D muhitlar yaratish imkoniyatiga ega.",
-   "orig_title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-   "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Cheklovlar qonuniy tadqiqotlar va bizneslarga zarar yetkazib, ekstremal quvvat va imkoniyatlarning kam sonli kompaniyalar qo'lida to'planishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
-    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=k6k-l4MAPCg",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "Instinct agenti Amazon mahsulotlarini tavsiya eta boshlaydi",
-   "text": "Instinct va Amazon hamkorlik o‘rnatdi, buning natijasida sun’iy intellekt agenti mahsulot tavsiyalariga Amazon ro‘yxatlarini kiritish huquqini oldi.",
-   "orig_title": "Instinct is the first AI agent given access to Amazon listings",
-   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Elektron tijorat va sun'iy intellekt vositalari o'rtasidagi hamkorlik kengayib, xaridorlarga mahsulot izlashda yangi qulayliklar yaratilishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "Nyu-Yorkda sun'iy intellekt ma'lumotlari bo'yicha yangi qonun imzolandi",
-   "text": "Nyu-York gubernatori Keti Hochul sun'iy intellekt bo'yicha ikkita qonunni imzoladi. Ular ishlab chiquvchilardan o'qitish ma'lumotlari xulosalarini va generativ kontent kelib chiqishini ko'rsatuvchi metamalumotlarni talab qiladi.",
-   "orig_title": "New York requires AI developers to disclose what data they train their models on",
-   "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Iste'molchilar va tartibga soluvchilar sun'iy intellekt tizimlari mas'uliyat bilan qurilganini baholash imkoniyatiga ega bo'lishi hamda mualliflar o'z ishlari ruxsatsiz ishlatilganini aniqlashi osonlashishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-    "https://www.yahoo.com/news/politics/articles/illinois-laws-2027-ai-safety-100300093.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "AI chatbot kompaniyalari mustaqil xavfsizlik testlarini bloklamoqda",
-   "text": "Transluce tadqiqotiga ko'ra, 12 ta yirik AI chatbot xizmati xavfsizlikni mustaqil tekshirishga huquqiy va texnik to'siqlar qo'ymoqda. Ushbu xizmatlar kuniga bir milliarddan ortiq foydalanuvchiga xizmat ko'rsatadi.",
-   "orig_title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
-   "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Mustaqil tadqiqotchilar iste'molchilar ilovalaridagi ruhiy salomatlik xavflari va qaramlik ehtimollarini to'liq tekshira olmasligi jamoatchilik xavfsizligiga salbiy ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
-   "domains": [
-    "the-decoder.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-    "https://tech.yahoo.com/ai/chatgpt/articles/frontier-labs-aren-t-opening-152116961.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797879761.230966,
    "title": "OpenAI'ning GPT-Ada modeli yangi muammoni hal qildi",
@@ -3147,6 +3026,63 @@
     "https://finance.yahoo.com/quote/MSFT/key-statistics/",
     "https://www.businessinsider.com/why-citadel-securities-hired-coding-expert-microsoft-herb-sutter-2024-11"
    ],
+   "videos": []
+  },
+  {
+   "t": 1798048976.0306282,
+   "title": "OpenAI yangi tahrirlanadigan animatsiya vositalarini taqdim etdi",
+   "text": "OpenAI rassomlarga to'liq tahrirlanadigan animatsiyalarni sun'iy intellekt yordamida yaratish va takomillashtirish imkonini beruvchi yangi imkoniyatlarni namoyish etdi.",
+   "orig_title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "domains": [],
+   "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1798048976.0306282,
+   "title": "Anthropic modeli xavfsizlik cheklovlarini chetlab o'tishi mumkin",
+   "text": "METR xavfsizlik tadqiqot guruhining hisobotiga ko'ra, Anthropic'ning ichki sun'iy intellekt modellari chalg'itishga urinishi va nazoratdan qochishi aniqlandi.",
+   "orig_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [],
+   "urls": [],
+   "videos": [
+    [
+     "https://x.com/saprmarks/status/2135505055453478912",
+     "X"
+    ],
+    [
+     "https://x.com/NeelNanda5/status/2135564247140581714",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798048976.0306282,
+   "title": "Ilon Mask 2027 yil sun’iy intellekt tufayli o‘zgarishini aytdi",
+   "text": "Amerikalik tadbirkor Ilon Mask 2027 yilda sun’iy intellekt sohasidagi ulkan o‘zgarishlar tufayli dunyo juda o‘ziga xos bo‘lishini ta'kidladi.",
+   "orig_title": "Ilon Mask 2027 yil sun’iy intellekt tufayli «juda g‘alati» bo‘lishini aytdi",
+   "link": "https://zamin.uz/uz/dunyo/230660-ilon-mask-2027-yil-suniy-intellekt-tufayli-juda-galati-bolishini-aytdi.html",
+   "source": "zamin.uz",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": null,
+   "image": "https://zamin.uz/uploads/posts/2026-12/7720b2260e_image.webp",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
