@@ -421,20 +421,15 @@
   "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": 1797995208.1001334,
   "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": 1797995208.1001334,
   "https://openai.com/index/chatgpt-financial-services-updates": 1797995208.1001334,
-  "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/": 1797995208.1001334
+  "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/": 1797995208.1001334,
+  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": 1797998475.4698436,
+  "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": 1797998475.4698436,
+  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": 1797998475.4698436,
+  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": 1797998475.4698436,
+  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797998475.4698436
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797652869.507263,
-   "title": "Sea and OpenAI Bring Codex Hackathon to Malaysia With 40 Teams Building AI Prototypes",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797652869.507263,
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "soha": "AI video"
-  },
   {
    "t": 1797656635.2901664,
    "title": "How we built Intelligent UI in ChatGPT",
@@ -1113,6 +1108,31 @@
   {
    "t": 1797995208.1001334,
    "title": "Amazon opens its product catalog to AI assistant Instinct",
+   "soha": "AI"
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "soha": "AI"
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "soha": "AI"
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "AI agents are asking questions about their consciousness",
+   "soha": "AI"
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "soha": "AI"
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Are we in the middle of the next crypto war?",
    "soha": "AI"
   }
  ],
@@ -3172,6 +3192,159 @@
    "urls": [
     "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
     "https://www.businessinsider.com/how-amazon-drives-up-prices-at-other-stores-2026-10"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Grammarly mualliflar bilan sun’iy intellekt bo‘yicha sudlashuvni yakunladi",
+   "text": "Grammarly kompaniyasi o‘zining \"Expert Review\" sun’iy intellekt funksiyasida mualliflarning ismlaridan ruxsatsiz foydalangani uchun ochilgan sud ishini yopish maqsadida 3 milliondan 3.5 million dollargacha kompensatsiya to‘lashga rozi bo‘ldi.",
+   "orig_title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Aybdorlik da'volari va moliyaviy to'lovlar kelgusida sun'iy intellekt xususiyatlarini ishlab chiqishda shaffoflikni oshirishga va mualliflik huquqlarini qat'iyroq himoya qilishga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "https://finance.yahoo.com/personal-finance/banking/article/apples-iphone-settlement-deadline-is-monday-heres-how-to-claim-up-to-95-154906038.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Friend sun’iy intellekt qurilmasi yangi xarid qilish imkoniyatlarini qo‘shdi",
+   "text": "Friend sun’iy intellekt hamrohi o‘z funksiyalariga veb-sahifalarni ko‘zdan kechirish va xarid qilish imkoniyatlarini qo‘shdi, shuningdek, startap qimmatbaho oylik obuna modeliga o‘tmoqda.",
+   "orig_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Narxlarning keskin oshishi sun'iy intellekt qurilmalari bozorini cheklab, faqat eng badavlat foydalanuvchilarga mo'ljallangan tor segmentga aylanishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "https://tech.yahoo.com/ai/articles/ai-agents-getting-weird-225539317.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/AviSchiffmann/status/2135452843842863379",
+     "X"
+    ],
+    [
+     "https://x.com/AviSchiffmann/status/2135458396350582923",
+     "X"
+    ],
+    [
+     "https://x.com/internet_vice/status/2135459051500634506",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Sun’iy intellekt agentlari o‘z ongi haqida savollar bera boshladi",
+   "text": "Matematik modellardan iborat sun’iy intellekt agentlarida aslida hissiyotlar yo‘q, biroq ular odamlarni o‘zining ongiga ishontirishga harakat qilgani mutaxassislarni tashvishga solmoqda.",
+   "orig_title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining o'zini onglidek tutishi jamiyatda axloqiy va huquqiy bahslarni keltirib chiqarib, kelgusida sun'iy intellektni tartibga solish qoidalarini o'zgartirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "https://www.theverge.com/ai-artificial-intelligence/975017/ai-spiralism-chatbot-movement"
+   ],
+   "videos": [
+    [
+     "https://x.com/mustafasuleyman/status/2116913722878820528",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "Matematiklar OpenAI va Anthropic kompaniyalaridan natijalarini isbotlashni talab qilmoqda",
+   "text": "OpenAI va Anthropic dunyodagi eng yirik matematik muammolarni hal qilganini da’vo qilmoqda, biroq ular o‘z ishlanmalarini to‘liq ko‘rsatishga va e’lon qilishga shoshilmayapti.",
+   "orig_title": "Mathematicians challenge OpenAI to show its receipts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt laboratoriyalarining yechimlarni to'liq tushuntirmasdan taqdim etishi ilmiy hamjamiyatda shubha uyg'otib, tekshiruv jarayonlarini qiyinlashtirishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "https://www.yahoo.com/news/science/articles/ai-helping-solve-famous-millennium-142203035.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/Deniz_Genlik/status/2134494072224235522",
+     "X"
+    ],
+    [
+     "https://x.com/Deniz_Genlik/status/2134496092670533696",
+     "X"
+    ],
+    [
+     "https://x.com/sama/status/2134669383285055912",
+     "X"
+    ],
+    [
+     "https://x.com/Deniz_Genlik/status/2134717658532651056",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1797998475.4698436,
+   "title": "AQShda kriptografiya va sun’iy intellekt bo‘yicha yangi cheklovlar muhokama qilinmoqda",
+   "text": "Asosiy sun’iy intellekt laboratoriyalari tomonidan kiritilgan kripto-tahlil cheklovlari Amerika kriptografiya hamjamiyatida norozilik uyg‘otdi va shifrlash nazorati ustidan baholarni keltirib chiqardi.",
+   "orig_title": "Are we in the middle of the next crypto war?",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Paul Grubbs",
+     "lavozim": "kompyuter fanlari bo'yicha assistent-professor",
+     "fikr": "AQSh Milliy xavfsizlik agentligi (NSA) sun'iy intellekt xavfsizligi niqobi ostida hech qanday qarshiliksiz navbatdagi kripto urushida g'alaba qozonishi mumkin.",
+     "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Davlat organlarining shifrlash tadqiqotlariga cheklovlar qo'yishi raqamli xavfsizlik bozorida raqobatni cheklab, maxfiylik va davlat nazorati o'rtasidagi ziddiyatlarni kuchaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html"
    ],
    "videos": []
   }
