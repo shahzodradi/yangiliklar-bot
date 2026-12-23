@@ -430,7 +430,8 @@
   "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164,
   "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html": 1798009603.521769,
   "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html": 1798012884.6711905,
-  "https://cybernews.com/partner-content/how-ai-music-video-generators-are-bridging-the-gap-between-music-creation-and-visual-storytelling/": 1798016686.573089
+  "https://cybernews.com/partner-content/how-ai-music-video-generators-are-bridging-the-gap-between-music-creation-and-visual-storytelling/": 1798016686.573089,
+  "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/": 1798020086.5804093
  },
  "fails": 0,
  "sent": [
@@ -1123,6 +1124,11 @@
    "t": 1798016686.573089,
    "title": "How AI Music Video Generators Are Bridging the Gap Between Music Creation and Visual Storytelling",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798020086.5804093,
+   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1130,36 +1136,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797847282.2971468,
-   "title": "Desert Ant Labs $23 million seed funding",
-   "text": "Amsterdam startup Desert Ant Labs raised $23 million in seed funding to build specialized AI models that run efficiently on phones, laptops, and robots.",
-   "orig_title": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
-   "link": "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Hao Zheng",
-     "lavozim": "electrical and computer engineering assistant professor",
-     "fikr": "Hao Zheng Redwood loyihasining bajarilish muddatini ta'sirli deb atadi, biroq bir nechta startaplar va Synopsys kabi kompaniyalar ham chip dizaynini tezlashtirish uchun sun'iy intellektdan foydalanishini ta'kidladi.",
-     "url": "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt yordamida chip dizaynini keskin tezlashtirish va xarajatlarni qisqartirish chipsozlik sanoatida yangi startaplar raqobatini kuchaytirishi hamda apparat ta'minoti yaratish jarayonini tubdan o'zgartirishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/architect-labs-ai-redwood-chip-design-2026-8",
-    "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797850996.892716,
    "title": "Seedance 3.0 va yetakchi AI video modellari taqqoslandi",
@@ -3293,6 +3269,30 @@
    "urls": [
     "https://finance.yahoo.com/news/freebeat-ai-launches-world-first-150000301.html",
     "https://finance.yahoo.com/news/freebeat-ai-hits-growth-milestone-042300479.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798020086.5804093,
+   "title": "Stanford tadqiqotchisi sun'iy intellekt gipotezalaridagi xatolikni aniqladi",
+   "text": "Stanford tadqiqotchisi Lean 4 yordamida Anthropic modelining Claude Conjecture farazini laboratoriya sinovlarisiz rasman tekshirib chiqdi.",
+   "orig_title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+   "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kompaniyaning ulkan infratuzilma xarajatlari va yuksalayotgan foiz stavkalari kelgusida qarz yuki va mablag' yetishmovchiligiga olib kelishi mumkin. Shuningdek, xavfsizlik va sun'iy intellekt ongiga oid yondashuvlar sanoatda raqobat hamda boshqaruv bo'yicha bahslarni kuchaytirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"
    ],
    "videos": []
   }
