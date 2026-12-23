@@ -428,20 +428,11 @@
   "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797998475.4698436,
   "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/": 1798002564.8886185,
   "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185,
-  "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164
+  "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164,
+  "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html": 1798009603.521769
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797663754.5611548,
-   "title": "Kling 4.5 Preview Introduces 45-Second AI Video and 480p Draft Mode",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797663754.5611548,
-   "title": "“Balki qirg‘izistonlik Ilon Mask hozir qishloqda qo‘y boqib yurgandir” — Qirg‘izistonda robototexnika va sun’iy intellekt darslarini joriy etish taklif qilindi",
-   "soha": "AI"
-  },
   {
    "t": 1797671000.58215,
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
@@ -1121,6 +1112,11 @@
    "t": 1798005694.5533164,
    "title": "An update on OpenAI’s approach to safety cases",
    "soha": "AI"
+  },
+  {
+   "t": 1798009603.521769,
+   "title": "AI film gala looks beyond technology to storytelling",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -1128,54 +1124,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797836741.7265518,
-   "title": "Daniya olimlari yuz orqali o‘lim xavfini aniqlovchi AI yaratdi",
-   "text": "Daniya tadqiqotchilari insonning bitta fotosuratini tahlil qilish orqali uning o‘lim xavfini baholaydigan sun’iy intellekt modelini ishlab chiqdi.",
-   "orig_title": "Sun'iy intellekt rasmingizga qarab qachon o'lishingizni aytadi",
-   "link": "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/",
-   "source": "modern.az",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kasalxonalarda xavfli kasalliklarni yillar oldin bashorat qilish tezlashishi va shoshilinch yordam ko‘rsatish samaradorligi oshishi mumkin.",
-   "image": "https://files.modern.az/photo/orginal/2026/12/21/1797830482_6b286aaf2e7646b286aaf2e76517978108636b286aaf2e7626b286aaf2e763.webp",
-   "domains": [
-    "modern.az",
-    "sports.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/",
-    "https://sports.yahoo.com/articles/olympic-mens-hockey-predicting-qualification-003124085.html",
-    "https://www.yahoo.com/news/articles/scientists-develop-groundbreaking-ai-tool-003500349.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797836741.7265518,
-   "title": "Hindistonda AI tufayli munajjimlik ilovalari tanishuv ilovalaridan o‘zib ketdi",
-   "text": "Hindistonda sun’iy intellekt imkoniyatlari kiritilgan astrologiya ilovalari yuklab olinishi bir yilda 100 foizdan oshdi, tanishuv ilovalari esa 15 foizga kamaydi.",
-   "orig_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 4,
-   "experts": [],
-   "effect": "Tanishuv ilovalari foydalanuvchilarni yo‘qotishda davom etishi, sun’iy intellektli munajjimlik platformalariga esa yangi investitsiyalar oqimi kuchayishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "androguider.com",
-    "freepressjournal.in"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "https://www.androguider.com/2026/12/astrology-apps-overtake-dating-apps-in.html",
-    "https://www.freepressjournal.in/tech/astrology-apps-overtake-dating-apps-in-india-for-first-time-as-ai-fuels-growth"
-   ],
-   "videos": []
-  },
   {
    "t": 1797840069.4022305,
    "title": "Paul Becker Disney va TikTok uchun AI yordamida vertikal drama yaratdi",
@@ -3284,6 +3232,38 @@
     "https://openai.com/index/openai-safety-cases-update",
     "https://www.yahoo.com/news/us/articles/openai-researchers-caused-hugging-face-194310195.html",
     "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798009603.521769,
+   "title": "AI film gala g'oliblari e'lon qilindi",
+   "text": "Tadbirda Triangle kompaniyasining What Is an Apple? asari yilning eng yaxshi AI filmi deb topildi, Flicker2045 guruhining Chronicles of the Anomalous ishi esa serial nominatsiyasida g'olib bo'ldi.",
+   "orig_title": "AI film gala looks beyond technology to storytelling",
+   "link": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
+   "source": "chinadaily.com.cn",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Wang Hongwei",
+     "lavozim": "Beijing Film Academy professori",
+     "fikr": "Texnologik to'siqlar kamayib borayotgan bir paytda, kinoijodkorlar o'z ijodiy qarorlari uchun katta mas'uliyatni o'z zimmalariga olishlari kerak.",
+     "url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
+     "domain": "chinadaily.com.cn"
+    }
+   ],
+   "effect": "Kiberxavfsizlik kompaniyalari aksiyalari va ularning budjetlari sun'iy intellekt xavflari fonida sezilarli darajada o'sishi mumkin. Kiberxavfsizlikka talabning oshishi tarmoqdagi yetakchi kompaniyalar uchun moliyaviy barqarorlikni ta'minlash ehtimoli bor.",
+   "image": "https://img2.chinadaily.com.cn/images/202612/23/6b2b67dfe4b03ebf746639c5.jpeg",
+   "domains": [
+    "chinadaily.com.cn",
+    "finance.yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
+    "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-ai-winners-hacks-105203875.html",
+    "https://www.wired.com/review/amazon-bee-eclipse/"
    ],
    "videos": []
   }
