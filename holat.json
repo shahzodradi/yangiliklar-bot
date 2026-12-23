@@ -426,35 +426,12 @@
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": 1797998475.4698436,
   "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": 1797998475.4698436,
   "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": 1797998475.4698436,
-  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797998475.4698436
+  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797998475.4698436,
+  "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/": 1798002564.8886185,
+  "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797656635.2901664,
-   "title": "How we built Intelligent UI in ChatGPT",
-   "soha": "AI"
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager",
-   "soha": "AI"
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "soha": "AI"
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "soha": "AI"
-  },
-  {
-   "t": 1797656635.2901664,
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "soha": "AI"
-  },
   {
    "t": 1797660068.61086,
    "title": "Maktablarda virtual o‘qituvchilar paydo bo‘ladi: ular o‘quvchilarga qanday yordam beradi?",
@@ -1134,6 +1111,16 @@
    "t": 1797998475.4698436,
    "title": "Are we in the middle of the next crypto war?",
    "soha": "AI"
+  },
+  {
+   "t": 1798002564.8886185,
+   "title": "Минцифры объяснило перенос закупок чипов для ИИ",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798002564.8886185,
+   "title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1141,75 +1128,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797825680.6777349,
-   "title": "Hindistonlik ijodkorlarning sun’iy intellekt haqidagi qisqa metrajli filmi Oskarga da'vogar bo'ldi",
-   "text": "Pranav Bhasinning sun'iy intellekt keltirib chiqaradigan ish joyi qo'rquvlarini o'rganuvchi 'We Were Here' filmi Oskar qisqa metrajli filmlar ro'yxatiga kirdi.",
-   "orig_title": "How three retired Indian men are taking on AI and making their way to the Oscars",
-   "link": "https://kathmandupost.com/art-culture/2026/12/21/how-three-retired-indian-men-are-taking-on-ai-and-making-their-way-to-the-oscars",
-   "source": "kathmandupost.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu qisqa metrajli film Oskar mukofotiga nomzodlik uchun kurashni davom ettirishi va xalqaro miqyosda sun'iy intellekt hamda inson qadri haqidagi global muhokamalarga e'tiborni yanada kuchaytirishi mumkin.",
-   "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/postermain-1797815257.jpg",
-   "domains": [
-    "kathmandupost.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://kathmandupost.com/art-culture/2026/12/21/how-three-retired-indian-men-are-taking-on-ai-and-making-their-way-to-the-oscars",
-    "https://www.yahoo.com/entertainment/movies/articles/taika-waititi-kal-penn-sign-113000805.html",
-    "https://www.yahoo.com/entertainment/movies/articles/oscars-shortlists-announced-12-categories-190335102.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797825680.6777349,
-   "title": "Rejissyor Deni Vilynev filmlarida sun’iy intellektdan foydalanilmasligini aytdi",
-   "text": "Taniqli rejissyor inson ijodiyoti o'rnini sun'iy intellekt egallashi kelajakda katta muammo tug'dirishini ta'kidladi.",
-   "orig_title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Rejissyorning sun'iy intellektdan foydalanmagani kinoijodkorlar o'rtasida inson ijodiyoti va jarayonning muhimligini saqlab qolish bo'yicha muhokamalarni yanada jonlantirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "https://www.yahoo.com/entertainment/movies/articles/denis-villeneuve-says-doesn-t-201816852.html",
-    "https://www.yahoo.com/entertainment/movies/articles/denis-villeneuve-says-dune-3-010840831.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797825680.6777349,
-   "title": "AQSh Senati chiplar eksporti bo'yicha yangi cheklovlarni ma'qulladi",
-   "text": "Qonun loyihasi yaqin kunlarda Vakillar palatasida ko'rib chiqilishi va eksport nazoratini kuchaytirishi kutilmoqda.",
-   "orig_title": "US Senate passes new chip export controls",
-   "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Qonun loyihasining qabul qilinishi Xitoyning ilg'or chip texnologiyalaridan foydalanishini cheklashi va AQShning texnologik ustunligini saqlab qolishiga olib kelishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "https://www.yahoo.com/news/politics/articles/us-senate-passes-chip-export-014628027.html",
-    "https://www.yahoo.com/news/politics/articles/us-senate-passes-export-control-195511093.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797832879.5859795,
    "title": "O‘zbekistonda issiqxonalar sun’iy intellekt yordamida boshqarila boshlandi",
@@ -3345,6 +3263,51 @@
    "urls": [
     "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
     "https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798002564.8886185,
+   "title": "O‘zbekistonda sun’iy intellekt loyihalari xarajatlari o‘zgardi",
+   "text": "O‘zbekiston budjetidagi sun’iy intellekt loyihalari xarajatlari 1,2 trillion so‘mdan 121 milliard so‘mga tushirildi. Vazirlik buni uskunalar xaridini kechiktirish bilan izohladi.",
+   "orig_title": "Минцифры объяснило перенос закупок чипов для ИИ",
+   "link": "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalari va hisoblash quvvatlarini rivojlantirishga qaratilgan investitsiyalar yanada zamonaviy hamda samarali jihozlarni xarid qilish orqali davom etishi, shuningdek, strategik maqsadlarga belgilangan muddatlarda erishilishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/12/ad/12adf12a-1b81-46ee-9d4d-cfe12b2ea90a/senat22127_20261222091011.webp",
+   "domains": [
+    "uzdaily.uz",
+    "ca.news.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/",
+    "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
+    "https://finance.yahoo.com/technology/articles/uzbekistan-hosts-38th-international-olympiad-130500356.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798002564.8886185,
+   "title": "ChatGPT jonli video funksiyasini yangiladi",
+   "text": "OpenAI ChatGPT ilovasida jonli video va ekran ulash imkoniyatlarini kengaytiruvchi GPT-Live-1.2 yangilanishini taqdim etdi.",
+   "orig_title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
+   "link": "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/",
+   "source": "techrepublic.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt xizmatlarining imkoniyatlari kengayib, foydalanuvchilarga matn va tasvirlarni real vaqt rejimida qayta ishlash hamda murakkab vazifalarni tezkor bajarishda qulayliklar yaratilishi mumkin.",
+   "image": null,
+   "domains": [
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-now-respond-to-live-video",
+    "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
    ],
    "videos": []
   }
