@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/uzbekistan-i-stenford-obsudili-podgotovku-spetsialistov-v-sfere-ii/": 1797152529.4861097,
   "https://www.geeky-gadgets.com/google-nano-banana-3-layer-api/": 1797156110.5376809,
   "https://www.ndtvprofit.com/technology/a-16-year-old-built-an-ai-side-hustle-overnight-it-made-23-000-in-24-hours-12457652": 1797159749.8447793,
   "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": 1797159749.8447793,
@@ -430,15 +429,11 @@
   "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185,
   "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164,
   "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html": 1798009603.521769,
-  "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html": 1798012884.6711905
+  "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html": 1798012884.6711905,
+  "https://cybernews.com/partner-content/how-ai-music-video-generators-are-bridging-the-gap-between-music-creation-and-visual-storytelling/": 1798016686.573089
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797671000.58215,
-   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-   "soha": "AI"
-  },
   {
    "t": 1797678176.6465018,
    "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
@@ -1123,6 +1118,11 @@
    "t": 1798012884.6711905,
    "title": "OpenAI sun’iy intellekt agentlari virtual to‘y o‘tkazib, «farzand» yaratdi",
    "soha": "AI"
+  },
+  {
+   "t": 1798016686.573089,
+   "title": "How AI Music Video Generators Are Bridging the Gap Between Music Creation and Visual Storytelling",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -3272,6 +3272,27 @@
     "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html",
     "https://www.yahoo.com/news/science/articles/openai-agents-planned-group-wedding-082253200.html",
     "https://www.bbc.com/news/articles/ckqxxjdl92l7o?googsrc=ai-uk"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798016686.573089,
+   "title": "Freebeat musiqiy videolarni yaratish uchun yangi agentni taqdim etdi",
+   "text": "Freebeat platformasi san'atkorlarga tayyor qo'shiqlar uchun butun trek davomida sahnalarni rejalashtiruvchi va kesishlarni musiqiy ritmga moslashtiruvchi AI Music Video Agent'ni taklif etmoqda.",
+   "orig_title": "How AI Music Video Generators Are Bridging the Gap Between Music Creation and Visual Storytelling",
+   "link": "https://cybernews.com/partner-content/how-ai-music-video-generators-are-bridging-the-gap-between-music-creation-and-visual-storytelling/",
+   "source": "cybernews.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan ushbu texnologiya ijodkorlar uchun xarajatlarni keskin kamaytirib, kont yaratish tezligini oshirishi va an'anaviy video ishlab chiqarish bozoriga jiddiy ta'sir ko'rsatishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/freebeat-ai-launches-world-first-150000301.html",
+    "https://finance.yahoo.com/news/freebeat-ai-hits-growth-milestone-042300479.html"
    ],
    "videos": []
   }
