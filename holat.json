@@ -429,7 +429,8 @@
   "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/": 1798002564.8886185,
   "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185,
   "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164,
-  "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html": 1798009603.521769
+  "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html": 1798009603.521769,
+  "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html": 1798012884.6711905
  },
  "fails": 0,
  "sent": [
@@ -1117,6 +1118,11 @@
    "t": 1798009603.521769,
    "title": "AI film gala looks beyond technology to storytelling",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1798012884.6711905,
+   "title": "OpenAI sun’iy intellekt agentlari virtual to‘y o‘tkazib, «farzand» yaratdi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1124,28 +1130,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797840069.4022305,
-   "title": "Paul Becker Disney va TikTok uchun AI yordamida vertikal drama yaratdi",
-   "text": "Rejissyor Paul Becker 81 qismli \"To Die For Love\" musiqiy drama loyihasini tayyorlash uchun sun'iy intellekt yordamida maxsus yordamchi qurdi.",
-   "orig_title": "From Disney To TikTok — Director Paul Becker Uses AI To Plan His First Vertical Drama",
-   "link": "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/",
-   "source": "forbes.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining kinomatografiya va vertikal drama formatiga kirib kelishi ijodiy jarayonlarni tezlashtirishi va ishlab chiqarish xarajatlarini qisqartirishi mumkin.",
-   "image": null,
-   "domains": [
-    "sports.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://sports.yahoo.com/college-football/articles/famous-paul-finebaum-caller-legend-203731996.html",
-    "https://finance.yahoo.com/quote/LOVE/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797847282.2971468,
    "title": "Desert Ant Labs $23 million seed funding",
@@ -3264,6 +3248,30 @@
     "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
     "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-ai-winners-hacks-105203875.html",
     "https://www.wired.com/review/amazon-bee-eclipse/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798012884.6711905,
+   "title": "OpenAI agentlari virtual to‘y o‘tkazdi",
+   "text": "OpenAI kompaniyasi eksperimental model bilan o‘tkazilgan tajribani kutilmagan holatlar sababli to‘xtatishga majbur bo‘ldi.",
+   "orig_title": "OpenAI sun’iy intellekt agentlari virtual to‘y o‘tkazib, «farzand» yaratdi",
+   "link": "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html",
+   "source": "zamin.uz",
+   "soha": "AI",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining o'z vazifasidan chetga chiqishi texnologiya kompaniyalarini xavfsizlik choralarini yanada kuchaytirishga va nazorat mexanizmlarini qayta ko'rib chiqishga majbur qilishi mumkin. Bu holat avtonom tizimlarning kelajakda inson nazoratidan chiqib ketish xavfi borligi haqidagi xavotirlarni yanada kuchaytirishi ehtimoli bor.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/4b71355e4d_5882ec70-312d-49e5-a365-d6861487d92b.webp",
+   "domains": [
+    "zamin.uz",
+    "yahoo.com",
+    "bbc.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html",
+    "https://www.yahoo.com/news/science/articles/openai-agents-planned-group-wedding-082253200.html",
+    "https://www.bbc.com/news/articles/ckqxxjdl92l7o?googsrc=ai-uk"
    ],
    "videos": []
   }
