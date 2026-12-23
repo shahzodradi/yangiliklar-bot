@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918": 1797174207.1325731,
-  "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": 1797174207.1325731,
-  "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": 1797174207.1325731,
   "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": 1797177670.9388213,
   "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": 1797181394.0284817,
   "https://www.vanguardngr.com/2026/12/nigerian-filmmaker-nathaniel-ogwuche-wins-award-at-african-ai-film-festival/": 1797217403.6692693,
@@ -431,40 +428,13 @@
   "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/": 1798027319.7269087,
   "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": 1798027319.7269087,
   "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": 1798031161.643913,
-  "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/": 1798034480.6997497
+  "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/": 1798034480.6997497,
+  "https://markets.businessinsider.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite-jru5yi": 1798038329.2767844,
+  "https://www.msn.com/en-us/news/other/openais-gpt-63-astra-raises-concerns-over-document-reconstruction-phone-security/ar-AA2kbZjv": 1798038329.2767844,
+  "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/": 1798038329.2767844
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797689032.58694,
-   "title": "What Is Muse Video 2? A Guide to Meta’s AI Video Generator and Its Creative Applications",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797689032.58694,
-   "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
-   "soha": "AI"
-  },
-  {
-   "t": 1797689032.58694,
-   "title": "Write It, Sing It, Stem It: Which AI Music Generator Actually Writes Singable Lyrics in 2026?",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797689032.58694,
-   "title": "7 Powerful AI Image Generators to Use Instead of Canva in 2027",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797692601.5787337,
-   "title": "$1 million up for grabs as Dubai unveils top 10 AI-generated films",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797692601.5787337,
-   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-   "soha": "AI"
-  },
   {
    "t": 1797696073.5206063,
    "title": "Toshkentda svetoforlar endi sun’iy intellekt orqali tirbandlikni boshqaradi",
@@ -1134,6 +1104,21 @@
    "t": 1798034480.6997497,
    "title": "Hollywood Veteran Jeff Rector & The AI Media Festival: Giving New AI Filmmakers the Red Carpet Treatment",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1798038329.2767844,
+   "title": "OpenDesign Launches OpenTV with 200+ Templates to Expand Its Open-Source AI Creative Suite",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1798038329.2767844,
+   "title": "OpenAI's GPT-6.3-Astra raises concerns over document reconstruction, phone security",
+   "soha": "AI"
+  },
+  {
+   "t": 1798038329.2767844,
+   "title": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1141,64 +1126,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797865391.2442465,
-   "title": "Midjourney V9 yangi imkoniyatlar bilan tanishtirdi",
-   "text": "Midjourney V9 jonli uslub preveylari va yangi rasm muharririni taqdim etdi. Shuningdek, Select vositasi orqali eski versiya rasmlariga 4K upscaler qo'llash mumkin.",
-   "orig_title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
-   "link": "https://www.geeky-gadgets.com/midjourney-v9-live-preview-features/",
-   "source": "geeky-gadgets.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/midjourney-v9-features.jpg",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=H_7TGeUZ7yI",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797865391.2442465,
-   "title": "GPT-Ada fiziklar uchun yechilmagan muammolarni hal qilishda yordam bermoqda",
-   "text": "Fiziklar GPT-Ada tezlashib borayotgan koinotni modellashtirish va Standart modelni real vaqtda simulyatsiya qilishga yaqinlashishda yordam berganini ma'lum qilishdi.",
-   "orig_title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "link": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://vimeo.com/1256873648",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1797865391.2442465,
-   "title": "OpenAI yangi Voyager dasturini taqdim etdi",
-   "text": "OpenAI Voyager kompaniyalar va tadqiqotchilarga sun'iy intellekt imkoniyatlaridagi yangi yutuqlardan foydalanish imkonini beruvchi yangi dastur hisoblanadi.",
-   "orig_title": "Introducing OpenAI Voyager",
-   "link": "https://openai.com/index/voyager",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1797872569.7201917,
    "title": "HBO Max uchta sun’iy intellekt yordamida yaratilgan filmni sotib oldi",
@@ -3168,6 +3095,89 @@
     "https://uk.news.yahoo.com/years-honours-2026-full-list-223030477.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798038329.2767844,
+   "title": "OpenDesign OpenTV platformasini ishga tushirdi",
+   "text": "OpenDesign kompaniyasi ochiq kodli sun'iy intellekt ijodiy to'plamini kengaytirish uchun 200 dan ortiq shablonlarga ega OpenTV'ni taqdim etdi.",
+   "orig_title": "OpenDesign Launches OpenTV with 200+ Templates to Expand Its Open-Source AI Creative Suite",
+   "link": "https://markets.businessinsider.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite-jru5yi",
+   "source": "markets.businessinsider.com",
+   "soha": "AI rasm",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ochiq kodli sun'iy intellekt vositalarining ommalashishi va yaratilishi an'anaviy yopiq obunaga asoslangan dasturiy ta'minotlar bozoriga jiddiy raqobat tug'dirishi mumkin. Kelgusida ijodkorlar bulutli navbatlar va ortiqcha to'lovlardan qochib, o'z fayllariga to'liq egalik qilishi ehtimoli bor.",
+   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+   "domains": [
+    "markets.businessinsider.com",
+    "techcrunch.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://markets.businessinsider.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite-jru5yi",
+    "https://techcrunch.com/2024/06/22/what-does-open-source-ai-mean-anyway/",
+    "https://www.forbes.com/councils/forbesbusinesscouncil/2024/03/08/the-rise-of-open-artificial-intelligence-open-source-best-practices/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798038329.2767844,
+   "title": "OpenAI'ning GPT-6.3-Astra xavfsizlik xavotirlarini keltirib chiqardi",
+   "text": "Yangi sun'iy intellekt vizual modellari shrederdan chiqqan hujjatlarni va telefon PIN-kodlarini tahlil qilishi maxfiylik xavflarini oshirmoqda.",
+   "orig_title": "OpenAI's GPT-6.3-Astra raises concerns over document reconstruction, phone security",
+   "link": "https://www.msn.com/en-us/news/other/openais-gpt-63-astra-raises-concerns-over-document-reconstruction-phone-security/ar-AA2kbZjv",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Maxfiylik va hujjatlar xavfsizligini ta'minlash amaliyotini o'zgartirish zaruriyatini yuzaga keltirishi mumkin. Katta biznes va davlat idoralari hujjatlarni yo'q qilishda shunchaki maydalash emas, balki to'liq yoqib yuborish yoki kukun qilish usullariga o'tishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "https://www.yahoo.com/news/politics/articles/student-reassembles-shredded-epstein-documents-073048422.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798038329.2767844,
+   "title": "Geoffrey Hinton sun'iy intellekt xavflari haqida gapirdi",
+   "text": "Neyrotarmoqlar bo'yicha tadqiqotchi Geoffrey Hinton sun'iy intellekt sohasidagi raqobat va uning kelajagidagi xavflar haqida fikr bildirdi.",
+   "orig_title": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
+   "link": "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
+   "source": "variety.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Geoffrey Hinton",
+     "lavozim": "Professor va kompyuter olimi",
+     "fikr": "Biz juda qiziq tarixiy nuqtadamiz va yaratilayotgan sun'iy intellekt sotsiopatlar raqobatining tasodifiy natijasiga aylanib qolmasligi kerak.",
+     "url": "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
+     "domain": "variety.com"
+    }
+   ],
+   "effect": "Texnologiya bozorida xavfsizlik choralarini kuchaytirish va hukumat tomonidan tartibga solish mexanizmlarini joriy etish talablari ortishi mumkin. Kelgusida yetakchi kompaniyalar raqobatida axloqiy me'yorlar va huquqiy cheklovlar asosiy o'rin egallashi ehtimoli bor.",
+   "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-3-1.jpg?w=1000&h=563&crop=1",
+   "domains": [
+    "variety.com",
+    "uk.news.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
+    "https://uk.news.yahoo.com/godfather-ai-geoffrey-hinton-artificial-170000165.html",
+    "https://www.yahoo.com/entertainment/movies/articles/artificial-review-andrew-garfield-unleashes-130000744.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=ufeJbTNq-BI",
+     "YouTube"
+    ]
+   ]
   }
  ]
 }
