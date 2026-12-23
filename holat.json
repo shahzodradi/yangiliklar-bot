@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version": 1797170477.7637818,
   "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918": 1797174207.1325731,
   "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": 1797174207.1325731,
   "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": 1797174207.1325731,
@@ -431,7 +430,8 @@
   "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html": 1798024217.565344,
   "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/": 1798027319.7269087,
   "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": 1798027319.7269087,
-  "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": 1798031161.643913
+  "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": 1798031161.643913,
+  "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/": 1798034480.6997497
  },
  "fails": 0,
  "sent": [
@@ -1129,6 +1129,11 @@
    "t": 1798031161.643913,
    "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
    "soha": "AI"
+  },
+  {
+   "t": 1798034480.6997497,
+   "title": "Hollywood Veteran Jeff Rector & The AI Media Festival: Giving New AI Filmmakers the Red Carpet Treatment",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -1136,93 +1141,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797858531.5187826,
-   "title": "ByteDance Seedance orqali kino yulduzlarini ijaraga berishni boshlaydi",
-   "text": "ByteDance Seedance xizmatini litsenziyalangan ko‘ngilochar mulklar bilan kengaytirib, kinoprodyuserlarga raqamli mashhurlar ishtirokini soniybay hajmda sotib olish imkonini bermoqda.",
-   "orig_title": "ByteDance wants you to rent movie stars by the second for your AI-generated films",
-   "link": "https://www.msn.com/en-us/entertainment/general/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/ar-AA2jZ225",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kino va reklama sohasida sun'iy intellekt yordamida mashhur aktyorlarning obrazlaridan foydalanish qonuniylashib, litsenziyalangan kontent bozori kengayishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/bytedance-trying-make-ai-fication-movie-stars-legit-jet-li-2026-12",
-    "https://finance.yahoo.com/technology/ai/articles/tiktoks-chinese-owner-trying-turn-085819995.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797858531.5187826,
-   "title": "Drunkenn Gurus Films sun’iy intellektga asoslangan filmlarni namoyish etdi",
-   "text": "Drunkenn Gurus Films texnologiya va hikoyalar uyg‘unligini o‘rganib, Kuku ishtirokidagi AI-kontent asosidagi loyihasini taqdim etdi.",
-   "orig_title": "Drunkenn Gurus films pushes AI-led entertainment with Kuku's 'Magic Kid Rules The World'",
-   "link": "https://www.adgully.com/post/25324/drunkenn-gurus-films-pushes-ai-led-entertainment-with-kukus-magic-kid-rules-the-world",
-   "source": "adgully.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining rivojlanishi va kiberxavfsizlik xizmatlarining kengayishi bozor talabini oshirib, yetakchi texnologiya kompaniyalari aksiyalarining o'sishiga yordam berishi mumkin.",
-   "image": "https://erp.adgully.com/artical_image/1bb354f2c49b6f396fe6a0291734692c.jpeg",
-   "domains": [
-    "adgully.com",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.adgully.com/post/25324/drunkenn-gurus-films-pushes-ai-led-entertainment-with-kukus-magic-kid-rules-the-world",
-    "https://www.businessinsider.com/ai-boom-stock-market-outlook-nvidia-nvda-apple-amd-2026",
-    "https://techcrunch.com/2026/08/10/as-ai-led-attacks-multiply-openai-launches-a-new-cyber-model/"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=8zwtbTqBQuk",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=c27AwLSrQag",
-     "YouTube"
-    ],
-    [
-     "https://www.instagram.com/reel/DhFYZajz02_/",
-     "Instagram"
-    ]
-   ]
-  },
-  {
-   "t": 1797858531.5187826,
-   "title": "Yangi film sun’iy intellekt yaratuvchilarini tanqid ostiga oldi",
-   "text": "'Artificial' nomli film OpenAI rahbari Sam Altman va boshqa mas’ullarning xatti-harakatlarini tanqid qilib, xavf-xatarlar haqida ogohlantiradi.",
-   "orig_title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt sanoati va uning yetakchilari haqidagi tanqidiy badiiy filmlarning kinoteatrlarga chiqarilishi jamoatchilik e'tiborini kuchaytirib, texnologiya gigantlariga nisbatan qarashlarni o'zgartirishi mumkin.",
-   "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/191:100/w_1280,c_limit/Artificial-NYFF-Screening-Culture.jpg",
-   "domains": [
-    "wired.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-    "https://www.yahoo.com/entertainment/movies/articles/artificial-teaser-trailer-shows-andrew-162427262.html",
-    "https://www.yahoo.com/entertainment/movies/articles/artificial-looks-horror-movie-first-223313351.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/EvanHub/status/2097497037956891126",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1797865391.2442465,
    "title": "Midjourney V9 yangi imkoniyatlar bilan tanishtirdi",
@@ -3224,6 +3142,30 @@
     "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
     "https://finance.yahoo.com/markets/crypto/articles/17-1-day-bittensor-tao-182000951.html",
     "https://finance.yahoo.com/technology/ai/articles/ramp-launches-ai-token-spend-130000381.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798034480.6997497,
+   "title": "Hollywood faxriysi Jeff Rector va AI Media Festival",
+   "text": "AI Media Festival asoschisi Jeff Rector sun'iy intellekt yordamida film yaratuvchilarni taniqli kino produserlari va rejissorlar bilan birlashtirmoqda.",
+   "orig_title": "Hollywood Veteran Jeff Rector & The AI Media Festival: Giving New AI Filmmakers the Red Carpet Treatment",
+   "link": "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/",
+   "source": "thehypemagazine.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida kino yaratish va an'anaviy Gollivud olamini o'zaro yaqinlashtirishi, yangi ijodkorlar uchun keng imkoniyatlar ochishi hamda sohada jonli muloqot va hamkorliklarni kengaytirishi mumkin.",
+   "image": "https://www.thehypemagazine.com/wp-content/uploads/2026/12/doc-image-1.jpg",
+   "domains": [
+    "thehypemagazine.com",
+    "finance.yahoo.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/",
+    "https://finance.yahoo.com/technology/ai/articles/ai-going-create-labor-shortage-183922769.html",
+    "https://uk.news.yahoo.com/years-honours-2026-full-list-223030477.html"
    ],
    "videos": []
   }
