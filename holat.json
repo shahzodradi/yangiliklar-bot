@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.kmib.co.kr/en/article/20261213500944": 1797163269.5599961,
-  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": 1797163269.5599961,
   "https://www.republicworld.com/videos/global/canada-india-working-on-talent-innovation-strategy-fm-anita-anand-at-ai-hackathon-in-toronto-2026-12-12-143121": 1797166918.31237,
   "https://seekingalpha.com/news/4681804-openai-launches-gpt-63-astra-after-addressing-feedback-on-prior-version": 1797170477.7637818,
   "https://news.marketersmedia.com/sweet-marby-wins-award-of-merit-special-mention-in-animation-and-ai-film-at-the-accolade-global-film-competition/89212918": 1797174207.1325731,
@@ -431,15 +429,12 @@
   "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/": 1798020086.5804093,
   "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/": 1798024217.565344,
   "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/": 1798024217.565344,
-  "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html": 1798024217.565344
+  "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html": 1798024217.565344,
+  "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/": 1798027319.7269087,
+  "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": 1798027319.7269087
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797681680.6297102,
-   "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-   "soha": "AI"
-  },
   {
    "t": 1797685525.9295032,
    "title": "Memory 639 Stars an AI Recreation of Carmen Lebbos",
@@ -1139,6 +1134,16 @@
    "t": 1798024217.565344,
    "title": "Sun’iy intellekt serbiyalik shifokorni jiddiy muammolarga duchor qildi",
    "soha": "AI"
+  },
+  {
+   "t": 1798027319.7269087,
+   "title": "Uzbekistan explains delay in AI chip purchases",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798027319.7269087,
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1146,104 +1151,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797854481.1819322,
-   "title": "1 Billion Followers Summit AI Film Award finalchilari e'lon qilindi",
-   "text": "1 Billion Followers Summit 1 million dollarlik mukofot jamg'armasiga ega 2-AI Film Award tanlovi uchun saralangan 10 ta qisqa filmni e'lon qildi.",
-   "orig_title": "1 Billion Followers Summit unveils shortlist for $1 million AI Film Award",
-   "link": "https://www.dubaieye1038.com/news/entertainment/1-billion-followers-summit-unveils-shortlist-for-1-million-ai-film-award/",
-   "source": "dubaieye1038.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan film mukofotlari kontent industriyasida yangi iste'dodlarni kashf etishga hamda global auditoriyaga chiqish uchun imkoniyatlarni kengaytirishga xizmat qilishi mumkin.",
-   "image": "https://mmo.aiircdn.com/265/5ecc135fa11fc.jpg",
-   "domains": [
-    "dubaieye1038.com",
-    "forbes.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.dubaieye1038.com/news/entertainment/1-billion-followers-summit-unveils-shortlist-for-1-million-ai-film-award/",
-    "https://www.forbes.com/connect/event/2026-forbes-power-womens-summit/",
-    "https://finance.yahoo.com/technology/ai/articles/cognition-ai-hits-1-billion-155008652.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/1billionsummit/status/2133472753969987992",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797854481.1819322,
-   "title": "Ohio State Fair plakatlar tanlovida sun'iy intellekt taqiqlandi",
-   "text": "O'tgan safar AI yutib chiqqan tanqidiy holatlardan so'ng, Ohio State Fair o'zining plakatlar tanlovida sun'iy intellektdan foydalanishni taqiqladi.",
-   "orig_title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
-   "link": "https://www.msn.com/en-us/entertainment/general/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kelgusidagi tanlovlarda sun'iy intellektga qarshi cheklovlarning o'rnatilishi an'anaviy rassomlar va ijodkorlar uchun adolatli raqobat muhitini shakllantirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/portfolios/",
-    "https://www.yahoo.com/news/us/articles/ai-poster-causes-controversy-ohio-212225281.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797854481.1819322,
-   "title": "Meta Muse Video 2 va Muse Image 2 modellarini taqdim etdi",
-   "text": "Meta audio va video sintezini birlashtirgan hamda multimodal imkoniyatlarga ega yangi Muse Video 2 modelini chiqarishdi.",
-   "orig_title": "Inside Meta’s Muse Video 2: How Joint Audio-Visual Synthesis and 20-Asset Multimodal Conditioning Redefine AI Video Generation",
-   "link": "https://www.analyticsinsight.net/artificial-intelligence/inside-metas-muse-video-2-how-joint-audio-visual-synthesis-and-20-asset-multimodal-conditioning-redefine-ai-video-generation",
-   "source": "analyticsinsight.net",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Ochiq kodli sun'iy intellekt modellarining taqdim etilishi Xitoy kompaniyalari bilan raqobatni kuchaytirishi va shaxsiy qurilmalarda AI xarajatlarini kamaytirishi mumkin.",
-   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-21%2Fxyhr7q0v%2FInside-Meta%E2%80%99s-Muse-Video-2-How-Joint-Audio-Visual-Synthesis-and-20-Asset-Multimodal-Conditioning-Redefine-AI-Video-Generation-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "domains": [
-    "analyticsinsight.net",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.analyticsinsight.net/artificial-intelligence/inside-metas-muse-video-2-how-joint-audio-visual-synthesis-and-20-asset-multimodal-conditioning-redefine-ai-video-generation",
-    "https://www.cnbc.com/2026/07/07/meta-ai-muse-image.html",
-    "https://www.cnbc.com/2026/08/10/meta-muse-glimmer-open-weight-ai.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797854481.1819322,
-   "title": "Kling modeli Higgsfield arena reytingida birinchi o'rinni egalladi",
-   "text": "Kuaishou kompaniyasining Kling modeli Higgsfield animatsiya testlarida yetakchilikni qo'lga kiritdi va kompaniya aksiyalari o'sdi.",
-   "orig_title": "Kuaishou | Kling Model Tops Higgsfield Arena Animation Blind Test Ranking, Stock Surges Over 10%, Should Investors Join In?",
-   "link": "https://www.etnet.com.hk/www/eng/warrants/realtime/quote_news.php?code=65347",
-   "source": "etnet.com.hk",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Professional video va rasm ishlab chiqarish vositalarining rivojlanishi reklama va moda sohasidagi brendlarga kontent yaratish jarayonini sezilarli darajada o'zgartirishi mumkin.",
-   "image": null,
-   "domains": [
-    "etnet.com.hk",
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.etnet.com.hk/www/eng/warrants/realtime/quote_news.php?code=65347",
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "https://finance.yahoo.com/technology/ai/articles/higgsfields-showcases-soul-2-0-140000562.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797858531.5187826,
    "title": "ByteDance Seedance orqali kino yulduzlarini ijaraga berishni boshlaydi",
@@ -3250,6 +3157,67 @@
     "https://www.yahoo.com/news/articles/woman-speaks-being-scammed-ad-130040845.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798027319.7269087,
+   "title": "O‘zbekistonda sun’iy intellekt chiplarini xarid qilish kechiktirildi",
+   "text": "O‘zbekiston Raqamli texnologiyalar vazirligi eskirgan qurilmalardan qochish maqsadida sun’iy intellekt jihozlarini xarid qilish keyinga surilganini, 2027-yilga 90 million dollar rejalashtirilganini ma’lum qildi.",
+   "orig_title": "Uzbekistan explains delay in AI chip purchases",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kompaniya texnologiyalarini yetkazib berish va eksport nazorati bo'yicha qat'iy talablar kuchayishi, shuningdek, sohadagi tergovlar kelgusida xalqaro savdo va hamkorlikka putur yetkazishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/12/ad/12adf12a-1b81-46ee-9d4d-cfe12b2ea90a/senat22127_20261222091011.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/",
+    "https://finance.yahoo.com/economy/policy/articles/kazakhstan-advances-strategic-economic-partnerships-204300364.html",
+    "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798027319.7269087,
+   "title": "Anthropic sun’iy intellekt agentlari audit tekshiruvidan o‘tdi",
+   "text": "Mustaqil auditorlar Anthropic kompaniyasining ichki sun’iy intellekt tizimlarini 10 haftadan ortiq o‘rganib chiqdi va jiddiy xavfsizlik xavflarini topmadi.",
+   "orig_title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining mustaqil ravishda murakkab vazifalarni bajarishi va ularni nazorat qilish qiyinlashishi kelgusida xavfsizlikka oid xavotirlarni oshirishi va butun sanoat bo'ylab tartibga solish qoidalarining o'zgarishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic-1200x675.png",
+   "domains": [
+    "the-decoder.com",
+    "ca.news.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+    "https://ca.news.yahoo.com/dario-amodei-time-2026-person-123802465.html",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
+   ],
+   "videos": [
+    [
+     "https://x.com/JoshAEngels/status/2135504342455033877",
+     "X"
+    ],
+    [
+     "https://x.com/NeelNanda5/status/2135564247140581714",
+     "X"
+    ],
+    [
+     "https://x.com/METR_Evals/status/2135502907328106768",
+     "X"
+    ]
+   ]
   }
  ]
 }
