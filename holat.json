@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/": 1797267973.5484807,
-  "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797267973.5484807,
-  "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/": 1797267973.5484807,
-  "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/": 1797267973.5484807,
   "https://hackernoon.com/decentralize-ai-hackathon-first-round-winners-announced": 1797271313.2886841,
   "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/": 1797271313.2886841,
   "https://campaignbriefasia.com/2026/12/15/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category-free-to-enter-and-offers-a-total-of-us36000-in-cash-prizes/": 1797274966.5445957,
@@ -448,20 +444,11 @@
   "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": 1798121131.954252,
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": 1798121131.954252,
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": 1798128073.7704637,
-  "https://www.msn.com/en-in/news/other/south-korea-to-pay-royalties-for-ai-assisted-k-pop-music-from-january-2027/ar-AA2kgIxn": 1798131958.5624669
+  "https://www.msn.com/en-in/news/other/south-korea-to-pay-royalties-for-ai-assisted-k-pop-music-from-january-2027/ar-AA2kgIxn": 1798131958.5624669,
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798135269.7218895
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797789668.203728,
-   "title": "She tried using AI to bring her thumbnails to life, but now she's traumatized",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797789668.203728,
-   "title": "Google’s Lyria 4 Lets Musicians Edit AI-Generated Songs",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797793790.2412736,
    "title": "No Camera, No Editing: Remipop Launches AI Video Generator and Opens Its First Christmas Challenge",
@@ -1206,6 +1193,11 @@
    "t": 1798131958.5624669,
    "title": "South Korea to pay royalties for AI-assisted K-pop music from January 2027",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798135269.7218895,
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3244,6 +3236,29 @@
    "urls": [
     "https://finance.yahoo.com/sectors/technology/articles/wrtn-technologies-unveils-ai-interactive-210000072.html",
     "https://www.yahoo.com/entertainment/music/new-albums/articles/25-best-k-pop-songs-195520200.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798135269.7218895,
+   "title": "Rabbit R1 qurilmasi OS3 dasturiy ta'minoti bilan yangilandi",
+   "text": "Rabbit kompaniyasi R1 sun'iy intellekt gadjeti uchun OS3 agentlik operatsion tizimini chiqardi va qurilmani yangi bosqichga olib chiqdi.",
+   "orig_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ushbu dasturiy ta'minot yangilanishi qurilmaning imkoniyatlarini kengaytirib, foydalanuvchilar uchun qulayliklar yaratishi va avvalgi salbiy taassurotlarni biroz yumshatishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "https://finance.yahoo.com/technology/ai/articles/nilus-launches-agentic-operating-system-140000813.html",
+    "https://finance.yahoo.com/media-advertising/articles/p-g-brand-operating-system-130000460.html"
    ],
    "videos": []
   }
