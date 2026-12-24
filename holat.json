@@ -450,7 +450,8 @@
   "https://finance.yahoo.com/technology/ai/articles/openart-expands-ai-content-creation-124000445.html": 1798117442.451939,
   "https://www.aa.com.tr/ru/турция/джевдет-йылмаз-турция-и-узбекистан-будут-углублять-партнерство-в-области-ии-робототехники-и-финтеха/4170048": 1798121131.954252,
   "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": 1798121131.954252,
-  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": 1798121131.954252
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": 1798121131.954252,
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": 1798128073.7704637
  },
  "fails": 0,
  "sent": [
@@ -1218,6 +1219,11 @@
    "t": 1798121131.954252,
    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
    "soha": "AI"
+  },
+  {
+   "t": 1798128073.7704637,
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1225,53 +1231,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797951948.3635347,
-   "title": "Wirral kinoklubi sun'iy intellekt yordamida yaratilgan to'qqizta qisqa metrajli filmni namoyish etadi",
-   "text": "Mahalliy kengash a'zolari tomonidan ko'rib chiqilgan va tasniflangan sun'iy intellekt yordamida ishlangan filmlar maxsus kinoklubda namoyish qilinadi.",
-   "orig_title": "Wirral bar to screen nine short films made with AI",
-   "link": "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/",
-   "source": "wirralglobe.co.uk",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida qisqa metrajli filmlar yaratish va namoyish etish kinoteatrlar va mustaqil ijodkorlar uchun xarajatlarni sezilarli darajada kamaytirishi mumkin. Shu bilan birga, butun bozor bir nechta yetakchi sun'iy intellekt kompaniyalarining muvaffaqiyatiga haddan tashqari bog'lanib qolishi moliyaviy xatarlarni keltirib chiqarishi ehtimoli bor.",
-   "image": "https://www.wirralglobe.co.uk/resources/images/21874855/",
-   "domains": [
-    "wirralglobe.co.uk",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/",
-    "https://www.businessinsider.com/anthropic-openai-ipo-ai-tech-stocks-china-kimik3-steve-eisman-2026-8",
-    "https://www.wired.com/story/cream-of-the-slop-an-ai-film-festival-screening-left-me-with-more-questions-than-answers/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797951948.3635347,
-   "title": "O'zbekiston va Janubiy Koreya sun'iy intellekt sohasida hamkorlikni kengaytirmoqda",
-   "text": "Toshkentdagi forumda sun'iy intellektni rivojlantirish, mutaxassislar tayyorlash, robototexnika va koreys texnologiyalarini joriy etish masalalari muhokama qilindi.",
-   "orig_title": "Узбекистан и Южная Корея расширяют сотрудничество в сфере ИИ",
-   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "O'zbekiston va Janubiy Koreya o'rtasida sun'iy intellekt sohasidagi hamkorlikning kengayishi sanoat raqobatbardoshligini oshirish va davlat xizmatlarini takomillashtirishga olib kelishi mumkin. Yangi ilmiy institutlar va qo'shma ta'lim dasturlarining ochilishi esa mamlakatda yuqori malakali mutaxassislar tayyorlash jarayonini tezlashtirishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/9f/9e/9f9edb14-6c85-4262-be04-97356ec36cbf/uzbkoreaforum2212_20261222142034.webp",
-   "domains": [
-    "uzdaily.uz",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/",
-    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
-    "https://www.yahoo.com/news/world/articles/g20-miami-summit-attending-not-053151881.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797955288.6125507,
    "title": "O‘zbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
@@ -3304,6 +3263,30 @@
     "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
     "https://finance.yahoo.com/media-advertising/articles/french-competition-watchdog-fines-meta-112548376.html",
     "https://uk.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798128073.7704637,
+   "title": "Things vazifalar ilovasi ChatGPT va Claude bilan ishlay boshladi",
+   "text": "Foydalanuvchilar o'zlarining afzal ko'rgan sun'iy intellekt yordamchisidan Things ilovasida vazifalar yaratish, loyihalarni tashkil etish va jadvallarni boshqarishni so'rashlari mumkin.",
+   "orig_title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Mabodo mahsuldorlik ilovalari sun'iy intellekt agentlari bilan keng integratsiya qilinsa, foydalanuvchilar o'z vazifalarini to'g'ridan-to'g'ri sevimli AI ilovalari orqali boshqarish imkoniga ega bo'lishi mumkin. Bu esa raqobat muhitini kuchaytirib, vazifalarni rejalashtirish jarayonini yanada avtomatlashtirishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "https://tech.yahoo.com/ai/claude/articles/claude-gets-quick-write-letting-213354985.html",
+    "https://www.businessinsider.com/disney-hulu-app-streaming-strategy-josh-damaro-2026-8"
    ],
    "videos": []
   }
