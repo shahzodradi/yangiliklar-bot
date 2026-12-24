@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/": 1797239172.9057193,
-  "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html": 1797239172.9057193,
-  "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/": 1797239172.9057193,
   "https://www.msn.com/en-us/money/general/alibaba-s-12-ai-video-model-could-pressure-bytedance-and-google/ar-AA2jvJQ0": 1797242463.8087752,
   "https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/": 1797246305.595135,
   "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797246305.595135,
@@ -447,15 +444,11 @@
   "https://www.uzdaily.uz/en/uzbek-ai-app-yayo-counts-calories-in-plov-from-a-photo/": 1798099274.197464,
   "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard": 1798099274.197464,
   "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/": 1798099274.197464,
-  "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/": 1798099274.197464
+  "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/": 1798099274.197464,
+  "https://www.uzdaily.uz/ru/chislo-apt-grupp-s-ii-v-atakakh-vyroslo-do-11/": 1798103369.9445753
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797757296.8552668,
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "soha": "AI"
-  },
   {
    "t": 1797764647.2306898,
    "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -1185,6 +1178,11 @@
    "t": 1798099274.197464,
    "title": "Dylan Patel: Midjourney has cash flowed ungodly dollars, retains loyal devoted fan base",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1798103369.9445753,
+   "title": "Число APT-групп с ИИ в атаках выросло до 11",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1192,77 +1190,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797926505.339187,
-   "title": "AQSh Kongressi Xitoyga qarshi AI chiplar urushini kuchaytirdi",
-   "text": "Nvidia rahbari Jensen Huang faoliyati Kongressni Xitoyning ilg'or AI texnologiyalarini rivojlantirishini sekinlashtirishga qaratilgan keng qamrovli choralarni qabul qilishga undadi.",
-   "orig_title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Qonun loyihasi chip yetkazib beruvchilarga cheklovlar keltirib chiqarishi, Xitoyning sun'iy intellekt rivojlanishini sekinlashtirishi hamda Pekin tomonidan javob choralari va Yevropa ittifoqidan e'tirozlar tug'dirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/191:100/w_1280,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-    "https://finance.yahoo.com/technology/ai/articles/congress-clears-sweeping-ai-chip-234048185.html",
-    "https://www.yahoo.com/news/politics/articles/kevin-mccarthy-warns-democrat-led-161352336.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797930405.0134566,
-   "title": "AI agentlar uchun mo‘ljallangan qariyb 9 100 ta zararli skill aniqlandi",
-   "text": "skills.sh katalogida xakerlar tomonidan joylashtirilgan qariyb 9 100 ta zararli skill aniqlandi. Ular soxta o‘rnatish ko‘rsatkichlari yordamida mashhur ro‘yxatlarga chiqarilgan.",
-   "orig_title": "Around 9,100 malicious skills trick AI agents into installing malware",
-   "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Dasturiy ta'minot va sun'iy intellekt agentlari bozorida xavfsizlik talablarining keskin oshishiga hamda kompaniyalar o'z ta'minot zanjirlarini qattiqroq nazorat qilishiga olib kelishi mumkin. Malumotlar sizib chiqishi va zararli dasturlar tarqalishi xavfi kuchayib, foydalanuvchilar va korxonalar uchun moliyaviy hamda operatsion yo'qotishlar ehtimolini oshiradi.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-    "https://finance.yahoo.com/technology/ai/articles/zenity-labs-uncovers-1-7-130100616.html",
-    "https://finance.yahoo.com/sectors/technology/articles/jfrog-report-warns-ai-governance-200500156.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797930405.0134566,
-   "title": "Meta foydalanuvchilarning Muse AI agentlarini o‘zaro muloqotga kirishishiga imkon yaratdi",
-   "text": "Meta kompaniyasining yangi Muse Network funksiyasi foydalanuvchilarning Muse AI agentlarini rejalashtirish va uchrashuvlarni muvofiqlashtirish uchun o‘zaro bog‘laydi.",
-   "orig_title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-   "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Foydalanuvchilar o'rtasida rejalashtirish jarayonlarini soddalashtirishi bilan birga, maxfiylik va prompt-in'yeksiya kabi xavfsizlik xavflarini kuchaytirishi mumkin. Xizmatlardagi uzilishlar esa platformalar barqarorligiga bo'lgan ishonchga salbiy ta'sir ko'rsatishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
-   "domains": [
-    "the-decoder.com",
-    "tech.yahoo.com",
-    "ca.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-    "https://tech.yahoo.com/social-media/articles/meta-outage-hits-thousands-u-170000065.html",
-    "https://ca.finance.yahoo.com/research/stock-forecast/CPB/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797933714.170868,
    "title": "Claude Code ijodkori softver singulyarligi kelganini aytdi",
@@ -3194,6 +3121,28 @@
    "image": "https://files.tradersunion.com/images/twitter-news/dylan522p/dylan522p_01.webp",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1798103369.9445753,
+   "title": "MDHda sun’iy intellektdan foydalanuvchi xakerlik guruhlari soni 11 taga yetdi",
+   "text": "F6 ma’lumotlariga ko‘ra, Rossiya va MDH hududidagi kiberhujumlarda sun’iy intellektdan foydalanuvchi davlatparast APT xakerlik guruhlari soni 2 tadan 11 taga ko‘paydi.",
+   "orig_title": "Число APT-групп с ИИ в атаках выросло до 11",
+   "link": "https://www.uzdaily.uz/ru/chislo-apt-grupp-s-ii-v-atakakh-vyroslo-do-11/",
+   "source": "uzdaily.uz",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan kiberhujumlar ko'payishi davlat idoralari va yirik kompaniyalarni avtomatlashtirilgan himoya tizimlariga o'tishga majbur qilishi va kiberxavfsizlik xizmatlariga talabni yanada oshirishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/outages-impacting-multiple-state-unemployment-055300791.html",
+    "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+   ],
    "videos": []
   }
  ]
