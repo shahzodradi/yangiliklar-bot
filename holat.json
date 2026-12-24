@@ -442,7 +442,12 @@
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": 1798088763.2511268,
   "https://www.upi.com/Voices/2026/12/23/streaming-platforms-tidal-ban-ai-music/9281798038513/": 1798088763.2511268,
   "https://www.i-scoop.eu/gpt-ada/": 1798088763.2511268,
-  "https://www.msn.com/en-us/news/other/openai-and-anthropic-unveil-four-ai-models-in-one-day-but-access-to-their-most-powerful-capabilities-is-restricted/ar-AA2k7k6D": 1798088763.2511268
+  "https://www.msn.com/en-us/news/other/openai-and-anthropic-unveil-four-ai-models-in-one-day-but-access-to-their-most-powerful-capabilities-is-restricted/ar-AA2k7k6D": 1798088763.2511268,
+  "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/": 1798099274.197464,
+  "https://www.uzdaily.uz/en/uzbek-ai-app-yayo-counts-calories-in-plov-from-a-photo/": 1798099274.197464,
+  "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard": 1798099274.197464,
+  "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/": 1798099274.197464,
+  "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/": 1798099274.197464
  },
  "fails": 0,
  "sent": [
@@ -1155,6 +1160,31 @@
    "t": 1798088763.2511268,
    "title": "OpenAI And Anthropic Unveil Four AI Models In One Day. But Access To Their Most Powerful Capabilities Is Restricted.",
    "soha": "AI"
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Sundance 2027 Lineup – 107 Features, Sloan Prize for Antarctica-Shot “Shiver” and AI-Themed New Frontier in Boulder",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Uzbek AI app YaYo counts calories in plov from a photo",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "S&P 500 Stock in Focus: Meta Platforms (NASDAQ:META) Sees Its Muse Video Model Top Arena's Leaderboard",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Beyond Sora: Open Ai’s GPT-Ada Lets Artists Build and Edit 3D Animation",
+   "soha": "AI"
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Dylan Patel: Midjourney has cash flowed ungodly dollars, retains loyal devoted fan base",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -3057,6 +3087,113 @@
    "urls": [
     "https://tech.yahoo.com/ai/articles/openai-anthropic-unveil-four-ai-120002904.html"
    ],
+   "videos": []
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Sundance 2027 festivalida sun’iy intellektga bag‘ishlangan New Frontier bo‘limi taqdim etildi",
+   "text": "Sundance 2027 festivalining dasturidan 107 ta film o‘rin olgan bo‘lib, ular orasida sun’iy intellekt mavzusiga bag‘ishlangan maxsus New Frontier ishlari ham namoyish etilmoqda.",
+   "orig_title": "Sundance 2027 Lineup – 107 Features, Sloan Prize for Antarctica-Shot “Shiver” and AI-Themed New Frontier in Boulder",
+   "link": "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
+   "source": "cined.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Festivalning Boulder shahriga ko'chishi va sun'iy intellektga oid yangi dasturlar hududdagi ijodiy muhit hamda tajribaviy kinoteatrlar faoliyatiga ta'sir ko'rsatishi mumkin.",
+   "image": "https://www.cined.com/content/uploads/2026/12/shiver-netflix-sundance-2027-sloan-prize-featured.jpg",
+   "domains": [
+    "cined.com",
+    "uk.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
+    "https://uk.news.yahoo.com/sundance-institute-announces-2027-frontier-214407687.html"
+   ],
+   "videos": [
+    [
+     "https://vimeo.com/606500512",
+     "Vimeo"
+    ]
+   ]
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "O‘zbekistonlik dasturchilar tomonidan yaratilgan YaYo ilovasi taom kaloriyasini aniqlaydi",
+   "text": "O‘zbekistonda yaratilgan YaYo ilovasi sun’iy intellekt yordamida rasm bo‘yicha osh, somsa yoki lag‘mon tarkibiy qismlarini aniqlab, kaloriyani hisoblaydi.",
+   "orig_title": "Uzbek AI app YaYo counts calories in plov from a photo",
+   "link": "https://www.uzdaily.uz/en/uzbek-ai-app-yayo-counts-calories-in-plov-from-a-photo/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Mazkur ilova foydalanuvchilarning kundalik ovqatlanishini nazorat qilishini osonlashtirib, mahalliy bozor va sog'lom turmush tarzi xizmatlari o'rtasidagi raqobatni kuchaytirishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/ce/c6/cec6dcdb-dd04-4521-be66-7244a0bd7f59/yayouzdaily_20261223061803.webp",
+   "domains": [
+    "uzdaily.uz"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbek-ai-app-yayo-counts-calories-in-plov-from-a-photo/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Meta Platforms kompaniyasining Muse video modeli reytingda birinchi o‘rinni egalladi",
+   "text": "Meta Platforms kompaniyasining eng yangi Muse video modeli ishga tushirilgandan so‘ng matndan video yaratish reytingida birinchi o‘rinni egalladi.",
+   "orig_title": "S&P 500 Stock in Focus: Meta Platforms (NASDAQ:META) Sees Its Muse Video Model Top Arena's Leaderboard",
+   "link": "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard",
+   "source": "kalkinemedia.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Metaning yangi video modeli reytingda yetakchilikni qo'lga kiritishi sun'iy intellekt bozoridagi raqobatni yanada keskinlashtirib, kompaniyaning reklama va ilovalar biznesiga ijobiy ta'sir ko'rsatishi ehtimoli bor.",
+   "image": "https://kalkinemedia.com/storage/uploads/large/shutterstock_2310006961_12_24_2026_05_25_46_097792.jpg",
+   "domains": [
+    "kalkinemedia.com",
+    "sg.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard",
+    "https://sg.finance.yahoo.com/news/meta-ai-video-tool-sends-173300893.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "OpenAI GPT-Ada yordamida rassomlar 3D animatsiya yaratishi mumkin",
+   "text": "OpenAI kompaniyasining GPT-Ada modeli tahrirlanadigan 3D dunyolar va animatsiyalarni yaratish hamda fizika jarayonlarini simulyatsiya qilish imkonini beradi.",
+   "orig_title": "Beyond Sora: Open Ai’s GPT-Ada Lets Artists Build and Edit 3D Animation",
+   "link": "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/",
+   "source": "techgenyz.com",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "GPT-Ada modeli muhandislik jarayonlarini avtomatlashtirish orqali korporativ mijozlarga apparat ta'minoti xarajatlarini sezilarli darajada qisqartirish imkonini berishi mumkin.",
+   "image": "https://techgenyz.com/wp-content/uploads/2026/12/image-OPENAI-1.webp",
+   "domains": [
+    "techgenyz.com",
+    "venturebeat.com"
+   ],
+   "urls": [
+    "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/",
+    "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798099274.197464,
+   "title": "Midjourney yuqori daromad keltirib, sodiq foydalanuvchilar bazasini saqlab qolmoqda",
+   "text": "Tahlilchilarning ta’kidlashicha, Midjourney katta miqdorda daromad keltirib, o‘zining sodiq muxlislar bazasini saqlab qolgan va kelgusida ham foyda olishda davom etadi.",
+   "orig_title": "Dylan Patel: Midjourney has cash flowed ungodly dollars, retains loyal devoted fan base",
+   "link": "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/",
+   "source": "tradersunion.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Kompaniyaning moliyaviy barqarorligi va sodiq muxlislar bazasining saqlanib qolishi generative sun'iy intellekt bozorida uning mavqeini yanada mustahkamlashi mumkin.",
+   "image": "https://files.tradersunion.com/images/twitter-news/dylan522p/dylan522p_01.webp",
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
