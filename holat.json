@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/": 1797246305.595135,
-  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797246305.595135,
-  "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/": 1797246305.595135,
   "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html": 1797249665.3598268,
   "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/": 1797253428.4007385,
   "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": 1797253428.4007385,
@@ -446,25 +443,15 @@
   "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/": 1798099274.197464,
   "https://www.uzdaily.uz/ru/chislo-apt-grupp-s-ii-v-atakakh-vyroslo-do-11/": 1798103369.9445753,
   "https://www.devdiscourse.com/article/education/4025583-from-treasure-hunts-to-ai-assistants-uzbek-teachers-rethink-vocational-education": 1798106477.2820675,
-  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": 1798106477.2820675
+  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": 1798106477.2820675,
+  "https://www.msn.com/en-us/entertainment/general/woman-enters-workplace-holiday-decoration-contest-then-she-learns-that-she-lost-to-an-ai-generated-image/ar-AA2kfOiM": 1798110361.0729423,
+  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": 1798110361.0729423,
+  "https://www.msn.com/en-ca/entertainment/music/as-some-ai-creators-seek-legitimacy-canadian-musicians-fight-for-their-livelihoods/ar-AA2kfAQK": 1798110361.0729423,
+  "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/": 1798110361.0729423,
+  "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/": 1798110361.0729423
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797764647.2306898,
-   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-   "soha": "AI"
-  },
-  {
-   "t": 1797764647.2306898,
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
-   "soha": "AI"
-  },
-  {
-   "t": 1797764647.2306898,
-   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
-   "soha": "AI"
-  },
   {
    "t": 1797771866.9780715,
    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
@@ -1194,6 +1181,31 @@
    "t": 1798106477.2820675,
    "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "Woman enters workplace holiday decoration contest, then she learns that she lost to an AI-generated image",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+   "soha": "AI"
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "soha": "AI"
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "C Squared Social Announced the Launch of SWIPE",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1201,89 +1213,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797933714.170868,
-   "title": "Claude Code ijodkori softver singulyarligi kelganini aytdi",
-   "text": "Anthropic kompaniyasida kodning deyarli 100 qismi sun'iy intellekt tomonidan yozilmoqda. Muhandis Boris Cherny so'zlariga ko'ra, bitta mutaxassis endi bir necha yil oldingi 10-100 kishilik jamoa ishini bajara oladi.",
-   "orig_title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-   "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Mingguang Chen",
-     "lavozim": "tadqiqotchi",
-     "fikr": "Sun'iy intellekt tizimlari o'z chiqishlarini qayta ko'rib chiqish va o'zlari uchun ma'lumotlar yaratish orqali o'zini yaxshilashda tobora ko'proq ishtirok etmoqda.",
-     "url": "https://ca.news.yahoo.com/singularity-crouching-experts-worry-ai-130000949.html",
-     "domain": "ca.news.yahoo.com"
-    }
-   ],
-   "effect": "Dasturiy ta'minot yaratish tezligi keskin oshib, muhandislar ish hajmi bir necha barobar ko'payishi mumkin. Shu bilan birga, sun'iy intellektni nazorat qilish qiyinlashib, ish o'rinlarini yo'qotish va kiberxavfsizlik xavflari ortishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cherny_anthropc_head.png",
-   "domains": [
-    "the-decoder.com",
-    "ca.news.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-    "https://ca.news.yahoo.com/singularity-crouching-experts-worry-ai-130000949.html",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797933714.170868,
-   "title": "Arxitekturaviy loyihalashda Google Nano Banana 3 imkoniyatlari",
-   "text": "Google Nano Banana 3 sun'iy intellekt rasm generatori arxitektura dizayni, vizualizatsiya va ijodiy ish jarayonlarini qo'llab-quvvatlash uchun qanday ishlatilishi mumkinligi ko'rsatildi.",
-   "orig_title": "Google Nano Banana 3 for architectural design",
-   "link": "https://www.msn.com/en-us/news/other/google-nano-banana-3-for-architectural-design/vi-AA2k6z0N",
-   "source": "msn.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyalarning ijodiy jamoalari va foydalanuvchilar qatlamlarni ajratish, yoritishni moslashtirish hamda matnlarni aniq tahrirlash imkoniyatiga ega bo'lishadi. Sun'iy intellekt yordamida yaratilgan o'zgartirishlarni haqiqiy fotosuratlardan ajratish qiyinlashishi mumkin.",
-   "image": null,
-   "domains": [
-    "wired.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797933714.170868,
-   "title": "OpenAI tadqiqotchilari sun'iy intellekt tezligini o'lchash uchun perpleksiyani taklif qilmoqda",
-   "text": "Perpleksura yetakchi sun'iy intellekt modellarining imkoniyatlarini aniq o'lchash usulini taqdim etadi, biroq mutaxassislar uning ayrim kamchiliklarini ham ko'rsatib o'tishdi.",
-   "orig_title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt sohasidagi yetakchi laboratoriyalar tadqiqot sur'atini cheklash bo'yicha umumiy kelishuvlarga kelishi mumkin. Bu esa xavfsizlik choralarini kuchaytirish va texnologiya taraqqiyotini muvofiqlashtirishga yordam berishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "cnbc.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "https://www.cnbc.com/video/2026/12/02/open-ai-chief-economist-on-ai-and-productivity.html",
-    "https://tech.yahoo.com/ai/claude/articles/anthropic-vs-openai-actually-takes-170540705.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797937573.7155192,
    "title": "Nigerian startup Reepeet launches AI-powered music platform",
@@ -3201,6 +3130,132 @@
     "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
     "https://www.theguardian.com/music/2026/dec/11/the-weeks-best-new-tracks-and-the-act-you-need-to-know-floatings-unholy-blast-of-post-punk-death-metal"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "Xodimlar tanlovida AI yaratgan rasm g‘olib deb topildi",
+   "text": "Kompaniyada o‘tkazilgan bayramona bezaklar tanlovida xodimlardan birining qo‘l mehnati sun’iy intellekt tomonidan generatsiya qilingan rasmga yutqazib qo‘ydi.",
+   "orig_title": "Woman enters workplace holiday decoration contest, then she learns that she lost to an AI-generated image",
+   "link": "https://www.msn.com/en-us/entertainment/general/woman-enters-workplace-holiday-decoration-contest-then-she-learns-that-she-lost-to-an-ai-generated-image/ar-AA2kfOiM",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt tomonidan yaratilgan tasvirlarning tanlovlarda g'olib chiqishi kelgusida dizayn va ijodiy sohalarda insonlar va neyrotarmoqlar o'rtasidagi raqobatni yanada kuchaytirishi hamda shartlarni qayta ko'rib chiqishga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/thefilter-us/2026/dec/01/best-stylish-home-design-gift-ideas"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "Matematiklar Anthropic tadqiqotchisini boykot qilishga chaqirmoqda",
+   "text": "547 nafar matematik ochiq xat orqali Anthropic tadqiqotchisi Levent Alpögeni mashhur gipotezalar isboti uchun 14,58 million qator tushunarsiz kod taqdim etganlikda ayblab, boykotga chaqirdi.",
+   "orig_title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+   "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Álvaro Lozano-Robledo",
+     "lavozim": "matematika professori",
+     "fikr": "Bu holat Anthropic va OpenAI o'rtasidagi raqobat naqadar keskinlashib ketganini ko'rsatadi.",
+     "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+     "domain": "the-decoder.com"
+    },
+    {
+     "kim": "Stefano Gogioso",
+     "lavozim": "matematik va kompyuter olimi",
+     "fikr": "Hozirgi vaqtda kiritilgan cheklovlar mutlaqo o'ta qattiqqo'l va keskin tus olgan.",
+     "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Kriptografiya yo'nalishidagi tadqiqotlarga qo'yilgan cheklovlar olimlar va mustaqil tadqiqotchilarning faoliyatini cheklab qo'yishi hamda ularning boshqa muqobil AI modellarga o'tib ketishiga sabab bo'lishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+    "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12"
+   ],
+   "videos": [
+    [
+     "https://x.com/__alpoge__/status/2130080183470411888",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "Kanadalik musiqachilar AI artistlarga qarshi kurashmoqda",
+   "text": "Novael-X kabi virtual AI ijrochilar mashhurlikka erishayotgan bir paytda, Kanadadagi haqiqiy musiqachilar o‘z daromadlari va mualliflik huquqlarini himoya qilish uchun kurash boshladi.",
+   "orig_title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
+   "link": "https://www.msn.com/en-ca/entertainment/music/as-some-ai-creators-seek-legitimacy-canadian-musicians-fight-for-their-livelihoods/ar-AA2kfAQK",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "San'atkorlar va mashhur shaxslar o'z ovozi hamda qiyofasini huquqiy jihatdan himoya qilish uchun savdo belgilaridan ommaviy ravishda foydalana boshlashi va bu sun'iy intellekt yordamida tayyorlanadigan soxta videolarga qarshi kurashni kuchaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://sports.yahoo.com/articles/taylor-swift-ai-trademark-fight-115500951.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "AI startaplari 2026-yilda venchur moliyalashtirish bozorini butunlay egalladi",
+   "text": "Crunchbase tahliliga ko‘ra, 2026-yilda sun’iy intellekt startaplari barcha boshqa sohalardagi startaplarning umumiy yig‘indisidan ko‘proq investitsiya jalb qilib kelmoqda.",
+   "orig_title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+   "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+   "source": "news.crunchbase.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Venchur moliyalashtirish bozorida mablag'larning asosiy qismi sun'iy intellekt va robototexnika loyihalariga yo'naltirilishi davom etib, boshqa sohalardagi startaplar uchun mablag' topish qiyinlashishi mumkin.",
+   "image": "https://news.crunchbase.com/wp-content/uploads/charts.jpg",
+   "domains": [
+    "news.crunchbase.com",
+    "africa.businessinsider.com"
+   ],
+   "urls": [
+    "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+    "https://africa.businessinsider.com/local/silicon-valley-is-racing-to-build-humanoids-this-founder-plans-to-buy-the-companies/mxefdxx"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798110361.0729423,
+   "title": "C Squared Social reklama uchun SWIPE AI platformasini taqdim etdi",
+   "text": "C Squared Social statik va video reklamalarni hamda shaxsiylashtirilgan lending sahifalarni yaratuvchi SWIPE nomli AI dvigatelini ishga tushirdi.",
+   "orig_title": "C Squared Social Announced the Launch of SWIPE",
+   "link": "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/",
+   "source": "martechcube.com",
+   "soha": "AI video",
+   "baho": 7,
+   "experts": [],
+   "effect": "Marketing sohasida avtomatlashtirilgan sun'iy intellekt vositalarining ommalashuvi kompaniyalarga reklama kampaniyalarini tezroq va arzonroq yuritish imkonini berib, raqobat muhitini o'zgartirishi mumkin.",
+   "image": null,
+   "domains": [
+    "martechcube.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/",
+    "https://finance.yahoo.com/media-advertising/articles/c-squared-social-unveils-swipe-131600030.html"
    ],
    "videos": []
   }
