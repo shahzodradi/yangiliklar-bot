@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.republicworld.com/videos/global/ai-will-not-define-your-future-you-will-eam-s-jaishankar-s-big-message-at-toronto-hackathon-2026-12-12-143122": 1797220880.518981,
-  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": 1797220880.518981,
   "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/": 1797239172.9057193,
   "https://www.gizbot.com/artificial-intelligence/ai-music-artists-xania-monet-117-million-streams-luminate-130321.html": 1797239172.9057193,
   "https://cxotoday.com/media-coverage/elevenlabs-opens-office-in-bengaluru-and-signs-second-mou-with-government-of-karnataka/": 1797239172.9057193,
@@ -439,25 +437,15 @@
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": 1798081358.1747258,
   "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": 1798081358.1747258,
   "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html": 1798084871.915708,
-  "https://www.msn.com/en-xl/money/general/2027-to-see-key-ai-copyright-battles-in-us-courts-over-fair-use/ar-AA2kdRE8": 1798084871.915708
+  "https://www.msn.com/en-xl/money/general/2027-to-see-key-ai-copyright-battles-in-us-courts-over-fair-use/ar-AA2kdRE8": 1798084871.915708,
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": 1798088763.2511268,
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": 1798088763.2511268,
+  "https://www.upi.com/Voices/2026/12/23/streaming-platforms-tidal-ban-ai-music/9281798038513/": 1798088763.2511268,
+  "https://www.i-scoop.eu/gpt-ada/": 1798088763.2511268,
+  "https://www.msn.com/en-us/news/other/openai-and-anthropic-unveil-four-ai-models-in-one-day-but-access-to-their-most-powerful-capabilities-is-restricted/ar-AA2k7k6D": 1798088763.2511268
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797742999.7695293,
-   "title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797742999.7695293,
-   "title": "16-year-old US student builds AI video app overnight, generates nearly $23,000 in sales in one day",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797742999.7695293,
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "soha": "AI"
-  },
   {
    "t": 1797757296.8552668,
    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -1142,6 +1130,31 @@
    "t": 1798084871.915708,
    "title": "2027 to see key AI copyright battles in US courts over fair use",
    "soha": "AI"
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "soha": "AI"
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "soha": "AI"
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "Streaming platforms like Tidal have implemented AI music bans",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "GPT-Ada is OpenAI’s strongest model so far, and European teams should plan as if no invitation comes",
+   "soha": "AI"
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "OpenAI And Anthropic Unveil Four AI Models In One Day. But Access To Their Most Powerful Capabilities Is Restricted.",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1149,117 +1162,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797915757.449115,
-   "title": "OpenAI yangi GPT-Ada modeli uchun hamkorlar qidirmoqda",
-   "text": "OpenAI hali ommaga taqdim etilmagan kuchli GPT-Ada modelini sinovdan o'tkazish uchun hamkorlarni taklif qilmoqda.",
-   "orig_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Cheklangan modelga kirish huquqini sotish va daromadlarni taqsimlash OpenAI kompaniyasining moliyaviy ko'rsatkichlarini yaxshilashi va daromadlar oqimini kengaytirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "https://finance.yahoo.com/technology/ai/articles/openai-unveils-gpt-ada-ai-193008017.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/polynoamial/status/2135017304492564807",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "OpenAI'ning GPT-Ada modeli Unreal Engine uchun o'yin yaratdi",
-   "text": "OpenAI kompaniyasining Voyager dasturidagi ilk modeli bo'lgan Ada yordamida ikki hafta ichida o'ynash mumkin bo'lgan o'yinlar yaratildi.",
-   "orig_title": "OpenAI's GPT-Ada makes a playable Unreal game you can download right now",
-   "link": "https://www.invenglobal.com/articles/30313/openais-gpt-ada-makes-a-playable-unreal-game-you-can-download-right-now",
-   "source": "invenglobal.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kiberxavfsizlik modellarining joriy etilishi tashkilotlarga zaifliklarni tezkor aniqlash va kiberhujumlarning oldini olish imkonini berib, xizmat uzilishlari xavfini kamaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://tech.yahoo.com/ai/chatgpt/articles/openai-released-51-ai-models-203000975.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "Anthropic yangi modellarini bahsli cheklovlar bilan chiqardi",
-   "text": "Anthropic kompaniyasi Claude Opus 5.6 va Claude Sonnet 5.6 modellarini taqdim etdi, biroq ular tadqiqotlar bo'yicha cheklovlarga ega.",
-   "orig_title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt tadqiqotlariga qo'yilgan cheklovlar texnologiyaning o'z-o'zidan rivojlanish tezligini sekinlashtirishi, arzonroq agentik modellarning chiqarilishi esa kundalik avtomatlashtirish xarajatlarini kamaytirishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "Google xodimi sun'iy intellekt xavfsizligi sababli iste'foga chiqdi",
-   "text": "Google DeepMind tadqiqotchisi Neel Nanda sun'iy intellektning tezkor rivojlanishidan xavotir bildirib, hukumat aralashuvini talab qildi.",
-   "orig_title": "Another AI employee leaves Google over frontier pacing concerns",
-   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yetakchi tadqiqotchilarning xavfsizlik borasidagi xavotirlar bilan iste'foga chiqishi hukumatlarning sun'iy intellekt sohasiga qattiqroq cheklovlar va tartibga solish choralarini kiritishini tezlashtirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
-   "domains": [
-    "techcrunch.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "OpenAI bir yilda 51 ta sun'iy intellekt modelini chiqardi",
-   "text": "OpenAI 2026-yilda deyarli har haftada bitta model taqdim etdi, ularning ayrimlari faqat maxsus tanlangan mijozlar uchungina mo'ljallangan.",
-   "orig_title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
-   "link": "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Yangi bayroqdor modellarning raqobatchilardan ustun va arzonroq narxlarda taqdim etilishi bozor ulushini qayta taqsimlashga hamda IPO oldidan kompaniyaning moliyaviy barqarorligini oshirishga yordam berishi mumkin.",
-   "image": null,
-   "domains": [
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://uk.finance.yahoo.com/news/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797919294.037542,
    "title": "Nvidia mojarrosidan keyin AQSh Kongressi chip eksportini chekladi",
@@ -3119,6 +3021,129 @@
    "urls": [
     "https://www.theguardian.com/technology/2025/jun/11/disney-universal-ai-lawsuit",
     "https://www.theverge.com/2023/8/29/23851126/us-copyright-office-ai-public-comments"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "Anthropic kompaniyasida sun’iy intellekt agentlari ishlayapti",
+   "text": "Anthropic kompaniyasi o‘n minglab sun’iy intellekt agentlari tomonidan boshqarilmoqda, mutaxassislar esa ularning sur’atiga moslashishga harakat qilmoqda.",
+   "orig_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Michiel Bakker",
+     "lavozim": "kompyuter olimi",
+     "fikr": "Laboratoriyalar tadqiqot va ishlanmalarni avtomatlashtirgani sari, hokimiyat juda kichik guruh qo'lida to'planib qoladi.",
+     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "AI agentlarining avtonomligi va faolligi oshishi xavfsizlik nazoratini murakkablashtirishi, kutilmagan xavflar va tarmoqdagi nosozliklar ehtimolini oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+   ],
+   "videos": [
+    [
+     "https://x.com/saprmarks/status/2135505059924656192",
+     "X"
+    ],
+    [
+     "https://x.com/sam_mccandlish/status/2135454597938553079",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "Palo Alto Networks Terra Security kompaniyasini sotib olmoqda",
+   "text": "Palo Alto Networks sun’iy intellekt xavfsizligi tahdidlariga qarshi kurashish maqsadida Terra Security kompaniyasini xarid qilayotganini e’lon qildi.",
+   "orig_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kiberxavfsizlik bozorida sun'iy intellektga asoslangan hujumlarga qarshi kurashish vositalari kuchayishi, korxonalar o'z tarmoqlarini himoya qilish uchun avtomatlashtirilgan sinovlardan keng foydalanishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-154031518.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "Tidal kabi striming platformalari sun’iy intellekt musiqasini taqiqladi",
+   "text": "Ko‘pchilik tinglovchilar inson yaratgan musiqani afzal ko‘rsa-da, sun’iy intellekt qo‘shiqlarini tinglash bu munosabatni yumshatishi mumkin.",
+   "orig_title": "Streaming platforms like Tidal have implemented AI music bans",
+   "link": "https://www.upi.com/Voices/2026/12/23/streaming-platforms-tidal-ban-ai-music/9281798038513/",
+   "source": "upi.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Striming platformalarida sun'iy intellekt yordamida yaratilgan musiqalarning cheklanishi mualliflik huquqini himoya qilish va mualliflarga tushadigan daromadlarni adolatli taqsimlash imkonini berishi mumkin.",
+   "image": null,
+   "domains": [
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://ca.news.yahoo.com/streaming-platforms-tidal-implemented-ai-151345232.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "OpenAI kompaniyasining eng kuchli GPT-Ada modeli",
+   "text": "GPT-Ada OpenAI kompaniyasining eng qudratli modeli bo‘lib, u Voyager orqali faqat taklifnoma asosida taqdim etilmoqda.",
+   "orig_title": "GPT-Ada is OpenAI’s strongest model so far, and European teams should plan as if no invitation comes",
+   "link": "https://www.i-scoop.eu/gpt-ada/",
+   "source": "i-scoop.eu",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yevropa Ittifoqi va davlat institutlarining ilg'or kiber xavfsizlik modellariga kirishishi hududdagi raqamli xavfsizlik va mudofaa choralarini sezilarli darajada kuchaytirishi mumkin.",
+   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/gpt-ada-claims-who-measured.webp",
+   "domains": [
+    "i-scoop.eu",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.i-scoop.eu/gpt-ada/",
+    "https://www.cnbc.com/2026/05/11/openai-eu-cyber-model-anthropic-mythos-gpt.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798088763.2511268,
+   "title": "OpenAI va Anthropic bir kunda to‘rtta yangi modelni taqdim etdi",
+   "text": "OpenAI kiberxavfsizlik va tadqiqotlarga e’tibor qaratmoqda, Anthropic esa Claude modelini yangilab, ba’zi cheklovlarni joriy qildi.",
+   "orig_title": "OpenAI And Anthropic Unveil Four AI Models In One Day. But Access To Their Most Powerful Capabilities Is Restricted.",
+   "link": "https://www.msn.com/en-us/news/other/openai-and-anthropic-unveil-four-ai-models-in-one-day-but-access-to-their-most-powerful-capabilities-is-restricted/ar-AA2k7k6D",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yetakchi kompaniyalar tomonidan yangi va kuchliroq sun'iy intellekt modellarining taqdim etilishi dasturiy ta'minot yaratish, ilmiy tadqiqotlar va kundalik professional vazifalarni bajarish samaradorligini oshirishi mumkin.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/articles/openai-anthropic-unveil-four-ai-120002904.html"
    ],
    "videos": []
   }
