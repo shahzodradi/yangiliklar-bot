@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/money/general/alibaba-s-12-ai-video-model-could-pressure-bytedance-and-google/ar-AA2jvJQ0": 1797242463.8087752,
   "https://www.uzdaily.uz/en/uzbekistan-awards-85-startups-us6-million-in-prizes/": 1797246305.595135,
   "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": 1797246305.595135,
   "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/": 1797246305.595135,
@@ -445,7 +444,9 @@
   "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard": 1798099274.197464,
   "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/": 1798099274.197464,
   "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/": 1798099274.197464,
-  "https://www.uzdaily.uz/ru/chislo-apt-grupp-s-ii-v-atakakh-vyroslo-do-11/": 1798103369.9445753
+  "https://www.uzdaily.uz/ru/chislo-apt-grupp-s-ii-v-atakakh-vyroslo-do-11/": 1798103369.9445753,
+  "https://www.devdiscourse.com/article/education/4025583-from-treasure-hunts-to-ai-assistants-uzbek-teachers-rethink-vocational-education": 1798106477.2820675,
+  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": 1798106477.2820675
  },
  "fails": 0,
  "sent": [
@@ -1183,6 +1184,16 @@
    "t": 1798103369.9445753,
    "title": "Число APT-групп с ИИ в атаках выросло до 11",
    "soha": "AI"
+  },
+  {
+   "t": 1798106477.2820675,
+   "title": "From Treasure Hunts to AI Assistants: Uzbek Teachers Rethink Vocational Education",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798106477.2820675,
+   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -3142,6 +3153,54 @@
    "urls": [
     "https://www.yahoo.com/news/us/articles/outages-impacting-multiple-state-unemployment-055300791.html",
     "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798106477.2820675,
+   "title": "O'zbekiston kasb-hunar ta'limida sun'iy intellekt yordamchilari joriy etilmoqda",
+   "text": "O'zbekistondagi kasb-hunar ta'limi o'qituvchilari birinchi kurs talabalari uchun xazina qidirish o'yinlari, interaktiv viktorinalar va sun'iy intellekt ta'lim yordamchilaridan foydalanishni boshlamoqda.",
+   "orig_title": "From Treasure Hunts to AI Assistants: Uzbek Teachers Rethink Vocational Education",
+   "link": "https://www.devdiscourse.com/article/education/4025583-from-treasure-hunts-to-ai-assistants-uzbek-teachers-rethink-vocational-education",
+   "source": "devdiscourse.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta'lim muassasalari va isitish infratuzilmasining modernizatsiya qilinishi hududlarda energiya samaradorligini oshirishi, kommunal xizmatlar sifatini yaxshilashi va yoshlarga zamonaviy raqamli ko'nikmalarni egallash imkonini berishi mumkin.",
+   "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/24_05_2025_15_25_04_4111761.png&width=920&format=jpeg",
+   "domains": [
+    "devdiscourse.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.devdiscourse.com/article/education/4025583-from-treasure-hunts-to-ai-assistants-uzbek-teachers-rethink-vocational-education",
+    "https://www.yahoo.com/news/world/articles/uzbekistan-upgrades-heating-widens-access-124901414.html",
+    "https://finance.yahoo.com/technology/ai/articles/phia-launches-phia-intelligence-debuting-173000210.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798106477.2820675,
+   "title": "ChatGPT va Codex matnli buyruqlardan stereo audio treklar yaratadi",
+   "text": "ChatGPT va Codex videolar, o'yinlar hamda animatsiyalar uchun tovush effektlari, muhit tovushlari va instrumental musiqani o'z ichiga olgan stereo audio treklarni generatsiya qilish imkoniyatiga ega bo'ldi.",
+   "orig_title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "source": "The Decoder",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining audio va videoni birgalikda qayta ishlash imkoniyatlari ijodiy loyihalar, dasturlash va media kontent yaratish jarayonlarini tezlashtirishi hamda xarajatlarni kamaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "https://www.theguardian.com/music/2026/dec/11/the-weeks-best-new-tracks-and-the-act-you-need-to-know-floatings-unholy-blast-of-post-punk-death-metal"
    ],
    "videos": []
   }
