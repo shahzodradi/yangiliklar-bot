@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/": 1797253428.4007385,
-  "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": 1797253428.4007385,
-  "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": 1797253428.4007385,
   "https://www.romaniajournal.ro/society-people/four-high-school-students-win-romanias-biggest-ai-hackathon/": 1797264077.3451378,
   "https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/": 1797264077.3451378,
   "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning": 1797264077.3451378,
@@ -448,7 +445,9 @@
   "https://www.msn.com/en-ca/entertainment/music/as-some-ai-creators-seek-legitimacy-canadian-musicians-fight-for-their-livelihoods/ar-AA2kfAQK": 1798110361.0729423,
   "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/": 1798110361.0729423,
   "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/": 1798110361.0729423,
-  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": 1798113718.59352
+  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": 1798113718.59352,
+  "https://daryo.uz/2026/12/24/sidan-mustaqil-foydalana-oladigan-iphone-gilofi-taqdim-etildi/": 1798117442.451939,
+  "https://finance.yahoo.com/technology/ai/articles/openart-expands-ai-content-creation-124000445.html": 1798117442.451939
  },
  "fails": 0,
  "sent": [
@@ -1211,6 +1210,16 @@
    "t": 1798113718.59352,
    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
    "soha": "AI"
+  },
+  {
+   "t": 1798117442.451939,
+   "title": "SIdan mustaqil foydalana oladigan iPhone g’ilofi taqdim etildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798117442.451939,
+   "title": "OpenArt Expands AI Content Creation Platform With Image, Video and Music Generation Capabilities",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -3177,6 +3186,51 @@
     "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
     "https://finance.yahoo.com/video/the-3-things-pushing-alphabet-stock-higher-145229067.html",
     "https://www.yahoo.com/news/politics/articles/exclusive-security-officials-execs-google-100005657.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798117442.451939,
+   "title": "O'zbekistonda SI bilan ishlaydigan iPhone g'ilofi taqdim etildi",
+   "text": "Foydalanuvchilarga sun'iy intellektdan mustaqil foydalanish imkonini beruvchi maxsus iPhone g'ilofi namoyish etildi.",
+   "orig_title": "SIdan mustaqil foydalana oladigan iPhone g’ilofi taqdim etildi",
+   "link": "https://daryo.uz/2026/12/24/sidan-mustaqil-foydalana-oladigan-iphone-gilofi-taqdim-etildi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bunday qurilmalar kelgusida sun'iy intellekt imkoniyatlarini yanada ommalashtirishi va foydalanuvchilarning kundalik vazifalarini avtomatlashtirishda yangi qulayliklar yaratishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/24/3642c363240edf6dc8ad98f40cf13deb9a6dc71769c3bf224804c5e1290f319c.webp",
+   "domains": [
+    "daryo.uz",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/24/sidan-mustaqil-foydalana-oladigan-iphone-gilofi-taqdim-etildi/",
+    "https://www.businessinsider.com/guides/tech/best-iphone-18-pro-max-cases",
+    "https://www.businessinsider.com/guides/tech/iphone-18-pro-max-review"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798117442.451939,
+   "title": "OpenArt o'zining AI ijodiy platformasini kengaytirmoqda",
+   "text": "OpenArt o'zining sun'iy intellektga asoslangan ijodiy platformasiga rasm, video va musiqa yaratish imkoniyatlarini qo'shdi.",
+   "orig_title": "OpenArt Expands AI Content Creation Platform With Image, Video and Music Generation Capabilities",
+   "link": "https://finance.yahoo.com/technology/ai/articles/openart-expands-ai-content-creation-124000445.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan kontent yaratish platformalarining kengayishi raqobatni kuchaytirishi va marketing hamda ijodiy sohalardagi mutaxassislar uchun ish jarayonini sezilarli darajada osonlashtirishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+   "domains": [
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/openart-expands-ai-content-creation-124000445.html",
+    "https://www.businessinsider.com/openart-ai-hires-scott-larson-vp-brand-marketing-salesforce-meta-2026-10"
    ],
    "videos": []
   }
