@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.yahoo.com/entertainment/movies/articles/hbo-max-picks-three-ai-114053197.html": 1797249665.3598268,
   "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-blind-test/": 1797253428.4007385,
   "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/": 1797253428.4007385,
   "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/": 1797253428.4007385,
@@ -448,7 +447,8 @@
   "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": 1798110361.0729423,
   "https://www.msn.com/en-ca/entertainment/music/as-some-ai-creators-seek-legitimacy-canadian-musicians-fight-for-their-livelihoods/ar-AA2kfAQK": 1798110361.0729423,
   "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/": 1798110361.0729423,
-  "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/": 1798110361.0729423
+  "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/": 1798110361.0729423,
+  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": 1798113718.59352
  },
  "fails": 0,
  "sent": [
@@ -1206,6 +1206,11 @@
    "t": 1798110361.0729423,
    "title": "C Squared Social Announced the Launch of SWIPE",
    "soha": "AI video"
+  },
+  {
+   "t": 1798113718.59352,
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1213,114 +1218,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797937573.7155192,
-   "title": "Nigerian startup Reepeet launches AI-powered music platform",
-   "text": "Reepeet launched in Abuja with a live competition featuring musicians across five categories to demonstrate its AI music platform.",
-   "orig_title": "Nigerian startup Reepeet launches AI-powered music platform to make learning more competitive",
-   "link": "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/",
-   "source": "techpoint.africa",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan musiqa platformalarining ishga tushishi o'quv jarayonidagi raqobatni oshirishi va foydalanuvchilar uchun yangi imkoniyatlar yaratishi mumkin.",
-   "image": null,
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1797937573.7155192,
-   "title": "Mathame Teams Up With Google Flow Music in Milan",
-   "text": "Mathame collaborated with Google Flow Music in Milan to test the new studio tools of the Google Lyria 4 AI music model.",
-   "orig_title": "Mathame Teams Up With Google Flow Music in Milan to Test Lyria 4’s New AI Studio Tools",
-   "link": "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/",
-   "source": "edmtunes.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi sun'iy intellekt musiqa modellarining taqdim etilishi ijodiy jarayonlarni tezlashtirishi va musiqachilar uchun studiya xarajatlarini kamaytirishi mumkin.",
-   "image": "https://www.edmtunes.com/wp-content/uploads/2026/12/Mathame-1024x818.jpeg",
-   "domains": [
-    "edmtunes.com",
-    "ecosistemastartup.com"
-   ],
-   "urls": [
-    "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/",
-    "https://ecosistemastartup.com/lyria-4-la-ia-musical-de-google-que-edita-canciones/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797937573.7155192,
-   "title": "South Korea sees surge in AI-generated films",
-   "text": "High-profile Korean figures like director Yeon Sang-ho are experimenting with AI-generated films, though finding an audience remains a challenge.",
-   "orig_title": "South Korea sees surge in AI-generated films, but finding an audience has proven a challenge",
-   "link": "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article",
-   "source": "screendaily.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida to'liq metrajli filmlar ishlab chiqarish ko'payishi kinorejissyorlar uchun xarajatlarni keskin kamaytirishi, biroq keng ommaga manzur kelish va tomoshabin topish borasida qiyinchiliklar tug'dirishi mumkin.",
-   "image": "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/8/2/0/1494820_raphaelmainimagecmbcciaicontentslab_238747_crop.jpg",
-   "domains": [
-    "screendaily.com",
-    "ca.news.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article",
-    "https://ca.news.yahoo.com/south-korean-director-yeon-sang-121535076.html",
-    "https://www.yahoo.com/entertainment/movies/articles/south-korean-director-yeon-sang-121403774.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797940905.7659426,
-   "title": "Sevinch Mo‘minova sun’iy intellekt orqali yuzidan ruxsatsiz foydalangan yigitni sudga berdi",
-   "text": "O‘zbekistonlik xonanda Sevinch Mo‘minova sun’iy intellekt yordamida uning yuzidan ruxsatsiz foydalanib turli videolar tayyorlagan shaxsni sudga berdi.",
-   "orig_title": "Sevinch Mo‘minova yuzidan ruxsatsiz foydalanib, sun’iy intellekt yordamida yoqimsiz videolar yasagan yigitni sudga berdi (video)",
-   "link": "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida shaxsiy qiyofadan ruxsatsiz foydalanish va soxta videolar tarqalishi qonunchilikni kuchaytirish hamda raqamli makonda huquqiy javobgarlikni oshirish bo'yicha yangi federal qonunlar qabul qilinishiga olib kelishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/0d43e570ad_2026-12-22t155547-311.webp",
-   "domains": [
-    "zamin.uz",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html",
-    "https://finance.yahoo.com/quote/AIQ/",
-    "https://www.businessinsider.com/taylor-swift-nude-deepfake-artificial-intelligence-law-2024-1"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797940905.7659426,
-   "title": "Sun’iy intellekt yordamida yaratilgan musiqalarni markalash masalalari muhokama qilinmoqda",
-   "text": "Sun’iy intellekt yordamida yaratilgan musiqalar keng tarqalgani sari, leyblchilar, artistlar va striming platformalari ularni qanday belgilash borasida kelisha olmayapti.",
-   "orig_title": "Who Decides What A.I. Music Is?",
-   "link": "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html",
-   "source": "nytimes.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Striming platformalarida sun'iy intellekt yordamida yaratilgan musiqalarni markirovka qilish va tartibga solish kuchayishi, kelgusida mualliflik huquqlari va litsenziyalash bo'yicha yangi cheklovlar joriy etilishiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
-    "https://finance.yahoo.com/media-advertising/articles/15-questions-music-business-2027-170849205.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1797951948.3635347,
    "title": "Wirral kinoklubi sun'iy intellekt yordamida yaratilgan to'qqizta qisqa metrajli filmni namoyish etadi",
@@ -3256,6 +3153,30 @@
    "urls": [
     "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/",
     "https://finance.yahoo.com/media-advertising/articles/c-squared-social-unveils-swipe-131600030.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798113718.59352,
+   "title": "Google taqdim etgan Gemini Helium for cyber yangi kiberxavfsizlik modeli",
+   "text": "Google kiberxavfsizlik uchun parallel ravishda ishlaydigan Gemini Helium for cyber sun’iy intellekt modelini taqdim etdi.",
+   "orig_title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Google kompaniyasining yangi sun'iy intellekt modellari kiberxavfsizlik va korporativ xizmatlar bozorida raqobatni kuchaytirishi, shuningdek, xarajatlarni qisqartirishi mumkin. JP Morgan prognozlariga ko'ra, bu qadamlar Alphabet aksiyalarining jozibadorligini oshirib, kelgusi yilda investorlar e'tiborini jalb qilish ehtimolini tug'diradi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "https://finance.yahoo.com/video/the-3-things-pushing-alphabet-stock-higher-145229067.html",
+    "https://www.yahoo.com/news/politics/articles/exclusive-security-officials-execs-google-100005657.html"
    ],
    "videos": []
   }
