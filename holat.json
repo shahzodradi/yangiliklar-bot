@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.vanguardngr.com/2026/12/nigerian-filmmaker-nathaniel-ogwuche-wins-award-at-african-ai-film-festival/": 1797217403.6692693,
-  "https://cryptobriefing.com/alibaba-happywan-tops-video-leaderboards/": 1797217403.6692693,
-  "https://cryptobriefing.com/openai-sora-3-completed-robotics-former-researcher/": 1797217403.6692693,
-  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": 1797217403.6692693,
   "https://www.republicworld.com/videos/global/ai-will-not-define-your-future-you-will-eam-s-jaishankar-s-big-message-at-toronto-hackathon-2026-12-12-143122": 1797220880.518981,
   "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": 1797220880.518981,
   "https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/": 1797239172.9057193,
@@ -441,25 +437,12 @@
   "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": 1798081358.1747258,
   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": 1798081358.1747258,
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": 1798081358.1747258,
-  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": 1798081358.1747258
+  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": 1798081358.1747258,
+  "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html": 1798084871.915708,
+  "https://www.msn.com/en-xl/money/general/2027-to-see-key-ai-copyright-battles-in-us-courts-over-fair-use/ar-AA2kdRE8": 1798084871.915708
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797735955.3548546,
-   "title": "Meet Zeng Yan, the 29-year-old Chinese engineer behind ByteDance's hit AI video model Seedance",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797739267.8979383,
-   "title": "JiMeng Launches Seedance 2.6, ByteDance's Video AI Reclaims Global Leadership",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797739267.8979383,
-   "title": "Google’s new Lyria 4 AI model can turn hummed melodies into songs, swap instruments, and rewrite lyrics",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1797742999.7695293,
    "title": "ByteDance Seedance 2.6 API Launches with Pricing Adjustments and Resolution Changes",
@@ -1149,6 +1132,16 @@
    "t": 1798081358.1747258,
    "title": "This $99 phone has a vibe-codable OS",
    "soha": "AI"
+  },
+  {
+   "t": 1798084871.915708,
+   "title": "Tech giants' £810m legal battle over 'AI rip-off' of hit music including festive favourite Walking in the Air plus hits from the 1980s and 1960s",
+   "soha": "AI musiqa"
+  },
+  {
+   "t": 1798084871.915708,
+   "title": "2027 to see key AI copyright battles in US courts over fair use",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1156,199 +1149,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797908709.7028625,
-   "title": "MixVio AI platformasiga Kling 4.5 va Seedance 2.6 qo‘shildi",
-   "text": "MixVio platformasi Kling 4.5 Preview, Seedance 2.6, Meta Muse Video 2 va Alibaba HappyWan modellarini integratsiya qilib, 50 ta model oilasiga yetdi.",
-   "orig_title": "MixVio AI Adds Kling 4.5 Preview and Seedance 2.6, Reaching 50 Model Families",
-   "link": "https://www.jsonline.com/press-release/story/281969/mixvio-ai-adds-kling-4-5-preview-and-seedance-2-6-reaching-50-model-families/",
-   "source": "jsonline.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kreativ soha vakillari bitta obuna va interfeys orqali o‘nlab turli neyrotarmoqlardan foydalanish imkoniga ega bo‘ladi. Bu o‘z navbatida alohida AI servislariga bo‘lgan to‘g‘ridan-to‘g‘ri talabni pasaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "markets.financialcontent.com"
-   ],
-   "urls": [
-    "https://markets.financialcontent.com/startribune/article/abnewswire-2026-10-26-mixvio-ai-expands-creative-catalog-to-28-model-families-and-53-generation-routes"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797908709.7028625,
-   "title": "Higgsfield AI videosi rassom konsepsiyasini o‘g‘irlashda ayblandi",
-   "text": "Higgsfield kompaniyasining o‘yinlar va vizual effektlar yaratish imkoniyatlarini ko‘rsatuvchi videosi konseptual san’atni ruxsatsiz ko‘chirishda ayblandi.",
-   "orig_title": "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
-   "link": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
-   "source": "kotaku.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "AI videolarni boshqarish vositalarining takomillashishi media va reklama sohasida an’anaviy video ishlab chiqarish xarajatlarini sezilarli qisqartirishi hamda startaplar qiymatini oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797908709.7028625,
-   "title": "Anthropic Claude Opus 5.6 va Sonnet 5.6 modellarini chiqardi",
-   "text": "Yangi modellar agentlik dasturlash va 3D/fazoviy fikrlashda kuchaytirilgan bo‘lib, avvalgi narxlarda taklif etiladi. Sonnet 5.6 bepul foydalanuvchilarga taqdim etildi.",
-   "orig_title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-   "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Murakkab agentlik va tahliliy topshiriqlarni arzonroq narxda bajarish imkoniyati korporativ avtomatlashtirish xarajatlarini pasaytirishi hamda yetakchi AI modellari o‘rtasidagi narxlar raqobatini kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-    "https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/"
-   ],
-   "videos": [
-    [
-     "https://x.com/ArtificialAnlys/status/2135099265554997386",
-     "X"
-    ],
-    [
-     "https://x.com/claudeai/status/2135097185549070631",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797908709.7028625,
-   "title": "OpenAI va Anthropic yangi modellarga eksklyuziv kirish bo‘yicha yirik bitimlar tayyorlamoqda",
-   "text": "Har ikki kompaniya chiqarilmagan ilg‘or AI modellariga erta va eksklyuziv kirish huquqini taqdim etish uchun to‘qqiz xonali (yuz millionlab dollar) shartnomalar tuzmoqda.",
-   "orig_title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-   "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Eng ilg‘or modellardan foydalanishning qimmatlashishi va cheklanishi texnologik ustunlikni faqat yirik korporatsiyalar qo‘lida jamlab, mustaqil tadqiqotchilar hamda kichik kompaniyalarni bozordan siqib chiqarishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-    "https://finance.yahoo.com/technology/ai/articles/scoop-openai-anthropic-float-multi-134522450.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797908709.7028625,
-   "title": "Meta birgalikda ishlaydigan Muse Network tizimini taqdim etdi",
-   "text": "Yangi Muse Network foydalanuvchilarning AI agentlariga rejalarni muvofiqlashtirish va loyihalar ustida hamkorlik qilish imkonini beradi.",
-   "orig_title": "Muse Network: Connect Your Muses and Get More Done Together",
-   "link": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-   "source": "Meta Newsroom",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Shaxsiy AI yordamchilarining o‘zaro hamkorlik qilishi rejalashtirish va muloqot jarayonlarini osonlashtirishi, shuningdek, shaxsiy ma’lumotlar maxfiyligini saqlash bo‘yicha yangi talablarni yuzaga keltirishi mumkin.",
-   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
-   "domains": [
-    "about.fb.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-    "https://finance.yahoo.com/technology/ai/articles/amazon-ends-ban-outside-ai-192222230.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797908709.7028625,
-   "title": "Earendil 25 million dollar investitsiya jalb qilib, Pi Roam OS chiqardi",
-   "text": "Coding vositalari yaratuvchisi Earendil $25 million investitsiya oldi va agentlar uchun ochiq manbali Pi Roam operatsion tizimini e’lon qildi.",
-   "orig_title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ochiq kodli agentlik operatsion tizimining tarqalishi korxonalarga mustaqil agentlarni arzon va xavfsiz boshqarish imkonini berib, yopiq ekotizimli dasturiy ta’minot ishlab chiquvchilariga bosimni oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "https://finance.yahoo.com/technology/ai/articles/pi-security-leads-way-shaping-153500337.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/tobi/status/2121672291511640297",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797908709.7028625,
-   "title": "OpenAI kiberxavfsizlik mutaxassislari uchun model cheklovlarini yumshatdi",
-   "text": "Korporativ talablarga javoban OpenAI tizim himoyachilariga xatoliklarni tezroq tuzatishda ko‘maklashuvchi yangi kiberxavfsizlik modelini taqdim etdi.",
-   "orig_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Kiberxavfsizlik bo‘yicha cheklovlarning yumshatilishi tizim himoyachilariga zaifliklarni tezroq aniqlashga yordam beradi, biroq xakerlik hujumlari xavfini va himoyalanish xarajatlarini oshirib yuborishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "https://tech.yahoo.com/puzzles/connections/articles/todays-nyt-connections-hints-answer-020022917.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/satyanadella/status/2134674194805731805",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1797912068.7851796,
-   "title": "IT Park va 500 Global Yevroosiyo venchur fondi shartlarini kelishib oldi",
-   "text": "IT Park Ventures tomonidan taklif etilayotgan 10 million dollarlik investitsiya Pre-Series A bosqichidagi texnologik startaplarga yo‘naltiriladigan fondning ankor investoriga aylanishi mumkin.",
-   "orig_title": "IT Park and 500 Global agree terms for Eurasia venture fund",
-   "link": "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Mazkur hamkorlik va venchur fondining tashkil etilishi Yevrosiyo mintaqasidagi texnologik startaplar uchun xalqaro investitsiyalarni jalb qilish hamda O'zbekistonning moliyaviy va texnologik markaz sifatidagi mavqeyini mustahkamlash imkonini berishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/70/95/7095eb25-2a8f-4ad7-b866-f9281a6e25e5/500globalitpark2112_20261221114531.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/",
-    "https://finance.yahoo.com/quote/VG/latest-news/",
-    "https://techcrunch.com/2026/09/11/central-eurasia-names-its-2026-road-to-battlefield-winners-cerberus-weglobal-ai-and-looq/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797915757.449115,
    "title": "OpenAI yangi GPT-Ada modeli uchun hamkorlar qidirmoqda",
@@ -3261,6 +3061,66 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798084871.915708,
+   "title": "Tech giants face £810m legal battle over AI music",
+   "text": "US tech giants are facing an £810 million legal battle over alleged AI rip-off songs, including classic hits.",
+   "orig_title": "Tech giants' £810m legal battle over 'AI rip-off' of hit music including festive favourite Walking in the Air plus hits from the 1980s and 1960s",
+   "link": "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html",
+   "source": "dailymail.com",
+   "soha": "AI musiqa",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Ben McOwen Wilson",
+     "lavozim": "PRS bosh direktori",
+     "fikr": "Sunoning texnologiyasi parazit mahsulot bo'lib, musiqa shunchaki qazib olinadigan ma'lumot emas.",
+     "url": "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html",
+     "domain": "dailymail.com"
+    },
+    {
+     "kim": "Alan Cole",
+     "lavozim": "Yevropa bo'yicha katta iqtisodchi",
+     "fikr": "Raqamli xizmatlar soliqlari mehnat va kapital taklifini kamaytirib, investitsiya, YaIM va ish haqi kompensatsiyasini pasaytiradi.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/tax-tech-giants-cost-britain-160252461.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "Sunoning texnologiyasi va raqamli xizmatlar soliqlari tufayli kompaniyalar investitsiyalarni qisqartirishi hamda mahsulot narxlari mijozlarga o'tkazilishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "dailymail.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html",
+    "https://finance.yahoo.com/economy/policy/articles/tax-tech-giants-cost-britain-160252461.html",
+    "https://finance.yahoo.com/sectors/technology/articles/study-tech-giants-earn-194-234018628.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798084871.915708,
+   "title": "US courts to hear generative AI copyright battles",
+   "text": "US courts are set to hear major generative AI copyright lawsuits against Meta Platforms, Midjourney, and Stability AI.",
+   "orig_title": "2027 to see key AI copyright battles in US courts over fair use",
+   "link": "https://www.msn.com/en-xl/money/general/2027-to-see-key-ai-copyright-battles-in-us-courts-over-fair-use/ar-AA2kdRE8",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt kompaniyalari mualliflik huquqini buzgani uchun sud jarayonlariga duch kelishi va kelgusida intellektual mulkdan foydalanish qoidalari o'zgarishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/technology/2025/jun/11/disney-universal-ai-lawsuit",
+    "https://www.theverge.com/2023/8/29/23851126/us-copyright-office-ai-public-comments"
+   ],
+   "videos": []
   }
  ]
 }
