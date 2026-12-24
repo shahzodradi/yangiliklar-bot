@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.romaniajournal.ro/society-people/four-high-school-students-win-romanias-biggest-ai-hackathon/": 1797264077.3451378,
-  "https://www.unite.ai/suno-rolls-out-v6-1-to-address-audio-fidelity-and-prompt-drift/": 1797264077.3451378,
-  "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning": 1797264077.3451378,
-  "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/": 1797264077.3451378,
   "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/": 1797267973.5484807,
   "https://www.theverge.com/tech/1055733/google-gemini-ai-agent": 1797267973.5484807,
   "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/": 1797267973.5484807,
@@ -451,30 +447,11 @@
   "https://www.aa.com.tr/ru/турция/джевдет-йылмаз-турция-и-узбекистан-будут-углублять-партнерство-в-области-ии-робототехники-и-финтеха/4170048": 1798121131.954252,
   "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": 1798121131.954252,
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": 1798121131.954252,
-  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": 1798128073.7704637
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": 1798128073.7704637,
+  "https://www.msn.com/en-in/news/other/south-korea-to-pay-royalties-for-ai-assisted-k-pop-music-from-january-2027/ar-AA2kgIxn": 1798131958.5624669
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797782489.7640579,
-   "title": "Tech companies are using terms of service to block independent AI tests",
-   "soha": "AI"
-  },
-  {
-   "t": 1797786170.5604599,
-   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-   "soha": "AI"
-  },
-  {
-   "t": 1797786170.5604599,
-   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-   "soha": "AI"
-  },
-  {
-   "t": 1797786170.5604599,
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "soha": "AI"
-  },
   {
    "t": 1797789668.203728,
    "title": "She tried using AI to bring her thumbnails to life, but now she's traumatized",
@@ -1224,6 +1201,11 @@
    "t": 1798128073.7704637,
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "soha": "AI"
+  },
+  {
+   "t": 1798131958.5624669,
+   "title": "South Korea to pay royalties for AI-assisted K-pop music from January 2027",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -1231,53 +1213,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797955288.6125507,
-   "title": "O‘zbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
-   "text": "Toshkentda O‘zbekiston va Janubiy Koreya sun’iy intellekt, robototexnika, raqamli hukumat va ilmiy tadqiqotlar sohasidagi hamkorlikni muhokama qildi.",
-   "orig_title": "Özbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
-   "link": "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu hamkorlik sun’iy intellekt va robototexnika sohasidagi ta’lim sifatini oshirishi, davlat xizmatlarini raqamlashtirishni tezlashtirishi hamda mamlakatning ushbu yo‘nalishdagi eksport salohiyatini kengaytirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/9f/9e/9f9edb14-6c85-4262-be04-97356ec36cbf/uzbkoreaforum2212_20261222142034.webp",
-   "domains": [
-    "uzdaily.uz",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/",
-    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
-    "https://www.yahoo.com/news/world/articles/g20-miami-summit-attending-not-053151881.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797958963.735647,
-   "title": "Clixie AI collects $1 million seed funding",
-   "text": "Clixie AI, an interactive video platform driven by intelligence, secured a $1 million seed round led by CitySide Ventures and Birmingham Angels.",
-   "orig_title": "Clixie AI Completes $1 Million Seed Round Led by CitySide Ventures and Birmingham Angels",
-   "link": "https://finance.yahoo.com/technology/ai/articles/clixie-ai-completes-1-million-134300675.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning tijoriy o'sishi tezlashishi va yangi bozorlarga chiqish imkoniyati kengayishi mumkin.",
-   "image": "https://s.yimg.com/lo/mysterio/api/2ab2ed8d1a948866f9129cb2b4a0e22c871ca9101ea69cf1471cf3fdcff5c890/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F29612c1706083288c8e7e3bcbe242d6f.png",
-   "domains": [
-    "finance.yahoo.com",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/clixie-ai-completes-1-million-134300675.html",
-    "https://www.businessinsider.com/millennium-employees-productivity-ai-digital-twin-2026-9",
-    "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/"
-   ],
-   "videos": []
-  },
   {
    "t": 1797962490.0702748,
    "title": "O‘zbekistonda sun’iy intellekt yordamida chorvachilik raqamlashtiriladi",
@@ -3287,6 +3222,28 @@
     "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "https://tech.yahoo.com/ai/claude/articles/claude-gets-quick-write-letting-213354985.html",
     "https://www.businessinsider.com/disney-hulu-app-streaming-strategy-josh-damaro-2026-8"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798131958.5624669,
+   "title": "Janubiy Koreya sun’iy intellekt yordamida yaratilgan K-pop musiqasi uchun mualliflik huquqi to‘lovlarini joriy etadi",
+   "text": "Janubiy Koreyada 2027-yil yanvar oyidan boshlab sun’iy intellekt yordamida yaratilgan K-pop qo‘shiqlar uchun mualliflik huquqi to‘lovlari to‘lana boshlaydi.",
+   "orig_title": "South Korea to pay royalties for AI-assisted K-pop music from January 2027",
+   "link": "https://www.msn.com/en-in/news/other/south-korea-to-pay-royalties-for-ai-assisted-k-pop-music-from-january-2027/ar-AA2kgIxn",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida yaratilgan musiqiy kontent uchun mualliflik huquqini to'lash talabining joriy etilishi ijodkorlar va huquq egalari uchun qo'shimcha daromad manbaini yaratishi hamda sun'iy intellekt va musiqa industriyasi o'rtasidagi huquqiy munosabatlarni tartibga solishga xizmat qilishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/sectors/technology/articles/wrtn-technologies-unveils-ai-interactive-210000072.html",
+    "https://www.yahoo.com/entertainment/music/new-albums/articles/25-best-k-pop-songs-195520200.html"
    ],
    "videos": []
   }
