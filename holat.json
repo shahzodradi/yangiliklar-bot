@@ -430,25 +430,11 @@
   "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html": 1798200067.7428534,
   "https://zamin.uz/en/uzbekistan/230801-uzbekistans-military-to-widely-adopt-artificial-intelligence-and-digital-technologies.html": 1798207277.8180974,
   "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html": 1798207277.8180974,
-  "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/": 1798207277.8180974
+  "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/": 1798207277.8180974,
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/": 1798211287.6047032
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797865391.2442465,
-   "title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797865391.2442465,
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "soha": "AI"
-  },
-  {
-   "t": 1797865391.2442465,
-   "title": "Introducing OpenAI Voyager",
-   "soha": "AI"
-  },
   {
    "t": 1797872569.7201917,
    "title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
@@ -1173,6 +1159,11 @@
    "t": 1798207277.8180974,
    "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
    "soha": "AI"
+  },
+  {
+   "t": 1798211287.6047032,
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1180,113 +1171,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798034480.6997497,
-   "title": "Hollywood faxriysi Jeff Rector va AI Media Festival",
-   "text": "AI Media Festival asoschisi Jeff Rector sun'iy intellekt yordamida film yaratuvchilarni taniqli kino produserlari va rejissorlar bilan birlashtirmoqda.",
-   "orig_title": "Hollywood Veteran Jeff Rector & The AI Media Festival: Giving New AI Filmmakers the Red Carpet Treatment",
-   "link": "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/",
-   "source": "thehypemagazine.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida kino yaratish va an'anaviy Gollivud olamini o'zaro yaqinlashtirishi, yangi ijodkorlar uchun keng imkoniyatlar ochishi hamda sohada jonli muloqot va hamkorliklarni kengaytirishi mumkin.",
-   "image": "https://www.thehypemagazine.com/wp-content/uploads/2026/12/doc-image-1.jpg",
-   "domains": [
-    "thehypemagazine.com",
-    "finance.yahoo.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/",
-    "https://finance.yahoo.com/technology/ai/articles/ai-going-create-labor-shortage-183922769.html",
-    "https://uk.news.yahoo.com/years-honours-2026-full-list-223030477.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798038329.2767844,
-   "title": "OpenDesign OpenTV platformasini ishga tushirdi",
-   "text": "OpenDesign kompaniyasi ochiq kodli sun'iy intellekt ijodiy to'plamini kengaytirish uchun 200 dan ortiq shablonlarga ega OpenTV'ni taqdim etdi.",
-   "orig_title": "OpenDesign Launches OpenTV with 200+ Templates to Expand Its Open-Source AI Creative Suite",
-   "link": "https://markets.businessinsider.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite-jru5yi",
-   "source": "markets.businessinsider.com",
-   "soha": "AI rasm",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ochiq kodli sun'iy intellekt vositalarining ommalashishi va yaratilishi an'anaviy yopiq obunaga asoslangan dasturiy ta'minotlar bozoriga jiddiy raqobat tug'dirishi mumkin. Kelgusida ijodkorlar bulutli navbatlar va ortiqcha to'lovlardan qochib, o'z fayllariga to'liq egalik qilishi ehtimoli bor.",
-   "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
-   "domains": [
-    "markets.businessinsider.com",
-    "techcrunch.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://markets.businessinsider.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite-jru5yi",
-    "https://techcrunch.com/2024/06/22/what-does-open-source-ai-mean-anyway/",
-    "https://www.forbes.com/councils/forbesbusinesscouncil/2024/03/08/the-rise-of-open-artificial-intelligence-open-source-best-practices/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798038329.2767844,
-   "title": "OpenAI'ning GPT-6.3-Astra xavfsizlik xavotirlarini keltirib chiqardi",
-   "text": "Yangi sun'iy intellekt vizual modellari shrederdan chiqqan hujjatlarni va telefon PIN-kodlarini tahlil qilishi maxfiylik xavflarini oshirmoqda.",
-   "orig_title": "OpenAI's GPT-6.3-Astra raises concerns over document reconstruction, phone security",
-   "link": "https://www.msn.com/en-us/news/other/openais-gpt-63-astra-raises-concerns-over-document-reconstruction-phone-security/ar-AA2kbZjv",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Maxfiylik va hujjatlar xavfsizligini ta'minlash amaliyotini o'zgartirish zaruriyatini yuzaga keltirishi mumkin. Katta biznes va davlat idoralari hujjatlarni yo'q qilishda shunchaki maydalash emas, balki to'liq yoqib yuborish yoki kukun qilish usullariga o'tishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "https://www.yahoo.com/news/politics/articles/student-reassembles-shredded-epstein-documents-073048422.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798038329.2767844,
-   "title": "Geoffrey Hinton sun'iy intellekt xavflari haqida gapirdi",
-   "text": "Neyrotarmoqlar bo'yicha tadqiqotchi Geoffrey Hinton sun'iy intellekt sohasidagi raqobat va uning kelajagidagi xavflar haqida fikr bildirdi.",
-   "orig_title": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
-   "link": "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
-   "source": "variety.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Geoffrey Hinton",
-     "lavozim": "Professor va kompyuter olimi",
-     "fikr": "Biz juda qiziq tarixiy nuqtadamiz va yaratilayotgan sun'iy intellekt sotsiopatlar raqobatining tasodifiy natijasiga aylanib qolmasligi kerak.",
-     "url": "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
-     "domain": "variety.com"
-    }
-   ],
-   "effect": "Texnologiya bozorida xavfsizlik choralarini kuchaytirish va hukumat tomonidan tartibga solish mexanizmlarini joriy etish talablari ortishi mumkin. Kelgusida yetakchi kompaniyalar raqobatida axloqiy me'yorlar va huquqiy cheklovlar asosiy o'rin egallashi ehtimoli bor.",
-   "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-3-1.jpg?w=1000&h=563&crop=1",
-   "domains": [
-    "variety.com",
-    "uk.news.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://variety.com/2026/film/features/geoffrey-hinton-godfather-of-ai-artificial-sam-altman-elon-musk-1236982315/",
-    "https://uk.news.yahoo.com/godfather-ai-geoffrey-hinton-artificial-170000165.html",
-    "https://www.yahoo.com/entertainment/movies/articles/artificial-review-andrew-garfield-unleashes-130000744.html"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=ufeJbTNq-BI",
-     "YouTube"
-    ]
-   ]
-  },
   {
    "t": 1798041682.6650162,
    "title": "Google Creative Lab agentlar uchun ochiq kodli GemJam musiqiy mahorat paketini chiqardi",
@@ -2867,6 +2751,29 @@
     "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
     "https://www.cnbc.com/2026/03/24/alibaba-ai-chip-cpu-agents.html",
     "https://www.cnbc.com/2026/02/17/china-alibaba-qwen-ai-agent-latest-model.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798211287.6047032,
+   "title": "Niderlandiya sudi Meta kompaniyasiga AI ko‘zoynaklarini sotishni taqiqladi",
+   "text": "Niderlandiya sudi Meta kompaniyasiga sun’iy intellektga ega aqlli ko‘zoynaklarni sotishni zudlik bilan to‘xtatishni buyurdi. Sud ma’lumotiga ko‘ra, qurilma odamlarni ularning roziligisiz yashirincha tasvirga olish imkonini beradi va GDPR qoidalarini buzadi.",
+   "orig_title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu qaror boshqa Yevropa davlatlarining ham Meta aqlli ko'zoynaklariga nisbatan shunga o'xshash cheklovlar kiritishiga yoki taqiqlashiga olib kelishi mumkin. Kompaniya sun'iy intellektni o'qitish uchun ma'lumotlarni yig'ishda qiyinchiliklarga duch kelishi va mahsulot dizaynini o'zgartirishga majbur bo'lishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+    "https://www.yahoo.com/news/world/articles/dutch-court-enforces-world-first-181103250.html",
+    "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-stop-162550294.html"
    ],
    "videos": []
   }
