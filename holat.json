@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": 1797311175.3143764,
   "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797314483.550588,
   "https://openai.com/index/meet-skydive": 1797314483.550588,
   "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/": 1797314483.550588,
@@ -1211,51 +1210,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798002564.8886185,
-   "title": "O‘zbekistonda sun’iy intellekt loyihalari xarajatlari o‘zgardi",
-   "text": "O‘zbekiston budjetidagi sun’iy intellekt loyihalari xarajatlari 1,2 trillion so‘mdan 121 milliard so‘mga tushirildi. Vazirlik buni uskunalar xaridini kechiktirish bilan izohladi.",
-   "orig_title": "Минцифры объяснило перенос закупок чипов для ИИ",
-   "link": "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalari va hisoblash quvvatlarini rivojlantirishga qaratilgan investitsiyalar yanada zamonaviy hamda samarali jihozlarni xarid qilish orqali davom etishi, shuningdek, strategik maqsadlarga belgilangan muddatlarda erishilishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/12/ad/12adf12a-1b81-46ee-9d4d-cfe12b2ea90a/senat22127_20261222091011.webp",
-   "domains": [
-    "uzdaily.uz",
-    "ca.news.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/",
-    "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
-    "https://finance.yahoo.com/technology/articles/uzbekistan-hosts-38th-international-olympiad-130500356.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798002564.8886185,
-   "title": "ChatGPT jonli video funksiyasini yangiladi",
-   "text": "OpenAI ChatGPT ilovasida jonli video va ekran ulash imkoniyatlarini kengaytiruvchi GPT-Live-1.2 yangilanishini taqdim etdi.",
-   "orig_title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
-   "link": "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/",
-   "source": "techrepublic.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt xizmatlarining imkoniyatlari kengayib, foydalanuvchilarga matn va tasvirlarni real vaqt rejimida qayta ishlash hamda murakkab vazifalarni tezkor bajarishda qulayliklar yaratilishi mumkin.",
-   "image": null,
-   "domains": [
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-now-respond-to-live-video",
-    "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-   ],
-   "videos": []
-  },
   {
    "t": 1798005694.5533164,
    "title": "OpenAI xavfsizlik holatlari va ularni baholash yondashuvini yangiladi",
