@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": 1797329018.6562011,
-  "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": 1797329018.6562011,
-  "https://openai.com/index/is-insurance-the-answer": 1797329018.6562011,
-  "https://openai.com/index/preserving-human-understanding": 1797329018.6562011,
-  "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/": 1797329018.6562011,
   "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf": 1797332793.8616128,
   "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/": 1797336063.021915,
   "https://www.msn.com/en-us/technology/artificial-intelligence/adobe-and-amazon-ads-bring-ad-checks-into-firefly-before-submission/ar-AA2jAtlI": 1797336063.021915,
@@ -438,35 +433,12 @@
   "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": 1798189467.0336964,
   "https://www.msn.com/en-us/news/other/ai-can-speed-up-filmmaking-what-could-that-mean-for-film-crews-pay/ar-AA2khYQH": 1798189467.0336964,
   "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html": 1798192881.780441,
-  "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/": 1798192881.780441
+  "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/": 1798192881.780441,
+  "https://www.sohu.com/a/1119850481_122396381": 1798196628.5242965,
+  "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/": 1798196628.5242965
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797847282.2971468,
-   "title": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
-   "soha": "AI"
-  },
-  {
-   "t": 1797850996.892716,
-   "title": "Seedance 3.0 vs Leading AI Video Models: A 2027 Outlook",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797850996.892716,
-   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-   "soha": "AI"
-  },
-  {
-   "t": 1797850996.892716,
-   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
-   "soha": "AI"
-  },
-  {
-   "t": 1797850996.892716,
-   "title": "GPT 6.3 Astra parollarni topa oladi, xiralashtirilgan matnlarni o‘qiydi va nima yozayotganingizni ko‘rib turadi. Bunday sun’iy intellektni aldash mumkinmi? Undan qanday ...",
-   "soha": "AI"
-  },
   {
    "t": 1797854481.1819322,
    "title": "1 Billion Followers Summit unveils shortlist for $1 million AI Film Award",
@@ -1211,6 +1183,16 @@
    "t": 1798192881.780441,
    "title": "Uzbekistan and China expand cooperation on artificial intelligence",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798196628.5242965,
+   "title": "Ideogram 推出智能图层分解功能，一键将海报拆分为 20 个独立图层 ｜#AI资讯# #Ideogram# #图像编辑#",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1798196628.5242965,
+   "title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1218,30 +1200,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798020086.5804093,
-   "title": "Stanford tadqiqotchisi sun'iy intellekt gipotezalaridagi xatolikni aniqladi",
-   "text": "Stanford tadqiqotchisi Lean 4 yordamida Anthropic modelining Claude Conjecture farazini laboratoriya sinovlarisiz rasman tekshirib chiqdi.",
-   "orig_title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-   "link": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kompaniyaning ulkan infratuzilma xarajatlari va yuksalayotgan foiz stavkalari kelgusida qarz yuki va mablag' yetishmovchiligiga olib kelishi mumkin. Shuningdek, xavfsizlik va sun'iy intellekt ongiga oid yondashuvlar sanoatda raqobat hamda boshqaruv bo'yicha bahslarni kuchaytirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-    "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798024217.565344,
    "title": "Suno foydalanuvchilarga taronalarni slayderlar orqali o‘zgartirish imkonini beruvchi Spin funksiyasini taqdim etdi",
@@ -2919,6 +2877,58 @@
     "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798196628.5242965,
+   "title": "Ideogram 4.6 yangilanishida Layerize qatlamlarga ajratish funksiyasi taqdim etildi",
+   "text": "Ideogram AI platformasi 4.6 versiyasini chiqardi. Yangi Layerize funksiyasi bitta yassi rasmni 20 tagacha mustaqil shaffof tahrirlanuvchi qatlamlarga avtomatik ajratib beradi.",
+   "orig_title": "Ideogram 推出智能图层分解功能，一键将海报拆分为 20 个独立图层 ｜#AI资讯# #Ideogram# #图像编辑#",
+   "link": "https://www.sohu.com/a/1119850481_122396381",
+   "source": "sohu.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Dizaynerlar va oddiy foydalanuvchilar murakkab rasmlarni tezda tahrirlashi osonlashadi, bu esa professional grafik dasturlarga bo‘lgan ehtiyojni kamaytirib, vizual kontent yaratish xarajatlarini arzonlashtirishi mumkin.",
+   "image": "https://q4.itc.cn/q_70/images01/20250423/809d2d6f7e184d3585ea93e33b0c83d5.png",
+   "domains": [
+    "sohu.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.sohu.com/a/1119850481_122396381",
+    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/",
+    "https://techcrunch.com/2026/02/05/anthropic-releases-opus-4-6-with-new-agent-teams/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798196628.5242965,
+   "title": "OpenAI GPT-6.3 Astra kamera orqali vinil plastinkadagi musiqani tikladi",
+   "text": "Foydalanuvchi iPhone kamerasi va GPT-6.3 Astra modeli yordamida vinil plastinka aylanmasdan, tasvirdagi piksellarni tahlil qilish orqali audioni muvaffaqiyatli qayta tikladi.",
+   "orig_title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
+   "link": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
+   "source": "xda-developers.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompyuter ko‘rish va AI dasturlash imkoniyatlari rivojlanishi qimmatbaho uskunalar vazifalarini oddiy smartfonlar orqali bajarishga yo‘l ochishi hamda eski analog ma’lumotlarni raqamlashtirishni sezilarli darajada osonlashtirishi mumkin.",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/chatgpt-6-3-astra-vinyl-record.jpg?w=1600&h=900&fit=crop",
+   "domains": [
+    "xda-developers.com",
+    "cnbc.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
+    "https://www.cnbc.com/2025/10/15/a-guide-to-1-trillion-worth-of-ai-deals-between-openai-nvidia.html",
+    "https://www.theverge.com/2023/11/23/23958788/dbrand-casetify-lawsuit-teardown-skins-copyright"
+   ],
+   "videos": [
+    [
+     "https://x.com/MattBeton/status/2135461501259682279",
+     "X"
+    ]
+   ]
   }
  ]
 }
