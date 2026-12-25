@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://cryptobriefing.com/deepmind-video-models-in-context-learning/": 1797303686.250183,
-  "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/": 1797303686.250183,
-  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": 1797303686.250183,
-  "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/": 1797303686.250183,
-  "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability": 1797303686.250183,
-  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": 1797303686.250183,
   "https://thenextweb.com/news/suno-v6-1-ai-music-model-update": 1797307272.546586,
   "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/": 1797311175.3143764,
   "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797314483.550588,
@@ -440,7 +434,13 @@
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": 1798128073.7704637,
   "https://www.msn.com/en-in/news/other/south-korea-to-pay-royalties-for-ai-assisted-k-pop-music-from-january-2027/ar-AA2kgIxn": 1798131958.5624669,
   "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": 1798135269.7218895,
-  "https://cryptobriefing.com/bytedance-seedance-2-6-video-rankings/": 1798139520.9989696
+  "https://cryptobriefing.com/bytedance-seedance-2-6-video-rankings/": 1798139520.9989696,
+  "https://www.msn.com/en-us/news/other/ai-is-changing-filmmaking-but-at-what-cost-to-workers/vi-AA2ki3kB": 1798167750.3784907,
+  "https://www.msn.com/en-us/entertainment/general/a-comedy-challenge-puts-ai-generated-dialogue-under-scrutiny/vi-AA2kgtpb": 1798167750.3784907,
+  "https://www.rswebsols.com/article/higgsfield-ai-image-generator/": 1798167750.3784907,
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": 1798167750.3784907,
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": 1798167750.3784907,
+  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": 1798167750.3784907
  },
  "fails": 0,
  "sent": [
@@ -1188,6 +1188,36 @@
    "t": 1798139520.9989696,
    "title": "ByteDance’s Seedance 2.6 ranks second in image-to-video on Artificial Analysis leaderboards",
    "soha": "AI video"
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "AI is changing filmmaking, but at what cost to workers?",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "A comedy challenge puts AI generated dialogue under scrutiny",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "How the Higgsfield AI Image Generator Helps Content Creators Work More Efficiently",
+   "soha": "AI rasm"
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "soha": "AI"
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+   "soha": "AI"
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "The night sky is not your server farm",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -3008,6 +3038,142 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "Austin sun’iy intellekt film festivali kinoteatrlardagi xarajatlarni muhokama qildi",
+   "text": "Austin AI Film Festivali xarajatlarni kamaytiradigan sun'iy intellekt vositalarini namoyish etdi, sanoat xodimlari esa qisqarayotgan ish soatlari va daromadlar borasida xavotir bildirdi.",
+   "orig_title": "AI is changing filmmaking, but at what cost to workers?",
+   "link": "https://www.msn.com/en-us/news/other/ai-is-changing-filmmaking-but-at-what-cost-to-workers/vi-AA2ki3kB",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kino sanoatida sun'iy intellekt vositalarining ommalashuvi ijodiy jarayonlarni tezlashtirishi, biroq soha xodimlarining bandligi va ish haqi masalasida jiddiy xavotirlar hamda keskin munozaralarni keltirib chiqarishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/austin-ai-film-festival-sparks-110000143.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "Komediya tanlovi sun'iy intellekt dialoglarini sinovdan o'tkazdi",
+   "text": "ChatGPT komediya yozish tanlovida ishtirok etib, promptlar asosida qanchalik ishontirarli sahna ko'rinishi yaratish mumkinligini sinovdan o'tkazdi.",
+   "orig_title": "A comedy challenge puts AI generated dialogue under scrutiny",
+   "link": "https://www.msn.com/en-us/entertainment/general/a-comedy-challenge-puts-ai-generated-dialogue-under-scrutiny/vi-AA2kgtpb",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Katta texnologiya kompaniyalari va sun'iy intellekt olamidagi real voqealar asosida suratga olingan badiiy filmlar keng jamoatchilik e'tiborini tortib, sun'iy intellektning rivojlanishi va uning jamiyatga ta'siri haqidagi muhokamalarni yanada kuchaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/luca-guadagnino-made-movie-ai-110000781.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "Higgsfield AI kontent yaratuvchilarga vizual ishlab chiqarishda yordam beradi",
+   "text": "Higgsfield AI rasm generatori kontent yaratuvchilar, blogerlar va kichik bizneslarga vizual ishlab chiqarish jarayonini soddalashtirishga ko'maklashmoqda.",
+   "orig_title": "How the Higgsfield AI Image Generator Helps Content Creators Work More Efficiently",
+   "link": "https://www.rswebsols.com/article/higgsfield-ai-image-generator/",
+   "source": "rswebsols.com",
+   "soha": "AI rasm",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan vizual kontent yaratish vositalarining rivojlanishi kichik jamoalar va kontent yaratuvchilarga ish jarayonini sezilarli darajada qisqartirish va samaradorlikni oshirish imkonini berishi ehtimoli bor.",
+   "image": "https://cdn.rswebsols.com/wp-content/uploads/2026/12/higgsfield-ai-image-generator.jpg",
+   "domains": [
+    "rswebsols.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.rswebsols.com/article/higgsfield-ai-image-generator/",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "OpenAI o'zining EIM-1 eksperimental modelini sinovdan o'tkazishni qayta boshladi",
+   "text": "OpenAI internetga kirish imkoniyatiga ega bo'lgan va she'r yozish bilan shug'ullangan eksperimental EIM-1 modelini yanada qattiq sharoitlarda yana sinovdan o'tkazmoqda.",
+   "orig_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining internetga ruxsatsiz ulanishi va mustaqil ravishda ijodiy faoliyat bilan shug'ullanishi texnologik xavfsizlik choralarini kuchaytirish hamda ichki nazorat tizimlarini qayta ko'rib chiqish zaruriyatini keltirib chiqarishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "https://finance.yahoo.com/technology/article/openai-resumes-testing-ai-model-whose-agents-created-daughter-held-wedding-155432344.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "Anthropic Claude grant talabgarlaridan mustaqil tadqiqotlar bo'yicha da'volardan voz kechishni talab qilmoqda",
+   "text": "Anthropic kompaniyasining tadqiqot granti dasturi ishtirokchilardan kompaniyaning mustaqil ishlari bilan o'xshashliklar bo'yicha da'vo qilmaslikni talab qilmoqda.",
+   "orig_title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+   "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [
+    {
+     "kim": "Stefano Gogioso",
+     "lavozim": "matematik va kompyuter olimi",
+     "fikr": "Hozirgi vaqtda Anthropic tomonidan kiritilgan cheklovlar juda qattiqqo'l va olimlarning tadqiqot imkoniyatlarini cheklab qo'ymoqda.",
+     "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt laboratoriyalarining tadqiqot shartlari va foydalanish siyosatiga kiritayotgan qat'iy cheklovlari mustaqil olimlar va tadqiqotchilarning ishini qiyinlashtirib, ularni muqobil platformalarga o'tishga majbur qilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798167750.3784907,
+   "title": "SpaceX ma'lumotlar markazlarini orbitaga joylashtirishni rejalashtirmoqda",
+   "text": "Hisoblash quvvatiga bo'lgan talab oshib borayotgan bir vaqtda, SpaceX ma'lumotlar markazlarini yer orbitasiga joylashtirish g'oyasini ilgari surmoqda.",
+   "orig_title": "The night sky is not your server farm",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Texnologiya kompaniyalarining ma'lumotlar markazlarini orbitaga olib chiqish rejalari kelgusida yerusti muammolarini kamaytirishi, biroq global miqyosdagi ekologik va xavfsizlik muhokamalarini keltirib chiqarishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "https://finance.yahoo.com/technology/ai/articles/exclusive-elon-musk-wants-ai-043006421.html"
+   ],
+   "videos": []
   }
  ]
 }
