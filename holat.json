@@ -436,7 +436,9 @@
   "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/": 1798182144.5966043,
   "https://zamin.uz/uz/texnologiya/230783-prezident-yoshlarni-suniy-intellektdan-togri-foydalanishga-orgatishni-topshirdi.html": 1798189467.0336964,
   "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": 1798189467.0336964,
-  "https://www.msn.com/en-us/news/other/ai-can-speed-up-filmmaking-what-could-that-mean-for-film-crews-pay/ar-AA2khYQH": 1798189467.0336964
+  "https://www.msn.com/en-us/news/other/ai-can-speed-up-filmmaking-what-could-that-mean-for-film-crews-pay/ar-AA2khYQH": 1798189467.0336964,
+  "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html": 1798192881.780441,
+  "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/": 1798192881.780441
  },
  "fails": 0,
  "sent": [
@@ -1199,6 +1201,16 @@
    "t": 1798189467.0336964,
    "title": "AI can speed up filmmaking | What could that mean for film crews' pay?",
    "soha": "AI video"
+  },
+  {
+   "t": 1798192881.780441,
+   "title": "President orders young people to be taught how to use artificial intelligence correctly",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798192881.780441,
+   "title": "Uzbekistan and China expand cooperation on artificial intelligence",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1206,27 +1218,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798016686.573089,
-   "title": "Freebeat musiqiy videolarni yaratish uchun yangi agentni taqdim etdi",
-   "text": "Freebeat platformasi san'atkorlarga tayyor qo'shiqlar uchun butun trek davomida sahnalarni rejalashtiruvchi va kesishlarni musiqiy ritmga moslashtiruvchi AI Music Video Agent'ni taklif etmoqda.",
-   "orig_title": "How AI Music Video Generators Are Bridging the Gap Between Music Creation and Visual Storytelling",
-   "link": "https://cybernews.com/partner-content/how-ai-music-video-generators-are-bridging-the-gap-between-music-creation-and-visual-storytelling/",
-   "source": "cybernews.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan ushbu texnologiya ijodkorlar uchun xarajatlarni keskin kamaytirib, kont yaratish tezligini oshirishi va an'anaviy video ishlab chiqarish bozoriga jiddiy ta'sir ko'rsatishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/news/freebeat-ai-launches-world-first-150000301.html",
-    "https://finance.yahoo.com/news/freebeat-ai-hits-growth-milestone-042300479.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798020086.5804093,
    "title": "Stanford tadqiqotchisi sun'iy intellekt gipotezalaridagi xatolikni aniqladi",
@@ -2879,6 +2870,53 @@
    "urls": [
     "https://ca.style.yahoo.com/67-weird-wonderful-facts-world-040058289.html",
     "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798192881.780441,
+   "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
+   "text": "Prezident Shavkat Mirziyoyev ta’lim tizimidagi islohotlar qatorida yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatish bo‘yicha muhim vazifalarni belgilab berdi.",
+   "orig_title": "President orders young people to be taught how to use artificial intelligence correctly",
+   "link": "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt va ta'lim sohasidagi islohotlar yoshlarning zamonaviy ko'nikmalarni egallashiga, kadrlar tayyorlash sifatini oshirishga hamda xalqaro hamkorlikni kengaytirishga xizmat qilishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/1f6039a6d7_photo-2026-12-25-13-18-18.webp",
+   "domains": [
+    "zamin.uz",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html",
+    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
+    "https://finance.yahoo.com/economy/policy/articles/kazakhstan-advances-strategic-economic-partnerships-204300364.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798192881.780441,
+   "title": "O‘zbekiston va Xitoy sun’iy intellekt sohasida hamkorlikni kengaytirmoqda",
+   "text": "Xitoy elchisi Yu Jun O‘zbekiston Jahon sun’iy intellekt hamkorlik tashkilotiga ta’sischi a’zo sifatida qo‘shilganini ma’lum qildi.",
+   "orig_title": "Uzbekistan and China expand cooperation on artificial intelligence",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt va texnologiyalar bo'yicha xalqaro hamkorlikning kengayishi global boshqaruvni yaxshilash hamda rivojlanayotgan mamlakatlarning innovatsion salohiyatini oshirishga olib kelishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/b4/2e/b42efb80-094f-4af2-83c7-61f16603ec9a/chinaembassy24123_20261225031533.webp",
+   "domains": [
+    "uzdaily.uz",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/",
+    "https://www.yahoo.com/news/politics/articles/trump-meet-chinas-xi-g20-180624014.html",
+    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html"
    ],
    "videos": []
   }
