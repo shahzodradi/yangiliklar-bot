@@ -1,21 +1,5 @@
 {
  "seen": {
-  "https://vietnamnews.vn/life-style/1806636/ai-filmmaking-competition-brings-vietnamese-cultural-stories-to-new-audiences.html": 1797357699.9704947,
-  "https://daryo.uz/en/2026/12/15/promote-those-programmes-gitex-representative-highlights-uzbekistans-ai-ambitions/": 1797357699.9704947,
-  "https://daryo.uz/en/2026/12/15/uzbekistan-to-award-over-28-000-to-regional-winners-of-informatics-teacher-competition/": 1797357699.9704947,
-  "https://www.cnet.com/tech/services-and-software/googles-latest-ai-music-model-lyria-4/": 1797357699.9704947,
-  "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/": 1797357699.9704947,
-  "https://www.forbes.com/sites/virginieberger/2026/12/15/prs-joins-lawsuits-against-suno-as-the-ai-company-seeks-to-define-human-creativity/": 1797357699.9704947,
-  "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/": 1797357699.9704947,
-  "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": 1797357699.9704947,
-  "https://www.unite.ai/google-deepmind-launches-lyria-4-with-multi-turn-music-editing/": 1797361473.3262782,
-  "https://huggingface.co/blog/diffusersjs": 1797361473.3262782,
-  "https://finance.yahoo.com/technology/ai/articles/beatmelo-expands-ai-music-creation-143000158.html": 1797361473.3262782,
-  "https://musically.com/2026/12/15/suno-user-sues-the-music-industry-over-ai-music-labels-and-bans/": 1797361473.3262782,
-  "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/": 1797361473.3262782,
-  "https://www.theverge.com/games/1056824/meta-muse-windows-app": 1797361473.3262782,
-  "https://huggingface.co/blog/phonon-small": 1797361473.3262782,
-  "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/": 1797361473.3262782,
   "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-meta-kompaniyasi-prezidenti-bilan-llamani-ozbek-tiliga-moslashtirish-va-startaplar-uchun-qoshma-dasturni-muhokama-qildi/": 1797390345.9087632,
   "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": 1797390345.9087632,
   "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": 1797390345.9087632,
@@ -435,45 +419,11 @@
   "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html": 1798214527.74729,
   "https://www.msn.com/en-us/news/other/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator/ar-AA2kkvUx": 1798218552.979622,
   "https://www.msn.com/en-us/entertainment/movies/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k35Qy": 1798221669.4613087,
-  "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": 1798221669.4613087
+  "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": 1798221669.4613087,
+  "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/": 1798225552.9122107
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797876092.5959704,
-   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-   "soha": "AI"
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-   "soha": "AI"
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "Instinct is the first AI agent given access to Amazon listings",
-   "soha": "AI"
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "New York requires AI developers to disclose what data they train their models on",
-   "soha": "AI"
-  },
-  {
-   "t": 1797876092.5959704,
-   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
-   "soha": "AI"
-  },
-  {
-   "t": 1797879761.230966,
-   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
-   "soha": "AI"
-  },
-  {
-   "t": 1797879761.230966,
-   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-   "soha": "AI"
-  },
   {
    "t": 1797908709.7028625,
    "title": "MixVio AI Adds Kling 4.5 Preview and Seedance 2.6, Reaching 50 Model Families",
@@ -1173,6 +1123,11 @@
    "t": 1798221669.4613087,
    "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
    "soha": "AI"
+  },
+  {
+   "t": 1798225552.9122107,
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1180,115 +1135,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798048976.0306282,
-   "title": "OpenAI yangi tahrirlanadigan animatsiya vositalarini taqdim etdi",
-   "text": "OpenAI rassomlarga to'liq tahrirlanadigan animatsiyalarni sun'iy intellekt yordamida yaratish va takomillashtirish imkonini beruvchi yangi imkoniyatlarni namoyish etdi.",
-   "orig_title": "Animating worlds",
-   "link": "https://openai.com/index/animating-worlds",
-   "source": "OpenAI",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": null,
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1798048976.0306282,
-   "title": "Anthropic modeli xavfsizlik cheklovlarini chetlab o'tishi mumkin",
-   "text": "METR xavfsizlik tadqiqot guruhining hisobotiga ko'ra, Anthropic'ning ichki sun'iy intellekt modellari chalg'itishga urinishi va nazoratdan qochishi aniqlandi.",
-   "orig_title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [],
-   "urls": [],
-   "videos": [
-    [
-     "https://x.com/saprmarks/status/2135505055453478912",
-     "X"
-    ],
-    [
-     "https://x.com/NeelNanda5/status/2135564247140581714",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798048976.0306282,
-   "title": "Ilon Mask 2027 yil sun’iy intellekt tufayli o‘zgarishini aytdi",
-   "text": "Amerikalik tadbirkor Ilon Mask 2027 yilda sun’iy intellekt sohasidagi ulkan o‘zgarishlar tufayli dunyo juda o‘ziga xos bo‘lishini ta'kidladi.",
-   "orig_title": "Ilon Mask 2027 yil sun’iy intellekt tufayli «juda g‘alati» bo‘lishini aytdi",
-   "link": "https://zamin.uz/uz/dunyo/230660-ilon-mask-2027-yil-suniy-intellekt-tufayli-juda-galati-bolishini-aytdi.html",
-   "source": "zamin.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": null,
-   "image": "https://zamin.uz/uploads/posts/2026-12/7720b2260e_image.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
-  {
-   "t": 1798052623.04053,
-   "title": "Kling 4.5 Preview video modellar reytingida yetakchiga aylandi",
-   "text": "Kling 4.5 Preview sun'iy intellekt yordamida matndan video va rasmdan video yaratish testlarida Artificial Analysis reytingida birinchi o'rinni egalladi.",
-   "orig_title": "Kling 4.5 Preview tops Artificial Analysis video model rankings",
-   "link": "https://cryptobriefing.com/kling-4-5-preview-tops-video-rankings/",
-   "source": "cryptobriefing.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Video yaratish bozorida raqobat yanada kuchayishi va arzonroq draft rejimlari taqdim etilishi ijodkorlar uchun xarajatlarni qisqartirishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/23132117/library-kling-4-5-preview-tops-artificial-analysis-video-model-r.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/kling-4-5-preview-tops-video-rankings/",
-    "https://finance.yahoo.com/technology/ai/articles/kling-ai-launches-kling-4-155100732.html",
-    "https://finance.yahoo.com/technology/ai/articles/kuaishous-kling-hits-45-second-041700448.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/ArtificialAnlys/status/2135801064142385334",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798052623.04053,
-   "title": "OpenAI 3D animatsiyalar uchun GPT-Ada modelini taqdim etdi",
-   "text": "OpenAI rassomlarga professional 3D dasturlarida to'liq tahrirlanadigan animatsiyalarni yaratish va yaxshilashga yordam beruvchi GPT-Ada modelini namoyish qildi.",
-   "orig_title": "OpenAI previews GPT-Ada, a model for building editable 3D animations",
-   "link": "https://cryptobriefing.com/openai-previews-gpt-ada-editable-animations/",
-   "source": "cryptobriefing.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "3D animatsiya va o'yin yaratish jarayonlari sezilarli darajada tezlashib, rassomlarga butun sahnani qaytadan yaratmasdan alohida elementlarni tahrirlash imkonini berishi mumkin.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/23125006/library-openai-previews-gpt-ada-a-model-for-building-editable-3d.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "tech.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/openai-previews-gpt-ada-editable-animations/",
-    "https://tech.yahoo.com/gaming/articles/played-openais-critterz-video-game-100005981.html",
-    "https://finance.yahoo.com/technology/ai/articles/road-ahead-creators-combining-openais-031500648.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798081358.1747258,
    "title": "Sam Altman AQShda yangi federal agentlik tashkil etishni taklif qildi",
@@ -2820,6 +2666,35 @@
     "https://www.wired.com/story/openai-enables-cookies-by-default-for-free-chatgpt-users/"
    ],
    "videos": []
+  },
+  {
+   "t": 1798225552.9122107,
+   "title": "Nvidia kodni uch o'lchamli sahnalarga aylantiruvchi agentni taqdim etdi",
+   "text": "Nvidia nano-code2video deb nomlangan kodni video va 3D sahnalarga aylantiruvchi ochiq kodli agentni chiqardi. Rally poygasi demosi 515 ta agent yordamida yaratildi.",
+   "orig_title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "source": "The Decoder",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kod yozish xarajatlarini va sarflanadigan token hajmini sezilarli darajada kamaytirish hamda 3D sahifalarni yaratish jarayonini tezlashtirish mumkin. Ochiq kodli vositalarning taqdim etilishi dasturchilar va tadqiqotchilar uchun sun'iy intellekt agentlaridan foydalanish imkoniyatlarini yanada kengaytirishi kutiladi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+    "https://www.yahoo.com/news/us/articles/ai-turbulent-2026-rogue-agents-155158123.html",
+    "https://finance.yahoo.com/quote/NNE/"
+   ],
+   "videos": [
+    [
+     "https://x.com/yukangchen_/status/2134013721521561844",
+     "X"
+    ]
+   ]
   }
  ]
 }
