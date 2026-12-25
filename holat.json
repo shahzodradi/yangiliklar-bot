@@ -440,20 +440,12 @@
   "https://www.rswebsols.com/article/higgsfield-ai-image-generator/": 1798167750.3784907,
   "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": 1798167750.3784907,
   "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": 1798167750.3784907,
-  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": 1798167750.3784907
+  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": 1798167750.3784907,
+  "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html": 1798171270.9822695,
+  "https://www.msn.com/en-in/news/other/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it/ar-AA2kgrMg": 1798171270.9822695
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797822192.472467,
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "soha": "AI"
-  },
-  {
-   "t": 1797822192.472467,
-   "title": "Polaris Office Partners with Global AI Video Platform Higgsfield...Targets Enterprise Market",
-   "soha": "AI video"
-  },
   {
    "t": 1797825680.6777349,
    "title": "How three retired Indian men are taking on AI and making their way to the Oscars",
@@ -1218,6 +1210,16 @@
    "t": 1798167750.3784907,
    "title": "The night sky is not your server farm",
    "soha": "AI"
+  },
+  {
+   "t": 1798171270.9822695,
+   "title": "iPhone'ni mustaqil boshqaradigan sun’iy intellektli g‘ilof yaratildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798171270.9822695,
+   "title": "Pakistani man makes 28-minute AI film, likely earns above Rs 50 lakh or as high as Rs 1.1 crore from it",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1225,200 +1227,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1797995208.1001334,
-   "title": "Wise Music Group va Suno sud jarayoni davom etmoqda",
-   "text": "Wise Music Group kompaniyasining Suno va Anthropic'ga qarshi mualliflik huquqi bo'yicha yirik sud jarayonlari tez sur'atlar bilan davom etmoqda. Minglab da'vo qilingan buzilgan asarlar ro'yxati rasman e'lon qilindi.",
-   "orig_title": "Wise Music's Suno and Anthropic lawsuits quickly move forward",
-   "link": "https://www.msn.com/en-us/entertainment/music/wise-music-s-suno-and-anthropic-lawsuits-quickly-move-forward/ar-AA2ka9ij",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu sud jarayonlari sun'iy intellekt modellarini o'qitishda mualliflik huquqini himoya qilish bo'yicha muhim huquqiy преcedent yaratishi va texnologiya kompaniyalarining kelgusidagi xarajatlarini keskin oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/round-hill-sues-suno-anthropic-155712108.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "Protoface Seedance 2.6 API'ni taqdim etdi",
-   "text": "Protoface 4K va video tahrirlashni qo'llab-quvvatlaydigan eng arzon Seedance 2.6 API'ni chiqardi. Narxlar sekundiga 0.24 dollardan boshlanadi.",
-   "orig_title": "Protoface Launches the Cheapest Seedance 2.6 API Supporting Native 4K, Video Editing, and Extension",
-   "link": "https://www.tennessean.com/press-release/story/275686/protoface-launches-the-cheapest-seedance-2-6-api-supporting-native-4k-video-editing-and-extension/",
-   "source": "tennessean.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Arzonroq va qulay video yaratish vositalarining bozorga chiqishi kichik biznes egalari va frilanserlar orasida sun'iy intellekt texnologiyalaridan foydalanishni yanada ommalashtirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/news/seedance-2-0-platform-debuts-182000319.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "OpenArt AI sun'iy intellekt videolari uchun himoya vositasini qo'shdi",
-   "text": "OpenArt AI platformasi mualliflik huquqi egalari va ijodkorlarni himoya qilish uchun CopySight tomonidan quvvatlanadigan IP Safety Check vositasini joriy qildi.",
-   "orig_title": "OpenArt AI Introduces IP Safety Check for AI-Generated Videos, Powered by CopySight, to Help Protect Copyright Holders and Creators",
-   "link": "https://finance.yahoo.com/technology/ai/articles/openart-ai-introduces-ip-safety-195200899.html",
-   "source": "finance.yahoo.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Mualliflik huquqini tekshirish vositalarining joriy etilishi ijodkorlarga huquqiy xavflarni kamaytirishga yordam berishi va sun'iy intellekt yordamida yaratilgan kontent bozorida ishonchni oshirishi ehtimoli bor.",
-   "image": "https://s.yimg.com/lo/mysterio/api/8ad84eb00e1443e2f161df626698dd5d0c4907c2a3f0240c251a5bef23834b85/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2F778d6298950a5eeabca028f97323f270.jpg_up.jpg",
-   "domains": [
-    "finance.yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/openart-ai-introduces-ip-safety-195200899.html",
-    "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "ACE-Step 1.5 ochiq kodli musiqiy generatori chiqdi",
-   "text": "Windows 11 uchun mo'ljallangan bepul va ochiq kodli ACE-Step 1.5 sun'iy intellekt musiqa generatori taqdim etildi. Foydalanuvchilar uni mahalliy darajada ishga tushirishi mumkin.",
-   "orig_title": "How to Install ACE-Step AI Music Generator on Windows 11",
-   "link": "https://www.how2shout.com/ai/install-ace-step-ai-music-generator-windows-11.html",
-   "source": "how2shout.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt infratuzilmasiga qilinayotgan ulkan investitsiyalar texnologik rivojlanishni tezlashtirishi, biroq moliyaviy pufak yuzaga kelishi xavfini oshirishi mumkin.",
-   "image": "https://www.how2shout.com/wp-content/uploads/2026/12/Install-ACE-Step-AI-Music-Generator-on-Windows-11.webp",
-   "domains": [
-    "how2shout.com",
-    "reuters.com"
-   ],
-   "urls": [
-    "https://www.how2shout.com/ai/install-ace-step-ai-music-generator-windows-11.html",
-    "https://www.reuters.com/graphics/USA-ECONOMY/AI-INVESTMENT/gkvlqbgxkpb/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "GPT-6.2 Cyber dasturiy ta'minotdagi xatoliklarni topmoqda",
-   "text": "OpenAI'ning yangi GPT-6.2 Cyber modeli deyarli inson yordamisiz kompilyatsiya qilingan dasturiy ta'minot va qurilma proshivkalaridagi xavfsizlik kamchiliklarini aniqlay oladi.",
-   "orig_title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Dasturiy ta'minotdagi zaifliklarni avtomatik ravishda aniqlaydigan va tuzatadigan modellar kiberxavfsizlik sohasini tubdan o'zgartirib, himoya tizimlarini mustahkamlashi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-    "https://www.theverge.com/tech/1035483/openai-releases-its-updated-gpt-6-2-astra-model"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=ViiU9y9chnk",
-     "YouTube"
-    ]
-   ]
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "Anthropic tadqiqot ishlarining yarmini sun'iy intellekt agentlariga topshirdi",
-   "text": "Anthropic kompaniyasining ichki ma'lumotlariga ko'ra, sun'iy intellekt agentlari hozirda uning tadqiqot ishlarining qariyb yarmini bajarmoqda va har bir xodim uchun kod unumdorligi oshgan.",
-   "orig_title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining tadqiqot jarayonlarini o'z qo'liga olishi texnologiyaning rivojlanish sur'atini keskin oshirib yuborishi va davlat tomonidan qattiqroq qonunchilik choralarini talab qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "ChatGPT moliya sohasi uchun yangilandi",
-   "text": "OpenAI moliyaviy xizmatlar uchun mo'ljallangan yangi ChatGPT'ni GPT-6.3 Astra modeli bilan boyitdi. U kuchliroq moliya tahlili va ma'lumotlarini taqdim etadi.",
-   "orig_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "link": "https://openai.com/index/chatgpt-financial-services-updates",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Moliya sektoriga mo'ljallangan ilg'or sun'iy intellekt vositalarining joriy etilishi tahlilchilarning ish samaradorligini oshirishi va murakkab moliyaviy ma'lumotlarni qayta ishlashni tezlashtirishi mumkin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://openai.com/index/chatgpt-financial-services-updates",
-    "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/1255347020",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1255368803",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1255370116",
-     "Vimeo"
-    ],
-    [
-     "https://vimeo.com/1255368802",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "Amazon mahsulot katalogini Instinct yordamchisiga ochdi",
-   "text": "AQShning Instinct startapi Amazon xaridlar bo'yicha sun'iy intellekt xizmatini iMessage va RCS chatlariga integratsiya qilib, tavsiyalarni taqdim etishni boshladi.",
-   "orig_title": "Amazon opens its product catalog to AI assistant Instinct",
-   "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamchilarining mahsulot kataloglari bilan integratsiyalashuvi elektron tijoratda raqobat muhitini o'zgartirishi va narxlarni belgilash siyosati yuzasidan antimonopol idoralar e'tiborini kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-    "https://www.businessinsider.com/how-amazon-drives-up-prices-at-other-stores-2026-10"
-   ],
-   "videos": []
-  },
   {
    "t": 1797998475.4698436,
    "title": "Grammarly mualliflar bilan sun’iy intellekt bo‘yicha sudlashuvni yakunladi",
@@ -3172,6 +2980,66 @@
    "urls": [
     "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
     "https://finance.yahoo.com/technology/ai/articles/exclusive-elon-musk-wants-ai-043006421.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798171270.9822695,
+   "title": "iPhone uchun sun’iy intellektli Jarvis g‘ilofi taqdim etildi",
+   "text": "Joriy yilning 22-dekabr kuni iPhone smartfonlari uchun egasining o‘rniga ilovalardan mustaqil ravishda foydalana oladigan Jarvis sun’iy intellekt g‘ilofi namoyish etildi.",
+   "orig_title": "iPhone'ni mustaqil boshqaradigan sun’iy intellektli g‘ilof yaratildi",
+   "link": "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Mark Gurman",
+     "lavozim": "Bloomberg bosh muxbiri",
+     "fikr": "Bu sun'iy intellekt sohasidagi original ChatGPT'dan beri eng yirik yangi funksiya bo'lib, mutlaqo o'yin qoidalarini o'zgartiruvchi yutuqdir.",
+     "url": "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
+     "domain": "businessinsider.com"
+    }
+   ],
+   "effect": "Sun'iy intellektli yordamchilarning qurilmalarni mustaqil boshqarish imkoniyatlari raqobatni kuchaytirishi, foydalanuvchilarning kundalik vazifalarini bajarish tezligini oshirishi va shaxsiy ma'lumotlar xavfsizligi bo'yicha xavotirlarni keltirib chiqarishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/d46163d131_image.webp",
+   "domains": [
+    "zamin.uz",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html",
+    "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
+    "https://www.businessinsider.com/guides/tech/best-iphone-18-pro-max-cases"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798171270.9822695,
+   "title": "Pokistonlik rejissyor AI yordamida 28 daqiqali film yaratdi",
+   "text": "Pokistonlik kinoijodkor Zahid Iqbal sun’iy intellekt yordamida 28 daqiqali qisqa metrajli film yaratdi va u global miqyosda 3 milliarddan ortiq ko‘rishlar soniga erishdi.",
+   "orig_title": "Pakistani man makes 28-minute AI film, likely earns above Rs 50 lakh or as high as Rs 1.1 crore from it",
+   "link": "https://www.msn.com/en-in/news/other/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it/ar-AA2kgrMg",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Dr Pushpinder Chowdhry",
+     "lavozim": "Festival asoschisi va direktori",
+     "fikr": "Film yosh bolalarni suiiste'mol qilish va ommaviy o'ldirish kabi muhim, ammo kam muhokama qilinadigan masalani yoritib bergani uchun katta ahamiyatga ega.",
+     "url": "https://www.yahoo.com/entertainment/banned-pakistani-film-javed-iqbal-150728963.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt yordamida to'liq metrajli filmlar yaratilishining ommalashishi kino sanoatida ishlab chiqarish xarajatlarini keskin kamaytirishi va yangi ijodkorlarga keng imkoniyatlar ochishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/banned-pakistani-film-javed-iqbal-150728963.html",
+    "https://www.yahoo.com/entertainment/movies/articles/youtuber-ai-filmmaker-gossip-goblin-160000027.html"
    ],
    "videos": []
   }
