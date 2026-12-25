@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-xl/news/other/openai-s-gpt-image-26-flare-and-sunburst-models-land-in-microsoft-foundry-with-faster-image-generation-and-svg-export/ar-AA2jBcye": 1797340100.829137,
-  "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/": 1797340100.829137,
-  "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": 1797340100.829137,
-  "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/": 1797340100.829137,
-  "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": 1797340100.829137,
-  "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": 1797340100.829137,
   "https://vietnamnews.vn/life-style/1806636/ai-filmmaking-competition-brings-vietnamese-cultural-stories-to-new-audiences.html": 1797357699.9704947,
   "https://daryo.uz/en/2026/12/15/promote-those-programmes-gitex-representative-highlights-uzbekistans-ai-ambitions/": 1797357699.9704947,
   "https://daryo.uz/en/2026/12/15/uzbekistan-to-award-over-28-000-to-regional-winners-of-informatics-teacher-competition/": 1797357699.9704947,
@@ -433,25 +427,13 @@
   "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/": 1798192881.780441,
   "https://www.sohu.com/a/1119850481_122396381": 1798196628.5242965,
   "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/": 1798196628.5242965,
-  "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html": 1798200067.7428534
+  "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html": 1798200067.7428534,
+  "https://zamin.uz/en/uzbekistan/230801-uzbekistans-military-to-widely-adopt-artificial-intelligence-and-digital-technologies.html": 1798207277.8180974,
+  "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html": 1798207277.8180974,
+  "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/": 1798207277.8180974
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797858531.5187826,
-   "title": "ByteDance wants you to rent movie stars by the second for your AI-generated films",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797858531.5187826,
-   "title": "Drunkenn Gurus films pushes AI-led entertainment with Kuku's 'Magic Kid Rules The World'",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797858531.5187826,
-   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "soha": "AI"
-  },
   {
    "t": 1797865391.2442465,
    "title": "Future Tech Pilot Engineer Explains How to Manage Midjourney V9",
@@ -1176,6 +1158,21 @@
    "t": 1798200067.7428534,
    "title": "O‘zbekiston armiyasida sun’iy intellekt va raqamli texnologiyalar keng qo‘llaniladi",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798207277.8180974,
+   "title": "Uzbekistan’s military to widely adopt artificial intelligence and digital technologies",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798207277.8180974,
+   "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798207277.8180974,
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2784,6 +2781,92 @@
     "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html",
     "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
     "https://finance.yahoo.com/quote/AIQ/performance/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798207277.8180974,
+   "title": "O‘zbekiston armiyasida sun’iy intellekt texnologiyalari joriy etiladi",
+   "text": "Prezident Shavkat Mirziyoyev raqamli texnologiyalar va sun’iy intellektni Qurolli kuchlar faoliyatiga keng joriy etish ustuvor vazifa ekanini ta’kidladi.",
+   "orig_title": "Uzbekistan’s military to widely adopt artificial intelligence and digital technologies",
+   "link": "https://zamin.uz/en/uzbekistan/230801-uzbekistans-military-to-widely-adopt-artificial-intelligence-and-digital-technologies.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Qurolli kuchlarda raqamli texnologiyalar va sun'iy intellektning keng joriy etilishi harbiy xizmatchilarning tayyorgarlik darajasini oshirishi hamda qo'shinlarni boshqarish samaradorligini yanada kuchaytirishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/dead9da128_photo-2026-12-25-16-36-04.webp",
+   "domains": [
+    "zamin.uz",
+    "ca.news.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/en/uzbekistan/230801-uzbekistans-military-to-widely-adopt-artificial-intelligence-and-digital-technologies.html",
+    "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
+    "https://finance.yahoo.com/quote/AIQ/performance/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798207277.8180974,
+   "title": "Higgsfield platformasida Kling 4.5 Preview video modeli taqdim etildi",
+   "text": "Higgsfield ijodkorlar uchun Kuaishou jamoasining eng yangi Kling 4.5 Preview sun’iy intellekt video modelini foydalanishga chiqardi.",
+   "orig_title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
+   "link": "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html",
+   "source": "finance.yahoo.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt bozorida video modellarning imkoniyatlari kengayishi va narxlar bo'yicha raqobatning kuchayishi foydalanuvchilar uchun xarajatlarni qisqartirishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/431e4008cf240a83f973cc37477c36f9869e7e7b040093a091245ef784ac0e0a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F8c8b14e37043807fe413a395d443b88d.jpg",
+   "domains": [
+    "finance.yahoo.com",
+    "malaysia.news.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html",
+    "https://malaysia.news.yahoo.com/kuaishous-kling-hits-45-second-041700448.html",
+    "https://www.cnbc.com/2025/12/01/runway-gen-4-5-video-model-google-open-ai.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798207277.8180974,
+   "title": "Alibaba tadqiqotchilari AI agentlarning tahrir qilish imkoniyatlarini sinovdan o‘tkazdi",
+   "text": "Alibaba tadqiqotchilari Omni-CoWork yordamida AI agentlar yig‘ilish videolarini tahlil qilib, fayllarni o‘zgartira olishini sinadi va odamlar ustun kelganini aniqladi.",
+   "orig_title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Chelsey Tam",
+     "lavozim": "Morningstar bosh tahlilchisi",
+     "fikr": "Yangi chipning ahamiyati asosan hisoblash quvvati yetishmagan sharoitda ta'minot zanjiri barqarorligini oshirish va umumiy xarajatlarni pasaytirishdan iborat.",
+     "url": "https://www.cnbc.com/2026/03/24/alibaba-ai-chip-cpu-agents.html",
+     "domain": "cnbc.com"
+    },
+    {
+     "kim": "Marc Einstein",
+     "lavozim": "Counterpoint Research tadqiqot direktori",
+     "fikr": "Sun'iy intellekt agentlari an'anaviy internet biznes modellarini tubdan o'zgartirib yuborishi mumkin va bunga tayyor bo'lmaganlar jiddiy oqibatlarga duch keladi.",
+     "url": "https://www.cnbc.com/2026/02/17/china-alibaba-qwen-ai-agent-latest-model.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Sun'iy intellekt agentlari va yangi chiplarning rivojlanishi an'anaviy internet biznes modellarini o'zgartirib yuborishi hamda ta'minot zanjirlaridagi bosimni kamaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+   "domains": [
+    "the-decoder.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+    "https://www.cnbc.com/2026/03/24/alibaba-ai-chip-cpu-agents.html",
+    "https://www.cnbc.com/2026/02/17/china-alibaba-qwen-ai-agent-latest-model.html"
    ],
    "videos": []
   }
