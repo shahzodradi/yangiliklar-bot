@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://markets.businessinsider.com/news-release/2026/12/15/3421290/0/en/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos-s1y1nf": 1797332793.8616128,
-  "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/": 1797336063.021915,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/adobe-and-amazon-ads-bring-ad-checks-into-firefly-before-submission/ar-AA2jAtlI": 1797336063.021915,
   "https://www.msn.com/en-xl/news/other/openai-s-gpt-image-26-flare-and-sunburst-models-land-in-microsoft-foundry-with-faster-image-generation-and-svg-export/ar-AA2jBcye": 1797340100.829137,
   "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/": 1797340100.829137,
   "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": 1797340100.829137,
@@ -435,7 +432,8 @@
   "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html": 1798192881.780441,
   "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/": 1798192881.780441,
   "https://www.sohu.com/a/1119850481_122396381": 1798196628.5242965,
-  "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/": 1798196628.5242965
+  "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/": 1798196628.5242965,
+  "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html": 1798200067.7428534
  },
  "fails": 0,
  "sent": [
@@ -1193,6 +1191,11 @@
    "t": 1798196628.5242965,
    "title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
    "soha": "AI"
+  },
+  {
+   "t": 1798200067.7428534,
+   "title": "O‘zbekiston armiyasida sun’iy intellekt va raqamli texnologiyalar keng qo‘llaniladi",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1200,72 +1203,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798024217.565344,
-   "title": "Suno foydalanuvchilarga taronalarni slayderlar orqali o‘zgartirish imkonini beruvchi Spin funksiyasini taqdim etdi",
-   "text": "Suno platformasi Spin funksiyasini chiqardi. U matnli promptlar o‘rniga slayderlar yordamida qo‘shiq tarkibiy qismlarini o‘zgartirish, yangi versiyalar va kaverlar yaratish imkonini beradi.",
-   "orig_title": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
-   "link": "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/",
-   "source": "musicbusinessworldwide.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Aksiyadorlarning ovoz berish dasturi joriy etilishi kompaniya aksiyalari qiymatining tushishi va qimmatli qog'ozlar emissiyasi sababli yuzaga keladigan aksiyadorlar ulushi suyulishi xavotirlarini qisman yumshatishi mumkin.",
-   "image": null,
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-    "https://finance.yahoo.com/markets/stocks/articles/archer-aviation-launches-retail-voting-115612943.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798024217.565344,
-   "title": "AQSH musiqachilar kasaba uyushmasi Universal va Warnerga qarshi sud da’vosini kengaytirmoqda",
-   "text": "Kasaba uyushmasi Universal kompaniyasining Spotify va TYGER bilan tuzgan kelishuvlarini dalil qilib ko‘rsatib, generativ sun’iy intellekt bo‘yicha sud da’vosi doirasini kengaytirishga qaror qildi.",
-   "orig_title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
-   "link": "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/",
-   "source": "musicbusinessworldwide.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yoshni aniqlash texnologiyasining joriy etilishi voyaga yetmagan foydalanuvchilarning xavfsizligini oshirib, platformalarga nisbatan bildirilayotgan huquqiy da'volar va tanqidlarni kamaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/meta-expands-ai-age-checks-131111373.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798024217.565344,
-   "title": "Serbiyalik plastik jarroh sun’iy intellekt firibgarligi qurboni bo‘ldi",
-   "text": "Serbiyalik plastik jarroh Vasiliye Vuyovichning suratlari va tashqi ko‘rinishi sun’iy intellekt yordamida noqonuniy firibgarlik sxemalarida foydalanilgani ma’lum bo‘ldi.",
-   "orig_title": "Sun’iy intellekt serbiyalik shifokorni jiddiy muammolarga duchor qildi",
-   "link": "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html",
-   "source": "zamin.uz",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan soxta videolar va deepfake texnologiyalarining keng tarqalishi taniqli shaxslar hamda oddiy fuqarolarning obro'siga putur yetkazib, turli moliyaviy firibgarliklar va ijtimoiy nizolarni keltirib chiqarishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/82d800d9c0_image.webp",
-   "domains": [
-    "zamin.uz",
-    "sg.news.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html",
-    "https://sg.news.yahoo.com/serbias-students-pick-little-known-074233330.html",
-    "https://www.yahoo.com/news/articles/woman-speaks-being-scammed-ad-130040845.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798027319.7269087,
    "title": "O‘zbekistonda sun’iy intellekt chiplarini xarid qilish kechiktirildi",
@@ -2929,6 +2866,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798200067.7428534,
+   "title": "O‘zbekiston armiyasida sun’iy intellekt texnologiyalari qo‘llaniladi",
+   "text": "Prezident Shavkat Mirziyoyev harbiy kadrlar tayyorlash tizimini zamon talablariga moslashtirish va Qurolli Kuchlarning texnologik salohiyatini oshirish bo‘yicha vazifalarni belgilab berdi.",
+   "orig_title": "O‘zbekiston armiyasida sun’iy intellekt va raqamli texnologiyalar keng qo‘llaniladi",
+   "link": "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Harbiy kadrlar tayyorlash tizimiga zamonaviy raqamli yechimlar va sun'iy intellektning joriy etilishi qo'shinlarni boshqarish samaradorligini oshirishi hamda mamlakat mudofaa salohiyatini yanada kuchaytirishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/dead9da128_photo-2026-12-25-16-36-04.webp",
+   "domains": [
+    "zamin.uz",
+    "ca.news.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html",
+    "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
+    "https://finance.yahoo.com/quote/AIQ/performance/"
+   ],
+   "videos": []
   }
  ]
 }
