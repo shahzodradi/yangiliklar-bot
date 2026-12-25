@@ -432,25 +432,11 @@
   "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html": 1798207277.8180974,
   "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/": 1798207277.8180974,
   "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/": 1798211287.6047032,
-  "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html": 1798214527.74729
+  "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html": 1798214527.74729,
+  "https://www.msn.com/en-us/news/other/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator/ar-AA2kkvUx": 1798218552.979622
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797872569.7201917,
-   "title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797872569.7201917,
-   "title": "ИИ и перевод: эксперт из Южной Кореи провела лекции в Ташкенте",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797872569.7201917,
-   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-   "soha": "AI"
-  },
   {
    "t": 1797876092.5959704,
    "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
@@ -1170,6 +1156,11 @@
    "t": 1798214527.74729,
    "title": "В армии Узбекистана будут широко применяться искусственный интеллект и цифровые технологии",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798218552.979622,
+   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's image creator",
+   "soha": "AI rasm"
   }
  ],
  "mavzu": {
@@ -2747,6 +2738,28 @@
     "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html",
     "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
     "https://finance.yahoo.com/quote/AIQ/performance/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798218552.979622,
+   "title": "Microsoft Notepad va Paint AI funksiyalarini pullik qildi",
+   "text": "Windows Notepad va Paint ilovalaridagi yettita AI vositasi hamda rasm yaratuvchi funksiya endi Microsoft 365 obunasini talab qiladi.",
+   "orig_title": "Microsoft paywalls Notepad's seven AI tools and Paint's image creator",
+   "link": "https://www.msn.com/en-us/news/other/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator/ar-AA2kkvUx",
+   "source": "msn.com",
+   "soha": "AI rasm",
+   "baho": 7,
+   "experts": [],
+   "effect": "Standart Windows ilovalariga pullik AI funksiyalarining joriy etilishi Microsoft obuna daromadlarini oshirishi, biroq oddiy foydalanuvchilarning bepul muqobil dasturlarga o‘tishiga turtki bo‘lishi mumkin.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://www.theverge.com/news/672984/microsoft-notepad-paint-snipping-tool-generative-ai-windows-insiders"
    ],
    "videos": []
   }
