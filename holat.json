@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/": 1797318156.2483506,
   "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/": 1797321671.9406507,
   "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/": 1797321671.9406507,
   "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913": 1797321671.9406507,
@@ -443,16 +442,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797836741.7265518,
-   "title": "Sun'iy intellekt rasmingizga qarab qachon o'lishingizni aytadi",
-   "soha": "AI"
-  },
-  {
-   "t": 1797836741.7265518,
-   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-   "soha": "AI"
-  },
   {
    "t": 1797840069.4022305,
    "title": "From Disney To TikTok — Director Paul Becker Uses AI To Plan His First Vertical Drama",
@@ -1209,38 +1198,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798009603.521769,
-   "title": "AI film gala g'oliblari e'lon qilindi",
-   "text": "Tadbirda Triangle kompaniyasining What Is an Apple? asari yilning eng yaxshi AI filmi deb topildi, Flicker2045 guruhining Chronicles of the Anomalous ishi esa serial nominatsiyasida g'olib bo'ldi.",
-   "orig_title": "AI film gala looks beyond technology to storytelling",
-   "link": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
-   "source": "chinadaily.com.cn",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Wang Hongwei",
-     "lavozim": "Beijing Film Academy professori",
-     "fikr": "Texnologik to'siqlar kamayib borayotgan bir paytda, kinoijodkorlar o'z ijodiy qarorlari uchun katta mas'uliyatni o'z zimmalariga olishlari kerak.",
-     "url": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
-     "domain": "chinadaily.com.cn"
-    }
-   ],
-   "effect": "Kiberxavfsizlik kompaniyalari aksiyalari va ularning budjetlari sun'iy intellekt xavflari fonida sezilarli darajada o'sishi mumkin. Kiberxavfsizlikka talabning oshishi tarmoqdagi yetakchi kompaniyalar uchun moliyaviy barqarorlikni ta'minlash ehtimoli bor.",
-   "image": "https://img2.chinadaily.com.cn/images/202612/23/6b2b67dfe4b03ebf746639c5.jpeg",
-   "domains": [
-    "chinadaily.com.cn",
-    "finance.yahoo.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html",
-    "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-ai-winners-hacks-105203875.html",
-    "https://www.wired.com/review/amazon-bee-eclipse/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798012884.6711905,
    "title": "OpenAI agentlari virtual to‘y o‘tkazdi",
