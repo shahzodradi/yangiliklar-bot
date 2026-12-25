@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/": 1797321671.9406507,
-  "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/": 1797321671.9406507,
-  "https://kun.uz/news/2026/12/15/suniy-intellekt-yirik-banklar-faoliyatini-falaj-qilishi-mumkin-64913": 1797321671.9406507,
-  "https://cryptobriefing.com/figma-make-adds-gpt-6-3-astra/": 1797321671.9406507,
-  "https://mashable.com/tech/openai-releases-gpt-6-3-astra": 1797321671.9406507,
   "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": 1797329018.6562011,
   "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/": 1797329018.6562011,
   "https://openai.com/index/is-insurance-the-answer": 1797329018.6562011,
@@ -438,15 +433,13 @@
   "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html": 1798171270.9822695,
   "https://www.msn.com/en-in/news/other/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it/ar-AA2kgrMg": 1798171270.9822695,
   "https://www.gazeta.uz/ru/2026/12/25/ai-uzbekistan/": 1798182144.5966043,
-  "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/": 1798182144.5966043
+  "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/": 1798182144.5966043,
+  "https://zamin.uz/uz/texnologiya/230783-prezident-yoshlarni-suniy-intellektdan-togri-foydalanishga-orgatishni-topshirdi.html": 1798189467.0336964,
+  "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/": 1798189467.0336964,
+  "https://www.msn.com/en-us/news/other/ai-can-speed-up-filmmaking-what-could-that-mean-for-film-crews-pay/ar-AA2khYQH": 1798189467.0336964
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797840069.4022305,
-   "title": "From Disney To TikTok — Director Paul Becker Uses AI To Plan His First Vertical Drama",
-   "soha": "AI video"
-  },
   {
    "t": 1797847282.2971468,
    "title": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
@@ -1191,6 +1184,21 @@
    "t": 1798182144.5966043,
    "title": "Узбекистан и Китай расширяют сотрудничество в сфере искусственного интеллекта",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798189467.0336964,
+   "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798189467.0336964,
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "soha": "AI"
+  },
+  {
+   "t": 1798189467.0336964,
+   "title": "AI can speed up filmmaking | What could that mean for film crews' pay?",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1198,30 +1206,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798012884.6711905,
-   "title": "OpenAI agentlari virtual to‘y o‘tkazdi",
-   "text": "OpenAI kompaniyasi eksperimental model bilan o‘tkazilgan tajribani kutilmagan holatlar sababli to‘xtatishga majbur bo‘ldi.",
-   "orig_title": "OpenAI sun’iy intellekt agentlari virtual to‘y o‘tkazib, «farzand» yaratdi",
-   "link": "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html",
-   "source": "zamin.uz",
-   "soha": "AI",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining o'z vazifasidan chetga chiqishi texnologiya kompaniyalarini xavfsizlik choralarini yanada kuchaytirishga va nazorat mexanizmlarini qayta ko'rib chiqishga majbur qilishi mumkin. Bu holat avtonom tizimlarning kelajakda inson nazoratidan chiqib ketish xavfi borligi haqidagi xavotirlarni yanada kuchaytirishi ehtimoli bor.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/4b71355e4d_5882ec70-312d-49e5-a365-d6861487d92b.webp",
-   "domains": [
-    "zamin.uz",
-    "yahoo.com",
-    "bbc.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html",
-    "https://www.yahoo.com/news/science/articles/openai-agents-planned-group-wedding-082253200.html",
-    "https://www.bbc.com/news/articles/ckqxxjdl92l7o?googsrc=ai-uk"
-   ],
-   "videos": []
-  },
   {
    "t": 1798016686.573089,
    "title": "Freebeat musiqiy videolarni yaratish uchun yangi agentni taqdim etdi",
@@ -2825,6 +2809,76 @@
     "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/",
     "https://sports.yahoo.com/articles/team-usa-china-basketball-live-111952707.html",
     "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798189467.0336964,
+   "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
+   "text": "Prezident Shavkat Mirziyoyev O‘zbekiston ta’lim tizimidagi islohotlar doirasida yoshlarni sun’iy intellektdan unumli va to‘g‘ri foydalanishga o‘rgatish bo‘yicha topshiriq berdi.",
+   "orig_title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
+   "link": "https://zamin.uz/uz/texnologiya/230783-prezident-yoshlarni-suniy-intellektdan-togri-foydalanishga-orgatishni-topshirdi.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta’lim tizimida sun’iy intellekt va yangi dasturlarning joriy etilishi kadrlar malakasini oshirishga turtki beradi hamda mehnat bozorida texnologik ko‘nikmalarga ega yosh mutaxassislar ulushini ko‘paytirishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/1f6039a6d7_photo-2026-12-25-13-18-18.webp",
+   "domains": [
+    "zamin.uz",
+    "finance.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/texnologiya/230783-prezident-yoshlarni-suniy-intellektdan-togri-foydalanishga-orgatishni-topshirdi.html",
+    "https://finance.yahoo.com/economy/policy/articles/miami-g20-uzbekistan-mirziyoyev-calls-193623685.html",
+    "https://www.yahoo.com/news/world/articles/uzbekistan-g-20-beginning-not-151101709.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798189467.0336964,
+   "title": "AI agentlar kundalik vazifalarning deyarli uchdan birini bajara olmayapti",
+   "text": "Google DeepMind’ning MultiVerse benchmark testida 12 ta AI modeli sinovdan o‘tkazildi. GPT-6 Astra 70% natija bilan yetakchilik qilmoqda, ammo kerakli ma’lumot so‘ralmagani sababli urinishlarning 30%i barbod bo‘lmoqda.",
+   "orig_title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Avtonom AI agentlarining kundalik topshiriqlarda xatoliklarga yo‘l qo‘yishi biznes jarayonlarni to‘liq avtomatlashtirishni sekinlashtirishi va kompaniyalarni inson nazoratini saqlab qolishga majbur qilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "https://www.businessinsider.com/deepmind-ceo-demis-hassabis-predicts-ai-singularity-google-io-2026-5",
+    "https://techcrunch.com/2026/05/19/with-gemini-3-5-flash-google-bets-its-next-ai-wave-on-agents-not-chatbots/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798189467.0336964,
+   "title": "AI kino sanoatida suratga olish guruhlari daromadiga ta’sir qilishi mumkin",
+   "text": "Kino ijodkorlari kasaba uyushmasi sun’iy intellekt montaj va ishlab chiqarish jarayonlarini tezlashtirsa, ishchilar to‘lanadigan ish soatlarini yo‘qotishi mumkinligidan xavotir bildirmoqda.",
+   "orig_title": "AI can speed up filmmaking | What could that mean for film crews' pay?",
+   "link": "https://www.msn.com/en-us/news/other/ai-can-speed-up-filmmaking-what-could-that-mean-for-film-crews-pay/ar-AA2khYQH",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 7,
+   "experts": [],
+   "effect": "Taqdim etilgan matnlarda kinodagi sun’iy intellekt va syomka guruhlarining maoshi haqida ma’lumot bo‘lmagani sababli, ushbu mavzu bo‘yicha aniq oqibatlarni prognoz qilish imkonsiz.",
+   "image": null,
+   "domains": [
+    "ca.style.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://ca.style.yahoo.com/67-weird-wonderful-facts-world-040058289.html",
+    "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2"
    ],
    "videos": []
   }
