@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/": 1797314483.550588,
-  "https://openai.com/index/meet-skydive": 1797314483.550588,
-  "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/": 1797314483.550588,
   "https://cryptobriefing.com/google-lyria-4-gemini-decision-2-quotas/": 1797318156.2483506,
   "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/": 1797321671.9406507,
   "https://www.uzdaily.uz/ru/issledovanie-69-tekhnologicheskikh-kompanii-tsentralnoi-azii-ispolzuiut-ii/": 1797321671.9406507,
@@ -440,20 +437,12 @@
   "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": 1798167750.3784907,
   "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": 1798167750.3784907,
   "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html": 1798171270.9822695,
-  "https://www.msn.com/en-in/news/other/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it/ar-AA2kgrMg": 1798171270.9822695
+  "https://www.msn.com/en-in/news/other/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it/ar-AA2kgrMg": 1798171270.9822695,
+  "https://www.gazeta.uz/ru/2026/12/25/ai-uzbekistan/": 1798182144.5966043,
+  "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/": 1798182144.5966043
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797832879.5859795,
-   "title": "В Узбекистане начали управлять теплицами с помощью искусственного интеллекта",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797832879.5859795,
-   "title": "AI Tool \"Anime Studio\" Lets You Create Anime From Just a Single Idea",
-   "soha": "AI video"
-  },
   {
    "t": 1797836741.7265518,
    "title": "Sun'iy intellekt rasmingizga qarab qachon o'lishingizni aytadi",
@@ -1203,6 +1192,16 @@
    "t": 1798171270.9822695,
    "title": "Pakistani man makes 28-minute AI film, likely earns above Rs 50 lakh or as high as Rs 1.1 crore from it",
    "soha": "AI video"
+  },
+  {
+   "t": 1798182144.5966043,
+   "title": "Узбекистан перенёс освоение $90 млн на развитие ИИ на 2027 год из-за ситуации с поставками чипов",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798182144.5966043,
+   "title": "Узбекистан и Китай расширяют сотрудничество в сфере искусственного интеллекта",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1210,30 +1209,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798005694.5533164,
-   "title": "OpenAI xavfsizlik holatlari va ularni baholash yondashuvini yangiladi",
-   "text": "OpenAI jamoalari mashg‘ulotlarni qachon boshlash yoki to‘xtatib turishni hal qilish uchun xavfsizlik holatlaridan qanday foydalanishini tushuntirdi.",
-   "orig_title": "An update on OpenAI’s approach to safety cases",
-   "link": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning tadqiqot tezligi pasayishi va xavfsizlik protokollari qat'iylashishi mumkin. Sun'iy intellekt xavfsizligini ta'minlashga qaratilgan bunday talablar kelgusida huquqiy va sud jarayonlariga sabab bo'lishi ehtimoli bor.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
-   "domains": [
-    "openai.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://openai.com/index/openai-safety-cases-update",
-    "https://www.yahoo.com/news/us/articles/openai-researchers-caused-hugging-face-194310195.html",
-    "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798009603.521769,
    "title": "AI film gala g'oliblari e'lon qilindi",
@@ -2825,6 +2800,74 @@
    "urls": [
     "https://www.yahoo.com/entertainment/banned-pakistani-film-javed-iqbal-150728963.html",
     "https://www.yahoo.com/entertainment/movies/articles/youtuber-ai-filmmaker-gossip-goblin-160000027.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798182144.5966043,
+   "title": "O‘zbekiston sun’iy intellekt chip xaridlarini 2027 yilga ko‘chirdi",
+   "text": "Sun’iy intellektni rivojlantirish uchun ajratilgan 150 million dollardan joriy yilda 60 million dollari o‘zlashtirildi. Qolgan 90 million dollarni o‘zlashtirish chip ta’minotidagi vaziyat sababli 2027 yilga ko‘chirildi.",
+   "orig_title": "Узбекистан перенёс освоение $90 млн на развитие ИИ на 2027 год из-за ситуации с поставками чипов",
+   "link": "https://www.gazeta.uz/ru/2026/12/25/ai-uzbekistan/",
+   "source": "gazeta.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Nadège Ngomsi",
+     "lavozim": "Implan iqtisodchisi",
+     "fikr": "Iqtisodiyot tarkibiy o‘zgarishlarni boshdan kechirmoqda va biz hali to‘liq ta’sirini bilmaymiz. Iqtisodiyot kichiklashadi, chunki soliq bazasi kichiklashdi.",
+     "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+     "domain": "cnbc.com"
+    },
+    {
+     "kim": "Grace Zwemmer",
+     "lavozim": "Oxford Economics iqtisodchisi",
+     "fikr": "Uyda yashashga majbur bo‘lish va xarajatlarni qisqartirish ta’sirli narsa hisoblanadi. Bu umumiy iste’mol ma’lumotlariga ta’sir qilmasligi mumkin, lekin shaxslar uchun bu muhim masala bo‘lishi mumkin.",
+     "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Sun’iy intellektning ta’siri tufayli ish o‘rinlarining qisqarishi AQSh iqtisodiyotiga milliardlab dollar zarar yetkazishi hamda yosh mutaxassislarning daromadlari va iste’mol qobiliyatini pasaytirishi mumkin.",
+   "image": "https://www.gazeta.uz/media/img/2026/12/q34uf2ut9rkm1QVIJSH17981783801775_214000_og.webp?r=1798178933",
+   "domains": [
+    "gazeta.uz",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.gazeta.uz/ru/2026/12/25/ai-uzbekistan/",
+    "https://finance.yahoo.com/markets/stocks/articles/oatly-concludes-strategic-review-agreement-110000667.html",
+    "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=JYd_dQsMJYk",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1798182144.5966043,
+   "title": "O‘zbekiston AI tashkiloti ta’sischilari qatoriga kirdi",
+   "text": "Xitoy elchisi Yu Jun ma’lum qilishicha, O‘zbekiston sun’iy intellekt sohasidagi Butunjahon hamkorlik tashkilotining davlat-ta’sischilari qatoriga qo‘shildi.",
+   "orig_title": "Узбекистан и Китай расширяют сотрудничество в сфере искусственного интеллекта",
+   "link": "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "O‘zbekiston va Xitoy o‘rtasidagi hamkorlikning kengayishi raqamli iqtisodiyot, sun’iy intellekt va kosmik texnologiyalar sohasidagi loyihalarni rivojlantirishga xizmat qilishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/b4/2e/b42efb80-094f-4af2-83c7-61f16603ec9a/chinaembassy24123_20261225031533.webp",
+   "domains": [
+    "uzdaily.uz",
+    "sports.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekistan-i-kitai-rasshiriaiut-sotrudnichestvo-v-sfere-iskusstvennogo-intellekta/",
+    "https://sports.yahoo.com/articles/team-usa-china-basketball-live-111952707.html",
+    "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
    ],
    "videos": []
   }
