@@ -438,26 +438,6 @@
  "fails": 0,
  "sent": [
   {
-   "t": 1797854481.1819322,
-   "title": "1 Billion Followers Summit unveils shortlist for $1 million AI Film Award",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797854481.1819322,
-   "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797854481.1819322,
-   "title": "Inside Meta’s Muse Video 2: How Joint Audio-Visual Synthesis and 20-Asset Multimodal Conditioning Redefine AI Video Generation",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797854481.1819322,
-   "title": "Kuaishou | Kling Model Tops Higgsfield Arena Animation Blind Test Ranking, Stock Surges Over 10%, Should Investors Join In?",
-   "soha": "AI video"
-  },
-  {
    "t": 1797858531.5187826,
    "title": "ByteDance wants you to rent movie stars by the second for your AI-generated films",
    "soha": "AI video"
@@ -1203,90 +1183,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798027319.7269087,
-   "title": "O‘zbekistonda sun’iy intellekt chiplarini xarid qilish kechiktirildi",
-   "text": "O‘zbekiston Raqamli texnologiyalar vazirligi eskirgan qurilmalardan qochish maqsadida sun’iy intellekt jihozlarini xarid qilish keyinga surilganini, 2027-yilga 90 million dollar rejalashtirilganini ma’lum qildi.",
-   "orig_title": "Uzbekistan explains delay in AI chip purchases",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kompaniya texnologiyalarini yetkazib berish va eksport nazorati bo'yicha qat'iy talablar kuchayishi, shuningdek, sohadagi tergovlar kelgusida xalqaro savdo va hamkorlikka putur yetkazishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/12/ad/12adf12a-1b81-46ee-9d4d-cfe12b2ea90a/senat22127_20261222091011.webp",
-   "domains": [
-    "uzdaily.uz",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/",
-    "https://finance.yahoo.com/economy/policy/articles/kazakhstan-advances-strategic-economic-partnerships-204300364.html",
-    "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798027319.7269087,
-   "title": "Anthropic sun’iy intellekt agentlari audit tekshiruvidan o‘tdi",
-   "text": "Mustaqil auditorlar Anthropic kompaniyasining ichki sun’iy intellekt tizimlarini 10 haftadan ortiq o‘rganib chiqdi va jiddiy xavfsizlik xavflarini topmadi.",
-   "orig_title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "link": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining mustaqil ravishda murakkab vazifalarni bajarishi va ularni nazorat qilish qiyinlashishi kelgusida xavfsizlikka oid xavotirlarni oshirishi va butun sanoat bo'ylab tartibga solish qoidalarining o'zgarishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "ca.news.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-    "https://ca.news.yahoo.com/dario-amodei-time-2026-person-123802465.html",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
-   ],
-   "videos": [
-    [
-     "https://x.com/JoshAEngels/status/2135504342455033877",
-     "X"
-    ],
-    [
-     "https://x.com/NeelNanda5/status/2135564247140581714",
-     "X"
-    ],
-    [
-     "https://x.com/METR_Evals/status/2135502907328106768",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798031161.643913,
-   "title": "Shanxay mikrobizneslar uchun oylik sun'iy intellekt token subsidiyalarini joriy qildi",
-   "text": "Shanxay shahri markaziy bulut platformasi orqali mikrobizneslarga oyiga 5000 yuangacha sun'iy intellekt tokenlarini subsidiyalay boshladi va hukumat idoralari uchun agentlar kutubxonasini qurmoqda.",
-   "orig_title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-   "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kichik bizneslar va startaplar uchun sun'iy intellekt xarajatlarining kamayishi ularning bozorga kirishini tezlashtirishi hamda hududda raqobat muhitini kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-    "https://finance.yahoo.com/markets/crypto/articles/17-1-day-bittensor-tao-182000951.html",
-    "https://finance.yahoo.com/technology/ai/articles/ramp-launches-ai-token-spend-130000381.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798034480.6997497,
    "title": "Hollywood faxriysi Jeff Rector va AI Media Festival",
