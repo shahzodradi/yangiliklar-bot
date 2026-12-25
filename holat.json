@@ -433,7 +433,9 @@
   "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/": 1798207277.8180974,
   "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/": 1798211287.6047032,
   "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html": 1798214527.74729,
-  "https://www.msn.com/en-us/news/other/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator/ar-AA2kkvUx": 1798218552.979622
+  "https://www.msn.com/en-us/news/other/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator/ar-AA2kkvUx": 1798218552.979622,
+  "https://www.msn.com/en-us/entertainment/movies/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k35Qy": 1798221669.4613087,
+  "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": 1798221669.4613087
  },
  "fails": 0,
  "sent": [
@@ -1161,6 +1163,16 @@
    "t": 1798218552.979622,
    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's image creator",
    "soha": "AI rasm"
+  },
+  {
+   "t": 1798221669.4613087,
+   "title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798221669.4613087,
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -2760,6 +2772,52 @@
    "urls": [
     "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
     "https://www.theverge.com/news/672984/microsoft-notepad-paint-snipping-tool-generative-ai-windows-insiders"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798221669.4613087,
+   "title": "HBO Max uchta sun’iy intellekt yordamida yaratilgan filmni sotib oldi",
+   "text": "HBO Max platformasi to‘liq sun’iy intellekt yordamida yaratilgan vizual tasvirlar, musiqa va ovozga ega bo‘lgan ikkita filmni o‘z ichiga olgan uchta AI kartinani sotib oldi.",
+   "orig_title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
+   "link": "https://www.msn.com/en-us/entertainment/movies/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k35Qy",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Striming xizmatlari o'rtasida raqobat kuchayishi va obuna narxlarining o'zgarishi mumkin. Kelgusi yilda foydalanuvchilar uchun turli tariflar va yangi kontentlar taqdim etilishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "theguardian.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/thefilter-us/2026/nov/26/best-streaming-black-friday-deals",
+    "https://www.yahoo.com/entertainment/tv/articles/hbo-max-fall-2026-schedule-140342497.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798221669.4613087,
+   "title": "OpenAI ChatGPT qidiruv natijalarini qanday shaxsiylashishini tushuntirdi",
+   "text": "ChatGPT xotira o‘chirilgan bo‘lsa ham joylashuv, oldingi xabarlar va qidiruv tizimlari asosida natijalarni shaxsiylashtirishi mumkinligi ma’lum qilindi.",
+   "orig_title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt qidiruv tizimlarida shaxsiylashtirish va ma'lumotlardan foydalanish qoidalari o'zgarishi mumkin. Kompaniyalar uchun reklama va marketing imkoniyatlari kengayishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern-1200x675.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+    "https://www.businessinsider.com/sam-altman-openai-third-phase-plan-2026-6",
+    "https://www.wired.com/story/openai-enables-cookies-by-default-for-free-chatgpt-users/"
    ],
    "videos": []
   }
