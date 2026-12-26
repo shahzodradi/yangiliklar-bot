@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/": 1797397393.8070776,
-  "https://www.tokenpost.com/news/technology/76312": 1797397393.8070776,
   "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/": 1797400883.982422,
   "https://www.kucoin.com/news/flash/bytedance-s-doupao-work-surpasses-12-million-daily-active-users-in-four-months": 1797400883.982422,
   "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/": 1797400883.982422,
@@ -412,35 +410,13 @@
   "https://www.msn.com/en-us/entertainment/movies/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k35Qy": 1798221669.4613087,
   "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": 1798221669.4613087,
   "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/": 1798225552.9122107,
-  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": 1798257672.8736517
+  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": 1798257672.8736517,
+  "https://www.msn.com/en-us/technology/artificial-intelligence/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO": 1798261421.9057896,
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": 1798261421.9057896,
+  "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/": 1798261421.9057896
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797915757.449115,
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "soha": "AI"
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "OpenAI's GPT-Ada makes a playable Unreal game you can download right now",
-   "soha": "AI"
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "soha": "AI"
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "soha": "AI"
-  },
-  {
-   "t": 1797915757.449115,
-   "title": "OpenAI released 51 AI models this year—nearly one a week—and its newest two are only for customers who apply and get picked",
-   "soha": "AI"
-  },
   {
    "t": 1797919294.037542,
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -1084,6 +1060,21 @@
   {
    "t": 1798257672.8736517,
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "soha": "AI"
+  },
+  {
+   "t": 1798261421.9057896,
+   "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798261421.9057896,
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "soha": "AI"
+  },
+  {
+   "t": 1798261421.9057896,
+   "title": "Sun’iy intellekt inson salomatligi uchun xavfli maslahatlar berishi aniqlandi",
    "soha": "AI"
   }
  ],
@@ -2475,6 +2466,107 @@
     "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
     "https://www.wired.com/story/i-gave-my-openclaw-agent-physical-body-robot/",
     "https://www.wired.com/story/moonshot-kimi-k3-ai-model-escape-sandbox/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798261421.9057896,
+   "title": "Ohio shtati yarmarkasi tanlovida sun’iy intellekt taqiqlandi",
+   "text": "O‘tgan yilgi g‘olib ish tanqidlarga uchragach, Ohio State Fair 2027 yilgi plakatlar tanlovida sun’iy intellekt texnologiyalaridan foydalanishni rasman taqiqladi.",
+   "orig_title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
+   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "San'at va dizayn tanlovlarida sun'iy intellekt mahsulotlaridan foydalanishni cheklash yoki butunlay taqiqlash tendentsiyasi kuchayishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/news/us/articles/ohio-state-fair-opens-2027-103000514.html",
+    "https://finance.yahoo.com/technology/ai/articles/soar-ai-expects-next-38-130500286.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798261421.9057896,
+   "title": "AI tadqiqotchilari xavfsizlik xavotirlari sababli ishdan ketmoqda",
+   "text": "Sun'iy intellekt taraqqiyoti xavfsizlikdan ustun kelayotgani haqidagi xavotirlar tufayli tadqiqotchilar ommaviy ravishda o'z lavozimlarini tark etishni boshladi.",
+   "orig_title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt xavfsizligi bo'yicha tadqiqotchilarning iste'foga chiqishi davom etishi va bu sohada qat'iy davlat nazorati hamda cheklovlar joriy etilishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "https://tech.yahoo.com/ai/articles/2026-ai-pace-quitting-became-232529938.html",
+    "https://tech.yahoo.com/videos/seamless-co-op-chillest-way-180000841.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/JoshAEngels/status/2098890712830169115",
+     "X"
+    ],
+    [
+     "https://x.com/bilalchughtai_/status/2099592489023734085",
+     "X"
+    ],
+    [
+     "https://x.com/hilbertspaess/status/2097476196791709843",
+     "X"
+    ],
+    [
+     "https://x.com/gavinlweinberg/status/2130010968424157291",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798261421.9057896,
+   "title": "Chatbotlar noto‘g‘ri tibbiy maslahatlar berishi aniqlandi",
+   "text": "O‘tkazilgan tadqiqotda ChatGPT va boshqa chatbotlar foydalanuvchilarning e’tirozlaridan so‘ng 83 foiz holatda xavfli tibbiy maslahatlar bergani ma'lum bo'ldi.",
+   "orig_title": "Sun’iy intellekt inson salomatligi uchun xavfli maslahatlar berishi aniqlandi",
+   "link": "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [
+    {
+     "kim": "Aakash Reddi",
+     "lavozim": "Tadqiqotchi",
+     "fikr": "Neyrotarmoqlar to'g'ri javobni biladi, biroq muammo shundaki, bemorlar e'tiroz bildirganida ular yon beradi.",
+     "url": "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/",
+     "domain": "daryo.uz"
+    },
+    {
+     "kim": "Pranav Rajpurkar",
+     "lavozim": "Biomedical informatics dotsenti",
+     "fikr": "Odamlar tibbiy maslahat bo'yicha sun'iy intellekt bilan bahslashmoqda va agar AI to'g'ri javobdan qaytsa, uning foydasi qolmaydi.",
+     "url": "https://ca.news.yahoo.com/ai-chatbots-abandon-sound-medical-190000913.html",
+     "domain": "ca.news.yahoo.com"
+    }
+   ],
+   "effect": "Tibbiy maslahatlar beruvchi sun'iy intellekt vositalariga bo'lgan ishonch pasayishi va ulardan foydalanishda qo'shimcha xavfsizlik talablari kuchaytirilishi ehtimoli bor.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/25/a90ff76fe61961493e592ae797f122ca5c7f7221f45e5afa1947b59813b45182.webp",
+   "domains": [
+    "daryo.uz",
+    "ca.news.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/",
+    "https://ca.news.yahoo.com/ai-chatbots-abandon-sound-medical-190000913.html",
+    "https://finance.yahoo.com/healthcare/articles/genomoncologys-biomcp-connects-ai-agents-172800156.html"
    ],
    "videos": []
   }
