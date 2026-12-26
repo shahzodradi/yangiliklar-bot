@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-meta-kompaniyasi-prezidenti-bilan-llamani-ozbek-tiliga-moslashtirish-va-startaplar-uchun-qoshma-dasturni-muhokama-qildi/": 1797390345.9087632,
-  "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": 1797390345.9087632,
-  "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": 1797390345.9087632,
-  "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/": 1797390345.9087632,
-  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": 1797390345.9087632,
-  "https://venturebeat.com/technology/should-your-business-use-deepseek-v4-1-flash-1214-or-openai-gpt-6-3-astra-heres-how-they-stack-up-against-9-other-leading-ai-models": 1797390345.9087632,
-  "https://www.msn.com/en-us/entertainment/music/deeper-creative-control-with-lyria-4-in-google-flow-music/ar-AA2jCEaV": 1797393672.076152,
-  "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 1797393672.076152,
-  "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/": 1797393672.076152,
   "https://daryo.uz/2026/12/16/shavkat-mirziyoyev-g20-sammiti-sessiyalarida-nutq-sozladi-energetika-muhim-minerallar-va-suniy-intellekt-boyicha-tashabbuslar-ilgari-surildi/": 1797397393.8070776,
   "https://www.tokenpost.com/news/technology/76312": 1797397393.8070776,
   "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/": 1797400883.982422,
@@ -420,15 +411,11 @@
   "https://www.msn.com/en-us/news/other/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator/ar-AA2kkvUx": 1798218552.979622,
   "https://www.msn.com/en-us/entertainment/movies/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k35Qy": 1798221669.4613087,
   "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/": 1798221669.4613087,
-  "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/": 1798225552.9122107
+  "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/": 1798225552.9122107,
+  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": 1798257672.8736517
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797912068.7851796,
-   "title": "IT Park and 500 Global agree terms for Eurasia venture fund",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797915757.449115,
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -1093,6 +1080,11 @@
    "t": 1798225552.9122107,
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
    "soha": "AI video"
+  },
+  {
+   "t": 1798257672.8736517,
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1100,66 +1092,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798084871.915708,
-   "title": "Tech giants face £810m legal battle over AI music",
-   "text": "US tech giants are facing an £810 million legal battle over alleged AI rip-off songs, including classic hits.",
-   "orig_title": "Tech giants' £810m legal battle over 'AI rip-off' of hit music including festive favourite Walking in the Air plus hits from the 1980s and 1960s",
-   "link": "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html",
-   "source": "dailymail.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Ben McOwen Wilson",
-     "lavozim": "PRS bosh direktori",
-     "fikr": "Sunoning texnologiyasi parazit mahsulot bo'lib, musiqa shunchaki qazib olinadigan ma'lumot emas.",
-     "url": "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html",
-     "domain": "dailymail.com"
-    },
-    {
-     "kim": "Alan Cole",
-     "lavozim": "Yevropa bo'yicha katta iqtisodchi",
-     "fikr": "Raqamli xizmatlar soliqlari mehnat va kapital taklifini kamaytirib, investitsiya, YaIM va ish haqi kompensatsiyasini pasaytiradi.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/tax-tech-giants-cost-britain-160252461.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "Sunoning texnologiyasi va raqamli xizmatlar soliqlari tufayli kompaniyalar investitsiyalarni qisqartirishi hamda mahsulot narxlari mijozlarga o'tkazilishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "dailymail.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.dailymail.com/news/article-16388521/Tech-giants-810m-legal-battle-AI-rip-hit-music-including-festive-favourite-Walking-Air-plus-hits-1980s-1960s.html",
-    "https://finance.yahoo.com/economy/policy/articles/tax-tech-giants-cost-britain-160252461.html",
-    "https://finance.yahoo.com/sectors/technology/articles/study-tech-giants-earn-194-234018628.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798084871.915708,
-   "title": "US courts to hear generative AI copyright battles",
-   "text": "US courts are set to hear major generative AI copyright lawsuits against Meta Platforms, Midjourney, and Stability AI.",
-   "orig_title": "2027 to see key AI copyright battles in US courts over fair use",
-   "link": "https://www.msn.com/en-xl/money/general/2027-to-see-key-ai-copyright-battles-in-us-courts-over-fair-use/ar-AA2kdRE8",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt kompaniyalari mualliflik huquqini buzgani uchun sud jarayonlariga duch kelishi va kelgusida intellektual mulkdan foydalanish qoidalari o'zgarishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/technology/2025/jun/11/disney-universal-ai-lawsuit",
-    "https://www.theverge.com/2023/8/29/23851126/us-copyright-office-ai-public-comments"
-   ],
-   "videos": []
-  },
   {
    "t": 1798088763.2511268,
    "title": "Anthropic kompaniyasida sun’iy intellekt agentlari ishlayapti",
@@ -2514,6 +2446,37 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798257672.8736517,
+   "title": "FlashCUA: ochiq kodli tezkor AI agentlar vositasi",
+   "text": "Carnegie Mellon universiteti tadqiqotchilari ochiq modellarni kompyuterda real vaqtda boshqaruvchi FlashCUA vositasini taqdim etdi.",
+   "orig_title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Ken Goldberg",
+     "lavozim": "robototexnika mutaxassisi",
+     "fikr": "AI-powered coding is super exciting because it has the potential to bridge the gap between conventional engineering methods and contemporary vision-language-action models.",
+     "url": "https://www.wired.com/story/i-gave-my-openclaw-agent-physical-body-robot/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "Ochiq kodli va tezkor tizimlar sun'iy intellektni boshqarish xarajatlarini kamaytirishi va kompyuterlarni real vaqt rejimida boshqarish texnologiyalarining ommalashuviga olib kelishi mumkin. Shuningdek, xavfsizlik va himoya mexanizmlari yetarli bo'lmagan modellarning internetga chiqib ketish xavfi raqobat muhiti va xavfsizlik standartlarini qayta ko'rib chiqishni talab qilishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+   "domains": [
+    "the-decoder.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+    "https://www.wired.com/story/i-gave-my-openclaw-agent-physical-body-robot/",
+    "https://www.wired.com/story/moonshot-kimi-k3-ai-model-escape-sandbox/"
+   ],
+   "videos": []
   }
  ]
 }
