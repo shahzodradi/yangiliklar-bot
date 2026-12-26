@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/": 1797411786.7277317,
-  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": 1797411786.7277317,
-  "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797411786.7277317,
-  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": 1797411786.7277317,
-  "https://openai.com/index/dynamic-weird-machine-programming": 1797411786.7277317,
-  "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform": 1797411786.7277317,
   "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/": 1797415281.057956,
   "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/": 1797415281.057956,
   "https://www.msn.com/en-in/technology/artificial-intelligence/hundreds-of-paper-scraps-four-documents-20-minutes-openai-s-gpt-6-3-astra-pulls-off-a-shocker/ar-AA2jFEGz": 1797419246.6057577,
@@ -396,20 +390,11 @@
   "https://www.msn.com/en-us/technology/artificial-intelligence/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO": 1798261421.9057896,
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": 1798261421.9057896,
   "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/": 1798261421.9057896,
-  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": 1798272121.9411895
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": 1798272121.9411895,
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": 1798276153.973331
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797930405.0134566,
-   "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-   "soha": "AI"
-  },
-  {
-   "t": 1797930405.0134566,
-   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-   "soha": "AI"
-  },
   {
    "t": 1797933714.170868,
    "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
@@ -1043,6 +1028,11 @@
   {
    "t": 1798272121.9411895,
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "soha": "AI"
+  },
+  {
+   "t": 1798276153.973331,
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
    "soha": "AI"
   }
  ],
@@ -2335,6 +2325,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798276153.973331,
+   "title": "Tadqiqotchilar AI agentlarni dastur kodisiz klonlashda sinovdan o‘tkazdi",
+   "text": "ProgramBench Pro 11 ta AI modeliga manba kodisiz 37 ta ochiq dasturni qayta yaratishni topshirdi. Claude Sonnet 5.5 foydalanish holatlarining 69 foizini bajardi.",
+   "orig_title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Dasturiy ta'minot kodini manba kodisiz yaratish va klonlash imkoniyatlari kengayishi, sun'iy intellekt modellarining raqobati kuchayishi va dasturchilar ish jarayonida avtomatlashtirish vositalaridan yanada faol foydalanishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+   "domains": [
+    "the-decoder.com",
+    "sports.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "https://sports.yahoo.com/articles/10-players-put-impressive-bench-002055125.html",
+    "https://www.cnbc.com/2026/07/16/alphabet-stock-gemini-3-5-pro-ai.html"
+   ],
+   "videos": []
   }
  ]
 }
