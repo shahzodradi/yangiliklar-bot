@@ -1,18 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/uzbekistan-podnialsia-na-52-e-mesto-v-reitinge-gotovnosti-k-ii/": 1797404629.5741596,
-  "https://www.digitaltrends.com/movies/hbo-max-lands-three-ai-films-and-its-a-brazen-test-of-how-much-slop-us-viewers-can-stomach/": 1797404629.5741596,
-  "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 1797404629.5741596,
-  "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/": 1797404629.5741596,
-  "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots": 1797404629.5741596,
-  "https://daryo.uz/2026/12/16/rossiya-xorijliklarni-urushga-yollashda-suniy-intellektdan-foydalandi/": 1797404629.5741596,
-  "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": 1797404629.5741596,
-  "https://www.msn.com/en-in/news/other/canva-dream-lab-gets-ai-makeover-create-videos-images-and-music-in-one-place/ar-AA2jEwkZ": 1797408082.8224096,
-  "https://www.msn.com/en-us/news/other/musician-is-suing-the-riaa-a2im-suno-youtube-and-others/ar-AA2jDUL1": 1797408082.8224096,
-  "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": 1797408082.8224096,
-  "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/": 1797408082.8224096,
-  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": 1797408082.8224096,
-  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": 1797408082.8224096,
   "https://astanatimes.com/2026/12/ai-assisted-film-on-semipalatinsk-opens-busan-ai-film-festival/": 1797411786.7277317,
   "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": 1797411786.7277317,
   "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": 1797411786.7277317,
@@ -408,15 +395,11 @@
   "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": 1798257672.8736517,
   "https://www.msn.com/en-us/technology/artificial-intelligence/ohio-state-fair-opens-2027-poster-contest-with-ai-ban-after-last-winner-drew-backlash/ar-AA2k2poO": 1798261421.9057896,
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": 1798261421.9057896,
-  "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/": 1798261421.9057896
+  "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/": 1798261421.9057896,
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": 1798272121.9411895
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797926505.339187,
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "soha": "AI"
-  },
   {
    "t": 1797930405.0134566,
    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
@@ -1056,6 +1039,11 @@
    "t": 1798261421.9057896,
    "title": "Sun’iy intellekt inson salomatligi uchun xavfli maslahatlar berishi aniqlandi",
    "soha": "AI"
+  },
+  {
+   "t": 1798272121.9411895,
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1063,113 +1051,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798099274.197464,
-   "title": "Sundance 2027 festivalida sun’iy intellektga bag‘ishlangan New Frontier bo‘limi taqdim etildi",
-   "text": "Sundance 2027 festivalining dasturidan 107 ta film o‘rin olgan bo‘lib, ular orasida sun’iy intellekt mavzusiga bag‘ishlangan maxsus New Frontier ishlari ham namoyish etilmoqda.",
-   "orig_title": "Sundance 2027 Lineup – 107 Features, Sloan Prize for Antarctica-Shot “Shiver” and AI-Themed New Frontier in Boulder",
-   "link": "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
-   "source": "cined.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Festivalning Boulder shahriga ko'chishi va sun'iy intellektga oid yangi dasturlar hududdagi ijodiy muhit hamda tajribaviy kinoteatrlar faoliyatiga ta'sir ko'rsatishi mumkin.",
-   "image": "https://www.cined.com/content/uploads/2026/12/shiver-netflix-sundance-2027-sloan-prize-featured.jpg",
-   "domains": [
-    "cined.com",
-    "uk.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
-    "https://uk.news.yahoo.com/sundance-institute-announces-2027-frontier-214407687.html"
-   ],
-   "videos": [
-    [
-     "https://vimeo.com/606500512",
-     "Vimeo"
-    ]
-   ]
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "O‘zbekistonlik dasturchilar tomonidan yaratilgan YaYo ilovasi taom kaloriyasini aniqlaydi",
-   "text": "O‘zbekistonda yaratilgan YaYo ilovasi sun’iy intellekt yordamida rasm bo‘yicha osh, somsa yoki lag‘mon tarkibiy qismlarini aniqlab, kaloriyani hisoblaydi.",
-   "orig_title": "Uzbek AI app YaYo counts calories in plov from a photo",
-   "link": "https://www.uzdaily.uz/en/uzbek-ai-app-yayo-counts-calories-in-plov-from-a-photo/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Mazkur ilova foydalanuvchilarning kundalik ovqatlanishini nazorat qilishini osonlashtirib, mahalliy bozor va sog'lom turmush tarzi xizmatlari o'rtasidagi raqobatni kuchaytirishi mumkin.",
-   "image": "https://www.uzdaily.uz/media/filer_public/ce/c6/cec6dcdb-dd04-4521-be66-7244a0bd7f59/yayouzdaily_20261223061803.webp",
-   "domains": [
-    "uzdaily.uz"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbek-ai-app-yayo-counts-calories-in-plov-from-a-photo/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "Meta Platforms kompaniyasining Muse video modeli reytingda birinchi o‘rinni egalladi",
-   "text": "Meta Platforms kompaniyasining eng yangi Muse video modeli ishga tushirilgandan so‘ng matndan video yaratish reytingida birinchi o‘rinni egalladi.",
-   "orig_title": "S&P 500 Stock in Focus: Meta Platforms (NASDAQ:META) Sees Its Muse Video Model Top Arena's Leaderboard",
-   "link": "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard",
-   "source": "kalkinemedia.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Metaning yangi video modeli reytingda yetakchilikni qo'lga kiritishi sun'iy intellekt bozoridagi raqobatni yanada keskinlashtirib, kompaniyaning reklama va ilovalar biznesiga ijobiy ta'sir ko'rsatishi ehtimoli bor.",
-   "image": "https://kalkinemedia.com/storage/uploads/large/shutterstock_2310006961_12_24_2026_05_25_46_097792.jpg",
-   "domains": [
-    "kalkinemedia.com",
-    "sg.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://kalkinemedia.com/us/stocks/bluechip/sp-500-stock-in-focus-meta-platforms-nasdaqmeta-sees-its-muse-video-model-top-arenas-leaderboard",
-    "https://sg.finance.yahoo.com/news/meta-ai-video-tool-sends-173300893.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "OpenAI GPT-Ada yordamida rassomlar 3D animatsiya yaratishi mumkin",
-   "text": "OpenAI kompaniyasining GPT-Ada modeli tahrirlanadigan 3D dunyolar va animatsiyalarni yaratish hamda fizika jarayonlarini simulyatsiya qilish imkonini beradi.",
-   "orig_title": "Beyond Sora: Open Ai’s GPT-Ada Lets Artists Build and Edit 3D Animation",
-   "link": "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/",
-   "source": "techgenyz.com",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "GPT-Ada modeli muhandislik jarayonlarini avtomatlashtirish orqali korporativ mijozlarga apparat ta'minoti xarajatlarini sezilarli darajada qisqartirish imkonini berishi mumkin.",
-   "image": "https://techgenyz.com/wp-content/uploads/2026/12/image-OPENAI-1.webp",
-   "domains": [
-    "techgenyz.com",
-    "venturebeat.com"
-   ],
-   "urls": [
-    "https://techgenyz.com/artificial-intelligence/openai-gpt-ada-editable-3d/",
-    "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "Midjourney yuqori daromad keltirib, sodiq foydalanuvchilar bazasini saqlab qolmoqda",
-   "text": "Tahlilchilarning ta’kidlashicha, Midjourney katta miqdorda daromad keltirib, o‘zining sodiq muxlislar bazasini saqlab qolgan va kelgusida ham foyda olishda davom etadi.",
-   "orig_title": "Dylan Patel: Midjourney has cash flowed ungodly dollars, retains loyal devoted fan base",
-   "link": "https://tradersunion.com/news/market-voices/show/4839427-midjourney-cash-flow-outlook/",
-   "source": "tradersunion.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Kompaniyaning moliyaviy barqarorligi va sodiq muxlislar bazasining saqlanib qolishi generative sun'iy intellekt bozorida uning mavqeini yanada mustahkamlashi mumkin.",
-   "image": "https://files.tradersunion.com/images/twitter-news/dylan522p/dylan522p_01.webp",
-   "domains": [],
-   "urls": [],
-   "videos": []
-  },
   {
    "t": 1798103369.9445753,
    "title": "MDHda sun’iy intellektdan foydalanuvchi xakerlik guruhlari soni 11 taga yetdi",
@@ -2426,6 +2307,34 @@
     "https://finance.yahoo.com/healthcare/articles/genomoncologys-biomcp-connects-ai-agents-172800156.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798272121.9411895,
+   "title": "Alibaba's Qwen model reasoning core isolated",
+   "text": "Project Cale has isolated a reasoning core with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it.",
+   "orig_title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining hajmini keskin qisqartirish ularni oddiy noutbuk va smartfonlarda mahalliy darajada ishlatish imkonini berishi mumkin. Bu esa foydalanuvchilarga kuchli neyrotarmoqlardan internetga bog'lanmagan holda foydalanish sharoitini yaratishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen3-8-flash-beats-120700138.html",
+    "https://finance.yahoo.com/quote/BABA/key-statistics/"
+   ],
+   "videos": [
+    [
+     "https://x.com/shonuudle/status/2135200646123209096",
+     "X"
+    ]
+   ]
   }
  ]
 }
