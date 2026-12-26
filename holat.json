@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html": 1797440758.1477764,
-  "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": 1797440758.1477764,
-  "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH": 1797440758.1477764,
   "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/": 1797444083.5139325,
   "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellektga-tayyorlik-reytingida-52-%C3%B6ringa-k%C3%B6tarildi/": 1797447870.3490286,
   "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": 1797447870.3490286,
@@ -1012,28 +1009,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798131958.5624669,
-   "title": "Janubiy Koreya sun’iy intellekt yordamida yaratilgan K-pop musiqasi uchun mualliflik huquqi to‘lovlarini joriy etadi",
-   "text": "Janubiy Koreyada 2027-yil yanvar oyidan boshlab sun’iy intellekt yordamida yaratilgan K-pop qo‘shiqlar uchun mualliflik huquqi to‘lovlari to‘lana boshlaydi.",
-   "orig_title": "South Korea to pay royalties for AI-assisted K-pop music from January 2027",
-   "link": "https://www.msn.com/en-in/news/other/south-korea-to-pay-royalties-for-ai-assisted-k-pop-music-from-january-2027/ar-AA2kgIxn",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan musiqiy kontent uchun mualliflik huquqini to'lash talabining joriy etilishi ijodkorlar va huquq egalari uchun qo'shimcha daromad manbaini yaratishi hamda sun'iy intellekt va musiqa industriyasi o'rtasidagi huquqiy munosabatlarni tartibga solishga xizmat qilishi mumkin.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/sectors/technology/articles/wrtn-technologies-unveils-ai-interactive-210000072.html",
-    "https://www.yahoo.com/entertainment/music/new-albums/articles/25-best-k-pop-songs-195520200.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798135269.7218895,
    "title": "Rabbit R1 qurilmasi OS3 dasturiy ta'minoti bilan yangilandi",
