@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-rises-to-52nd-in-government-ai-readiness-index/": 1797415281.057956,
-  "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/": 1797415281.057956,
   "https://www.msn.com/en-in/technology/artificial-intelligence/hundreds-of-paper-scraps-four-documents-20-minutes-openai-s-gpt-6-3-astra-pulls-off-a-shocker/ar-AA2jFEGz": 1797419246.6057577,
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797419246.6057577,
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797419246.6057577,
@@ -391,7 +389,10 @@
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": 1798261421.9057896,
   "https://daryo.uz/2026/12/25/suniy-intellekt-inson-salomatligi-uchun-xavfli-maslahatlar-berishi-aniqlandi/": 1798261421.9057896,
   "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": 1798272121.9411895,
-  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": 1798276153.973331
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": 1798276153.973331,
+  "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy": 1798279297.8933818,
+  "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/": 1798279297.8933818,
+  "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": 1798279297.8933818
  },
  "fails": 0,
  "sent": [
@@ -1034,6 +1035,21 @@
    "t": 1798276153.973331,
    "title": "Researchers test AI agents on cloning popular open-source software without source code",
    "soha": "AI"
+  },
+  {
+   "t": 1798279297.8933818,
+   "title": "Uzbekistan Embraces AI in Vocational Education to Prepare Rural Youth for the Digital Economy",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798279297.8933818,
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "soha": "AI"
+  },
+  {
+   "t": 1798279297.8933818,
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1041,76 +1057,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798103369.9445753,
-   "title": "MDHda sun’iy intellektdan foydalanuvchi xakerlik guruhlari soni 11 taga yetdi",
-   "text": "F6 ma’lumotlariga ko‘ra, Rossiya va MDH hududidagi kiberhujumlarda sun’iy intellektdan foydalanuvchi davlatparast APT xakerlik guruhlari soni 2 tadan 11 taga ko‘paydi.",
-   "orig_title": "Число APT-групп с ИИ в атаках выросло до 11",
-   "link": "https://www.uzdaily.uz/ru/chislo-apt-grupp-s-ii-v-atakakh-vyroslo-do-11/",
-   "source": "uzdaily.uz",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan kiberhujumlar ko'payishi davlat idoralari va yirik kompaniyalarni avtomatlashtirilgan himoya tizimlariga o'tishga majbur qilishi va kiberxavfsizlik xizmatlariga talabni yanada oshirishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/news/us/articles/outages-impacting-multiple-state-unemployment-055300791.html",
-    "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798106477.2820675,
-   "title": "O'zbekiston kasb-hunar ta'limida sun'iy intellekt yordamchilari joriy etilmoqda",
-   "text": "O'zbekistondagi kasb-hunar ta'limi o'qituvchilari birinchi kurs talabalari uchun xazina qidirish o'yinlari, interaktiv viktorinalar va sun'iy intellekt ta'lim yordamchilaridan foydalanishni boshlamoqda.",
-   "orig_title": "From Treasure Hunts to AI Assistants: Uzbek Teachers Rethink Vocational Education",
-   "link": "https://www.devdiscourse.com/article/education/4025583-from-treasure-hunts-to-ai-assistants-uzbek-teachers-rethink-vocational-education",
-   "source": "devdiscourse.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim muassasalari va isitish infratuzilmasining modernizatsiya qilinishi hududlarda energiya samaradorligini oshirishi, kommunal xizmatlar sifatini yaxshilashi va yoshlarga zamonaviy raqamli ko'nikmalarni egallash imkonini berishi mumkin.",
-   "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/24_05_2025_15_25_04_4111761.png&width=920&format=jpeg",
-   "domains": [
-    "devdiscourse.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.devdiscourse.com/article/education/4025583-from-treasure-hunts-to-ai-assistants-uzbek-teachers-rethink-vocational-education",
-    "https://www.yahoo.com/news/world/articles/uzbekistan-upgrades-heating-widens-access-124901414.html",
-    "https://finance.yahoo.com/technology/ai/articles/phia-launches-phia-intelligence-debuting-173000210.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798106477.2820675,
-   "title": "ChatGPT va Codex matnli buyruqlardan stereo audio treklar yaratadi",
-   "text": "ChatGPT va Codex videolar, o'yinlar hamda animatsiyalar uchun tovush effektlari, muhit tovushlari va instrumental musiqani o'z ichiga olgan stereo audio treklarni generatsiya qilish imkoniyatiga ega bo'ldi.",
-   "orig_title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-   "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-   "source": "The Decoder",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining audio va videoni birgalikda qayta ishlash imkoniyatlari ijodiy loyihalar, dasturlash va media kontent yaratish jarayonlarini tezlashtirishi hamda xarajatlarni kamaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "https://www.theguardian.com/music/2026/dec/11/the-weeks-best-new-tracks-and-the-act-you-need-to-know-floatings-unholy-blast-of-post-punk-death-metal"
-   ],
-   "videos": []
-  },
   {
    "t": 1798110361.0729423,
    "title": "Xodimlar tanlovida AI yaratgan rasm g‘olib deb topildi",
@@ -2347,6 +2293,83 @@
     "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
     "https://sports.yahoo.com/articles/10-players-put-impressive-bench-002055125.html",
     "https://www.cnbc.com/2026/07/16/alphabet-stock-gemini-3-5-pro-ai.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798279297.8933818,
+   "title": "O‘zbekistonda kasb-hunar ta’limiga sun’iy intellekt joriy etilmoqda",
+   "text": "UNESCO va Yevropa Ittifoqi O‘zbekistondagi 48 nafar kasb-hunar ta’limi o‘qituvchilarini raqamli texnologiyalar va sun’iy intellekt bo‘yicha o‘qitdi.",
+   "orig_title": "Uzbekistan Embraces AI in Vocational Education to Prepare Rural Youth for the Digital Economy",
+   "link": "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy",
+   "source": "devdiscourse.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta'lim muassasalari va isitish infratuzilmasining modernizatsiya qilinishi energiya samaradorligini keskin oshirib, tabiiy gaz iste'moli kamayishiga va hududlarda xizmat ko'rsatish sifatining yaxshilanishiga olib kelishi mumkin.",
+   "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/25_12_2026_13_17_38_1119578.png&width=920&format=jpeg",
+   "domains": [
+    "devdiscourse.com",
+    "yahoo.com",
+    "au.finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy",
+    "https://www.yahoo.com/news/world/articles/uzbekistan-upgrades-heating-widens-access-124901414.html",
+    "https://au.finance.yahoo.com/news/uzbekistan-upgrades-heating-widens-access-124901278.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798279297.8933818,
+   "title": "Mistral 5 Nano kodlash agenti reytingida 11 ochko qo‘shdi",
+   "text": "Mistral kompaniyasining Vibe yangilanishi natijasida Mistral 5 Nano modeli Artificial Analysis Coding Agent reytingida 42 ochkoga yetdi.",
+   "orig_title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi arzon va yuqori samarali sun'iy intellekt modellarining taqdim etilishi raqobatni kuchaytirib, Yevropa kompaniyalarining xarajatlarini qisqartirishi va Xitoy modellariga bo'lgan ehtiyojni kamaytirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+   ],
+   "videos": [
+    [
+     "https://x.com/MistralAI/status/2136113685974421903",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798279297.8933818,
+   "title": "Tencent kompaniyasi yangi Hy4.1 Flash modelini taqdim etdi",
+   "text": "Tencent ofis ishlari va kompyuter vazifalari uchun mo'ljallangan, arzonroq va DeepSeek'ga yaqinlashadigan Hy4.1 Flash modelini chiqardi.",
+   "orig_title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Ofis ishlari va kompyuter boshqaruvi uchun mo'ljallangan arzon modellarning paydo bo'lishi sun'iy intellekt xizmatlari bozorida narxlarning pasayishiga va korxonalarning operatsion xarajatlari kamayishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+   "domains": [
+    "the-decoder.com",
+    "bbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+    "https://www.bbc.com/storyworks/future/the-new-world-of-work/the-future-of-work-not-remote-not-back-in-the-office-only-hybrid",
+    "https://finance.yahoo.com/quote/TME/"
    ],
    "videos": []
   }
