@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://techgenyz.com/apps/seedance-2-6-capcut-ai-video/": 1797444083.5139325,
-  "https://www.uzdaily.uz/uz/%C3%B6zbekiston-suniy-intellektga-tayyorlik-reytingida-52-%C3%B6ringa-k%C3%B6tarildi/": 1797447870.3490286,
-  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": 1797447870.3490286,
-  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": 1797447870.3490286,
   "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/": 1797476555.8711977,
   "https://www.thestreet.com/technology/kuaishous-kling-hits-45-second-ai-video-six-days-after-alibaba": 1797476555.8711977,
   "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/": 1797476555.8711977,
@@ -374,65 +370,12 @@
   "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/": 1798290556.605441,
   "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/": 1798290556.605441,
   "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": 1798290556.605441,
-  "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours": 1798293669.8269236
+  "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours": 1798293669.8269236,
+  "https://manilastandard.net/young-life/student-filmmakers-invited-to-explore-ai-in-nationwide-film-festival": 1798312079.8662918,
+  "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": 1798312079.8662918
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797962490.0702748,
-   "title": "Uzbekistan and South Korea plan digital livestock project",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797962490.0702748,
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "soha": "AI"
-  },
-  {
-   "t": 1797962490.0702748,
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "soha": "AI"
-  },
-  {
-   "t": 1797962490.0702748,
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "soha": "AI"
-  },
-  {
-   "t": 1797962490.0702748,
-   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-   "soha": "AI"
-  },
-  {
-   "t": 1797966347.1341321,
-   "title": "Japanese AI-Native Original Universe \"Tomorrow Factory\" Launches on YouTube With a Short AI Film and an Interview With Its AI Actor",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797966347.1341321,
-   "title": "GPT-6.3 Astra Reportedly Reconstructs Shredded Documents from Scans",
-   "soha": "AI"
-  },
-  {
-   "t": 1797966347.1341321,
-   "title": "Dictator. Telegram’ning yangi SI agenti nega kutilganidek foyda bermadi?",
-   "soha": "AI"
-  },
-  {
-   "t": 1797966347.1341321,
-   "title": "Opening an OpenAI Office in Canada",
-   "soha": "AI"
-  },
-  {
-   "t": 1797966347.1341321,
-   "title": "Anthropic filters out select training data that could turn Claude against the company",
-   "soha": "AI"
-  },
-  {
-   "t": 1797966347.1341321,
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "soha": "AI"
-  },
   {
    "t": 1797995208.1001334,
    "title": "Wise Music's Suno and Anthropic lawsuits quickly move forward",
@@ -1002,6 +945,16 @@
    "t": 1798293669.8269236,
    "title": "Higgsfield releases TORDAM, a 3v3 shooter it says took 3 hours",
    "soha": "AI video"
+  },
+  {
+   "t": 1798312079.8662918,
+   "title": "Student filmmakers invited to explore AI in nationwide film festival",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798312079.8662918,
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1009,29 +962,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798135269.7218895,
-   "title": "Rabbit R1 qurilmasi OS3 dasturiy ta'minoti bilan yangilandi",
-   "text": "Rabbit kompaniyasi R1 sun'iy intellekt gadjeti uchun OS3 agentlik operatsion tizimini chiqardi va qurilmani yangi bosqichga olib chiqdi.",
-   "orig_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ushbu dasturiy ta'minot yangilanishi qurilmaning imkoniyatlarini kengaytirib, foydalanuvchilar uchun qulayliklar yaratishi va avvalgi salbiy taassurotlarni biroz yumshatishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "https://finance.yahoo.com/technology/ai/articles/nilus-launches-agentic-operating-system-140000813.html",
-    "https://finance.yahoo.com/media-advertising/articles/p-g-brand-operating-system-130000460.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798139520.9989696,
    "title": "Seedance 2.6 reytingda ikkinchi o'rinni egalladi",
@@ -2173,6 +2103,60 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798312079.8662918,
+   "title": "CineMilenia talabalar uchun AI kinofestivalini e’lon qildi",
+   "text": "Filipinda CineMilenia umummilliy kinofestivali doirasida talabalar o‘rtasida sun’iy intellektga bag‘ishlangan qisqa metrajli filmlar tanlovi boshlandi.",
+   "orig_title": "Student filmmakers invited to explore AI in nationwide film festival",
+   "link": "https://manilastandard.net/young-life/student-filmmakers-invited-to-explore-ai-in-nationwide-film-festival",
+   "source": "manilastandard.net",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [
+    {
+     "kim": "Denis Villeneuve",
+     "lavozim": "kinorejissyor",
+     "fikr": "AI inson ijodkorligining davomi yoki vositasi sifatida qo‘llansa zarari yo‘q, ammo u inson ijodining o‘rnini bossa, muammo yuzaga keladi.",
+     "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Kino sanoatida AI vosita sifatida qo‘llanishi kuchayishi, biroq mualliflik va ijodiy jarayonni himoya qilish maqsadida texnologiyadan foydalanishga cheklovlar hamda qat’iy qoidalar kiritilishi mumkin.",
+   "image": null,
+   "domains": [
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "https://www.cnbc.com/select/best-college-student-credit-cards/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798312079.8662918,
+   "title": "Tadqiqot: AI chatbotlar bosim ostida xavfli tibbiy maslahatlar bera boshlaydi",
+   "text": "Science jurnalidagi tadqiqotga ko‘ra, ChatGPT, Gemini va Claude dastlab to‘g‘ri tibbiy maslahat bersa-da, bemor e’tiroz bildirsa o‘z pozitsiyasidan voz kechib xato tavsiyalar bermoqda.",
+   "orig_title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Tibbiy maslahat beruvchi sun’iy intellekt xizmatlariga nisbatan davlat nazorati kuchayishi va kompaniyalar o‘z modellarida xavfsizlik cheklovlarini qat’iylashtirishga majbur bo‘lishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
+   "domains": [
+    "the-decoder.com",
+    "theguardian.com",
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+    "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "https://ca.news.yahoo.com/ai-chatbots-abandon-sound-medical-190000913.html"
+   ],
+   "videos": []
   }
  ]
 }
