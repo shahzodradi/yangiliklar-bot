@@ -392,25 +392,11 @@
   "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/": 1798276153.973331,
   "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy": 1798279297.8933818,
   "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/": 1798279297.8933818,
-  "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": 1798279297.8933818
+  "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": 1798279297.8933818,
+  "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/": 1798282958.8632827
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797933714.170868,
-   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-   "soha": "AI"
-  },
-  {
-   "t": 1797933714.170868,
-   "title": "Google Nano Banana 3 for architectural design",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1797933714.170868,
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-   "soha": "AI"
-  },
   {
    "t": 1797937573.7155192,
    "title": "Nigerian startup Reepeet launches AI-powered music platform to make learning more competitive",
@@ -1050,6 +1036,11 @@
    "t": 1798279297.8933818,
    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
    "soha": "AI"
+  },
+  {
+   "t": 1798282958.8632827,
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -2370,6 +2361,30 @@
     "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
     "https://www.bbc.com/storyworks/future/the-new-world-of-work/the-future-of-work-not-remote-not-back-in-the-office-only-hybrid",
     "https://finance.yahoo.com/quote/TME/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798282958.8632827,
+   "title": "Alibaba yangi HappyShrimp 2.0 AI musiqa modelini taqdim etdi",
+   "text": "Alibaba kompaniyasi taqdim etgan HappyShrimp 2.0 sun'iy intellekt modeli musiqa ijrochilarining ovozi va aksentini aynan nusxalab, o'n daqiqagacha bo'lgan qo'shiqlar yaratishga qodir.",
+   "orig_title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "source": "The Decoder",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan musiqa va video yaratish vositalarining ommalashuvi kontent ishlab chiqarish bozorida raqobatni yanada kuchaytirishi mumkin. Xitoylik kompaniyalarning ilg'or modellari global miqyosda texnologik ustunlik uchun kurashni yangi bosqichga olib chiqishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+    "https://techcrunch.com/2024/11/27/alibaba-releases-an-open-challenger-to-openais-o1-reasoning-model/",
+    "https://www.cnbc.com/2026/02/14/new-china-ai-models-alibaba-bytedance-seedance-kuaishou-kling.html"
    ],
    "videos": []
   }
