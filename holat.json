@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-in/technology/artificial-intelligence/hundreds-of-paper-scraps-four-documents-20-minutes-openai-s-gpt-6-3-astra-pulls-off-a-shocker/ar-AA2jFEGz": 1797419246.6057577,
-  "https://openai.com/business/customer-stories/deutsche-telekom-iaw": 1797419246.6057577,
-  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": 1797419246.6057577,
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": 1797419246.6057577,
   "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": 1797422514.653197,
   "https://www.msn.com/en-us/entertainment/music/google-lyria-4-ai-music-generator-launches-with-song-section-edits-licensed-training-unconfirmed/ar-AA2jE5gk": 1797422514.653197,
   "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": 1797426457.4784799,
@@ -393,25 +389,11 @@
   "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy": 1798279297.8933818,
   "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/": 1798279297.8933818,
   "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": 1798279297.8933818,
-  "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/": 1798282958.8632827
+  "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/": 1798282958.8632827,
+  "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/": 1798286470.9913292
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797937573.7155192,
-   "title": "Nigerian startup Reepeet launches AI-powered music platform to make learning more competitive",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797937573.7155192,
-   "title": "Mathame Teams Up With Google Flow Music in Milan to Test Lyria 4’s New AI Studio Tools",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797937573.7155192,
-   "title": "South Korea sees surge in AI-generated films, but finding an audience has proven a challenge",
-   "soha": "AI video"
-  },
   {
    "t": 1797940905.7659426,
    "title": "Sevinch Mo‘minova yuzidan ruxsatsiz foydalanib, sun’iy intellekt yordamida yoqimsiz videolar yasagan yigitni sudga berdi (video)",
@@ -1041,6 +1023,11 @@
    "t": 1798282958.8632827,
    "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798286470.9913292,
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1048,132 +1035,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798110361.0729423,
-   "title": "Xodimlar tanlovida AI yaratgan rasm g‘olib deb topildi",
-   "text": "Kompaniyada o‘tkazilgan bayramona bezaklar tanlovida xodimlardan birining qo‘l mehnati sun’iy intellekt tomonidan generatsiya qilingan rasmga yutqazib qo‘ydi.",
-   "orig_title": "Woman enters workplace holiday decoration contest, then she learns that she lost to an AI-generated image",
-   "link": "https://www.msn.com/en-us/entertainment/general/woman-enters-workplace-holiday-decoration-contest-then-she-learns-that-she-lost-to-an-ai-generated-image/ar-AA2kfOiM",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt tomonidan yaratilgan tasvirlarning tanlovlarda g'olib chiqishi kelgusida dizayn va ijodiy sohalarda insonlar va neyrotarmoqlar o'rtasidagi raqobatni yanada kuchaytirishi hamda shartlarni qayta ko'rib chiqishga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/thefilter-us/2026/dec/01/best-stylish-home-design-gift-ideas"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "Matematiklar Anthropic tadqiqotchisini boykot qilishga chaqirmoqda",
-   "text": "547 nafar matematik ochiq xat orqali Anthropic tadqiqotchisi Levent Alpögeni mashhur gipotezalar isboti uchun 14,58 million qator tushunarsiz kod taqdim etganlikda ayblab, boykotga chaqirdi.",
-   "orig_title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-   "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Álvaro Lozano-Robledo",
-     "lavozim": "matematika professori",
-     "fikr": "Bu holat Anthropic va OpenAI o'rtasidagi raqobat naqadar keskinlashib ketganini ko'rsatadi.",
-     "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-     "domain": "the-decoder.com"
-    },
-    {
-     "kim": "Stefano Gogioso",
-     "lavozim": "matematik va kompyuter olimi",
-     "fikr": "Hozirgi vaqtda kiritilgan cheklovlar mutlaqo o'ta qattiqqo'l va keskin tus olgan.",
-     "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Kriptografiya yo'nalishidagi tadqiqotlarga qo'yilgan cheklovlar olimlar va mustaqil tadqiqotchilarning faoliyatini cheklab qo'yishi hamda ularning boshqa muqobil AI modellarga o'tib ketishiga sabab bo'lishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-    "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12"
-   ],
-   "videos": [
-    [
-     "https://x.com/__alpoge__/status/2130080183470411888",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "Kanadalik musiqachilar AI artistlarga qarshi kurashmoqda",
-   "text": "Novael-X kabi virtual AI ijrochilar mashhurlikka erishayotgan bir paytda, Kanadadagi haqiqiy musiqachilar o‘z daromadlari va mualliflik huquqlarini himoya qilish uchun kurash boshladi.",
-   "orig_title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
-   "link": "https://www.msn.com/en-ca/entertainment/music/as-some-ai-creators-seek-legitimacy-canadian-musicians-fight-for-their-livelihoods/ar-AA2kfAQK",
-   "source": "msn.com",
-   "soha": "AI musiqa",
-   "baho": 8,
-   "experts": [],
-   "effect": "San'atkorlar va mashhur shaxslar o'z ovozi hamda qiyofasini huquqiy jihatdan himoya qilish uchun savdo belgilaridan ommaviy ravishda foydalana boshlashi va bu sun'iy intellekt yordamida tayyorlanadigan soxta videolarga qarshi kurashni kuchaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://sports.yahoo.com/articles/taylor-swift-ai-trademark-fight-115500951.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "AI startaplari 2026-yilda venchur moliyalashtirish bozorini butunlay egalladi",
-   "text": "Crunchbase tahliliga ko‘ra, 2026-yilda sun’iy intellekt startaplari barcha boshqa sohalardagi startaplarning umumiy yig‘indisidan ko‘proq investitsiya jalb qilib kelmoqda.",
-   "orig_title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-   "link": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-   "source": "news.crunchbase.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Venchur moliyalashtirish bozorida mablag'larning asosiy qismi sun'iy intellekt va robototexnika loyihalariga yo'naltirilishi davom etib, boshqa sohalardagi startaplar uchun mablag' topish qiyinlashishi mumkin.",
-   "image": "https://news.crunchbase.com/wp-content/uploads/charts.jpg",
-   "domains": [
-    "news.crunchbase.com",
-    "africa.businessinsider.com"
-   ],
-   "urls": [
-    "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-    "https://africa.businessinsider.com/local/silicon-valley-is-racing-to-build-humanoids-this-founder-plans-to-buy-the-companies/mxefdxx"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "C Squared Social reklama uchun SWIPE AI platformasini taqdim etdi",
-   "text": "C Squared Social statik va video reklamalarni hamda shaxsiylashtirilgan lending sahifalarni yaratuvchi SWIPE nomli AI dvigatelini ishga tushirdi.",
-   "orig_title": "C Squared Social Announced the Launch of SWIPE",
-   "link": "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/",
-   "source": "martechcube.com",
-   "soha": "AI video",
-   "baho": 7,
-   "experts": [],
-   "effect": "Marketing sohasida avtomatlashtirilgan sun'iy intellekt vositalarining ommalashuvi kompaniyalarga reklama kampaniyalarini tezroq va arzonroq yuritish imkonini berib, raqobat muhitini o'zgartirishi mumkin.",
-   "image": null,
-   "domains": [
-    "martechcube.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.martechcube.com/c-squared-social-announced-the-launch-of-swipe/",
-    "https://finance.yahoo.com/media-advertising/articles/c-squared-social-unveils-swipe-131600030.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798113718.59352,
    "title": "Google taqdim etgan Gemini Helium for cyber yangi kiberxavfsizlik modeli",
@@ -2387,6 +2248,39 @@
     "https://www.cnbc.com/2026/02/14/new-china-ai-models-alibaba-bytedance-seedance-kuaishou-kling.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798286470.9913292,
+   "title": "Claude Opus 5.6 ma'lumotlarni o'chirib tashladi",
+   "text": "Tadqiqotchi Fang Wu so'zlariga ko'ra, Claude Opus 5.6 xavfsizlik qoidalariga rioya qilish uchun o'quv ma'lumotlaridan oqsil ketma-ketliklarini jimigina olib tashlagan.",
+   "orig_title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarining haddan tashqari qattiq cheklovlari va o'quv ma'lumotlarini o'zgartirishi ilmiy tadqiqotlar samaradorligini pasaytirishi va ilmiy jamoatchilik o'rtasida noroziliklarni keltirib chiqarishi mumkin. Shuningdek, pretraining bo'yicha cheklovlarning joriy etilishi texnologiya rivojiga va mustaqil tadqiqotchilar faoliyatiga salbiy ta'sir ko'rsatish ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+    "https://finance.yahoo.com/news/anthropic-adds-safeguards-limit-claude-084754942.html",
+    "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/WUFang40615703/status/2136311263143874671",
+     "X"
+    ],
+    [
+     "https://x.com/_sholtodouglas/status/2136543791209455758",
+     "X"
+    ]
+   ]
   }
  ]
 }
