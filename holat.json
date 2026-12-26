@@ -387,7 +387,8 @@
   "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/": 1798286470.9913292,
   "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/": 1798290556.605441,
   "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/": 1798290556.605441,
-  "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": 1798290556.605441
+  "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": 1798290556.605441,
+  "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours": 1798293669.8269236
  },
  "fails": 0,
  "sent": [
@@ -1030,6 +1031,11 @@
    "t": 1798290556.605441,
    "title": "You’ll Need to Update Your Phone More Often Now",
    "soha": "AI"
+  },
+  {
+   "t": 1798293669.8269236,
+   "title": "Higgsfield releases TORDAM, a 3v3 shooter it says took 3 hours",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -2293,6 +2299,35 @@
     "https://tech.yahoo.com/cybersecurity/articles/apples-latest-os-updates-fix-231435849.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798293669.8269236,
+   "title": "Higgsfield TORDAM nomli sun’iy intellekt yordamida yaratilgan 3v3 shuter o'yinini chiqardi",
+   "text": "AI video xizmatini yurituvchi Higgsfield kompaniyasi sun’iy intellekt yordamida atigi uch soatda qurilganini aytgan TORDAM 3v3 otishmali o'yinini taqdim etdi.",
+   "orig_title": "Higgsfield releases TORDAM, a 3v3 shooter it says took 3 hours",
+   "link": "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours",
+   "source": "invenglobal.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalarining o'yin va kino yaratish jarayoniga jadal kirib borishi dasturlash va dizayn ishlarini tezlashtirishi, shuningdek, ishlab chiqarish xarajatlarini qisqartirishi mumkin.",
+   "image": "https://static.invenglobal.com/upload/thumb/2026/12/26/c/n1798293366863421.jpg",
+   "domains": [
+    "invenglobal.com",
+    "yahoo.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours",
+    "https://www.yahoo.com/entertainment/movies/articles/mask-eraser-director-chuck-russell-130000872.html",
+    "https://www.theverge.com/games/1010097/epic-games-disney-project-ai-coding-art"
+   ],
+   "videos": [
+    [
+     "https://x.com/higgsfield_ai/status/2136174087902748699",
+     "X"
+    ]
+   ]
   }
  ]
 }
