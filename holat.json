@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://finance.yahoo.com/media-advertising/articles/oscar-qualifying-ssff-asia-2027-133800051.html": 1797433734.9559972,
-  "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797433734.9559972,
-  "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972,
   "https://finance.yahoo.com/technology/ai/articles/no-camera-no-editing-remipop-155600647.html": 1797440758.1477764,
   "https://thenextweb.com/news/magnific-seedance-studios-ai-video-mario-lopez": 1797440758.1477764,
   "https://www.msn.com/en-in/entertainment/music/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals/ar-AA2jGrJH": 1797440758.1477764,
@@ -384,21 +381,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797951948.3635347,
-   "title": "Wirral bar to screen nine short films made with AI",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1797951948.3635347,
-   "title": "Узбекистан и Южная Корея расширяют сотрудничество в сфере ИИ",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1797955288.6125507,
-   "title": "Özbekiston va Janubiy Koreya sun’iy intellekt sohasidagi hamkorlikni kengaytirmoqda",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1797958963.735647,
    "title": "Clixie AI Completes $1 Million Seed Round Led by CitySide Ventures and Birmingham Angels",
@@ -1035,30 +1017,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798128073.7704637,
-   "title": "Things vazifalar ilovasi ChatGPT va Claude bilan ishlay boshladi",
-   "text": "Foydalanuvchilar o'zlarining afzal ko'rgan sun'iy intellekt yordamchisidan Things ilovasida vazifalar yaratish, loyihalarni tashkil etish va jadvallarni boshqarishni so'rashlari mumkin.",
-   "orig_title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Mabodo mahsuldorlik ilovalari sun'iy intellekt agentlari bilan keng integratsiya qilinsa, foydalanuvchilar o'z vazifalarini to'g'ridan-to'g'ri sevimli AI ilovalari orqali boshqarish imkoniga ega bo'lishi mumkin. Bu esa raqobat muhitini kuchaytirib, vazifalarni rejalashtirish jarayonini yanada avtomatlashtirishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-   "domains": [
-    "techcrunch.com",
-    "tech.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "https://tech.yahoo.com/ai/claude/articles/claude-gets-quick-write-letting-213354985.html",
-    "https://www.businessinsider.com/disney-hulu-app-streaming-strategy-josh-damaro-2026-8"
-   ],
-   "videos": []
-  },
   {
    "t": 1798131958.5624669,
    "title": "Janubiy Koreya sun’iy intellekt yordamida yaratilgan K-pop musiqasi uchun mualliflik huquqi to‘lovlarini joriy etadi",
