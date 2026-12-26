@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://techpoint.africa/coverage/reepeet-ai-powered-music-platform/": 1797429761.4297645,
-  "https://www.trend.az/casia/uzbekistan/4258353.html": 1797429761.4297645,
-  "https://technode.global/2026/12/16/uzbekistan-allocates-6m-technology-startups/": 1797429761.4297645,
-  "https://qazinform.com/news/it-park-uzbekistan-forges-research-partnership-with-top-us-universities-16dd9c": 1797429761.4297645,
-  "https://en.cryptonomist.ch/2026/12/16/google-lyria-4-music-ai/": 1797429761.4297645,
-  "https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/": 1797429761.4297645,
-  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": 1797429761.4297645,
-  "https://www.therundown.ai/news/black-forest-labs-acquires-mimic-robotics": 1797429761.4297645,
   "https://finance.yahoo.com/media-advertising/articles/oscar-qualifying-ssff-asia-2027-133800051.html": 1797433734.9559972,
   "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 1797433734.9559972,
   "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": 1797433734.9559972,
@@ -1043,81 +1035,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798121131.954252,
-   "title": "Turkiya va O‘zbekiston sun’iy intellekt sohasida hamkorlikni kengaytiradi",
-   "text": "Turkiya vitse-prezidenti O‘zbekiston bilan sun’iy intellekt va robototexnika yo‘nalishlarida hamkorlikni chuqurlashtirish bo‘yicha muzokaralar o‘tkazdi.",
-   "orig_title": "Джевдет Йылмаз: Турция и Узбекистан будут углублять партнерство в области ИИ, робототехники и ...",
-   "link": "https://www.aa.com.tr/ru/турция/джевдет-йылмаз-турция-и-узбекистан-будут-углублять-партнерство-в-области-ии-робототехники-и-финтеха/4170048",
-   "source": "aa.com.tr",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Taqdim etilgan matnlarda tomonlar o‘rtasidagi kelishuvlar tafsilotlari keltirilmaganligi sababli bozordagi aniq o‘zgarishlarni prognoz qilish qiyin, biroq robototexnika sohasiga investitsiyalar oqimi oshishi mumkin.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/markets/etfs/global-x-robotics-artificial-intelligence-etf-us37954y7159",
-    "https://finance.yahoo.com/quote/MCRP/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798121131.954252,
-   "title": "OpenAI sun’iy intellektni nazorat qilish uchun federal agentlik tuzishni talab qilmoqda",
-   "text": "OpenAI rahbari Sem Oltman eng kuchli sun’iy intellekt tizimlarini nazorat qiluvchi va xavfsizlikni ta’minlovchi maxsus federal agentlik tashkil etishni so‘ramoqda.",
-   "orig_title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-   "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi federal regulyatorning paydo bo‘lishi yirik sun’iy intellekt modellarini ishlab chiqishda xavfsizlik nazoratini kuchaytirishi va yetakchi kompaniyalar uchun litsenziyalash talablarini murakkablashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "sg.news.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-    "https://www.yahoo.com/news/politics/articles/sam-altman-calls-federal-oversight-014055929.html",
-    "https://sg.news.yahoo.com/sam-altman-calls-u-ai-044926335.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/sama/status/2135841878721589325",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798121131.954252,
-   "title": "Meta xodimlari sun’iy intellekt nashrlarga ta’sir qilishini oldindan bilgan",
-   "text": "Mualliflik huquqi bo‘yicha sud hujjatlarida Meta xodimlari AI modellari veb-saytlar trafigiga salbiy ta’sir ko‘rsatishi mumkinligini muhokama qilgani aniqlandi.",
-   "orig_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Meta va boshqa texnogigantlarga nisbatan mualliflik huquqi bo‘yicha sud da’volari ko‘payib, kompaniyalar nashriyotlar bilan qimmatbaho litsenziya shartnomalarini tuzishga majbur bo‘lishi ehtimoli yuqori.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com",
-    "uk.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "https://finance.yahoo.com/media-advertising/articles/french-competition-watchdog-fines-meta-112548376.html",
-    "https://uk.finance.yahoo.com/news/york-times-strikes-ai-content-135642525.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798128073.7704637,
    "title": "Things vazifalar ilovasi ChatGPT va Claude bilan ishlay boshladi",
