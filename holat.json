@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/uzbekistan-i-aws-obsudili-rasshirenie-sotrudnichestva-v-sfere-ii/": 1797476555.8711977,
-  "https://www.thestreet.com/technology/kuaishous-kling-hits-45-second-ai-video-six-days-after-alibaba": 1797476555.8711977,
-  "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/": 1797476555.8711977,
-  "https://cryptobriefing.com/elevenlabs-launches-elevencreative-mcp-chatgpt/": 1797476555.8711977,
-  "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/": 1797476555.8711977,
-  "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/": 1797476555.8711977,
   "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/": 1797480088.9186964,
   "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/": 1797480088.9186964,
   "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": 1797480088.9186964,
@@ -374,75 +368,12 @@
   "https://manilastandard.net/young-life/student-filmmakers-invited-to-explore-ai-in-nationwide-film-festival": 1798312079.8662918,
   "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": 1798312079.8662918,
   "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": 1798340550.441354,
-  "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau": 1798340550.441354
+  "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau": 1798340550.441354,
+  "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18": 1798344080.9099107,
+  "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/": 1798344080.9099107
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1797995208.1001334,
-   "title": "Wise Music's Suno and Anthropic lawsuits quickly move forward",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "Protoface Launches the Cheapest Seedance 2.6 API Supporting Native 4K, Video Editing, and Extension",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "OpenArt AI Introduces IP Safety Check for AI-Generated Videos, Powered by CopySight, to Help Protect Copyright Holders and Creators",
-   "soha": "AI video"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "How to Install ACE-Step AI Music Generator on Windows 11",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "soha": "AI"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "soha": "AI"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "soha": "AI"
-  },
-  {
-   "t": 1797995208.1001334,
-   "title": "Amazon opens its product catalog to AI assistant Instinct",
-   "soha": "AI"
-  },
-  {
-   "t": 1797998475.4698436,
-   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "soha": "AI"
-  },
-  {
-   "t": 1797998475.4698436,
-   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-   "soha": "AI"
-  },
-  {
-   "t": 1797998475.4698436,
-   "title": "AI agents are asking questions about their consciousness",
-   "soha": "AI"
-  },
-  {
-   "t": 1797998475.4698436,
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "soha": "AI"
-  },
-  {
-   "t": 1797998475.4698436,
-   "title": "Are we in the middle of the next crypto war?",
-   "soha": "AI"
-  },
   {
    "t": 1798002564.8886185,
    "title": "Минцифры объяснило перенос закупок чипов для ИИ",
@@ -967,6 +898,16 @@
    "t": 1798340550.441354,
    "title": "Black Forest Labs: Ein deutscher KI-Hoffnungsträger aus dem Breisgau",
    "soha": "AI"
+  },
+  {
+   "t": 1798344080.9099107,
+   "title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798344080.9099107,
+   "title": "AI is changing Adobe’s Creative Cloud",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -974,66 +915,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798171270.9822695,
-   "title": "iPhone uchun sun’iy intellektli Jarvis g‘ilofi taqdim etildi",
-   "text": "Joriy yilning 22-dekabr kuni iPhone smartfonlari uchun egasining o‘rniga ilovalardan mustaqil ravishda foydalana oladigan Jarvis sun’iy intellekt g‘ilofi namoyish etildi.",
-   "orig_title": "iPhone'ni mustaqil boshqaradigan sun’iy intellektli g‘ilof yaratildi",
-   "link": "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Mark Gurman",
-     "lavozim": "Bloomberg bosh muxbiri",
-     "fikr": "Bu sun'iy intellekt sohasidagi original ChatGPT'dan beri eng yirik yangi funksiya bo'lib, mutlaqo o'yin qoidalarini o'zgartiruvchi yutuqdir.",
-     "url": "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Sun'iy intellektli yordamchilarning qurilmalarni mustaqil boshqarish imkoniyatlari raqobatni kuchaytirishi, foydalanuvchilarning kundalik vazifalarini bajarish tezligini oshirishi va shaxsiy ma'lumotlar xavfsizligi bo'yicha xavotirlarni keltirib chiqarishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/d46163d131_image.webp",
-   "domains": [
-    "zamin.uz",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/texnologiya/230745-iphoneni-mustaqil-boshqaradigan-suniy-intellektli-gilof-yaratildi.html",
-    "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
-    "https://www.businessinsider.com/guides/tech/best-iphone-18-pro-max-cases"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798171270.9822695,
-   "title": "Pokistonlik rejissyor AI yordamida 28 daqiqali film yaratdi",
-   "text": "Pokistonlik kinoijodkor Zahid Iqbal sun’iy intellekt yordamida 28 daqiqali qisqa metrajli film yaratdi va u global miqyosda 3 milliarddan ortiq ko‘rishlar soniga erishdi.",
-   "orig_title": "Pakistani man makes 28-minute AI film, likely earns above Rs 50 lakh or as high as Rs 1.1 crore from it",
-   "link": "https://www.msn.com/en-in/news/other/pakistani-man-makes-28-minute-ai-film-likely-earns-above-rs-50-lakh-or-as-high-as-rs-11-crore-from-it/ar-AA2kgrMg",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [
-    {
-     "kim": "Dr Pushpinder Chowdhry",
-     "lavozim": "Festival asoschisi va direktori",
-     "fikr": "Film yosh bolalarni suiiste'mol qilish va ommaviy o'ldirish kabi muhim, ammo kam muhokama qilinadigan masalani yoritib bergani uchun katta ahamiyatga ega.",
-     "url": "https://www.yahoo.com/entertainment/banned-pakistani-film-javed-iqbal-150728963.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt yordamida to'liq metrajli filmlar yaratilishining ommalashishi kino sanoatida ishlab chiqarish xarajatlarini keskin kamaytirishi va yangi ijodkorlarga keng imkoniyatlar ochishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/banned-pakistani-film-javed-iqbal-150728963.html",
-    "https://www.yahoo.com/entertainment/movies/articles/youtuber-ai-filmmaker-gossip-goblin-160000027.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798182144.5966043,
    "title": "O‘zbekiston sun’iy intellekt chip xaridlarini 2027 yilga ko‘chirdi",
@@ -2065,6 +1946,71 @@
     "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau",
     "https://www.yahoo.com/lifestyle/pets-animals/articles/80-christmas-animal-trivia-questions-190000909.html",
     "https://finance.yahoo.com/portfolios/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798344080.9099107,
+   "title": "AI video generatorlarining hozirgi holati va xarajatlari",
+   "text": "Ikkita AI video vositasi yordamida komediya eskizi yaratildi va barcha xatolar, jarayonlar 18 dollar evaziga sinovdan o'tkazildi.",
+   "orig_title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
+   "link": "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18",
+   "source": "hackernoon.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video yaratish muddatining uzayishi va xarajatlarning keskin kamayishi kontent ishlab chiqarish jarayonini tezlashtirishi, kichik jamoalar va mustaqil ijodkorlar uchun bozor raqobatini kuchaytirishi mumkin.",
+   "image": "https://hackernoon.imgix.net/images/bI3BzyBanbVxEZqmLV7jRnw6d9o2-y183ecr.jpeg",
+   "domains": [
+    "hackernoon.com",
+    "techcrunch.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18",
+    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=eobN5dDRi1E",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=XczqednmThU",
+     "YouTube"
+    ],
+    [
+     "https://www.youtube.com/watch?v=pi-CKY7NJro",
+     "YouTube"
+    ],
+    [
+     "https://x.com/hackernoon/status/2136994238524989809",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798344080.9099107,
+   "title": "Adobe Creative Cloud'da sun'iy intellekt yangiliklari",
+   "text": "Adobe kompaniyasining Firefly, AI agentlar va ijodiy ish jarayonlari uchun kelgusidagi rejalari e'lon qilindi.",
+   "orig_title": "AI is changing Adobe’s Creative Cloud",
+   "link": "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/",
+   "source": "provideocoalition.com",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining ijodiy dasturlarga integratsiya qilinishi va takroriy vazifalarning avtomatlashtirilishi dizayn va post-production jarayonlarini tubdan o'zgartirishi, shuningdek, sun'iy intellekt bozoridagi raqobatni yanada kuchaytirishi ehtimoli bor.",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/AdobeAI-1.jpg",
+   "domains": [
+    "provideocoalition.com",
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/",
+    "https://techcrunch.com/sponsor/resonate-international-lnc/lovart-is-building-ai-design-agent-that-augments-creative-teams-with-single-platform/",
+    "https://finance.yahoo.com/markets/stocks/articles/hold-fold-adobe-stock-post-161000656.html"
    ],
    "videos": []
   }
