@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/": 1797516582.6950185,
-  "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": 1797516582.6950185,
-  "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/": 1797516582.6950185,
-  "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/": 1797516582.6950185,
   "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 1797520132.9048233,
   "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": 1797520132.9048233,
   "https://www.globaltimes.cn/page/202612/1376466.shtml": 1797520132.9048233,
@@ -352,25 +348,11 @@
   "https://www.msn.com/en-us/news/other/from-sora-to-gpt-4o-the-biggest-ai-tools-and-features-we-said-goodbye-to-in-2026/ar-AA2koUAw": 1798372923.1405842,
   "https://eu.36kr.com/en/p/4127449917774337": 1798380080.8078198,
   "https://www.wionews.com/technology/bytedance-unveils-seedance-2-5-to-take-on-openai-google-and-kling-in-ai-video-race-1785516281122": 1798380080.8078198,
-  "https://eu.36kr.com/en/p/4130054134686464": 1798380080.8078198
+  "https://eu.36kr.com/en/p/4130054134686464": 1798380080.8078198,
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": 1798383964.8932397
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798038329.2767844,
-   "title": "OpenDesign Launches OpenTV with 200+ Templates to Expand Its Open-Source AI Creative Suite",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1798038329.2767844,
-   "title": "OpenAI's GPT-6.3-Astra raises concerns over document reconstruction, phone security",
-   "soha": "AI"
-  },
-  {
-   "t": 1798038329.2767844,
-   "title": "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’",
-   "soha": "AI"
-  },
   {
    "t": 1798041682.6650162,
    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
@@ -870,6 +852,11 @@
    "t": 1798380080.8078198,
    "title": "What exactly is Tencent purchasing under this AI film and television agreement?",
    "soha": "AI video"
+  },
+  {
+   "t": 1798383964.8932397,
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1886,6 +1873,29 @@
    "urls": [
     "https://eu.36kr.com/en/p/4130054134686464",
     "https://finance.biggo.com/news/65cca445-2588-4a50-97d7-9cc8836e68a7"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798383964.8932397,
+   "title": "Tadqiqotchilar AI modellariga maxfiy orqa eshiklarni o'rnatish usulini topishdi",
+   "text": "Truthful AI va UC Berkeley tadqiqotchilari o'quv ma'lumotlariga tegmasdan, foydalanuvchi savollariga kichik o'zgartirishlar kiritish orqali Llama-3.1 kabi til modellarini boshqarish mumkinligini aniqlashdi.",
+   "orig_title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt modellarini o'qitish jarayonida kichik o'zgarishlar orqali xavfsizlik zaifliklarini yashirincha kiritish imkoniyati paydo bo'lishi mumkin. Bu kelgusida kiberxavfsizlik va sun'iy intellekt tizimlarining ishonchliligini ta'minlash borasida yangi xavf-xatarlarni keltirib chiqarishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+    "https://techcrunch.com/2025/04/29/meta-previews-an-api-for-its-llama-ai-models/",
+    "https://techcrunch.com/2025/03/21/meta-has-revenue-sharing-agreements-with-llama-ai-model-hosts-filing-reveals/"
    ],
    "videos": []
   }
