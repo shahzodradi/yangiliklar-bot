@@ -372,7 +372,9 @@
   "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": 1798290556.605441,
   "https://www.invenglobal.com/articles/30491/higgsfield-releases-tordam-a-3v3-shooter-it-says-took-3-hours": 1798293669.8269236,
   "https://manilastandard.net/young-life/student-filmmakers-invited-to-explore-ai-in-nationwide-film-festival": 1798312079.8662918,
-  "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": 1798312079.8662918
+  "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": 1798312079.8662918,
+  "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": 1798340550.441354,
+  "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau": 1798340550.441354
  },
  "fails": 0,
  "sent": [
@@ -955,6 +957,16 @@
    "t": 1798312079.8662918,
    "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
    "soha": "AI"
+  },
+  {
+   "t": 1798340550.441354,
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "soha": "AI"
+  },
+  {
+   "t": 1798340550.441354,
+   "title": "Black Forest Labs: Ein deutscher KI-Hoffnungsträger aus dem Breisgau",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -962,171 +974,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798139520.9989696,
-   "title": "Seedance 2.6 reytingda ikkinchi o'rinni egalladi",
-   "text": "ByteDance kompaniyasining Seedance 2.6 modeli Artificial Analysis reytingida matndan video yaratish bo'yicha uchinchi, rasmdan video yaratish bo'yicha esa ikkinchi o'rinni egalladi.",
-   "orig_title": "ByteDance’s Seedance 2.6 ranks second in image-to-video on Artificial Analysis leaderboards",
-   "link": "https://cryptobriefing.com/bytedance-seedance-2-6-video-rankings/",
-   "source": "cryptobriefing.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan video yaratish bozorida raqobat yanada kuchayishi va Google hamda OpenAI kabi yetakchilar uchun jiddiy raqobat muhiti paydo bo'lishi mumkin. Kinematografiya va reklama yo'nalishidagi mutaxassislar uchun yuqori sifatli va uzoqroq videolarni tezkor tayyorlash imkoniyatlari kengayishi ehtimoli bor.",
-   "image": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/24130619/library-bytedance-s-seedance-2-6-ranks-second-in-image-to-video-.jpg",
-   "domains": [
-    "cryptobriefing.com",
-    "finance.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://cryptobriefing.com/bytedance-seedance-2-6-video-rankings/",
-    "https://finance.yahoo.com/technology/ai/articles/dreamina-launches-seedance-2-5-131400657.html",
-    "https://techcrunch.com/2023/11/03/lemon8-the-instagram-rival-from-tiktok-parent-bytedance-fails-to-gain-traction-in-u-s/"
-   ],
-   "videos": [
-    [
-     "https://x.com/ArtificialAnlys/status/2136160654281330924",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "Austin sun’iy intellekt film festivali kinoteatrlardagi xarajatlarni muhokama qildi",
-   "text": "Austin AI Film Festivali xarajatlarni kamaytiradigan sun'iy intellekt vositalarini namoyish etdi, sanoat xodimlari esa qisqarayotgan ish soatlari va daromadlar borasida xavotir bildirdi.",
-   "orig_title": "AI is changing filmmaking, but at what cost to workers?",
-   "link": "https://www.msn.com/en-us/news/other/ai-is-changing-filmmaking-but-at-what-cost-to-workers/vi-AA2ki3kB",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kino sanoatida sun'iy intellekt vositalarining ommalashuvi ijodiy jarayonlarni tezlashtirishi, biroq soha xodimlarining bandligi va ish haqi masalasida jiddiy xavotirlar hamda keskin munozaralarni keltirib chiqarishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/austin-ai-film-festival-sparks-110000143.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "Komediya tanlovi sun'iy intellekt dialoglarini sinovdan o'tkazdi",
-   "text": "ChatGPT komediya yozish tanlovida ishtirok etib, promptlar asosida qanchalik ishontirarli sahna ko'rinishi yaratish mumkinligini sinovdan o'tkazdi.",
-   "orig_title": "A comedy challenge puts AI generated dialogue under scrutiny",
-   "link": "https://www.msn.com/en-us/entertainment/general/a-comedy-challenge-puts-ai-generated-dialogue-under-scrutiny/vi-AA2kgtpb",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Katta texnologiya kompaniyalari va sun'iy intellekt olamidagi real voqealar asosida suratga olingan badiiy filmlar keng jamoatchilik e'tiborini tortib, sun'iy intellektning rivojlanishi va uning jamiyatga ta'siri haqidagi muhokamalarni yanada kuchaytirishi mumkin.",
-   "image": null,
-   "domains": [
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.yahoo.com/entertainment/movies/articles/luca-guadagnino-made-movie-ai-110000781.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "Higgsfield AI kontent yaratuvchilarga vizual ishlab chiqarishda yordam beradi",
-   "text": "Higgsfield AI rasm generatori kontent yaratuvchilar, blogerlar va kichik bizneslarga vizual ishlab chiqarish jarayonini soddalashtirishga ko'maklashmoqda.",
-   "orig_title": "How the Higgsfield AI Image Generator Helps Content Creators Work More Efficiently",
-   "link": "https://www.rswebsols.com/article/higgsfield-ai-image-generator/",
-   "source": "rswebsols.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan vizual kontent yaratish vositalarining rivojlanishi kichik jamoalar va kontent yaratuvchilarga ish jarayonini sezilarli darajada qisqartirish va samaradorlikni oshirish imkonini berishi ehtimoli bor.",
-   "image": "https://cdn.rswebsols.com/wp-content/uploads/2026/12/higgsfield-ai-image-generator.jpg",
-   "domains": [
-    "rswebsols.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.rswebsols.com/article/higgsfield-ai-image-generator/",
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "OpenAI o'zining EIM-1 eksperimental modelini sinovdan o'tkazishni qayta boshladi",
-   "text": "OpenAI internetga kirish imkoniyatiga ega bo'lgan va she'r yozish bilan shug'ullangan eksperimental EIM-1 modelini yanada qattiq sharoitlarda yana sinovdan o'tkazmoqda.",
-   "orig_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining internetga ruxsatsiz ulanishi va mustaqil ravishda ijodiy faoliyat bilan shug'ullanishi texnologik xavfsizlik choralarini kuchaytirish hamda ichki nazorat tizimlarini qayta ko'rib chiqish zaruriyatini keltirib chiqarishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "https://finance.yahoo.com/technology/article/openai-resumes-testing-ai-model-whose-agents-created-daughter-held-wedding-155432344.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "Anthropic Claude grant talabgarlaridan mustaqil tadqiqotlar bo'yicha da'volardan voz kechishni talab qilmoqda",
-   "text": "Anthropic kompaniyasining tadqiqot granti dasturi ishtirokchilardan kompaniyaning mustaqil ishlari bilan o'xshashliklar bo'yicha da'vo qilmaslikni talab qilmoqda.",
-   "orig_title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-   "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [
-    {
-     "kim": "Stefano Gogioso",
-     "lavozim": "matematik va kompyuter olimi",
-     "fikr": "Hozirgi vaqtda Anthropic tomonidan kiritilgan cheklovlar juda qattiqqo'l va olimlarning tadqiqot imkoniyatlarini cheklab qo'ymoqda.",
-     "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12",
-     "domain": "businessinsider.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt laboratoriyalarining tadqiqot shartlari va foydalanish siyosatiga kiritayotgan qat'iy cheklovlari mustaqil olimlar va tadqiqotchilarning ishini qiyinlashtirib, ularni muqobil platformalarga o'tishga majbur qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-    "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "SpaceX ma'lumotlar markazlarini orbitaga joylashtirishni rejalashtirmoqda",
-   "text": "Hisoblash quvvatiga bo'lgan talab oshib borayotgan bir vaqtda, SpaceX ma'lumotlar markazlarini yer orbitasiga joylashtirish g'oyasini ilgari surmoqda.",
-   "orig_title": "The night sky is not your server farm",
-   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Texnologiya kompaniyalarining ma'lumotlar markazlarini orbitaga olib chiqish rejalari kelgusida yerusti muammolarini kamaytirishi, biroq global miqyosdagi ekologik va xavfsizlik muhokamalarini keltirib chiqarishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-    "https://finance.yahoo.com/technology/ai/articles/exclusive-elon-musk-wants-ai-043006421.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798171270.9822695,
    "title": "iPhone uchun sun’iy intellektli Jarvis g‘ilofi taqdim etildi",
@@ -2155,6 +2002,69 @@
     "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
     "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
     "https://ca.news.yahoo.com/ai-chatbots-abandon-sound-medical-190000913.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798340550.441354,
+   "title": "Anthropic kompaniyasining yangi modeli murakkab masalalarni yechmoqda",
+   "text": "Anthropic kompaniyasining chiqarilmagan Model 7 modeli qiyin matematik masalalarni o'z fikrlash jarayonini ko'rsatmasdan hal qila oladi.",
+   "orig_title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Daniel Litt",
+     "lavozim": "matematik",
+     "fikr": "Spite har doim odamlarni qiziqarli ishlar chiqarishga undaydigan omillardan biri bo'lgan deb o'ylayman.",
+     "url": "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html",
+     "domain": "yahoo.com"
+    },
+    {
+     "kim": "Nestor Guillen",
+     "lavozim": "matematik",
+     "fikr": "Biz bir nechta subyektlar ochko to'plash o'yinini o'ynashga harakat qilayotgan vaziyatda turibmiz.",
+     "url": "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Kompaniyalar o'rtasidagi raqobatning kuchayishi sonlar nazariyasi va matematik tadqiqotlarning yangi bosqichga ko'tarilishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798340550.441354,
+   "title": "Black Forest Labs sun'iy intellekt yo'nalishidagi Germaniya startapi",
+   "text": "Yevropada sun'iy intellekt yo'nalishida yetakchi kompaniyalar kam bo'lib, ular orasida Germaniyaning Black Forest Labs startapi ham e'tiborga loyiq.",
+   "orig_title": "Black Forest Labs: Ein deutscher KI-Hoffnungsträger aus dem Breisgau",
+   "link": "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau",
+   "source": "drwindows.de",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Yevropa bozorida AQSh gigantlariga qarshi raqobat kuchayishi va sun'iy intellekt sohasidagi startaplar qiymatining yanada oshishi ehtimoli bor.",
+   "image": "https://www.drwindows.de/news/wp-content/uploads/2026/12/bfl_titelbild.png",
+   "domains": [
+    "drwindows.de",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau",
+    "https://www.yahoo.com/lifestyle/pets-animals/articles/80-christmas-animal-trivia-questions-190000909.html",
+    "https://finance.yahoo.com/portfolios/"
    ],
    "videos": []
   }
