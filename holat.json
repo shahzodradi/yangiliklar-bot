@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/": 1797508876.5273495,
-  "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/": 1797508876.5273495,
   "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": 1797512749.7790835,
   "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/": 1797512749.7790835,
   "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/": 1797516582.6950185,
@@ -350,35 +348,13 @@
   "https://www.msn.com/en-ae/news/other/youth-hackathon-to-accelerate-modernisation-of-justice-technologies/ar-AA2knirn": 1798347931.0780232,
   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": 1798347931.0780232,
   "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": 1798369596.7027702,
-  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": 1798369596.7027702
+  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": 1798369596.7027702,
+  "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/": 1798372923.1405842,
+  "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/": 1798372923.1405842,
+  "https://www.msn.com/en-us/news/other/from-sora-to-gpt-4o-the-biggest-ai-tools-and-features-we-said-goodbye-to-in-2026/ar-AA2koUAw": 1798372923.1405842
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798024217.565344,
-   "title": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1798024217.565344,
-   "title": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1798024217.565344,
-   "title": "Sun’iy intellekt serbiyalik shifokorni jiddiy muammolarga duchor qildi",
-   "soha": "AI"
-  },
-  {
-   "t": 1798027319.7269087,
-   "title": "Uzbekistan explains delay in AI chip purchases",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798027319.7269087,
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "soha": "AI"
-  },
   {
    "t": 1798031161.643913,
    "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
@@ -873,6 +849,21 @@
    "t": 1798369596.7027702,
    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
    "soha": "AI video"
+  },
+  {
+   "t": 1798372923.1405842,
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "soha": "AI"
+  },
+  {
+   "t": 1798372923.1405842,
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "soha": "AI"
+  },
+  {
+   "t": 1798372923.1405842,
+   "title": "From Sora to GPT-4o, the biggest AI tools and features we said goodbye to in 2026",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -880,30 +871,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798200067.7428534,
-   "title": "O‘zbekiston armiyasida sun’iy intellekt texnologiyalari qo‘llaniladi",
-   "text": "Prezident Shavkat Mirziyoyev harbiy kadrlar tayyorlash tizimini zamon talablariga moslashtirish va Qurolli Kuchlarning texnologik salohiyatini oshirish bo‘yicha vazifalarni belgilab berdi.",
-   "orig_title": "O‘zbekiston armiyasida sun’iy intellekt va raqamli texnologiyalar keng qo‘llaniladi",
-   "link": "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Harbiy kadrlar tayyorlash tizimiga zamonaviy raqamli yechimlar va sun'iy intellektning joriy etilishi qo'shinlarni boshqarish samaradorligini oshirishi hamda mamlakat mudofaa salohiyatini yanada kuchaytirishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/dead9da128_photo-2026-12-25-16-36-04.webp",
-   "domains": [
-    "zamin.uz",
-    "ca.news.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/ozbekiston/230801-ozbekiston-armiyasida-suniy-intellekt-va-raqamli-texnologiyalar-keng-qollaniladi.html",
-    "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
-    "https://finance.yahoo.com/quote/AIQ/performance/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798207277.8180974,
    "title": "O‘zbekiston armiyasida sun’iy intellekt texnologiyalari joriy etiladi",
@@ -1852,6 +1819,83 @@
     "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
     "https://finance.yahoo.com/technology/ai/articles/vla-large-models-automobiles-robots-140800543.html",
     "https://finance.yahoo.com/news/kleen-hy-dro-gen-inc-211000554.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798372923.1405842,
+   "title": "Claude yordamida shaxsiylashtirilgan vidjetlar yaratish",
+   "text": "Anthropic kompaniyasining Claude modeli yordamida shaxsiylashtirilgan vidjetlar yaratish imkoniyati paydo bo'ldi.",
+   "orig_title": "It’s Official. I’m a Widget Guy Now",
+   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Anthropic kompaniyasining Claude modellari uchun yangi sun'iy intellekt vidjetlari va sun'iy ongga ehtiyotkorona yondashuvi raqobat muhitida bahslarni keltirib chiqarishi hamda AI xavfsizligi va boshqaruvi bo'yicha yondashuvlarni o'zgartirishi mumkin.",
+   "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/191:100/w_1280,c_limit/GettyImages-2306943809.jpg",
+   "domains": [
+    "wired.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://www.businessinsider.com/markets/stocks/ant-stock"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798372923.1405842,
+   "title": "Pangram sun'iy intellekt detektori sinovlarda xatoliklarga yo'l qo'ydi",
+   "text": "Yangi test natijalariga ko'ra, Pangram sun'iy intellekt detektori inson yozgan matnlarni ham AI tomonidan yaratilgan deb noto'g'ri baholagan.",
+   "orig_title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Sandra Wachter",
+     "lavozim": "Ma'lumotlar etikasi va sun'iy intellekt professori",
+     "fikr": "Odamlarning hissiyotlarini o'qiy olishimiz mumkinligini taxmin qilish muammoli bo'lib, bu Sehrli 8 sharidan maslahat so'rash bilan barobardir.",
+     "url": "https://techcrunch.com/2024/12/05/google-says-its-new-open-models-can-identify-emotions-and-that-has-experts-worried/",
+     "domain": "techcrunch.com"
+    }
+   ],
+   "effect": "Pangram kabi sun'iy intellekt detektorlarining xatoliklarga yo'l qo'yishi va versiyalar almashinuvi noshirlik va ijodiy sohada adolatsiz ayblashlarga hamda mualliflar orasida noroziliklarga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "ca.news.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "https://ca.news.yahoo.com/ai-detection-tools-pangram-blowing-090000538.html",
+    "https://techcrunch.com/2024/12/05/google-says-its-new-open-models-can-identify-emotions-and-that-has-experts-worried/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798372923.1405842,
+   "title": "2026 yilda foydalanishdan to'xtatilgan mashhur AI vositalari",
+   "text": "Sora, GPT-4o va DALL-E kabi bir qator mashhur sun'iy intellekt vositalari hamda funksiyalari 2026 yilda yopildi yoki yangisiga almashtirildi.",
+   "orig_title": "From Sora to GPT-4o, the biggest AI tools and features we said goodbye to in 2026",
+   "link": "https://www.msn.com/en-us/news/other/from-sora-to-gpt-4o-the-biggest-ai-tools-and-features-we-said-goodbye-to-in-2026/ar-AA2koUAw",
+   "source": "msn.com",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "GPT-4o kabi mashhur sun'iy intellekt modellarining yopilishi va Campbell's Cream of Onion sho'rvasining savdodan olinishi foydalanuvchilar o'rtasida tanqidlarga va muqobil mahsulotlarga o'tish zaruratiga olib kelishi mumkin.",
+   "image": null,
+   "domains": [
+    "tech.yahoo.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/ai/chatgpt/articles/openais-sora-gpt-4o-major-083000736.html",
+    "https://www.yahoo.com/lifestyle/food-drink/articles/campbell-quietly-discontinued-canned-soup-204521287.html"
    ],
    "videos": []
   }
