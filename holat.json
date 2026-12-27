@@ -1,19 +1,5 @@
 {
  "seen": {
-  "https://finance.yahoo.com/media-advertising/articles/dobog-launches-ai-drama-contest-140000155.html": 1797523337.9744146,
-  "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": 1797523337.9744146,
-  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": 1797523337.9744146,
-  "https://daryo.uz/2026/12/17/ozbekistonda-ilk-bor-chorrahadagi-svetoforlarni-suniy-intellekt-yordamida-boshqarish-tizimi-joriy-etildi/": 1797527048.3901496,
-  "https://www.unesco.org/en/articles/technology-users-digital-leaders-uzbekistans-teachers-embrace-ai-better-learning": 1797527048.3901496,
-  "https://anewz.tv/region/central-asia/28220/uzbekistan-and-meta-explore-strategic-ai-partnership/news": 1797527048.3901496,
-  "https://ru.beincrypto.com/uzbekistan-meta-ii-partnerstvo/": 1797527048.3901496,
-  "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/": 1797527048.3901496,
-  "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/": 1797527048.3901496,
-  "https://letsdatascience.com/news/bytedance-adds-nearly-100-licensed-film-properties-to-seedan-be73284b": 1797527048.3901496,
-  "https://phemex.com/news/article/higgsfield-reportedly-raising-at-15b-valuation-tripling-from-august-round-106878": 1797527048.3901496,
-  "https://mx.ibtimes.com/google-lyria-4-ai-music-model-5855": 1797527048.3901496,
-  "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/": 1797527048.3901496,
-  "https://news.meaww.com/what-is-gpt-6-3-astra-inside-openais-viral-ai-model-raising-privacy-and-security-concerns": 1797527048.3901496,
   "https://www.uzdaily.uz/en/it-park-and-curious-refuge-to-train-420-ai-specialists/": 1797530514.6517463,
   "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/": 1797530514.6517463,
   "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/": 1797530514.6517463,
@@ -346,20 +332,11 @@
   "https://eu.36kr.com/en/p/4127449917774337": 1798380080.8078198,
   "https://www.wionews.com/technology/bytedance-unveils-seedance-2-5-to-take-on-openai-google-and-kling-in-ai-video-race-1785516281122": 1798380080.8078198,
   "https://eu.36kr.com/en/p/4130054134686464": 1798380080.8078198,
-  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": 1798383964.8932397
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": 1798383964.8932397,
+  "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/": 1798391136.948863
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798041682.6650162,
-   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1798041682.6650162,
-   "title": "Coding agents can pause their own work to rewrite the software that runs them",
-   "soha": "AI"
-  },
   {
    "t": 1798048976.0306282,
    "title": "Animating worlds",
@@ -854,6 +831,11 @@
    "t": 1798383964.8932397,
    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
    "soha": "AI"
+  },
+  {
+   "t": 1798391136.948863,
+   "title": "Karib dengizidagi mitti orol ikki harf tufayli 100 mln dollarga yaqin daromad qildi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -861,30 +843,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798214527.74729,
-   "title": "O‘zbekiston armiyasida sun’iy intellekt va raqamli texnologiyalar qo‘llaniladi",
-   "text": "Prezident Shavkat Mirziyoyev harbiy kadrlarni tayyorlash tizimini zamonaviy talablarga moslashtirish, qo‘shinlarda sun’iy intellekt va raqamli texnologiyalarni keng joriy etish vazifalarini belgiladi.",
-   "orig_title": "В армии Узбекистана будут широко применяться искусственный интеллект и цифровые технологии",
-   "link": "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Harbiy kadrlar tayyorlash tizimida sun'iy intellekt va raqamli texnologiyalarning joriy etilishi mamlakat mudofaa salohiyati va qo‘shinlarni boshqarish samaradorligini oshirishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/dead9da128_photo-2026-12-25-16-36-04.webp",
-   "domains": [
-    "zamin.uz",
-    "ca.news.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/ru/uzbekistan/230801-v-armii-uzbekistana-budut-shiroko-primenyatsya-iskusstvennyy-intellekt-i-tsifrovye-tekhnologii.html",
-    "https://ca.news.yahoo.com/review-look-events-november-2026-085002040.html",
-    "https://finance.yahoo.com/quote/AIQ/performance/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798218552.979622,
    "title": "Microsoft Notepad va Paint AI funksiyalarini pullik qildi",
@@ -1870,6 +1828,30 @@
     "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
     "https://techcrunch.com/2025/04/29/meta-previews-an-api-for-its-llama-ai-models/",
     "https://techcrunch.com/2025/03/21/meta-has-revenue-sharing-agreements-with-llama-ai-model-hosts-filing-reveals/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798391136.948863,
+   "title": "Angilya .ai domeni orqali deyarli 100 mln dollar daromad qildi",
+   "text": "Angilya oroliga tegishli .ai internet domeni sun’iy intellekt sohasidagi kompaniyalar orasida ommalashgani sababli orolga katta daromad keltirdi.",
+   "orig_title": "Karib dengizidagi mitti orol ikki harf tufayli 100 mln dollarga yaqin daromad qildi",
+   "link": "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun’iy intellekt bumu tufayli .ai domenlariga bo‘lgan talab va narxlar yanada oshishi, bu esa Angilya byudjeti daromadlarini ko‘paytirib, texnologik startaplar uchun brending xarajatlarini oshirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/27/f3814a9d35a6cda124042e63324eccaf1ed4e1033b4a435fb5a4867076984f09.webp",
+   "domains": [
+    "daryo.uz",
+    "cnbc.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/",
+    "https://www.cnbc.com/select/equifax-100-million-settlement/",
+    "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/"
    ],
    "videos": []
   }
