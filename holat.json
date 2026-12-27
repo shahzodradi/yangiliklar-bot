@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.wam.ae/en/article/c3spu3l-billion-followers-summit-announces-shortlisted": 1797501679.352062,
-  "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html": 1797501679.352062,
-  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797501679.352062,
   "https://www.digitaltrends.com/computing/bytedance-wants-you-to-rent-movie-stars-by-the-second-for-your-ai-generated-films/": 1797508876.5273495,
   "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/": 1797508876.5273495,
   "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": 1797512749.7790835,
@@ -351,15 +348,12 @@
   "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18": 1798344080.9099107,
   "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/": 1798344080.9099107,
   "https://www.msn.com/en-ae/news/other/youth-hackathon-to-accelerate-modernisation-of-justice-technologies/ar-AA2knirn": 1798347931.0780232,
-  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": 1798347931.0780232
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": 1798347931.0780232,
+  "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": 1798369596.7027702,
+  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": 1798369596.7027702
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798020086.5804093,
-   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-   "soha": "AI"
-  },
   {
    "t": 1798024217.565344,
    "title": "Suno launches Spin, letting users reshape AI-generated songs with sliders instead of prompts",
@@ -869,6 +863,16 @@
    "t": 1798347931.0780232,
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "soha": "AI"
+  },
+  {
+   "t": 1798369596.7027702,
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "soha": "AI"
+  },
+  {
+   "t": 1798369596.7027702,
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -876,105 +880,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798192881.780441,
-   "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
-   "text": "Prezident Shavkat Mirziyoyev ta’lim tizimidagi islohotlar qatorida yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatish bo‘yicha muhim vazifalarni belgilab berdi.",
-   "orig_title": "President orders young people to be taught how to use artificial intelligence correctly",
-   "link": "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt va ta'lim sohasidagi islohotlar yoshlarning zamonaviy ko'nikmalarni egallashiga, kadrlar tayyorlash sifatini oshirishga hamda xalqaro hamkorlikni kengaytirishga xizmat qilishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/1f6039a6d7_photo-2026-12-25-13-18-18.webp",
-   "domains": [
-    "zamin.uz",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/en/technology/230783-president-orders-young-people-to-be-taught-how-to-use-artificial-intelligence-correctly.html",
-    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html",
-    "https://finance.yahoo.com/economy/policy/articles/kazakhstan-advances-strategic-economic-partnerships-204300364.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798192881.780441,
-   "title": "O‘zbekiston va Xitoy sun’iy intellekt sohasida hamkorlikni kengaytirmoqda",
-   "text": "Xitoy elchisi Yu Jun O‘zbekiston Jahon sun’iy intellekt hamkorlik tashkilotiga ta’sischi a’zo sifatida qo‘shilganini ma’lum qildi.",
-   "orig_title": "Uzbekistan and China expand cooperation on artificial intelligence",
-   "link": "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellekt va texnologiyalar bo'yicha xalqaro hamkorlikning kengayishi global boshqaruvni yaxshilash hamda rivojlanayotgan mamlakatlarning innovatsion salohiyatini oshirishga olib kelishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/b4/2e/b42efb80-094f-4af2-83c7-61f16603ec9a/chinaembassy24123_20261225031533.webp",
-   "domains": [
-    "uzdaily.uz",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/en/uzbekistan-and-china-expand-cooperation-on-artificial-intelligence/",
-    "https://www.yahoo.com/news/politics/articles/trump-meet-chinas-xi-g20-180624014.html",
-    "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798196628.5242965,
-   "title": "Ideogram 4.6 yangilanishida Layerize qatlamlarga ajratish funksiyasi taqdim etildi",
-   "text": "Ideogram AI platformasi 4.6 versiyasini chiqardi. Yangi Layerize funksiyasi bitta yassi rasmni 20 tagacha mustaqil shaffof tahrirlanuvchi qatlamlarga avtomatik ajratib beradi.",
-   "orig_title": "Ideogram 推出智能图层分解功能，一键将海报拆分为 20 个独立图层 ｜#AI资讯# #Ideogram# #图像编辑#",
-   "link": "https://www.sohu.com/a/1119850481_122396381",
-   "source": "sohu.com",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Dizaynerlar va oddiy foydalanuvchilar murakkab rasmlarni tezda tahrirlashi osonlashadi, bu esa professional grafik dasturlarga bo‘lgan ehtiyojni kamaytirib, vizual kontent yaratish xarajatlarini arzonlashtirishi mumkin.",
-   "image": "https://q4.itc.cn/q_70/images01/20250423/809d2d6f7e184d3585ea93e33b0c83d5.png",
-   "domains": [
-    "sohu.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.sohu.com/a/1119850481_122396381",
-    "https://techcrunch.com/2026/02/17/anthropic-releases-sonnet-4-6/",
-    "https://techcrunch.com/2026/02/05/anthropic-releases-opus-4-6-with-new-agent-teams/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798196628.5242965,
-   "title": "OpenAI GPT-6.3 Astra kamera orqali vinil plastinkadagi musiqani tikladi",
-   "text": "Foydalanuvchi iPhone kamerasi va GPT-6.3 Astra modeli yordamida vinil plastinka aylanmasdan, tasvirdagi piksellarni tahlil qilish orqali audioni muvaffaqiyatli qayta tikladi.",
-   "orig_title": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
-   "link": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
-   "source": "xda-developers.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompyuter ko‘rish va AI dasturlash imkoniyatlari rivojlanishi qimmatbaho uskunalar vazifalarini oddiy smartfonlar orqali bajarishga yo‘l ochishi hamda eski analog ma’lumotlarni raqamlashtirishni sezilarli darajada osonlashtirishi mumkin.",
-   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/chatgpt-6-3-astra-vinyl-record.jpg?w=1600&h=900&fit=crop",
-   "domains": [
-    "xda-developers.com",
-    "cnbc.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
-    "https://www.cnbc.com/2025/10/15/a-guide-to-1-trillion-worth-of-ai-deals-between-openai-nvidia.html",
-    "https://www.theverge.com/2023/11/23/23958788/dbrand-casetify-lawsuit-teardown-skins-copyright"
-   ],
-   "videos": [
-    [
-     "https://x.com/MattBeton/status/2135461501259682279",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798200067.7428534,
    "title": "O‘zbekiston armiyasida sun’iy intellekt texnologiyalari qo‘llaniladi",
@@ -1879,6 +1784,74 @@
     "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "https://finance.yahoo.com/markets/crypto/articles/north-korea-drain-crypto-exchange-150104580.html",
     "https://finance.yahoo.com/markets/crypto/articles/crypto-thefts-topped-record-10-213602422.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798369596.7027702,
+   "title": "OpenAI AI solves stronger version of Millennium Prize Problem",
+   "text": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days, developing two new mathematical theories.",
+   "orig_title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [
+    {
+     "kim": "Abhishek Saha",
+     "lavozim": "math professor",
+     "fikr": "OpenAI taraqqiyoti ichki tizimda rekursiv o'z-o'zini yaxshilash jarayoni ketayotganining eng yaqqol belgisi hisoblanadi.",
+     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+     "domain": "the-decoder.com"
+    }
+   ],
+   "effect": "Bu yutuqlar matematika sohasida tadqiqotlarni keskin tezlashtirishi hamda sun'iy intellekt imkoniyatlarini yangi bosqichga olib chiqishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "officechai.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/"
+   ],
+   "videos": [
+    [
+     "https://x.com/ObhishekSaha/status/2137089703773950393",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798369596.7027702,
+   "title": "Tencent launches Hy World 3 for 3D world generation",
+   "text": "Tencent's Hy World 3 turns text or images into editable 3D scenes that users can walk through and modify using an integrated coding agent.",
+   "orig_title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "source": "The Decoder",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Thomas Fairfull",
+     "lavozim": "CEO",
+     "fikr": "Birjaga chiqish kompaniyaga kapital bozorlaridan foydalanish imkoniyatini kengaytirib, o'sish strategiyasini tezlashtiradi.",
+     "url": "https://finance.yahoo.com/news/kleen-hy-dro-gen-inc-211000554.html",
+     "domain": "finance.yahoo.com"
+    }
+   ],
+   "effect": "O'yinsozlik, virtual reallik va robototexnika yo'nalishlarida interaktiv muhitlar yaratish jarayonini sezilarli darajada osonlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+    "https://finance.yahoo.com/technology/ai/articles/vla-large-models-automobiles-robots-140800543.html",
+    "https://finance.yahoo.com/news/kleen-hy-dro-gen-inc-211000554.html"
    ],
    "videos": []
   }
