@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/it-park-and-curious-refuge-to-train-420-ai-specialists/": 1797530514.6517463,
-  "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/": 1797530514.6517463,
-  "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/": 1797530514.6517463,
-  "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/": 1797530514.6517463,
-  "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 1797530514.6517463,
-  "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": 1797534335.09926,
-  "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/": 1797534335.09926,
-  "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/": 1797534335.09926,
-  "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": 1797534335.09926,
-  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": 1797534335.09926,
   "https://cryptobriefing.com/openai-hints-new-chatgpt-image-model/": 1797563145.87791,
   "https://www.msn.com/en-us/money/general/suno-hires-youtube-vet-to-lead-policy-and-government-affairs/ar-AA2jOybm": 1797563145.87791,
   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": 1797566584.9505334,
@@ -334,35 +324,12 @@
   "https://eu.36kr.com/en/p/4130054134686464": 1798380080.8078198,
   "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": 1798383964.8932397,
   "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/": 1798391136.948863,
-  "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": 1798394466.888531
+  "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": 1798394466.888531,
+  "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html": 1798398359.136783,
+  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": 1798398359.136783
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798048976.0306282,
-   "title": "Animating worlds",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798048976.0306282,
-   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-   "soha": "AI"
-  },
-  {
-   "t": 1798048976.0306282,
-   "title": "Ilon Mask 2027 yil sun’iy intellekt tufayli «juda g‘alati» bo‘lishini aytdi",
-   "soha": "AI"
-  },
-  {
-   "t": 1798052623.04053,
-   "title": "Kling 4.5 Preview tops Artificial Analysis video model rankings",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798052623.04053,
-   "title": "OpenAI previews GPT-Ada, a model for building editable 3D animations",
-   "soha": "AI"
-  },
   {
    "t": 1798081358.1747258,
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -842,6 +809,16 @@
    "t": 1798394466.888531,
    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
    "soha": "AI"
+  },
+  {
+   "t": 1798398359.136783,
+   "title": "108 Minute AI Generated Anime – Homer Iliad and 3.5 Hour Bible Anime",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798398359.136783,
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -849,81 +826,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798221669.4613087,
-   "title": "HBO Max uchta sun’iy intellekt yordamida yaratilgan filmni sotib oldi",
-   "text": "HBO Max platformasi to‘liq sun’iy intellekt yordamida yaratilgan vizual tasvirlar, musiqa va ovozga ega bo‘lgan ikkita filmni o‘z ichiga olgan uchta AI kartinani sotib oldi.",
-   "orig_title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
-   "link": "https://www.msn.com/en-us/entertainment/movies/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k35Qy",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Striming xizmatlari o'rtasida raqobat kuchayishi va obuna narxlarining o'zgarishi mumkin. Kelgusi yilda foydalanuvchilar uchun turli tariflar va yangi kontentlar taqdim etilishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "theguardian.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theguardian.com/thefilter-us/2026/nov/26/best-streaming-black-friday-deals",
-    "https://www.yahoo.com/entertainment/tv/articles/hbo-max-fall-2026-schedule-140342497.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798221669.4613087,
-   "title": "OpenAI ChatGPT qidiruv natijalarini qanday shaxsiylashishini tushuntirdi",
-   "text": "ChatGPT xotira o‘chirilgan bo‘lsa ham joylashuv, oldingi xabarlar va qidiruv tizimlari asosida natijalarni shaxsiylashtirishi mumkinligi ma’lum qilindi.",
-   "orig_title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt qidiruv tizimlarida shaxsiylashtirish va ma'lumotlardan foydalanish qoidalari o'zgarishi mumkin. Kompaniyalar uchun reklama va marketing imkoniyatlari kengayishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-    "https://www.businessinsider.com/sam-altman-openai-third-phase-plan-2026-6",
-    "https://www.wired.com/story/openai-enables-cookies-by-default-for-free-chatgpt-users/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798225552.9122107,
-   "title": "Nvidia kodni uch o'lchamli sahnalarga aylantiruvchi agentni taqdim etdi",
-   "text": "Nvidia nano-code2video deb nomlangan kodni video va 3D sahnalarga aylantiruvchi ochiq kodli agentni chiqardi. Rally poygasi demosi 515 ta agent yordamida yaratildi.",
-   "orig_title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "source": "The Decoder",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kod yozish xarajatlarini va sarflanadigan token hajmini sezilarli darajada kamaytirish hamda 3D sahifalarni yaratish jarayonini tezlashtirish mumkin. Ochiq kodli vositalarning taqdim etilishi dasturchilar va tadqiqotchilar uchun sun'iy intellekt agentlaridan foydalanish imkoniyatlarini yanada kengaytirishi kutiladi.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-    "https://www.yahoo.com/news/us/articles/ai-turbulent-2026-rogue-agents-155158123.html",
-    "https://finance.yahoo.com/quote/NNE/"
-   ],
-   "videos": [
-    [
-     "https://x.com/yukangchen_/status/2134013721521561844",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798257672.8736517,
    "title": "FlashCUA: ochiq kodli tezkor AI agentlar vositasi",
@@ -1860,6 +1762,67 @@
     "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
     "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
     "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798398359.136783,
+   "title": "Iliada dostoni asosida 108 daqiqali AI anime yaratildi",
+   "text": "Qadimgi yunon eposi Claude Opus va boshqa vositalar yordamida sahna-sahna animatsiya qilinib, 1.5 soatlik to‘liq hajmga keltirildi.",
+   "orig_title": "108 Minute AI Generated Anime – Homer Iliad and 3.5 Hour Bible Anime",
+   "link": "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html",
+   "source": "nextbigfuture.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "AI modellarining huquqlari va hissiyotlarini himoya qilishga urinishlar boshqarishni qiyinlashtirishi va kutilmagan xatti-harakatlarga olib kelishi mumkin. Shuningdek, yangi flagman modellarining bozorga chiqishi va agentlik imkoniyatlarining kengayishi kompaniyalar o'rtasidagi raqobatni yanada kuchaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "nextbigfuture.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://finance.yahoo.com/news/anthropic-debuts-flagship-claude-opus-48-ai-model-as-ipo-race-with-openai-heats-up-170000527.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/emberclips_ai/status/2136980189309485546",
+     "X"
+    ],
+    [
+     "https://x.com/LilMissRamen/status/2137002548200722521",
+     "X"
+    ],
+    [
+     "https://x.com/emberclips_ai/status/2136582945460953103",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798398359.136783,
+   "title": "Google Gemini uchun shifrlashni buzishdan himoya qiluvchi xavfsizlik choralarini qo‘shdi",
+   "text": "Google Deepmind Gemini modellari uchun yangi himoya choralarini joriy qildi, chunki sun’iy intellekt shifrlash usullariga hujum xavfini oshirmoqda.",
+   "orig_title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kriptografiyani buzishga qarshi yangi cheklovlarning joriy etilishi hujumchilarning sun'iy intellekt yordamida shifrlashni buzish xavfini kamaytirishga xizmat qilishi mumkin. Biroq, frontyer sun'iy intellekt modellarining jadal rivojlanishi va agentlarning shaxsiy ma'lumotlarga kirishishi kelgusida maxfiylik va xavfsizlikka jiddiy tahdid solishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
    ],
    "videos": []
   }
