@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/": 1797480088.9186964,
-  "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/": 1797480088.9186964,
-  "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": 1797480088.9186964,
-  "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/": 1797480088.9186964,
-  "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": 1797480088.9186964,
-  "https://daryo.uz/2026/12/17/aqshning-tortta-shtati-openai-google-va-anthropicni-sudga-berdi/": 1797483753.1562371,
-  "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": 1797483753.1562371,
-  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": 1797483753.1562371,
-  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": 1797483753.1562371,
   "https://www.msn.com/en-in/news/other/meta-launches-muse-image-2-and-video-2-ai-models-30-second-videos-to-improved-realism-check-all-enhancements/ar-AA2jIZgZ": 1797487292.5877469,
   "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/": 1797487292.5877469,
   "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/": 1797487292.5877469,
@@ -370,7 +361,9 @@
   "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": 1798340550.441354,
   "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau": 1798340550.441354,
   "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18": 1798344080.9099107,
-  "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/": 1798344080.9099107
+  "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/": 1798344080.9099107,
+  "https://www.msn.com/en-ae/news/other/youth-hackathon-to-accelerate-modernisation-of-justice-technologies/ar-AA2knirn": 1798347931.0780232,
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": 1798347931.0780232
  },
  "fails": 0,
  "sent": [
@@ -907,6 +900,16 @@
   {
    "t": 1798344080.9099107,
    "title": "AI is changing Adobe’s Creative Cloud",
+   "soha": "AI"
+  },
+  {
+   "t": 1798347931.0780232,
+   "title": "Youth Hackathon to accelerate modernisation of justice technologies",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798347931.0780232,
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "soha": "AI"
   }
  ],
@@ -2011,6 +2014,51 @@
     "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/",
     "https://techcrunch.com/sponsor/resonate-international-lnc/lovart-is-building-ai-design-agent-that-augments-creative-teams-with-single-platform/",
     "https://finance.yahoo.com/markets/stocks/articles/hold-fold-adobe-stock-post-161000656.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798347931.0780232,
+   "title": "Adliya texnologiyalarida AI bo‘yicha Yoshlar hakaroni o‘tkaziladi",
+   "text": "Adliya vazirligi 2027-yil mart oyida sun’iy intellekt va zamonaviy adliya texnologiyalarini rivojlantirishga qaratilgan Yoshlar hakatonini tashkil etmoqda.",
+   "orig_title": "Youth Hackathon to accelerate modernisation of justice technologies",
+   "link": "https://www.msn.com/en-ae/news/other/youth-hackathon-to-accelerate-modernisation-of-justice-technologies/ar-AA2knirn",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kiberxavfsizlik tahdidlarining kuchayishi davlat idoralari va yirik kompaniyalarni himoya tizimlarini tezkor yangilashga majbur qilishi mumkin. Maxfiy ma'lumotlarning sizib chiqishi kelgusida qattiqroq qoidalar va qo'shimcha tekshiruvlarga olib kelishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/sas-hackathon-2026-champions-harness-152700625.html",
+    "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798347931.0780232,
+   "title": "Shimoliy Koreya xakerlari kiberhujumlarda sun’iy intellektdan foydalanmoqda",
+   "text": "Hisobotlarga ko‘ra, KXDR xakerlari kriptobirjalarga, jumladan Binance xodimlariga qilingan hujumlarda AI va ijtimoiy muhandislik usullarini qo‘llagan.",
+   "orig_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Kriptovalyuta birjalari va foydalanuvchilar xavfsizlik choralarini keskin kuchaytirishiga, sun'iy intellektga asoslangan hujumlarga qarshi yangi himoya vositalari joriy etilishiga olib kelishi mumkin. O'g'irlangan mablag'larni tezkor yuvish tendentsiyasi esa tartibga soluvchilarni yanada qattiq nazorat o'rnatishga undashi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "https://finance.yahoo.com/markets/crypto/articles/north-korea-drain-crypto-exchange-150104580.html",
+    "https://finance.yahoo.com/markets/crypto/articles/crypto-thefts-topped-record-10-213602422.html"
    ],
    "videos": []
   }
