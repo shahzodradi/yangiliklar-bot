@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/general/la-film-festival-refuses-ai-movies-and-calls-them-creative-theft/vi-AA2jJZYT": 1797498405.4770055,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/how-artificial-intelligence-is-redefining-modern-art/vi-AA2jJJeo": 1797498405.4770055,
-  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 1797498405.4770055,
-  "https://hackernoon.com/lang/uz/heyopenai-launches-to-offer-uncensored-ai-with-privacy-and-freedom-of-choice": 1797498405.4770055,
   "https://www.wam.ae/en/article/c3spu3l-billion-followers-summit-announces-shortlisted": 1797501679.352062,
   "https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html": 1797501679.352062,
   "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 1797501679.352062,
@@ -359,11 +355,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798016686.573089,
-   "title": "How AI Music Video Generators Are Bridging the Gap Between Music Creation and Visual Storytelling",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1798020086.5804093,
    "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
@@ -885,76 +876,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798189467.0336964,
-   "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
-   "text": "Prezident Shavkat Mirziyoyev O‘zbekiston ta’lim tizimidagi islohotlar doirasida yoshlarni sun’iy intellektdan unumli va to‘g‘ri foydalanishga o‘rgatish bo‘yicha topshiriq berdi.",
-   "orig_title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
-   "link": "https://zamin.uz/uz/texnologiya/230783-prezident-yoshlarni-suniy-intellektdan-togri-foydalanishga-orgatishni-topshirdi.html",
-   "source": "zamin.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta’lim tizimida sun’iy intellekt va yangi dasturlarning joriy etilishi kadrlar malakasini oshirishga turtki beradi hamda mehnat bozorida texnologik ko‘nikmalarga ega yosh mutaxassislar ulushini ko‘paytirishi mumkin.",
-   "image": "https://zamin.uz/uploads/posts/2026-12/1f6039a6d7_photo-2026-12-25-13-18-18.webp",
-   "domains": [
-    "zamin.uz",
-    "finance.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://zamin.uz/uz/texnologiya/230783-prezident-yoshlarni-suniy-intellektdan-togri-foydalanishga-orgatishni-topshirdi.html",
-    "https://finance.yahoo.com/economy/policy/articles/miami-g20-uzbekistan-mirziyoyev-calls-193623685.html",
-    "https://www.yahoo.com/news/world/articles/uzbekistan-g-20-beginning-not-151101709.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798189467.0336964,
-   "title": "AI agentlar kundalik vazifalarning deyarli uchdan birini bajara olmayapti",
-   "text": "Google DeepMind’ning MultiVerse benchmark testida 12 ta AI modeli sinovdan o‘tkazildi. GPT-6 Astra 70% natija bilan yetakchilik qilmoqda, ammo kerakli ma’lumot so‘ralmagani sababli urinishlarning 30%i barbod bo‘lmoqda.",
-   "orig_title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Avtonom AI agentlarining kundalik topshiriqlarda xatoliklarga yo‘l qo‘yishi biznes jarayonlarni to‘liq avtomatlashtirishni sekinlashtirishi va kompaniyalarni inson nazoratini saqlab qolishga majbur qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-    "https://www.businessinsider.com/deepmind-ceo-demis-hassabis-predicts-ai-singularity-google-io-2026-5",
-    "https://techcrunch.com/2026/05/19/with-gemini-3-5-flash-google-bets-its-next-ai-wave-on-agents-not-chatbots/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798189467.0336964,
-   "title": "AI kino sanoatida suratga olish guruhlari daromadiga ta’sir qilishi mumkin",
-   "text": "Kino ijodkorlari kasaba uyushmasi sun’iy intellekt montaj va ishlab chiqarish jarayonlarini tezlashtirsa, ishchilar to‘lanadigan ish soatlarini yo‘qotishi mumkinligidan xavotir bildirmoqda.",
-   "orig_title": "AI can speed up filmmaking | What could that mean for film crews' pay?",
-   "link": "https://www.msn.com/en-us/news/other/ai-can-speed-up-filmmaking-what-could-that-mean-for-film-crews-pay/ar-AA2khYQH",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 7,
-   "experts": [],
-   "effect": "Taqdim etilgan matnlarda kinodagi sun’iy intellekt va syomka guruhlarining maoshi haqida ma’lumot bo‘lmagani sababli, ushbu mavzu bo‘yicha aniq oqibatlarni prognoz qilish imkonsiz.",
-   "image": null,
-   "domains": [
-    "ca.style.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://ca.style.yahoo.com/67-weird-wonderful-facts-world-040058289.html",
-    "https://www.businessinsider.com/evident-ai-ranking-payments-index-visa-mastercard-paypal-2026-2"
-   ],
-   "videos": []
-  },
   {
    "t": 1798192881.780441,
    "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
