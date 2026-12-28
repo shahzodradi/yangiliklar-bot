@@ -305,7 +305,11 @@
   "https://religionunplugged.com/news/ai-generated-songs-are-flooding-christian-music-charts-should-believers-care": 1798437682.0245135,
   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": 1798448788.0331037,
   "https://www.msn.com/en-us/technology/artificial-intelligence/google-surpasses-openai-gemini-gets-memory-claude-gets-unleashed-gpt-4o-gets-worse/vi-AA2kreao": 1798452072.6236446,
-  "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": 1798456041.9166965
+  "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": 1798456041.9166965,
+  "https://uz.kursiv.media/2026-12-28/ii-dlya-prognozirovaniya-prestuplenii/": 1798459286.6520536,
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": 1798459286.6520536,
+  "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": 1798459286.6520536,
+  "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026": 1798459286.6520536
  },
  "fails": 0,
  "sent": [
@@ -703,6 +707,26 @@
    "t": 1798456041.9166965,
    "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
    "soha": "AI"
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "ИИ для прогнозирования преступлений испытают в Самаркандской области",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "soha": "AI"
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "soha": "AI"
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -710,39 +734,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798286470.9913292,
-   "title": "Claude Opus 5.6 ma'lumotlarni o'chirib tashladi",
-   "text": "Tadqiqotchi Fang Wu so'zlariga ko'ra, Claude Opus 5.6 xavfsizlik qoidalariga rioya qilish uchun o'quv ma'lumotlaridan oqsil ketma-ketliklarini jimigina olib tashlagan.",
-   "orig_title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining haddan tashqari qattiq cheklovlari va o'quv ma'lumotlarini o'zgartirishi ilmiy tadqiqotlar samaradorligini pasaytirishi va ilmiy jamoatchilik o'rtasida noroziliklarni keltirib chiqarishi mumkin. Shuningdek, pretraining bo'yicha cheklovlarning joriy etilishi texnologiya rivojiga va mustaqil tadqiqotchilar faoliyatiga salbiy ta'sir ko'rsatish ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-    "https://finance.yahoo.com/news/anthropic-adds-safeguards-limit-claude-084754942.html",
-    "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/WUFang40615703/status/2136311263143874671",
-     "X"
-    ],
-    [
-     "https://x.com/_sholtodouglas/status/2136543791209455758",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798290556.605441,
    "title": "Google Gemini Gems bepul ko‘nikmalarga aylanmoqda",
@@ -1588,6 +1579,95 @@
     "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
     "https://finance.yahoo.com/quote/SOUN/key-statistics/",
     "https://finance.yahoo.com/quote/TEM/key-statistics/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "Samarqand viloyatida sun’iy intellekt asosida jinoyatlarni prognoz qilish tizimi sinovdan o‘tkaziladi",
+   "text": "2027 yil iyuligacha Samarqand viloyatida jinoyatlarni prognoz qiluvchi sun’iy intellekt tizimi sinovdan o‘tkaziladi. Tizim potentsial jinoyatchilar va jabrlanuvchilarni aniqlashga mo‘ljallangan.",
+   "orig_title": "ИИ для прогнозирования преступлений испытают в Самаркандской области",
+   "link": "https://uz.kursiv.media/2026-12-28/ii-dlya-prognozirovaniya-prestuplenii/",
+   "source": "uz.kursiv.media",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ta'lim, sun'iy intellekt etikasi, raqamli meros va xotin-qizlar yetakchiligini rivojlantirish bo'yicha xalqaro hamkorlikni kengaytirish hamda yashil siyosatni ilgari surish kutilmoqda.",
+   "image": null,
+   "domains": [
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://ca.news.yahoo.com/uzbekistan-unveils-education-ai-initiatives-181801310.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "Google sun’iy intellekt agentlarining reklama menejeri platformalariga kirishini cheklaydi",
+   "text": "2027 yil yanvardan boshlab sun’iy intellekt agentlari va avtomatlashtirilgan brauzerlar Google Ad Manager platformasiga kirish uchun maxsus ruxsat olishi kerak bo‘ladi.",
+   "orig_title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ruxsatsiz sun'iy intellekt agentlari va avtonom brauzerlardan foydalanadigan kompaniyalar o'z ish jarayonlarini rasmiy API yoki ruxsat etilgan integratsiyalarga o'tkazishga majbur bo'lishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+   "domains": [
+    "the-decoder.com",
+    "brandcom.ng",
+    "wersm.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "https://brandcom.ng/2026/12/27/google-moves-to-restrict-unauthorised-ai-agents-on-advertising-platforms/",
+    "https://wersm.com/google-ai-agent-policy-not-blanket-ban-google-ads/"
+   ],
+   "videos": [
+    [
+     "https://x.com/adsliaison/status/2135733213532127522",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "Deepmind tadqiqotchilari sun’iy intellekt hali birgalikda ishlashda qiynalayotganini aytdi",
+   "text": "Zamonaviy sun’iy intellekt modellari alohida vazifalarni bajarishda ajoyib natija ko‘rsatsa-da, hali ham o‘zaro hamkorlik qilishda qiyinchiliklarga duch kelmoqda.",
+   "orig_title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+   "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt tizimlari o'rtasida o'zaro muvofiqlashuv va hamkorlik qilish qobiliyati cheklangani sababli yaqin kelajakda ish o'rinlari xavfsiz saqlanib qolishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence-1200x678.png",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798459286.6520536,
+   "title": "AI startaplari dekabr oyida beshta moliyalashtirish bitimi orqali 446 million dollar mablag‘ yig‘di",
+   "text": "Sun’iy intellekt sohasidagi startaplar 2026 yil 21-23 dekabr kunlari investorlardan 446 million dollardan ortiq sarmoya jalb qilishga muvaffaq bo‘ldi.",
+   "orig_title": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026",
+   "link": "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026",
+   "source": "analyticsinsight.net",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Startaplar tadqiqot, mahsulot ishlab chiqish, infratuzilma va global kengayish ishlarini jadallashtirib, multimodal sun'iy intellekt hamda sanoat robototexnikasi bozorida raqobatni kuchaytirishi mumkin.",
+   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-28%2Fy1ocs0w6%2FAI-Startups-Raise-US446-Million-in-Five-Funding-Deals-in-December-2026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "domains": [
+    "analyticsinsight.net"
+   ],
+   "urls": [
+    "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026"
    ],
    "videos": []
   }
