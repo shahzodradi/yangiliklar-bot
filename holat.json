@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/": 1797595563.2711248,
-  "https://www.musictimes.com/articles/113583/20261217/googles-lyria-4-can-rework-one-part-song-what-happens-rest.htm": 1797595563.2711248,
-  "https://www.gazeta.uz/ru/2026/12/18/artificial-intelligence/": 1797599076.5826218,
-  "https://variety.com/2026/film/global/hbo-max-ai-generated-movies-turkey-1236973675/": 1797599076.5826218,
-  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": 1797599076.5826218,
-  "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": 1797599076.5826218,
   "https://cryptobriefing.com/meta-muse-video-2-tops-leaderboards/": 1797602526.614772,
   "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/": 1797602526.614772,
   "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": 1797602526.614772,
@@ -313,21 +307,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798113718.59352,
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "soha": "AI"
-  },
-  {
-   "t": 1798117442.451939,
-   "title": "SIdan mustaqil foydalana oladigan iPhone g’ilofi taqdim etildi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798117442.451939,
-   "title": "OpenArt Expands AI Content Creation Platform With Image, Video and Music Generation Capabilities",
-   "soha": "AI video"
-  },
   {
    "t": 1798121131.954252,
    "title": "Джевдет Йылмаз: Турция и Узбекистан будут углублять партнерство в области ИИ, робототехники и ...",
