@@ -294,9 +294,10 @@
   "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026": 1798459286.6520536,
   "https://daryo.uz/en/2026/12/28/uzbekistans-ai-ambitions-depend-on-infrastructure-skills-and-digital-sovereignty-hpe-says/": 1798466484.4726212,
   "https://www.msn.com/en-in/news/other/how-this-ai-creator-made-a-viral-hanuman-video-for-10000/vi-AA2ktRPH": 1798466484.4726212,
-  "https://www.famemagazine.co.uk/kling-4-5-brings-45-second-ai-video-drafts-to-higgsfield/": 1798470206.2345114
+  "https://www.famemagazine.co.uk/kling-4-5-brings-45-second-ai-video-drafts-to-higgsfield/": 1798470206.2345114,
+  "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": 1798477395.9302592
  },
- "fails": 1,
+ "fails": 0,
  "sent": [
   {
    "t": 1798131958.5624669,
@@ -692,6 +693,11 @@
    "t": 1798470206.2345114,
    "title": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield",
    "soha": "AI video"
+  },
+  {
+   "t": 1798477395.9302592,
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1592,6 +1598,42 @@
    "domains": [],
    "urls": [],
    "videos": []
+  },
+  {
+   "t": 1798477395.9302592,
+   "title": "Anthropic Claude ilovalaridagi ma'lumotlarni yig'ish tanqidga uchradi",
+   "text": "Anthropic foydalanuvchi shikoyatidan so'ng Claude Desktop ilovasidagi qurilmani tekshirish testini to'xtatdi, mazkur modul klaviatura va sichqoncha faoliyatini kuzatgani aniqlangandi.",
+   "orig_title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Maxfiylik va ma'lumotlarni yashirin yig'ish bilan bog'liq tanqidlar kompaniyaning obro'siga salbiy ta'sir ko'rsatishi va foydalanuvchilarning ishonchini pasaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+    "https://www.businessinsider.com/markets/stocks/ant-stock",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
+   ],
+   "videos": [
+    [
+     "https://x.com/WildVariable01/status/2137028909870858703",
+     "X"
+    ],
+    [
+     "https://x.com/addyosmani/status/2137276318526148657",
+     "X"
+    ],
+    [
+     "https://x.com/addyosmani/status/2137377593381032216",
+     "X"
+    ]
+   ]
   }
  ]
 }
