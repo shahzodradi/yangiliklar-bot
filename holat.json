@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": 1797566584.9505334,
-  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": 1797566584.9505334,
-  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": 1797566584.9505334,
-  "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": 1797566584.9505334,
-  "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": 1797566584.9505334,
   "https://www.desmoinesregister.com/press-release/story/165530/top-brands-awards-names-thumbsy-best-ai-thumbnail-generator-nationwide-for-2026/": 1797570216.5856428,
   "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": 1797570216.5856428,
   "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": 1797570216.5856428,
@@ -325,7 +320,8 @@
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": 1798394466.888531,
   "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html": 1798398359.136783,
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": 1798398359.136783,
-  "https://www.msn.com/en-xl/money/other/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6": 1798430520.588093
+  "https://www.msn.com/en-xl/money/other/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6": 1798430520.588093,
+  "https://www.msn.com/en-in/news/other/legal-ai-hackathon-sees-778-proposals-from-students-across-699-colleges/ar-AA2kbGo1": 1798434178.8312438
  },
  "fails": 0,
  "sent": [
@@ -788,6 +784,11 @@
    "t": 1798430520.588093,
    "title": "AI films threaten Nollywood’s business model",
    "soha": "AI video"
+  },
+  {
+   "t": 1798434178.8312438,
+   "title": "Legal AI hackathon sees 778 proposals from students across 699 colleges",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -1783,6 +1784,28 @@
    "urls": [
     "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
     "https://www.yahoo.com/entertainment/movies/articles/tilly-nollywood-african-filmmakers-ready-183657427.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798434178.8312438,
+   "title": "Huquqiy yo'nalishdagi AI hakatoniga 778 ta loyiha kelib tushdi",
+   "text": "Milliy hakaton 699 ta kollejdagi talabalardan 78 ta taklif qabul qildi, beshta finalchi jamoa o'z g'oyalarini hukumat vakillariga taqdim etadi.",
+   "orig_title": "Legal AI hackathon sees 778 proposals from students across 699 colleges",
+   "link": "https://www.msn.com/en-in/news/other/legal-ai-hackathon-sees-778-proposals-from-students-across-699-colleges/ar-AA2kbGo1",
+   "source": "msn.com",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Talabalar va qishloq universitetlarining sun'iy intellekt loyihalariga jalb qilinishi qishloq hududlarida texnologik rivojlanish va yangi iste'dodlar kashf etilishiga olib kelishi mumkin. Shuningdek, yuridik sohada sun'iy intellekt vositalarining kundalik ish jarayonlariga chuqur integratsiya qilinishi yuristlar samaradorligini oshirishi kutilmoqda.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/zoho-announces-finalists-ground-first-140000309.html",
+    "https://www.forbes.com/councils/forbestechcouncil/2026/04/03/legal-tech-in-2026-ais-impact-and-other-trends-to-look-out-for/"
    ],
    "videos": []
   }
