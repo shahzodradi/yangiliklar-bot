@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://cryptobriefing.com/meta-muse-video-2-tops-leaderboards/": 1797602526.614772,
-  "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/": 1797602526.614772,
-  "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": 1797602526.614772,
-  "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": 1797602526.614772,
-  "https://www.msn.com/en-gb/news/other/openais-gpt-63-astra-goes-viral-over-claims-it-can-read-lips-guess-pins-and-rebuild-shredded-documents/ar-AA2jSbB9": 1797602526.614772,
   "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/": 1797606402.6691642,
   "https://petapixel.com/2026/12/18/photographers-case-against-ai-image-company-referred-to-europes-highest-court/": 1797606402.6691642,
   "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": 1797606402.6691642,
@@ -305,25 +300,11 @@
   "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": 1798459286.6520536,
   "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026": 1798459286.6520536,
   "https://daryo.uz/en/2026/12/28/uzbekistans-ai-ambitions-depend-on-infrastructure-skills-and-digital-sovereignty-hpe-says/": 1798466484.4726212,
-  "https://www.msn.com/en-in/news/other/how-this-ai-creator-made-a-viral-hanuman-video-for-10000/vi-AA2ktRPH": 1798466484.4726212
+  "https://www.msn.com/en-in/news/other/how-this-ai-creator-made-a-viral-hanuman-video-for-10000/vi-AA2ktRPH": 1798466484.4726212,
+  "https://www.famemagazine.co.uk/kling-4-5-brings-45-second-ai-video-drafts-to-higgsfield/": 1798470206.2345114
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798121131.954252,
-   "title": "Джевдет Йылмаз: Турция и Узбекистан будут углублять партнерство в области ИИ, робототехники и ...",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798121131.954252,
-   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-   "soha": "AI"
-  },
-  {
-   "t": 1798121131.954252,
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "soha": "AI"
-  },
   {
    "t": 1798128073.7704637,
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -717,6 +698,11 @@
   {
    "t": 1798466484.4726212,
    "title": "How this AI creator made a viral Hanuman video for ₹10,000",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798470206.2345114,
+   "title": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield",
    "soha": "AI video"
   }
  ],
@@ -1601,6 +1587,22 @@
     "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
     "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
    ],
+   "videos": []
+  },
+  {
+   "t": 1798470206.2345114,
+   "title": "Kling 4.5 45 soniyagacha AI video yaratish imkonini berdi",
+   "text": "Higgsfield platformasi Kling 4.5 versiyasini taqdim etdi, u bir nechta kadr burchaklari va kesishmalar bilan 45 soniyagacha bo'lgan video loyihalarini yaratish imkonini beradi.",
+   "orig_title": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield",
+   "link": "https://www.famemagazine.co.uk/kling-4-5-brings-45-second-ai-video-drafts-to-higgsfield/",
+   "source": "famemagazine.co.uk",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": null,
+   "image": null,
+   "domains": [],
+   "urls": [],
    "videos": []
   }
  ]
