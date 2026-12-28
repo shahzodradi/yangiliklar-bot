@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/ru/v-tashkente-svetoforami-na-perekrestke-upravliaet-ii/": 1797580872.5808952,
-  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": 1797584574.2690916,
-  "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/": 1797584574.2690916,
-  "https://www.msn.com/en-us/news/other/tiktoks-chinese-owner-is-trying-to-turn-the-ai-fication-of-movie-stars-into-a-legit-business/ar-AA2jLh06": 1797584574.2690916,
-  "https://mashable.com/tech/meta-muse-image-videos": 1797584574.2690916,
-  "https://seekingalpha.com/article/4978233-warner-music-group-stock-turning-ai-from-threat-into-royalty": 1797584574.2690916,
   "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12": 1797588081.9245265,
   "https://www.theinformation.com/topics/ai-video": 1797588081.9245265,
   "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/": 1797591873.5006146,
@@ -312,35 +306,11 @@
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": 1798398359.136783,
   "https://www.msn.com/en-xl/money/other/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6": 1798430520.588093,
   "https://www.msn.com/en-in/news/other/legal-ai-hackathon-sees-778-proposals-from-students-across-699-colleges/ar-AA2kbGo1": 1798434178.8312438,
-  "https://religionunplugged.com/news/ai-generated-songs-are-flooding-christian-music-charts-should-believers-care": 1798437682.0245135
+  "https://religionunplugged.com/news/ai-generated-songs-are-flooding-christian-music-charts-should-believers-care": 1798437682.0245135,
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": 1798448788.0331037
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798099274.197464,
-   "title": "Sundance 2027 Lineup – 107 Features, Sloan Prize for Antarctica-Shot “Shiver” and AI-Themed New Frontier in Boulder",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "Uzbek AI app YaYo counts calories in plov from a photo",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "S&P 500 Stock in Focus: Meta Platforms (NASDAQ:META) Sees Its Muse Video Model Top Arena's Leaderboard",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "Beyond Sora: Open Ai’s GPT-Ada Lets Artists Build and Edit 3D Animation",
-   "soha": "AI"
-  },
-  {
-   "t": 1798099274.197464,
-   "title": "Dylan Patel: Midjourney has cash flowed ungodly dollars, retains loyal devoted fan base",
-   "soha": "AI rasm"
-  },
   {
    "t": 1798103369.9445753,
    "title": "Число APT-групп с ИИ в атаках выросло до 11",
@@ -760,6 +730,11 @@
    "t": 1798437682.0245135,
    "title": "AI-Generated Songs Are Flooding Christian Music Charts: Should Believers Care?",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798448788.0331037,
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -767,34 +742,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798272121.9411895,
-   "title": "Alibaba's Qwen model reasoning core isolated",
-   "text": "Project Cale has isolated a reasoning core with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it.",
-   "orig_title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining hajmini keskin qisqartirish ularni oddiy noutbuk va smartfonlarda mahalliy darajada ishlatish imkonini berishi mumkin. Bu esa foydalanuvchilarga kuchli neyrotarmoqlardan internetga bog'lanmagan holda foydalanish sharoitini yaratishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-    "https://finance.yahoo.com/technology/ai/articles/alibaba-qwen3-8-flash-beats-120700138.html",
-    "https://finance.yahoo.com/quote/BABA/key-statistics/"
-   ],
-   "videos": [
-    [
-     "https://x.com/shonuudle/status/2135200646123209096",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798276153.973331,
    "title": "Tadqiqotchilar AI agentlarni dastur kodisiz klonlashda sinovdan o‘tkazdi",
@@ -1733,6 +1680,29 @@
      "YouTube"
     ]
    ]
+  },
+  {
+   "t": 1798448788.0331037,
+   "title": "Donald Trump chip eksporti qonuni bo'yicha ogohlantirdi",
+   "text": "Prezident Donald Trump respublikachilarga yuborgan xabarida yangi chip eksporti cheklovlari xavfli oqibatlarga olib kelishi mumkinligini bildirdi.",
+   "orig_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Chiplar eksportiga cheklovlar AQSh va Xitoy o‘rtasidagi savdo munosabatlarini yanada keskinlashtirishi, qishloq xo‘jaligi mahsulotlari savdosiga zarar yetkazishi va Tayvan atrofidagi harbiy xavfni oshirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "https://www.yahoo.com/news/politics/articles/trump-warns-chip-export-restrictions-235350668.html",
+    "https://www.yahoo.com/news/politics/articles/trump-says-not-sign-chip-225546408.html"
+   ],
+   "videos": []
   }
  ]
 }
