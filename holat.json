@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12": 1797588081.9245265,
-  "https://www.theinformation.com/topics/ai-video": 1797588081.9245265,
-  "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/": 1797591873.5006146,
-  "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/": 1797591873.5006146,
   "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/": 1797595563.2711248,
   "https://www.musictimes.com/articles/113583/20261217/googles-lyria-4-can-rework-one-part-song-what-happens-rest.htm": 1797595563.2711248,
   "https://www.gazeta.uz/ru/2026/12/18/artificial-intelligence/": 1797599076.5826218,
@@ -308,45 +304,11 @@
   "https://www.msn.com/en-in/news/other/legal-ai-hackathon-sees-778-proposals-from-students-across-699-colleges/ar-AA2kbGo1": 1798434178.8312438,
   "https://religionunplugged.com/news/ai-generated-songs-are-flooding-christian-music-charts-should-believers-care": 1798437682.0245135,
   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": 1798448788.0331037,
-  "https://www.msn.com/en-us/technology/artificial-intelligence/google-surpasses-openai-gemini-gets-memory-claude-gets-unleashed-gpt-4o-gets-worse/vi-AA2kreao": 1798452072.6236446
+  "https://www.msn.com/en-us/technology/artificial-intelligence/google-surpasses-openai-gemini-gets-memory-claude-gets-unleashed-gpt-4o-gets-worse/vi-AA2kreao": 1798452072.6236446,
+  "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": 1798456041.9166965
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798106477.2820675,
-   "title": "From Treasure Hunts to AI Assistants: Uzbek Teachers Rethink Vocational Education",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798106477.2820675,
-   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "Woman enters workplace holiday decoration contest, then she learns that she lost to an AI-generated image",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-   "soha": "AI"
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "As some AI creators seek legitimacy, Canadian musicians fight for their livelihoods",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
-   "soha": "AI"
-  },
-  {
-   "t": 1798110361.0729423,
-   "title": "C Squared Social Announced the Launch of SWIPE",
-   "soha": "AI video"
-  },
   {
    "t": 1798113718.59352,
    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
@@ -736,6 +698,11 @@
    "t": 1798452072.6236446,
    "title": "Google surpasses OpenAI, Gemini gets memory, Claude gets unleashed, GPT-4o gets worse",
    "soha": "AI"
+  },
+  {
+   "t": 1798456041.9166965,
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -743,107 +710,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798279297.8933818,
-   "title": "O‘zbekistonda kasb-hunar ta’limiga sun’iy intellekt joriy etilmoqda",
-   "text": "UNESCO va Yevropa Ittifoqi O‘zbekistondagi 48 nafar kasb-hunar ta’limi o‘qituvchilarini raqamli texnologiyalar va sun’iy intellekt bo‘yicha o‘qitdi.",
-   "orig_title": "Uzbekistan Embraces AI in Vocational Education to Prepare Rural Youth for the Digital Economy",
-   "link": "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy",
-   "source": "devdiscourse.com",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim muassasalari va isitish infratuzilmasining modernizatsiya qilinishi energiya samaradorligini keskin oshirib, tabiiy gaz iste'moli kamayishiga va hududlarda xizmat ko'rsatish sifatining yaxshilanishiga olib kelishi mumkin.",
-   "image": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/devnews/25_12_2026_13_17_38_1119578.png&width=920&format=jpeg",
-   "domains": [
-    "devdiscourse.com",
-    "yahoo.com",
-    "au.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.devdiscourse.com/article/other/4025855-uzbekistan-embraces-ai-in-vocational-education-to-prepare-rural-youth-for-the-digital-economy",
-    "https://www.yahoo.com/news/world/articles/uzbekistan-upgrades-heating-widens-access-124901414.html",
-    "https://au.finance.yahoo.com/news/uzbekistan-upgrades-heating-widens-access-124901278.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798279297.8933818,
-   "title": "Mistral 5 Nano kodlash agenti reytingida 11 ochko qo‘shdi",
-   "text": "Mistral kompaniyasining Vibe yangilanishi natijasida Mistral 5 Nano modeli Artificial Analysis Coding Agent reytingida 42 ochkoga yetdi.",
-   "orig_title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Yangi arzon va yuqori samarali sun'iy intellekt modellarining taqdim etilishi raqobatni kuchaytirib, Yevropa kompaniyalarining xarajatlarini qisqartirishi va Xitoy modellariga bo'lgan ehtiyojni kamaytirishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-    "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
-   ],
-   "videos": [
-    [
-     "https://x.com/MistralAI/status/2136113685974421903",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798279297.8933818,
-   "title": "Tencent kompaniyasi yangi Hy4.1 Flash modelini taqdim etdi",
-   "text": "Tencent ofis ishlari va kompyuter vazifalari uchun mo'ljallangan, arzonroq va DeepSeek'ga yaqinlashadigan Hy4.1 Flash modelini chiqardi.",
-   "orig_title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "link": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Ofis ishlari va kompyuter boshqaruvi uchun mo'ljallangan arzon modellarning paydo bo'lishi sun'iy intellekt xizmatlari bozorida narxlarning pasayishiga va korxonalarning operatsion xarajatlari kamayishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
-   "domains": [
-    "the-decoder.com",
-    "bbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-    "https://www.bbc.com/storyworks/future/the-new-world-of-work/the-future-of-work-not-remote-not-back-in-the-office-only-hybrid",
-    "https://finance.yahoo.com/quote/TME/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798282958.8632827,
-   "title": "Alibaba yangi HappyShrimp 2.0 AI musiqa modelini taqdim etdi",
-   "text": "Alibaba kompaniyasi taqdim etgan HappyShrimp 2.0 sun'iy intellekt modeli musiqa ijrochilarining ovozi va aksentini aynan nusxalab, o'n daqiqagacha bo'lgan qo'shiqlar yaratishga qodir.",
-   "orig_title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-   "source": "The Decoder",
-   "soha": "AI musiqa",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan musiqa va video yaratish vositalarining ommalashuvi kontent ishlab chiqarish bozorida raqobatni yanada kuchaytirishi mumkin. Xitoylik kompaniyalarning ilg'or modellari global miqyosda texnologik ustunlik uchun kurashni yangi bosqichga olib chiqishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-    "https://techcrunch.com/2024/11/27/alibaba-releases-an-open-challenger-to-openais-o1-reasoning-model/",
-    "https://www.cnbc.com/2026/02/14/new-china-ai-models-alibaba-bytedance-seedance-kuaishou-kling.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798286470.9913292,
    "title": "Claude Opus 5.6 ma'lumotlarni o'chirib tashladi",
@@ -1699,6 +1565,29 @@
    "urls": [
     "https://finance.yahoo.com/technology/ai/articles/google-gemini-4-argon-closes-235954585.html",
     "https://finance.yahoo.com/technology/live/tech-stocks-live-tech-sells-off-as-openai-weighs-delaying-ipo-until-2027-143422690.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798456041.9166965,
+   "title": "AI agentlar va sharhlar ilmiy tadqiqot usullarini standartlashtirmoqda",
+   "text": "Sun'iy intellekt agentlari olimlarga statistik usullarni tanlashda ta'sir ko'rsatmoqda. 1.4 million preprint tahlili arXiv'da muayyan tadqiqot amaliyotlari 2026 yilda 16 barobargacha oshganini ko'rsatdi.",
+   "orig_title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ilmiy tadqiqotlarda sun'iy intellekt agentlari va avtomatlashtirilgan taqrizlarning ommalashuvi statistik usullarning standartlashuviga olib kelishi, shuningdek, tadqiqot sifatiga ijobiy va salbiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "https://finance.yahoo.com/quote/SOUN/key-statistics/",
+    "https://finance.yahoo.com/quote/TEM/key-statistics/"
    ],
    "videos": []
   }
