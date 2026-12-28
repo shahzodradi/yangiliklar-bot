@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://cryptobriefing.com/openai-hints-new-chatgpt-image-model/": 1797563145.87791,
-  "https://www.msn.com/en-us/money/general/suno-hires-youtube-vet-to-lead-policy-and-government-affairs/ar-AA2jOybm": 1797563145.87791,
   "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": 1797566584.9505334,
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": 1797566584.9505334,
   "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": 1797566584.9505334,
@@ -326,45 +324,11 @@
   "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/": 1798391136.948863,
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": 1798394466.888531,
   "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html": 1798398359.136783,
-  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": 1798398359.136783
+  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": 1798398359.136783,
+  "https://www.msn.com/en-xl/money/other/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6": 1798430520.588093
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798081358.1747258,
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "soha": "AI"
-  },
-  {
-   "t": 1798081358.1747258,
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "soha": "AI"
-  },
-  {
-   "t": 1798081358.1747258,
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "soha": "AI"
-  },
-  {
-   "t": 1798081358.1747258,
-   "title": "Claude is refusing to do a ton of math now",
-   "soha": "AI"
-  },
-  {
-   "t": 1798081358.1747258,
-   "title": "This $99 phone has a vibe-codable OS",
-   "soha": "AI"
-  },
-  {
-   "t": 1798084871.915708,
-   "title": "Tech giants' £810m legal battle over 'AI rip-off' of hit music including festive favourite Walking in the Air plus hits from the 1980s and 1960s",
-   "soha": "AI musiqa"
-  },
-  {
-   "t": 1798084871.915708,
-   "title": "2027 to see key AI copyright battles in US courts over fair use",
-   "soha": "AI"
-  },
   {
    "t": 1798088763.2511268,
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -819,6 +783,11 @@
    "t": 1798398359.136783,
    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
    "soha": "AI"
+  },
+  {
+   "t": 1798430520.588093,
+   "title": "AI films threaten Nollywood’s business model",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -826,37 +795,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798257672.8736517,
-   "title": "FlashCUA: ochiq kodli tezkor AI agentlar vositasi",
-   "text": "Carnegie Mellon universiteti tadqiqotchilari ochiq modellarni kompyuterda real vaqtda boshqaruvchi FlashCUA vositasini taqdim etdi.",
-   "orig_title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Ken Goldberg",
-     "lavozim": "robototexnika mutaxassisi",
-     "fikr": "AI-powered coding is super exciting because it has the potential to bridge the gap between conventional engineering methods and contemporary vision-language-action models.",
-     "url": "https://www.wired.com/story/i-gave-my-openclaw-agent-physical-body-robot/",
-     "domain": "wired.com"
-    }
-   ],
-   "effect": "Ochiq kodli va tezkor tizimlar sun'iy intellektni boshqarish xarajatlarini kamaytirishi va kompyuterlarni real vaqt rejimida boshqarish texnologiyalarining ommalashuviga olib kelishi mumkin. Shuningdek, xavfsizlik va himoya mexanizmlari yetarli bo'lmagan modellarning internetga chiqib ketish xavfi raqobat muhiti va xavfsizlik standartlarini qayta ko'rib chiqishni talab qilishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
-   "domains": [
-    "the-decoder.com",
-    "wired.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-    "https://www.wired.com/story/i-gave-my-openclaw-agent-physical-body-robot/",
-    "https://www.wired.com/story/moonshot-kimi-k3-ai-model-escape-sandbox/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798261421.9057896,
    "title": "Ohio shtati yarmarkasi tanlovida sun’iy intellekt taqiqlandi",
@@ -1823,6 +1761,28 @@
     "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798430520.588093,
+   "title": "AI filmlar Nollywood biznes modeliga tahdid solmoqda",
+   "text": "Internetda ommalashayotgan sun'iy intellekt yordamida yaratilgan filmlar Nigeriya kino sanoatida raqobatni kuchaytirib, ish o'rinlari, investitsiyalar va an'anaviy ishlab chiqarish modellariga xavf tug'dirmoqda.",
+   "orig_title": "AI films threaten Nollywood’s business model",
+   "link": "https://www.msn.com/en-xl/money/other/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6",
+   "source": "msn.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining kinomatografiyaga kirib kelishi Afrika bozorida infratuzilma muammolari va server nosozliklari sababli tarqatish hamda foydalanish jarayonlarini qiyinlashtirishi mumkin. Shuningdek, mahalliy studiyalar G'arb sun'iy intellekt modellariga qaram bo'lib qolmaslik uchun o'z til modellarini yaratishga intilishini kuchaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://www.yahoo.com/entertainment/movies/articles/tilly-nollywood-african-filmmakers-ready-183657427.html"
    ],
    "videos": []
   }
