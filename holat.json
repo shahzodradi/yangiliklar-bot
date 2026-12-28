@@ -291,7 +291,11 @@
   "https://www.famemagazine.co.uk/kling-4-5-brings-45-second-ai-video-drafts-to-higgsfield/": 1798470206.2345114,
   "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": 1798477395.9302592,
   "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/": 1798480923.8024502,
-  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": 1798480923.8024502
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": 1798480923.8024502,
+  "https://daryo.uz/2026/12/28/toshkentda-elektr-energiyasi-va-gazdan-noqonuniy-foydalanish-holatlari-raqamli-tizim-orqali-aniqlanmoqda/": 1798484629.918417,
+  "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/": 1798484629.918417,
+  "https://www.desmoinesregister.com/press-release/story/167314/bandicut-2027-adds-ai-powered-video-editing-and-auto-captions/": 1798484629.918417,
+  "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": 1798484629.918417
  },
  "fails": 0,
  "sent": [
@@ -693,6 +697,26 @@
   {
    "t": 1798480923.8024502,
    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "soha": "AI"
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Toshkentda elektr energiyasi va gazdan noqonuniy foydalanish holatlari raqamli tizim orqali aniqlanmoqda",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Bandicut 2027 Adds AI-Powered Video Editing and Auto Captions",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
    "soha": "AI"
   }
  ],
@@ -1681,6 +1705,99 @@
     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
     "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-us-bill-105122573.html",
     "https://www.yahoo.com/news/articles/trump-says-let-export-control-213945775.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Toshkentda elektr energiyasi va gazdan noqonuniy foydalanish raqamli tizim orqali aniqlanmoqda",
+   "text": "Poytaxtda sun’iy intellekt texnologiyalari asosida yagona elektron boshqaruv platformasi yaratilmoqda va hozirgacha 126 ta elektr podstansiyasi qamrab olindi.",
+   "orig_title": "Toshkentda elektr energiyasi va gazdan noqonuniy foydalanish holatlari raqamli tizim orqali aniqlanmoqda",
+   "link": "https://daryo.uz/2026/12/28/toshkentda-elektr-energiyasi-va-gazdan-noqonuniy-foydalanish-holatlari-raqamli-tizim-orqali-aniqlanmoqda/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Raqamli tahlil noqonuniy ulanishlar va energiya yo‘qotishlarini keskin kamaytirishi, shuningdek tarmoqlardagi avariyalarning oldini olib, qish mavsumida barqaror ta’minotni yaxshilashi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/28/2e22b359f275c6fc6e14e869664cca84e5c2dddc8c47c0f082b61fbe465a00bf.webp",
+   "domains": [
+    "daryo.uz",
+    "finance.yahoo.com",
+    "bbc.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/28/toshkentda-elektr-energiyasi-va-gazdan-noqonuniy-foydalanish-holatlari-raqamli-tizim-orqali-aniqlanmoqda/",
+    "https://finance.yahoo.com/quote/SUN/analysis/",
+    "https://www.bbc.com/uzbek/articles/c64gn2ed0llgo/lat"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Meta’s Muse Video 2 Higgsfield platformasiga qo‘shildi",
+   "text": "Higgsfield Meta Muse Video 2 modelini o‘zining sun’iy intellekt video generatoriga qo‘shdi va ijodkorlarga matnli ko‘rsatmalar hamda media asosida ovoz bilan birga kliplar yaratish imkonini berdi.",
+   "orig_title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+   "link": "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/",
+   "source": "unite.ai",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Higgsfield ish maydonida Muse Video 2 vositasining paydo bo‘lishi videokontent yaratish jarayonini tezlashtirishi hamda jamoalar uchun sifatli va tahrirlanadigan roliklar ishlab chiqarish narxini pasaytirishi mumkin.",
+   "image": "https://www.unite.ai/wp-content/uploads/2026/12/higgsfield-adds-meta-muse-video-2-ai-video-generator.webp",
+   "domains": [
+    "unite.ai",
+    "sports.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/",
+    "https://sports.yahoo.com/nfl/article/nfl-implements-stricter-rules-for-images-displayed-on-stadium-video-boards-during-field-goals-and-extra-points-after-patriots-ploy-is-uncovered-214157111.html",
+    "https://finance.yahoo.com/technology/article/meta-debuts-muse-spark-12-and-first-coding-agent-as-it-ramps-up-competition-with-openai-anthropic-213338398.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Bandicut 2027 sun’iy intellektga asoslangan tahrirlash funksiyasini taqdim etdi",
+   "text": "Foydalanuvchilar sun’iy intellekt yaratgan matnli transkriptdan so‘z va gaplarni o‘chirish orqali videolarni hujjat kabi tahrirlashlari mumkin.",
+   "orig_title": "Bandicut 2027 Adds AI-Powered Video Editing and Auto Captions",
+   "link": "https://www.desmoinesregister.com/press-release/story/167314/bandicut-2027-adds-ai-powered-video-editing-and-auto-captions/",
+   "source": "desmoinesregister.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bandicut dasturiga yangi funksiyalar qo‘shilishi oddiy foydalanuvchilar va montajchilar ishini osonlashtirib, an’anaviy video tahrirlash dasturlari o‘rtasidagi raqobatni kuchaytirishi ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/best-ai-image-editor-marketing-111500009.html",
+    "https://finance.yahoo.com/technology/ai/articles/meta-2027-ai-plan-leaks-140703749.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798484629.918417,
+   "title": "Aniq bo‘lmagan buyruqlar AI dasturlash agentlariga xalaqit bermoqda",
+   "text": "Yangi Senior SWE-bench testi yetakchi 18 ta AI modeliga dasturlash vazifalari uchun batafsil maslahatlarsiz qisqa ko‘rsatmalar berdi va eng yaxshi natija 34.6 foizni tashkil etdi.",
+   "orig_title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Dasturchilar sun’iy intellekt agentlaridan aniq talablar bilan foydalanishga o‘tishi mumkin, bu esa ishlab chiquvchilarni promptlar sifatiga ko‘proq e’tibor qaratishga va xarajatlarni optimallashtirishga majbur qiladi.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding-1200x686.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "https://www.businessinsider.com/women-senior-executive-roles-morning-routines-success-thrive-work-2023-1",
+    "https://techcrunch.com/2025/09/29/anthropic-launches-claude-sonnet-4-5-its-best-ai-model-for-coding/"
    ],
    "videos": []
   }
