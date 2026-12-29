@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215,
   "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": 1797678176.6465018,
   "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": 1797681680.6297102,
   "https://tbreak.com/memory-639-carmen-lebbos-ai-short-film/": 1797685525.9295032,
@@ -284,21 +283,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798189467.0336964,
-   "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798189467.0336964,
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "soha": "AI"
-  },
-  {
-   "t": 1798189467.0336964,
-   "title": "AI can speed up filmmaking | What could that mean for film crews' pay?",
-   "soha": "AI video"
-  },
   {
    "t": 1798192881.780441,
    "title": "President orders young people to be taught how to use artificial intelligence correctly",
