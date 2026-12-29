@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.adgully.com/post/25107/adc-106th-annual-awards-announces-new-capcut-ai-filmmaking-category": 1797649450.2401886,
-  "https://www.digitaltoday.co.kr/en/view/141330/bytedance-steps-up-sales-of-ai-videos-licensed-for-films-and-actors": 1797649450.2401886,
-  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": 1797649450.2401886,
-  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": 1797649450.2401886,
-  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": 1797649450.2401886,
-  "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": 1797649450.2401886,
-  "https://techent.tv/2026/12/15/sea-openai-codex-hackathon-malaysia-ai-prototypes/": 1797652869.507263,
-  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": 1797652869.507263,
   "https://openai.com/index/how-we-built-intelligent-ui": 1797656635.2901664,
   "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/": 1797656635.2901664,
   "https://openai.com/index/human-oversight-of-ai-research": 1797656635.2901664,
@@ -291,50 +283,13 @@
   "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/": 1798484629.918417,
   "https://www.desmoinesregister.com/press-release/story/167314/bandicut-2027-adds-ai-powered-video-editing-and-auto-captions/": 1798484629.918417,
   "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": 1798484629.918417,
-  "https://www.msn.com/en-us/entertainment/general/alibaba-releases-ai-music-generator-happyshrimp-mimics-singers-consent-up-to-users/ar-AA2kvc4J": 1798513341.9714994
+  "https://www.msn.com/en-us/entertainment/general/alibaba-releases-ai-music-generator-happyshrimp-mimics-singers-consent-up-to-users/ar-AA2kvc4J": 1798513341.9714994,
+  "https://zamin.uz/uz/dunyo/231090-tojikistonda-2027-yil-suniy-intellekt-yili-deb-elon-qilindi.html": 1798516954.32615,
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": 1798516954.32615,
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": 1798516954.32615
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798167750.3784907,
-   "title": "AI is changing filmmaking, but at what cost to workers?",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "A comedy challenge puts AI generated dialogue under scrutiny",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "How the Higgsfield AI Image Generator Helps Content Creators Work More Efficiently",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "soha": "AI"
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-   "soha": "AI"
-  },
-  {
-   "t": 1798167750.3784907,
-   "title": "The night sky is not your server farm",
-   "soha": "AI"
-  },
-  {
-   "t": 1798171270.9822695,
-   "title": "iPhone'ni mustaqil boshqaradigan sun’iy intellektli g‘ilof yaratildi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798171270.9822695,
-   "title": "Pakistani man makes 28-minute AI film, likely earns above Rs 50 lakh or as high as Rs 1.1 crore from it",
-   "soha": "AI video"
-  },
   {
    "t": 1798182144.5966043,
    "title": "Узбекистан перенёс освоение $90 млн на развитие ИИ на 2027 год из-за ситуации с поставками чипов",
@@ -714,6 +669,21 @@
    "t": 1798513341.9714994,
    "title": "Alibaba releases AI music generator HappyShrimp: mimics singers, consent up to users",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798516954.32615,
+   "title": "Tojikistonda 2027 yil «Sun’iy intellekt yili» deb e’lon qilindi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798516954.32615,
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "soha": "AI"
+  },
+  {
+   "t": 1798516954.32615,
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -721,134 +691,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798340550.441354,
-   "title": "Anthropic kompaniyasining yangi modeli murakkab masalalarni yechmoqda",
-   "text": "Anthropic kompaniyasining chiqarilmagan Model 7 modeli qiyin matematik masalalarni o'z fikrlash jarayonini ko'rsatmasdan hal qila oladi.",
-   "orig_title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-   "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Daniel Litt",
-     "lavozim": "matematik",
-     "fikr": "Spite har doim odamlarni qiziqarli ishlar chiqarishga undaydigan omillardan biri bo'lgan deb o'ylayman.",
-     "url": "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html",
-     "domain": "yahoo.com"
-    },
-    {
-     "kim": "Nestor Guillen",
-     "lavozim": "matematik",
-     "fikr": "Biz bir nechta subyektlar ochko to'plash o'yinini o'ynashga harakat qilayotgan vaziyatda turibmiz.",
-     "url": "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Kompaniyalar o'rtasidagi raqobatning kuchayishi sonlar nazariyasi va matematik tadqiqotlarning yangi bosqichga ko'tarilishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-    "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798340550.441354,
-   "title": "Black Forest Labs sun'iy intellekt yo'nalishidagi Germaniya startapi",
-   "text": "Yevropada sun'iy intellekt yo'nalishida yetakchi kompaniyalar kam bo'lib, ular orasida Germaniyaning Black Forest Labs startapi ham e'tiborga loyiq.",
-   "orig_title": "Black Forest Labs: Ein deutscher KI-Hoffnungsträger aus dem Breisgau",
-   "link": "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau",
-   "source": "drwindows.de",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Yevropa bozorida AQSh gigantlariga qarshi raqobat kuchayishi va sun'iy intellekt sohasidagi startaplar qiymatining yanada oshishi ehtimoli bor.",
-   "image": "https://www.drwindows.de/news/wp-content/uploads/2026/12/bfl_titelbild.png",
-   "domains": [
-    "drwindows.de",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.drwindows.de/news/black-forest-labs-ein-deutscher-ki-hoffnungstraeger-aus-dem-breisgau",
-    "https://www.yahoo.com/lifestyle/pets-animals/articles/80-christmas-animal-trivia-questions-190000909.html",
-    "https://finance.yahoo.com/portfolios/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798344080.9099107,
-   "title": "AI video generatorlarining hozirgi holati va xarajatlari",
-   "text": "Ikkita AI video vositasi yordamida komediya eskizi yaratildi va barcha xatolar, jarayonlar 18 dollar evaziga sinovdan o'tkazildi.",
-   "orig_title": "The State of AI Video Generation in Late 2026: Tools, Costs and Workflows, Tested for $18",
-   "link": "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18",
-   "source": "hackernoon.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish muddatining uzayishi va xarajatlarning keskin kamayishi kontent ishlab chiqarish jarayonini tezlashtirishi, kichik jamoalar va mustaqil ijodkorlar uchun bozor raqobatini kuchaytirishi mumkin.",
-   "image": "https://hackernoon.imgix.net/images/bI3BzyBanbVxEZqmLV7jRnw6d9o2-y183ecr.jpeg",
-   "domains": [
-    "hackernoon.com",
-    "techcrunch.com",
-    "markets.businessinsider.com"
-   ],
-   "urls": [
-    "https://hackernoon.com/the-state-of-ai-video-generation-in-late-2026-tools-costs-and-workflows-tested-for-$18",
-    "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj"
-   ],
-   "videos": [
-    [
-     "https://www.youtube.com/watch?v=eobN5dDRi1E",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=XczqednmThU",
-     "YouTube"
-    ],
-    [
-     "https://www.youtube.com/watch?v=pi-CKY7NJro",
-     "YouTube"
-    ],
-    [
-     "https://x.com/hackernoon/status/2136994238524989809",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798344080.9099107,
-   "title": "Adobe Creative Cloud'da sun'iy intellekt yangiliklari",
-   "text": "Adobe kompaniyasining Firefly, AI agentlar va ijodiy ish jarayonlari uchun kelgusidagi rejalari e'lon qilindi.",
-   "orig_title": "AI is changing Adobe’s Creative Cloud",
-   "link": "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/",
-   "source": "provideocoalition.com",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining ijodiy dasturlarga integratsiya qilinishi va takroriy vazifalarning avtomatlashtirilishi dizayn va post-production jarayonlarini tubdan o'zgartirishi, shuningdek, sun'iy intellekt bozoridagi raqobatni yanada kuchaytirishi ehtimoli bor.",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/AdobeAI-1.jpg",
-   "domains": [
-    "provideocoalition.com",
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud/",
-    "https://techcrunch.com/sponsor/resonate-international-lnc/lovart-is-building-ai-design-agent-that-augments-creative-teams-with-single-platform/",
-    "https://finance.yahoo.com/markets/stocks/articles/hold-fold-adobe-stock-post-161000656.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798347931.0780232,
    "title": "Adliya texnologiyalarida AI bo‘yicha Yoshlar hakaroni o‘tkaziladi",
@@ -1761,6 +1603,79 @@
    "urls": [
     "https://www.cnbc.com/2026/04/10/alibaba-happyhorse-ai-video-model-benchmark-reveal.html",
     "https://www.cnbc.com/2026/02/17/china-alibaba-qwen-ai-agent-latest-model.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798516954.32615,
+   "title": "Tojikistonda 2027 yil Sun’iy intellekt yili deb e’lon qilindi",
+   "text": "Tojikiston prezidenti Emomali Rahmon 2027 yilni mamlakatda sun’iy intellekt yili deb e’lon qilish to‘g‘risidagi farmonni imzoladi.",
+   "orig_title": "Tojikistonda 2027 yil «Sun’iy intellekt yili» deb e’lon qilindi",
+   "link": "https://zamin.uz/uz/dunyo/231090-tojikistonda-2027-yil-suniy-intellekt-yili-deb-elon-qilindi.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Tojikistonda sun'iy intellekt sohasini rivojlantirishga qaratilgan loyihalar mamlakatning texnologik salohiyatini oshirishi, raqamli iqtisodiyotni rivojlantirishi hamda davlat boshqaruvi va iqtisodiyot tarmoqlarida xizmatlar samaradorligini oshirishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2026-12/61e35070bc_image.webp",
+   "domains": [
+    "zamin.uz",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/dunyo/231090-tojikistonda-2027-yil-suniy-intellekt-yili-deb-elon-qilindi.html",
+    "https://www.yahoo.com/lifestyle/articles/2027-colors-favorite-paint-brands-203113620.html",
+    "https://finance.yahoo.com/economy/article/aca-open-enrollment-extended-premium-hikes-and-what-else-to-expect-for-2027-130104945.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798516954.32615,
+   "title": "OpenAI va Anthropic kengayishi davrida startaplar uchun darslar",
+   "text": "Yetakchi kompaniyalar yangi bozorlarga kirib borayotgan bir paytda, venchur investorlar AI startaplari uchun asosiy tavsiyalarni bo'lishishdi.",
+   "orig_title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt laboratoriyalarining raqobati va modellarni himoya qilish yondashuvlari bozorda keskinlikni oshirib, ularni boshqarish jarayonlarini murakkablashtirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://www.theverge.com/ai-artificial-intelligence/911118/openai-memo-cro-ai-competition-anthropic"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=WaM4IGvdMKc",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1798516954.32615,
+   "title": "AI xavfsizligi va dasturchilar uchun yangi xavflar",
+   "text": "Sun’iy intellekt hali ish o'rinlarini ommaviy qisqartirmadi, ammo dasturlash sohasida kiberxavfsizlik tahdidlarini kuchaytirmoqda.",
+   "orig_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida dasturiy ta'mirlashdagi zaifliklar va xavfsizlik muammolari keskin ko'payib, kiberxavfsizlik mutaxassislariga bo'lgan talabning sezilarli darajada o'sishiga olib kelishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+   "domains": [
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
    ],
    "videos": []
   }
