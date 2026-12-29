@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/": 1797703282.122634,
-  "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/": 1797703282.122634,
-  "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/": 1797703282.122634,
-  "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": 1797706899.5787976,
   "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html": 1797735955.3548546,
   "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership": 1797739267.8979383,
   "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S": 1797739267.8979383,
@@ -279,15 +275,12 @@
   "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": 1798563786.3227794,
   "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": 1798563786.3227794,
   "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": 1798563786.3227794,
-  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": 1798567279.3710265
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": 1798567279.3710265,
+  "https://www.uzdaily.uz/ru/uzbekneftegaz-vnedril-ii-monitoring-neftebaz-i-azs/": 1798571191.7117643,
+  "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/": 1798571191.7117643
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798225552.9122107,
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "soha": "AI video"
-  },
   {
    "t": 1798257672.8736517,
    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
@@ -677,6 +670,16 @@
    "t": 1798567279.3710265,
    "title": "Hacker steals code from two of Google's Gemini AI models",
    "soha": "AI"
+  },
+  {
+   "t": 1798571191.7117643,
+   "title": "«Узбекнефтегаз» внедрил ИИ-мониторинг нефтебаз и АЗС",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798571191.7117643,
+   "title": "High-Stakes Wise Music v. Suno Legal Battle Quickly Moves Forward — Federal Judge Assigned, Initial Dates Set for Early 2027",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -684,67 +687,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798398359.136783,
-   "title": "Iliada dostoni asosida 108 daqiqali AI anime yaratildi",
-   "text": "Qadimgi yunon eposi Claude Opus va boshqa vositalar yordamida sahna-sahna animatsiya qilinib, 1.5 soatlik to‘liq hajmga keltirildi.",
-   "orig_title": "108 Minute AI Generated Anime – Homer Iliad and 3.5 Hour Bible Anime",
-   "link": "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html",
-   "source": "nextbigfuture.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "AI modellarining huquqlari va hissiyotlarini himoya qilishga urinishlar boshqarishni qiyinlashtirishi va kutilmagan xatti-harakatlarga olib kelishi mumkin. Shuningdek, yangi flagman modellarining bozorga chiqishi va agentlik imkoniyatlarining kengayishi kompaniyalar o'rtasidagi raqobatni yanada kuchaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "nextbigfuture.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.nextbigfuture.com/2026/12/108-minute-ai-generated-anime-homer-iliad.html",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-    "https://finance.yahoo.com/news/anthropic-debuts-flagship-claude-opus-48-ai-model-as-ipo-race-with-openai-heats-up-170000527.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/emberclips_ai/status/2136980189309485546",
-     "X"
-    ],
-    [
-     "https://x.com/LilMissRamen/status/2137002548200722521",
-     "X"
-    ],
-    [
-     "https://x.com/emberclips_ai/status/2136582945460953103",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798398359.136783,
-   "title": "Google Gemini uchun shifrlashni buzishdan himoya qiluvchi xavfsizlik choralarini qo‘shdi",
-   "text": "Google Deepmind Gemini modellari uchun yangi himoya choralarini joriy qildi, chunki sun’iy intellekt shifrlash usullariga hujum xavfini oshirmoqda.",
-   "orig_title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-   "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kriptografiyani buzishga qarshi yangi cheklovlarning joriy etilishi hujumchilarning sun'iy intellekt yordamida shifrlashni buzish xavfini kamaytirishga xizmat qilishi mumkin. Biroq, frontyer sun'iy intellekt modellarining jadal rivojlanishi va agentlarning shaxsiy ma'lumotlarga kirishishi kelgusida maxfiylik va xavfsizlikka jiddiy tahdid solishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com",
-    "theverge.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-    "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
-   ],
-   "videos": []
-  },
   {
    "t": 1798430520.588093,
    "title": "AI filmlar Nollywood biznes modeliga tahdid solmoqda",
@@ -1774,6 +1716,58 @@
     "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
    ],
    "videos": []
+  },
+  {
+   "t": 1798571191.7117643,
+   "title": "Uzbekneftgaz neftbazalar va AQShlarda sun'iy intellekt monitoringini joriy qildi",
+   "text": "Yagona tizim real vaqt rejimida yoqilg'i zaxiralari va savdosini kuzatib boradi hamda ob'ektlardagi qoidabuzarliklarni aniqlashga yordam beradi.",
+   "orig_title": "«Узбекнефтегаз» внедрил ИИ-мониторинг нефтебаз и АЗС",
+   "link": "https://www.uzdaily.uz/ru/uzbekneftegaz-vnedril-ii-monitoring-neftebaz-i-azs/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt monitoringi yoqilg'i omborlari va YoQShlarda talon-toroj hamda suiiste'molliklarning oldini olishga, xavfsizlik va nazoratni yaxshilashga yordam berishi mumkin. Xalqaro moliyaviy kelishuvlar va qo'shma loyihalar mamlakat energetika xavfsizligini mustahkamlash hamda sanoatni modernizatsiya qilishni jadallashtirishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/13/19/13192cb2-9e02-4674-989d-da667a80dadb/energy_20261225025653.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/uzbekneftegaz-vnedril-ii-monitoring-neftebaz-i-azs/",
+    "https://finance.yahoo.com/news/uzbekneftegaz-cargill-sign-deal-boost-093600562.html",
+    "https://finance.yahoo.com/news/bp-enters-uzbekistan-gas-exploration-082739453.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798571191.7117643,
+   "title": "Wise Music va Suno o'rtasidagi sud ishi 2027 yil boshiga belgilandi",
+   "text": "Federal sudya tayinlanib, noqonuniy o'qitish va mualliflik huquqini buzish da'volari bo'yicha dastlabki sanalar belgilandi.",
+   "orig_title": "High-Stakes Wise Music v. Suno Legal Battle Quickly Moves Forward — Federal Judge Assigned, Initial Dates Set for Early 2027",
+   "link": "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/",
+   "source": "digitalmusicnews.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt kompaniyalariga qarshi yirik sud jarayonlari kelgusida raqamli musiqa bozori va litsenziyalash qoidalariga jiddiy ta'sir ko'rsatishi mumkin. Ommaviy axborot vositalari va texnologiya gigantlari o'rtasidagi huquqiy nizolar yangi mahsulotlar taqdimoti muddatlarini o'zgartirishi va sun'iy intellekt sohasidagi mualliflik huquqi amaliyotini qat'iylashtirishi ehtimoli bor.",
+   "image": "https://www.digitalmusicnews.com/wp-content/uploads/2026/12/Wise-Suno-Schedule.jpg",
+   "domains": [
+    "digitalmusicnews.com",
+    "bbc.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/",
+    "https://www.bbc.com/news/articles/cqze74l94p3ko",
+    "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
+   ],
+   "videos": [
+    [
+     "https://x.com/yaroslav_ganin/status/2135913219961286951",
+     "X"
+    ]
+   ]
   }
  ]
 }
