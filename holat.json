@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films": 1797692601.5787337,
-  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/": 1797692601.5787337,
-  "https://zamin.uz/uz/ozbekiston/230235-toshkentda-svetoforlar-endi-suniy-intellekt-orqali-tirbandlikni-boshqaradi.html": 1797696073.5206063,
-  "https://zamin.uz/uz/texnologiya/230238-chatgpt-mushuklarning-tilini-ham-tushunadimi-noodatiy-tajriba-internetda-muhokamalarga-sabab-boldi.html": 1797696073.5206063,
-  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 1797696073.5206063,
   "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/": 1797699799.4179537,
   "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/": 1797703282.122634,
   "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/": 1797703282.122634,
@@ -275,15 +270,13 @@
   "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": 1798545755.5292122,
   "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": 1798545755.5292122,
   "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": 1798549523.3675117,
-  "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": 1798556571.0483103
+  "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": 1798556571.0483103,
+  "https://qazinform.com/news/ai-films-made-with-kazakhstans-higgsfield-set-for-cinema-debut-in-2027-080b8c": 1798560125.345938,
+  "https://jen.jiji.com/partners/kazinform/20261229KAZ-585f5c64-93cf-4485-8/": 1798560125.345938,
+  "https://lapaasvoice.com/higgsfield-unveils-magi-2-pro-ai-video-model/": 1798560125.345938
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798211287.6047032,
-   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-   "soha": "AI"
-  },
   {
    "t": 1798214527.74729,
    "title": "В армии Узбекистана будут широко применяться искусственный интеллект и цифровые технологии",
@@ -648,6 +641,21 @@
    "t": 1798556571.0483103,
    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
    "soha": "AI"
+  },
+  {
+   "t": 1798560125.345938,
+   "title": "AI films made with Kazakhstan’s Higgsfield set for cinema debut in 2027",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798560125.345938,
+   "title": "A billion-dollar AI success story: Higgsfield’s valuation soars tenfold, revenue grows 7.5 times",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798560125.345938,
+   "title": "Higgsfield Unveils MAGI-2 Pro AI Video Model",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -655,29 +663,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798383964.8932397,
-   "title": "Tadqiqotchilar AI modellariga maxfiy orqa eshiklarni o'rnatish usulini topishdi",
-   "text": "Truthful AI va UC Berkeley tadqiqotchilari o'quv ma'lumotlariga tegmasdan, foydalanuvchi savollariga kichik o'zgartirishlar kiritish orqali Llama-3.1 kabi til modellarini boshqarish mumkinligini aniqlashdi.",
-   "orig_title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarini o'qitish jarayonida kichik o'zgarishlar orqali xavfsizlik zaifliklarini yashirincha kiritish imkoniyati paydo bo'lishi mumkin. Bu kelgusida kiberxavfsizlik va sun'iy intellekt tizimlarining ishonchliligini ta'minlash borasida yangi xavf-xatarlarni keltirib chiqarishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
-   "domains": [
-    "the-decoder.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-    "https://techcrunch.com/2025/04/29/meta-previews-an-api-for-its-llama-ai-models/",
-    "https://techcrunch.com/2025/03/21/meta-has-revenue-sharing-agreements-with-llama-ai-model-hosts-filing-reveals/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798391136.948863,
    "title": "Angilya .ai domeni orqali deyarli 100 mln dollar daromad qildi",
@@ -1590,6 +1575,76 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798560125.345938,
+   "title": "Qozog'istonda yaratilgan Higgsfield AI filmlari kinoteatrlarda namoyish etiladi",
+   "text": "Qozog'istonda asos solingan Higgsfield kompaniyasining sun'iy intellekt texnologiyalari yordamida suratga olingan to'liq metrajli filmlar 2027-yilda kinoteatrlarga chiqarilishi kutilmoqda.",
+   "orig_title": "AI films made with Kazakhstan’s Higgsfield set for cinema debut in 2027",
+   "link": "https://qazinform.com/news/ai-films-made-with-kazakhstans-higgsfield-set-for-cinema-debut-in-2027-080b8c",
+   "source": "qazinform.com",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida to'liq metrajli filmlar ishlab chiqarish vaqt va moliyaviy to'siqlarni kamaytirib, kinoindustriyada yangi imkoniyatlar ochishi mumkin. Bu texnologiyalar kelgusida xalqaro bozorlarda raqobatni kuchaytirib, yangi startaplar va investitsiyalar oqimini yanada oshirishi ehtimoli bor.",
+   "image": "https://img.inform.kz/kazinform-photobank/media/2026-12-29/6462c94d-2bf9-475c-8412-1ae6a8458205.jpeg",
+   "domains": [
+    "qazinform.com",
+    "jen.jiji.com",
+    "unite.ai"
+   ],
+   "urls": [
+    "https://qazinform.com/news/ai-films-made-with-kazakhstans-higgsfield-set-for-cinema-debut-in-2027-080b8c",
+    "https://jen.jiji.com/partners/kazinform/20261229KAZ-60f48bbc-4179-4824-a/",
+    "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798560125.345938,
+   "title": "Higgsfield kompaniyasining qiymati o'n baravardan oshdi",
+   "text": "Qozog'istonda asos solingan sun'iy intellekt kompaniyasi Higgsfield 2026-yilda o'z qiymatini o'n baravardan ziyodga oshirdi va uning yillik daromadi noyabr oyiga kelib 1,5 milliard dollarga yetdi.",
+   "orig_title": "A billion-dollar AI success story: Higgsfield’s valuation soars tenfold, revenue grows 7.5 times",
+   "link": "https://jen.jiji.com/partners/kazinform/20261229KAZ-585f5c64-93cf-4485-8/",
+   "source": "jen.jiji.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Kompaniyaning mablag' va hisoblash quvvatlarini kengaytirishi bozor ishtirokchilari orasidagi raqobatni yanada keskinlashtirishi mumkin. Bu turdagi texnologiyalarning korporativ sohada keng joriy etilishi marketing va kontent yaratish jarayonlarining tezlashishiga olib kelishi ehtimoli bor.",
+   "image": "https://jen.jiji.com/wp-content/uploads/partners/2026/12/29161532/KAZ-585f5c64-93cf-4485-8_01.jpg",
+   "domains": [
+    "jen.jiji.com",
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://jen.jiji.com/partners/kazinform/20261229KAZ-585f5c64-93cf-4485-8/",
+    "https://finance.yahoo.com/technology/ai/articles/kazakhstan-founded-higgsfield-seeks-funding-070611626.html",
+    "https://techcrunch.com/2026/08/17/higgsfield-raises-400m-series-b-quadrupling-its-valuation-in-8-months-to-5-4b/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798560125.345938,
+   "title": "Higgsfield MAGI-2 Pro AI video modelini taqdim etdi",
+   "text": "Higgsfield kompaniyasi o'zining avvalgi MAGI-2 arxitekturasiga asoslangan yangi MAGI-2 Pro videolarni generatsiya qilish modelini e'lon qildi.",
+   "orig_title": "Higgsfield Unveils MAGI-2 Pro AI Video Model",
+   "link": "https://lapaasvoice.com/higgsfield-unveils-magi-2-pro-ai-video-model/",
+   "source": "lapaasvoice.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yangi avlod video-generatsiya modellarining taqdim etilishi ijodkorlar uchun ish jarayonlarini soddalashtirib, vizual sifat va xarakter harakatlarini yaxshilash imkonini berishi mumkin. Yuqori texnologiyali infratuzilma talab qiladigan ushbu vositalar kelgusida tadqiqot va ochiq kodli ijodiy hamjamiyat uchun yangi yo'nalishlarni ochishi ehtimoli bor.",
+   "image": "https://lapaasvoice.com/wp-content/uploads/2026/12/ft4t4t4t-1200x675.jpg",
+   "domains": [
+    "lapaasvoice.com",
+    "kocpc.com.tw"
+   ],
+   "urls": [
+    "https://lapaasvoice.com/higgsfield-unveils-magi-2-pro-ai-video-model/",
+    "https://www.kocpc.com.tw/archives/709164"
+   ],
+   "videos": []
   }
  ]
 }
