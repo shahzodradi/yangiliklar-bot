@@ -273,15 +273,16 @@
   "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": 1798556571.0483103,
   "https://qazinform.com/news/ai-films-made-with-kazakhstans-higgsfield-set-for-cinema-debut-in-2027-080b8c": 1798560125.345938,
   "https://jen.jiji.com/partners/kazinform/20261229KAZ-585f5c64-93cf-4485-8/": 1798560125.345938,
-  "https://lapaasvoice.com/higgsfield-unveils-magi-2-pro-ai-video-model/": 1798560125.345938
+  "https://lapaasvoice.com/higgsfield-unveils-magi-2-pro-ai-video-model/": 1798560125.345938,
+  "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-123325020.html": 1798563786.3227794,
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": 1798563786.3227794,
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": 1798563786.3227794,
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": 1798563786.3227794,
+  "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": 1798563786.3227794,
+  "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": 1798563786.3227794
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798214527.74729,
-   "title": "В армии Узбекистана будут широко применяться искусственный интеллект и цифровые технологии",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1798218552.979622,
    "title": "Microsoft paywalls Notepad's seven AI tools and Paint's image creator",
@@ -656,6 +657,36 @@
    "t": 1798560125.345938,
    "title": "Higgsfield Unveils MAGI-2 Pro AI Video Model",
    "soha": "AI video"
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Berlinale film festival head says some AI scenes look like video games",
+   "soha": "AI tanlov"
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "soha": "AI"
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "PlayStation has been training AI on your personal data for months",
+   "soha": "AI"
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "soha": "AI"
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "soha": "AI"
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Amazon's Health AI points out potential security flaws in its own code",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1643,6 +1674,138 @@
    "urls": [
     "https://lapaasvoice.com/higgsfield-unveils-magi-2-pro-ai-video-model/",
     "https://www.kocpc.com.tw/archives/709164"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Berlinale festivali rahbari AI sahifalari video o‘yinlarga o‘xshashligini aytdi",
+   "text": "Berlin xalqaro kinofestivali rahbari sun'iy intellektning kinodagi o'rni ortib borayotganini, biroq ba'zi AI sahinalari hamon video o'yinlarni eslatishini ta'kidladi.",
+   "orig_title": "Berlinale film festival head says some AI scenes look like video games",
+   "link": "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-123325020.html",
+   "source": "yahoo.com",
+   "soha": "AI tanlov",
+   "baho": 8,
+   "experts": [],
+   "effect": "Festival doirasidagi siyosiy chiqishlar va sun'iy intellekt muhokamalari kelgusida kinoijodkorlarning yangi texnologiyalardan foydalanishiga nisbatan qat'iyroq qoidalar yoki shaffoflik talablarining joriy etilishiga olib kelishi mumkin.",
+   "image": "https://s.yimg.com/lo/mysterio/api/a4a189685fb6cecac265298cfd7b622b67659cda672a1782dfa23b03e265158b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fedd4dee391cdc97d0be9b531dbc85408.jpg",
+   "domains": [
+    "yahoo.com",
+    "news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-123325020.html",
+    "https://news.yahoo.com/berlinale-film-festival-marred-antisemitic-082305652.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Nvidia 2023 yildan beri AI startaplariga yirik investitsiyalar kiritmoqda",
+   "text": "Nvidia so'nggi yillarda o'z kapitalidan foydalangan holda 100 dan ortiq sun'iy intellekt startaplariga, jumladan AI lablar va robototexnika kompaniyalariga sarmoya kiritdi.",
+   "orig_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Nvidia kompaniyasining bosh direktori atrofidagi mojaro va uning aksiyalari tushib ketishi sun'iy intellekt startaplariga qilinadigan investitsiyalar hajmining sekinlashishiga hamda umumiy bozor kayfiyatiga salbiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+   "domains": [
+    "techcrunch.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "https://finance.yahoo.com/video/robots-just-had-chatgpt-moment-120000090.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "PlayStation o'yinchilarning shaxsiy ma'lumotlarini AI'ni o'qitish uchun ishlatgani ma'lum bo'ldi",
+   "text": "Sony kompaniyasi o'yinchilarni oxirgi haftada xabardor qilgan bo'lishiga qaramay, bir necha oydan beri PlayStation hisoblaridan yig'ilgan shaxsiy ma'lumotlarni AI tizimlarini o'qitish uchun ishlatib kelgan.",
+   "orig_title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Foydalanuvchilarning shaxsiy ma'lumotlaridan sun'iy intellekt modellarini o'qitishda foydalanish bo'yicha maxfiylik siyosatining o'zgarishi va shaxsiy ma'lumotlarni berishni rad etish imkoniyati mavjud emasligi o'yinchilarning noroziligiga va huquqiy e'tirozlarga sabab bo'lishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "https://tech.yahoo.com/cybersecurity/articles/playstation-quietly-changes-privacy-policy-172011463.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "2027 yilda sun'iy intellektdan foydalanish arzonlashib, uni yaratish qimmatlashadi",
+   "text": "AI investorlari va asoschilari 2027 yilda intellekt narxi tushishi, infratuzilma birlashishi va yetakchi laboratoriyalar narx siyosatiga bosim kuchayishini taxmin qilmoqda.",
+   "orig_title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt tokenlaridan foydalanish arzonlashgani sari korxonalar qimmat yopiq modellardan voz kechib, ochiq vaznli muqobillarga o'tishi va bu infratuzilma xarajatlari yuqori bo'lib qolayotgan bir paytda yirik sun'iy intellekt kompaniyalari iqtisodiyotiga qattiq ta'sir ko'rsatishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "forbes.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/22/build-vs-buy-in-the-age-of-ai-why-building-looks-cheaper-than-it-is/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Claude ofis ilovalari to'plamini taqdim etdi",
+   "text": "Claude chatboti yonida foydalanuvchilarga qulay hujjatlar yaratish va ularni ulashish imkonini beruvchi yangi ofis muhiti ishga tushirildi.",
+   "orig_title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Ofis ilovalarining bevosita chat-botlar ichiga joylashtirilishi ish joylarida inson mehnati va sun'iy intellekt mahsulini farqlashni qiyinlashtirib, kontent sifatining pasayishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+   "domains": [
+    "theverge.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "https://www.businessinsider.com/scale-ai-public-google-docs-security-2025-6"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798563786.3227794,
+   "title": "Amazon sog'liqni saqlash AI'si o'z kodidagi xavfsizlik kamchiliklarini aniqladi",
+   "text": "Tadqiqotchilar oddiy ingliz tili yordamida Amazon tibbiy yordamchisidan o'z kodini tasvirlashni va bemor ma'lumotlariga xavf tug'diruvchi zaiflikni ko'rsatishni so'rashdi.",
+   "orig_title": "Amazon's Health AI points out potential security flaws in its own code",
+   "link": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Tibbiy ma'lumotlarni qayta ishlovchi sun'iy intellekt tizimlarida sodda matnli so'rovlar orqali xavfsizlik zahifliklarini aniqlash holatlari kompaniyalarning o'z kodlari va mijozlar maxfiyligini himoya qilish borasidagi xavfsizlik choralarini yanada kuchaytirishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html"
    ],
    "videos": []
   }
