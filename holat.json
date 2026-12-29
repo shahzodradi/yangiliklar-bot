@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-develops-ai-powered-digital-twins-for-farms/": 1797699799.4179537,
   "https://www.forbes.com/sites/billrosenblatt/2026/12/19/ai-detection-is-the-breakout-music-technology-of-2026/": 1797703282.122634,
   "https://daryo.uz/2026/12/19/zidan-va-materatssi-ortasidagi-jch-2006-finalidagi-suhbat-suniy-intellekt-orqali-tiklandi-bu-haqiqatmi-yoki-navbatdagi-feyk/": 1797703282.122634,
   "https://www.jsonline.com/press-release/story/281655/gptproto-launches-gpt-6-3-astra-vs-gpt-6-2-astra-guide-for-api-developers/": 1797703282.122634,
@@ -279,25 +278,11 @@
   "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": 1798563786.3227794,
   "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": 1798563786.3227794,
   "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": 1798563786.3227794,
-  "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": 1798563786.3227794
+  "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": 1798563786.3227794,
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": 1798567279.3710265
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798218552.979622,
-   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's image creator",
-   "soha": "AI rasm"
-  },
-  {
-   "t": 1798221669.4613087,
-   "title": "HBO Max acquires three AI-generated films, including two with entirely AI-generated visuals, music and narration",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798221669.4613087,
-   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "soha": "AI"
-  },
   {
    "t": 1798225552.9122107,
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
@@ -687,6 +672,11 @@
    "t": 1798563786.3227794,
    "title": "Amazon's Health AI points out potential security flaws in its own code",
    "soha": "AI"
+  },
+  {
+   "t": 1798567279.3710265,
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -694,54 +684,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798391136.948863,
-   "title": "Angilya .ai domeni orqali deyarli 100 mln dollar daromad qildi",
-   "text": "Angilya oroliga tegishli .ai internet domeni sun’iy intellekt sohasidagi kompaniyalar orasida ommalashgani sababli orolga katta daromad keltirdi.",
-   "orig_title": "Karib dengizidagi mitti orol ikki harf tufayli 100 mln dollarga yaqin daromad qildi",
-   "link": "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/",
-   "source": "daryo.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun’iy intellekt bumu tufayli .ai domenlariga bo‘lgan talab va narxlar yanada oshishi, bu esa Angilya byudjeti daromadlarini ko‘paytirib, texnologik startaplar uchun brending xarajatlarini oshirishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/27/f3814a9d35a6cda124042e63324eccaf1ed4e1033b4a435fb5a4867076984f09.webp",
-   "domains": [
-    "daryo.uz",
-    "cnbc.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/27/karib-dengizidagi-mitti-orol-ikki-harf-tufayli-100-mln-dollarga-yaqin-daromad-qildi/",
-    "https://www.cnbc.com/select/equifax-100-million-settlement/",
-    "https://techcrunch.com/2026/08/20/ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798394466.888531,
-   "title": "AI models think GPT-6.2 Astra is hilarious while humans disagree",
-   "text": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker cartoon caption contest 74 percent of the time.",
-   "orig_title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-   "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt modellarining xavfsizlik cheklovlari va yangi versiyalarining chiqarilishi kelgusida texnologiya rivojiga va dasturchilar faoliyatiga to'sqinlik qilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798398359.136783,
    "title": "Iliada dostoni asosida 108 daqiqali AI anime yaratildi",
@@ -1806,6 +1748,30 @@
    "urls": [
     "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
     "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798567279.3710265,
+   "title": "Gemini modellaridan kod o'g'irlandi",
+   "text": "Noma'lum shaxs xodimning ma'lumotlaridan foydalanib sinov muhitiga kirdi va Gemini 4 Hydrogen hamda Gemini 4 Carbon modellarining kodini o'g'irladi.",
+   "orig_title": "Hacker steals code from two of Google's Gemini AI models",
+   "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Bu kabi xavfsizlik zaifliklari sun'iy intellekt laboratoriyalarida maxfiy kodlar va modellarning o'g'irlanish xavfini oshirishi mumkin. Shuningdek, sanoat miqyosida kiberxurujlarga qarshi jamoaviy himoya choralarini kuchaytirish zaruriyatini keltirib chiqarishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "domains": [
+    "the-decoder.com",
+    "wired.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "https://www.wired.com/video/watch/this-guy-made-two-bots-talk-to-each-other-because-he-was-so-fed-up-with-ai-interviews",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
    ],
    "videos": []
   }
