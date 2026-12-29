@@ -281,7 +281,8 @@
   "https://finance.yahoo.com/technology/ai/articles/ask-chat-adds-ai-video-100000937.html": 1798542310.983525,
   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": 1798545755.5292122,
   "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": 1798545755.5292122,
-  "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": 1798545755.5292122
+  "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": 1798545755.5292122,
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": 1798549523.3675117
  },
  "fails": 0,
  "sent": [
@@ -658,6 +659,11 @@
   {
    "t": 1798545755.5292122,
    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "soha": "AI"
+  },
+  {
+   "t": 1798549523.3675117,
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
    "soha": "AI"
   }
  ],
@@ -1611,6 +1617,34 @@
     "https://tech.yahoo.com/general/articles/25-best-worst-tech-moments-093000102.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798549523.3675117,
+   "title": "OpenAI's Codex Cloud brauzerda ilovalarni sinovdan o'tkazishga imkon beradi",
+   "text": "Codex Cloud yordamida iPhone va iPad ilovalarini to'g'ridan-to'g'ri brauzerda ishlab chiqish va sinovdan o'tkazish mumkin. Interaktiv oldindan ko'rish funksiyasi Xcode sozlamalarisiz ishlaydi.",
+   "orig_title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "link": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan kod yozish vositalari bozorida raqobat kuchayishi va kompaniyalar o'z mahsulotlariga yangi avtomatlashtirilgan funksiyalarni tezroq qo'shishiga olib kelishi mumkin. Dasturchilar uchun mobil qurilmalar va brauzerlar orqali ish jarayonlarini masofadan boshqarish imkoniyatlari yanada osonlashishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "https://techcrunch.com/2026/05/14/openai-says-codex-is-coming-to-your-phone/",
+    "https://techcrunch.com/2026/04/16/openai-takes-aim-at-anthropic-with-beefed-up-codex-that-gives-it-more-power-over-your-desktop/"
+   ],
+   "videos": [
+    [
+     "https://x.com/OpenAIDevs/status/2137619257206976604",
+     "X"
+    ]
+   ]
   }
  ]
 }
