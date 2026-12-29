@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": 1797681680.6297102,
   "https://tbreak.com/memory-639-carmen-lebbos-ai-short-film/": 1797685525.9295032,
   "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/": 1797685525.9295032,
   "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/": 1797685525.9295032,
@@ -279,15 +278,13 @@
   "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": 1798516954.32615,
   "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1798527960.947669,
   "https://www.gazeta.uz/oz/2026/12/29/cyberattack/": 1798531272.0654695,
-  "https://finance.yahoo.com/technology/ai/articles/ask-chat-adds-ai-video-100000937.html": 1798542310.983525
+  "https://finance.yahoo.com/technology/ai/articles/ask-chat-adds-ai-video-100000937.html": 1798542310.983525,
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": 1798545755.5292122,
+  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": 1798545755.5292122,
+  "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": 1798545755.5292122
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798200067.7428534,
-   "title": "O‘zbekiston armiyasida sun’iy intellekt va raqamli texnologiyalar keng qo‘llaniladi",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1798207277.8180974,
    "title": "Uzbekistan’s military to widely adopt artificial intelligence and digital technologies",
@@ -647,6 +644,21 @@
    "t": 1798542310.983525,
    "title": "Ask-Chat Adds AI Video, Image and Music Studios, Uniting Creative AI Tools Under One Roof",
    "soha": "AI video"
+  },
+  {
+   "t": 1798545755.5292122,
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "soha": "AI"
+  },
+  {
+   "t": 1798545755.5292122,
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "soha": "AI"
+  },
+  {
+   "t": 1798545755.5292122,
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -654,151 +666,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798369596.7027702,
-   "title": "OpenAI AI solves stronger version of Millennium Prize Problem",
-   "text": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days, developing two new mathematical theories.",
-   "orig_title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-   "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [
-    {
-     "kim": "Abhishek Saha",
-     "lavozim": "math professor",
-     "fikr": "OpenAI taraqqiyoti ichki tizimda rekursiv o'z-o'zini yaxshilash jarayoni ketayotganining eng yaqqol belgisi hisoblanadi.",
-     "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-     "domain": "the-decoder.com"
-    }
-   ],
-   "effect": "Bu yutuqlar matematika sohasida tadqiqotlarni keskin tezlashtirishi hamda sun'iy intellekt imkoniyatlarini yangi bosqichga olib chiqishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "officechai.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
-    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/"
-   ],
-   "videos": [
-    [
-     "https://x.com/ObhishekSaha/status/2137089703773950393",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798369596.7027702,
-   "title": "Tencent launches Hy World 3 for 3D world generation",
-   "text": "Tencent's Hy World 3 turns text or images into editable 3D scenes that users can walk through and modify using an integrated coding agent.",
-   "orig_title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
-   "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-   "source": "The Decoder",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Thomas Fairfull",
-     "lavozim": "CEO",
-     "fikr": "Birjaga chiqish kompaniyaga kapital bozorlaridan foydalanish imkoniyatini kengaytirib, o'sish strategiyasini tezlashtiradi.",
-     "url": "https://finance.yahoo.com/news/kleen-hy-dro-gen-inc-211000554.html",
-     "domain": "finance.yahoo.com"
-    }
-   ],
-   "effect": "O'yinsozlik, virtual reallik va robototexnika yo'nalishlarida interaktiv muhitlar yaratish jarayonini sezilarli darajada osonlashtirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
-    "https://finance.yahoo.com/technology/ai/articles/vla-large-models-automobiles-robots-140800543.html",
-    "https://finance.yahoo.com/news/kleen-hy-dro-gen-inc-211000554.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798372923.1405842,
-   "title": "Claude yordamida shaxsiylashtirilgan vidjetlar yaratish",
-   "text": "Anthropic kompaniyasining Claude modeli yordamida shaxsiylashtirilgan vidjetlar yaratish imkoniyati paydo bo'ldi.",
-   "orig_title": "It’s Official. I’m a Widget Guy Now",
-   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Anthropic kompaniyasining Claude modellari uchun yangi sun'iy intellekt vidjetlari va sun'iy ongga ehtiyotkorona yondashuvi raqobat muhitida bahslarni keltirib chiqarishi hamda AI xavfsizligi va boshqaruvi bo'yicha yondashuvlarni o'zgartirishi mumkin.",
-   "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/191:100/w_1280,c_limit/GettyImages-2306943809.jpg",
-   "domains": [
-    "wired.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-    "https://www.businessinsider.com/markets/stocks/ant-stock"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798372923.1405842,
-   "title": "Pangram sun'iy intellekt detektori sinovlarda xatoliklarga yo'l qo'ydi",
-   "text": "Yangi test natijalariga ko'ra, Pangram sun'iy intellekt detektori inson yozgan matnlarni ham AI tomonidan yaratilgan deb noto'g'ri baholagan.",
-   "orig_title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Sandra Wachter",
-     "lavozim": "Ma'lumotlar etikasi va sun'iy intellekt professori",
-     "fikr": "Odamlarning hissiyotlarini o'qiy olishimiz mumkinligini taxmin qilish muammoli bo'lib, bu Sehrli 8 sharidan maslahat so'rash bilan barobardir.",
-     "url": "https://techcrunch.com/2024/12/05/google-says-its-new-open-models-can-identify-emotions-and-that-has-experts-worried/",
-     "domain": "techcrunch.com"
-    }
-   ],
-   "effect": "Pangram kabi sun'iy intellekt detektorlarining xatoliklarga yo'l qo'yishi va versiyalar almashinuvi noshirlik va ijodiy sohada adolatsiz ayblashlarga hamda mualliflar orasida noroziliklarga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "ca.news.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-    "https://ca.news.yahoo.com/ai-detection-tools-pangram-blowing-090000538.html",
-    "https://techcrunch.com/2024/12/05/google-says-its-new-open-models-can-identify-emotions-and-that-has-experts-worried/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798372923.1405842,
-   "title": "2026 yilda foydalanishdan to'xtatilgan mashhur AI vositalari",
-   "text": "Sora, GPT-4o va DALL-E kabi bir qator mashhur sun'iy intellekt vositalari hamda funksiyalari 2026 yilda yopildi yoki yangisiga almashtirildi.",
-   "orig_title": "From Sora to GPT-4o, the biggest AI tools and features we said goodbye to in 2026",
-   "link": "https://www.msn.com/en-us/news/other/from-sora-to-gpt-4o-the-biggest-ai-tools-and-features-we-said-goodbye-to-in-2026/ar-AA2koUAw",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "GPT-4o kabi mashhur sun'iy intellekt modellarining yopilishi va Campbell's Cream of Onion sho'rvasining savdodan olinishi foydalanuvchilar o'rtasida tanqidlarga va muqobil mahsulotlarga o'tish zaruratiga olib kelishi mumkin.",
-   "image": null,
-   "domains": [
-    "tech.yahoo.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://tech.yahoo.com/ai/chatgpt/articles/openais-sora-gpt-4o-major-083000736.html",
-    "https://www.yahoo.com/lifestyle/food-drink/articles/campbell-quietly-discontinued-canned-soup-204521287.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798380080.8078198,
    "title": "AI asosidagi qisqa metrajli dramalar bo'yicha eng yirik g'oliblar aniqlandi",
@@ -1666,6 +1533,82 @@
     "https://finance.yahoo.com/technology/ai/articles/ask-chat-adds-ai-video-100000937.html",
     "https://tech.yahoo.com/general/articles/connection-lost-tech-died-2026-120000792.html",
     "https://www.businessinsider.com/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798545755.5292122,
+   "title": "Anthropic Claude ilovasidan yashirin modulni olib tashladi",
+   "text": "Anthropic foydalanuvchilar qurilmalarini yashirincha skanerlagan Claude Desktop ilovasidagi Umber Finch modulini tanqidlardan so'ng olib tashladi.",
+   "orig_title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Maxfiylik bilan bog'liq xavotirlar sababli Anthropic o'z qurilmalarini skanerlovchi funksiyani olib tashlashi foydalanuvchilar ishonchini tiklashga yordam berishi mumkin. Claude modelining korxona ma'lumotlar markazlarida ishga tushirilishi uning qat'iy tartibga solingan sohalarda ommalashishiga olib kelishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+   ],
+   "videos": [
+    [
+     "https://x.com/addyosmani/status/2137276318526148657",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798545755.5292122,
+   "title": "OpenAI IPO oldidan daromad va samaradorlikka e'tibor qaratmoqda",
+   "text": "OpenAI xodimlarga 2027 yilning birinchi yarmidagi IPO oldidan foydalanuvchilar sonidan ko'ra daromadni ustuvor qo'yishni buyurdi.",
+   "orig_title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "OpenAI kompaniyasining daromad va samaradorlikka ustuvor qaratishi bulutli hamkorlar va chip ishlab chiqaruvchilarning aksiyalariga salbiy ta'sir ko'rsatishi mumkin. Rejalashtirilgan IPO oldidan xarajatlarni nazorat qilish va moliyaviy natijalarni yaxshilash raqobat muhitini o'zgartirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
+    "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798545755.5292122,
+   "title": "Microsoft sinovlari sun'iy intellekt agentlari jamoasini ko'rsatdi",
+   "text": "Microsoft tadqiqotchilari rahbarisiz ishlaydigan va vazifalarni samarali taqsimlaydigan SMAT yondashuvi yordamida AI agentlari testlarda yaxshiroq natija ko'rsatganini aniqladi.",
+   "orig_title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun'iy intellekt agentlarining rahbarlarsiz mustaqil ravishda vazifalarni taqsimlashi yirik dasturlash loyihalarida samaradorlikni oshirishi va xarajatlarni kamaytirishi mumkin. Kelgusida dasturiy ta'minot yaratish jarayonlarida avtomatlashtirish darajasi yanada ortishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "https://tech.yahoo.com/general/articles/25-best-worst-tech-moments-093000102.html"
    ],
    "videos": []
   }
