@@ -279,7 +279,8 @@
   "https://zamin.uz/uz/dunyo/231090-tojikistonda-2027-yil-suniy-intellekt-yili-deb-elon-qilindi.html": 1798516954.32615,
   "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": 1798516954.32615,
   "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": 1798516954.32615,
-  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1798527960.947669
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1798527960.947669,
+  "https://www.gazeta.uz/oz/2026/12/29/cyberattack/": 1798531272.0654695
  },
  "fails": 0,
  "sent": [
@@ -672,6 +673,11 @@
    "t": 1798527960.947669,
    "title": "Can a word-guessing game keep AI under control?",
    "soha": "AI"
+  },
+  {
+   "t": 1798531272.0654695,
+   "title": "Markaziy bank banklarga SI yordamida kiberhujumlar uyushtirishga urinishlar bo‘lganini tasdiqladi",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -1643,6 +1649,30 @@
     "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "https://www.businessinsider.com/ai-frontier-models-expensive-consultants-2026-8",
     "https://finance.yahoo.com/technology/ai/articles/nvidia-talks-back-jeff-bezos-061321007.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798531272.0654695,
+   "title": "Markaziy bank banklarga sun'iy intellekt yordamida kiberhujumlar bo'lganini tasdiqladi",
+   "text": "Markaziy bank qator banklar tizimlariga, jumladan, ARTEX sun'iy intellekt platformasidan foydalangan holda ruxsatsiz kirishga urinishlar bo'lganini tasdiqladi va regulyator banklarga himoya choralarini kuchaytirishni tavsiya qildi.",
+   "orig_title": "Markaziy bank banklarga SI yordamida kiberhujumlar uyushtirishga urinishlar bo‘lganini tasdiqladi",
+   "link": "https://www.gazeta.uz/oz/2026/12/29/cyberattack/",
+   "source": "gazeta.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bank sektorida kiberxavfsizlik xarajatlarining ortishi va axborot tizimlarini himoya qilish choralarini kuchaytirish zarurati tug‘ilishi mumkin. Sun’iy intellektga asoslangan hujumlarning takrorlanishi bank xizmatlari faoliyatida vaqtinchalik uzilishlarga olib kelishi ehtimoli bor.",
+   "image": "https://www.gazeta.uz/media/img/2020/04/cEhMZX15867749124016_214312_og.webp?r=1798530263",
+   "domains": [
+    "gazeta.uz",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.gazeta.uz/oz/2026/12/29/cyberattack/",
+    "https://www.yahoo.com/news/us/articles/banks-face-wave-ai-powered-190804406.html",
+    "https://finance.yahoo.com/quote/BAC/"
    ],
    "videos": []
   }
