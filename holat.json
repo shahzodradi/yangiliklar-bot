@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/how-we-built-intelligent-ui": 1797656635.2901664,
-  "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/": 1797656635.2901664,
-  "https://openai.com/index/human-oversight-of-ai-research": 1797656635.2901664,
-  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": 1797656635.2901664,
-  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": 1797656635.2901664,
-  "https://zamin.uz/uz/ozbekiston/230203-maktablarda-virtual-oqituvchilar-paydo-boladi-ular-oquvchilarga-qanday-yordam-beradi.html": 1797660068.61086,
   "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj": 1797663754.5611548,
   "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548,
   "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215,
@@ -691,51 +685,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798347931.0780232,
-   "title": "Adliya texnologiyalarida AI bo‘yicha Yoshlar hakaroni o‘tkaziladi",
-   "text": "Adliya vazirligi 2027-yil mart oyida sun’iy intellekt va zamonaviy adliya texnologiyalarini rivojlantirishga qaratilgan Yoshlar hakatonini tashkil etmoqda.",
-   "orig_title": "Youth Hackathon to accelerate modernisation of justice technologies",
-   "link": "https://www.msn.com/en-ae/news/other/youth-hackathon-to-accelerate-modernisation-of-justice-technologies/ar-AA2knirn",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kiberxavfsizlik tahdidlarining kuchayishi davlat idoralari va yirik kompaniyalarni himoya tizimlarini tezkor yangilashga majbur qilishi mumkin. Maxfiy ma'lumotlarning sizib chiqishi kelgusida qattiqroq qoidalar va qo'shimcha tekshiruvlarga olib kelishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/sas-hackathon-2026-champions-harness-152700625.html",
-    "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798347931.0780232,
-   "title": "Shimoliy Koreya xakerlari kiberhujumlarda sun’iy intellektdan foydalanmoqda",
-   "text": "Hisobotlarga ko‘ra, KXDR xakerlari kriptobirjalarga, jumladan Binance xodimlariga qilingan hujumlarda AI va ijtimoiy muhandislik usullarini qo‘llagan.",
-   "orig_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Kriptovalyuta birjalari va foydalanuvchilar xavfsizlik choralarini keskin kuchaytirishiga, sun'iy intellektga asoslangan hujumlarga qarshi yangi himoya vositalari joriy etilishiga olib kelishi mumkin. O'g'irlangan mablag'larni tezkor yuvish tendentsiyasi esa tartibga soluvchilarni yanada qattiq nazorat o'rnatishga undashi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "https://finance.yahoo.com/markets/crypto/articles/north-korea-drain-crypto-exchange-150104580.html",
-    "https://finance.yahoo.com/markets/crypto/articles/crypto-thefts-topped-record-10-213602422.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798369596.7027702,
    "title": "OpenAI AI solves stronger version of Millennium Prize Problem",
