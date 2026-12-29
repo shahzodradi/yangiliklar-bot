@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://markets.businessinsider.com/2026/12/18/kling-4-5-preview-introduces-45-second-ai-video-and-480p-draft-mode-a91dsj": 1797663754.5611548,
-  "https://daryo.uz/2026/12/19/balki-qirgizistonlik-ilon-mask-hozir-qishloqda-qoy-boqib-yurgandir-qirgizistonda-robototexnika-va-suniy-intellekt-darslarini-joriy-etish-taklif-qilindi/": 1797663754.5611548,
   "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": 1797671000.58215,
   "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": 1797678176.6465018,
   "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": 1797681680.6297102,
@@ -280,20 +278,11 @@
   "https://www.msn.com/en-us/entertainment/general/alibaba-releases-ai-music-generator-happyshrimp-mimics-singers-consent-up-to-users/ar-AA2kvc4J": 1798513341.9714994,
   "https://zamin.uz/uz/dunyo/231090-tojikistonda-2027-yil-suniy-intellekt-yili-deb-elon-qilindi.html": 1798516954.32615,
   "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": 1798516954.32615,
-  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": 1798516954.32615
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": 1798516954.32615,
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1798527960.947669
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798182144.5966043,
-   "title": "Узбекистан перенёс освоение $90 млн на развитие ИИ на 2027 год из-за ситуации с поставками чипов",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798182144.5966043,
-   "title": "Узбекистан и Китай расширяют сотрудничество в сфере искусственного интеллекта",
-   "soha": "AI O'zbekiston"
-  },
   {
    "t": 1798189467.0336964,
    "title": "Prezident yoshlarni sun’iy intellektdan to‘g‘ri foydalanishga o‘rgatishni topshirdi",
@@ -677,6 +666,11 @@
   {
    "t": 1798516954.32615,
    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "soha": "AI"
+  },
+  {
+   "t": 1798527960.947669,
+   "title": "Can a word-guessing game keep AI under control?",
    "soha": "AI"
   }
  ],
@@ -1625,6 +1619,30 @@
    ],
    "urls": [
     "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798527960.947669,
+   "title": "AI modellarini baholash uchun so‘z topish o‘yini sinovdan o‘tkazilmoqda",
+   "text": "Tadqiqotchilar Perplexity ko‘rsatkichi va so‘z topish usullari orqali ilg‘or sun’iy intellekt modellarining real imkoniyatlarini aniqroq o‘lchashni taklif qilmoqda.",
+   "orig_title": "Can a word-guessing game keep AI under control?",
+   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "Sun’iy intellekt xavfsizligini nazorat qilish uchun yagona standartlarning joriy etilishi yetakchi laboratoriyalar o‘rtasida modellarni o‘qitish sur’atini sekinlashtirishi va raqobatni tartibga solishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "https://www.businessinsider.com/ai-frontier-models-expensive-consultants-2026-8",
+    "https://finance.yahoo.com/technology/ai/articles/nvidia-talks-back-jeff-bezos-061321007.html"
    ],
    "videos": []
   }
