@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://pctechmag.com/2026/12/what-is-muse-video-2-a-guide-to-metas-ai-video-generator-and-its-creative-applications/": 1797689032.58694,
-  "https://www.msn.com/en-us/technology/tech-companies/openai-skydive-mistral-5-and-all-the-other-ai-releases-from-this-week/ar-AA2jUK6Q": 1797689032.58694,
-  "https://thesource.com/2026/12/18/write-it-sing-it-stem-it-which-ai-music-generator-actually-writes-singable-lyrics-in-2026/": 1797689032.58694,
-  "https://www.analyticsinsight.net/artificial-intelligence/7-powerful-ai-image-generators-to-use-instead-of-canva-in-2027": 1797689032.58694,
   "https://www.samaa.tv/2087362367-1-million-up-for-grabs-as-dubai-unveils-top-10-ai-generated-films": 1797692601.5787337,
   "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/": 1797692601.5787337,
   "https://zamin.uz/uz/ozbekiston/230235-toshkentda-svetoforlar-endi-suniy-intellekt-orqali-tirbandlikni-boshqaradi.html": 1797696073.5206063,
@@ -278,25 +274,11 @@
   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": 1798545755.5292122,
   "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": 1798545755.5292122,
   "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": 1798545755.5292122,
-  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": 1798549523.3675117
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": 1798549523.3675117,
+  "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": 1798556571.0483103
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798207277.8180974,
-   "title": "Uzbekistan’s military to widely adopt artificial intelligence and digital technologies",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798207277.8180974,
-   "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798207277.8180974,
-   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-   "soha": "AI"
-  },
   {
    "t": 1798211287.6047032,
    "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
@@ -661,6 +643,11 @@
    "t": 1798549523.3675117,
    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
    "soha": "AI"
+  },
+  {
+   "t": 1798556571.0483103,
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -668,76 +655,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798380080.8078198,
-   "title": "AI asosidagi qisqa metrajli dramalar bo'yicha eng yirik g'oliblar aniqlandi",
-   "text": "Xitoyning qisqa metrajli drama sanoatining jadal o'sishi fonida tarixiy janrdagi sun'iy intellekt loyihalari va ularning eng yaxshi natijalari o'rganildi.",
-   "orig_title": "With AI-generated short dramas fiercely competing in the historical niche, who has come out as the biggest winner?",
-   "link": "https://eu.36kr.com/en/p/4127449917774337",
-   "source": "eu.36kr.com",
-   "soha": "AI tanlov",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida yaratilgan tarixiy qisqa metrajli dramalar sifatining oshishi va mashhurligi ushbu bozorning yanada kengayishiga olib kelishi mumkin. Shu bilan birga, vaqtinchalik sayohat mavzulariga qo'yiladigan qattiq talablar ijodkorlar uchun kelgusida hit asarlar yaratish qiyinlashishiga sabab bo'lishi ehtimoli bor.",
-   "image": "https://img.36krcdn.com/hsossms/20261225/v2_e4748e606c0a4bc3a65b00cc4a322974@46958@ai_oswg804408oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
-   "domains": [
-    "eu.36kr.com",
-    "thesource.com",
-    "sixthtone.com"
-   ],
-   "urls": [
-    "https://eu.36kr.com/en/p/4127449917774337",
-    "https://thesource.com/2026/10/29/huangguo-short-drama-an-ai-short-drama-platform-worth-checking-for-bite-sized-storytelling/",
-    "https://www.sixthtone.com/news/1019262"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798380080.8078198,
-   "title": "ByteDance Seedance 2.5 video modelini taqdim etdi",
-   "text": "ByteDance 50 ta havola fayli, 30 soniyali video yaratish, vaqt tamoyili bo'yicha tahrirlash va yaxshilangan boshqaruvni qo'llab-quvvatlovchi Seedance 2.5 AI video modelini chiqardi.",
-   "orig_title": "ByteDance unveils Seedance 2.5 to take on OpenAI, Google and Kling in AI video race",
-   "link": "https://www.wionews.com/technology/bytedance-unveils-seedance-2-5-to-take-on-openai-google-and-kling-in-ai-video-race-1785516281122",
-   "source": "wionews.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish bozorida raqobat yanada kuchayib, kompaniyalar professionallarga mo'ljallangan ijodiy vositalarni taklif qilishga intilishini kuchaytirishi mumkin. Yangi modellarning reklama va tijorat kontentini ishlab chiqarishdagi imkoniyatlari kengayishi ehtimoli bor.",
-   "image": "https://cdn3.wionews.com/prod/wion/images/2026/20260731/image-1785516564938.webp?imwidth=1200&imheight=900",
-   "domains": [
-    "wionews.com",
-    "finance.yahoo.com",
-    "malaysia.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.wionews.com/technology/bytedance-unveils-seedance-2-5-to-take-on-openai-google-and-kling-in-ai-video-race-1785516281122",
-    "https://finance.yahoo.com/technology/ai/articles/omneky-launches-taste-bench-video-134800740.html",
-    "https://malaysia.news.yahoo.com/kuaishous-kling-hits-45-second-041700448.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798380080.8078198,
-   "title": "Tencent AI kino va televideniye kelishuvi bo'yicha yangi xaridni amalga oshirdi",
-   "text": "Sun'iy intellektga asoslangan kino va televideniye sanoatidagi raqobat sharoitida ishlab chiqarish jamoalari optimallashtirilgan ish jarayonlari va texnik yechimlardan foydalanmoqda.",
-   "orig_title": "What exactly is Tencent purchasing under this AI film and television agreement?",
-   "link": "https://eu.36kr.com/en/p/4130054134686464",
-   "source": "eu.36kr.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt sohasidagi hamkorliklar film va televideniye mahsulotlarini raqamli qayta ishlash hamda ishlab chiqarish jarayonlarini avtomatlashtirishning yangi bosqichiga olib kelishi mumkin. Bu turli kompaniyalar uchun sun'iy intellekt modellarini o'qitish va kontent yaratish imkoniyatlarini kengaytirishi ehtimoli bor.",
-   "image": "https://img.36krcdn.com/hsossms/20261227/v2_be093806303a4ed28c45278e85bc0630@000000_oswg85447oswg1280oswg544_img_000?x-oss-process=image/resize,m_mfit,w_600,h_400,limit_0/crop,w_600,h_400,g_center",
-   "domains": [
-    "eu.36kr.com",
-    "finance.biggo.com"
-   ],
-   "urls": [
-    "https://eu.36kr.com/en/p/4130054134686464",
-    "https://finance.biggo.com/news/65cca445-2588-4a50-97d7-9cc8836e68a7"
-   ],
-   "videos": []
-  },
   {
    "t": 1798383964.8932397,
    "title": "Tadqiqotchilar AI modellariga maxfiy orqa eshiklarni o'rnatish usulini topishdi",
@@ -1638,6 +1555,38 @@
    "videos": [
     [
      "https://x.com/OpenAIDevs/status/2137619257206976604",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798556571.0483103,
+   "title": "Anthropic foydalanuvchilar ma'lumotlarini to'plagani uchun uzr so'radi",
+   "text": "Anthropic kompaniyasi Claude foydalanuvchilarining qurilma ma'lumotlarini yashirincha yig'gani uchun uzr so'radi va ularni o'chirib tashlashini ma'lum qildi.",
+   "orig_title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyaning foydalanuvchilar ma'lumotlarini yashirin ravishda yig'gani fosh etilishi mijozlar o'rtasida ishonchsizlikni keltirib chiqarib, obunalarning bekor qilinishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+   "domains": [
+    "the-decoder.com",
+    "tech.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "https://tech.yahoo.com/ai/claude/articles/anthropic-hid-device-inspection-tool-181033754.html",
+    "https://tech.yahoo.com/ai/claude/articles/anthropics-hidden-tracking-tool-could-142836608.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/addyosmani/status/2137782466043654191",
+     "X"
+    ],
+    [
+     "https://x.com/WildVariable01/status/2137028909870858703",
      "X"
     ]
    ]
