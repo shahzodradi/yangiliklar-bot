@@ -277,7 +277,9 @@
   "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": 1798563786.3227794,
   "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": 1798567279.3710265,
   "https://www.uzdaily.uz/ru/uzbekneftegaz-vnedril-ii-monitoring-neftebaz-i-azs/": 1798571191.7117643,
-  "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/": 1798571191.7117643
+  "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/": 1798571191.7117643,
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": 1798599791.4131353,
+  "https://www.usatoday.com/press-release/story/63571/zenmux-adds-seedance-2-6-video-generation-model-to-its-api-platform/": 1798599791.4131353
  },
  "fails": 0,
  "sent": [
@@ -680,6 +682,16 @@
    "t": 1798571191.7117643,
    "title": "High-Stakes Wise Music v. Suno Legal Battle Quickly Moves Forward — Federal Judge Assigned, Initial Dates Set for Early 2027",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798599791.4131353,
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "soha": "AI"
+  },
+  {
+   "t": 1798599791.4131353,
+   "title": "ZenMux Adds Seedance 2.6 Video Generation Model to Its API Platform",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1768,6 +1780,56 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798599791.4131353,
+   "title": "AI orqali matematika bo'yicha nazariya isbotlandi",
+   "text": "Noma'lum muallif GitHub'da Langlands dasturining bir qismini sun'iy intellekt yordamida isbotlashga urinishni e'lon qildi, bu 18 million qator kodni o'z ichiga oladi.",
+   "orig_title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu yutuq matematika sohasida asrlardan beri yechilmagan muammolarni hal qilishda yangi usullarni ochishi va sonlar nazariyasi hamda geometrik naqshlar o'rtasidagi bog'liqlikni chuqurroq o'rganish imkonini berishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "https://www.yahoo.com/news/science/articles/math-grand-unified-theory-just-151500499.html",
+    "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai"
+   ],
+   "videos": [
+    [
+     "https://www.youtube.com/watch?v=zlm1aajH6gY",
+     "YouTube"
+    ]
+   ]
+  },
+  {
+   "t": 1798599791.4131353,
+   "title": "ZenMux platformasiga Seedance 2.6 modeli qo'shildi",
+   "text": "ZenMux API platformasi dasturchilarga ByteDance kompaniyasining Seedance 2.6 video generatsiya modelidan foydalanish imkoniyatini taqdim etdi.",
+   "orig_title": "ZenMux Adds Seedance 2.6 Video Generation Model to Its API Platform",
+   "link": "https://www.usatoday.com/press-release/story/63571/zenmux-adds-seedance-2-6-video-generation-model-to-its-api-platform/",
+   "source": "usatoday.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida video yaratish platformalarida raqobat kuchayishi va kontent yaratuvchilar uchun tez hamda sifatli videolarni ishlab chiqish imkoniyatlari yanada kengayishi mumkin.",
+   "image": null,
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/seedance-2-6-now-videogen-215000603.html",
+    "https://finance.yahoo.com/news/seedance-2-0-platform-debuts-182000319.html"
+   ],
+   "videos": []
   }
  ]
 }
