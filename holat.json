@@ -282,30 +282,11 @@
   "https://techcentral.co.za/gpt-ada-vs-gpt-6-3-astra-openai/289904/": 1798610481.291866,
   "https://www.techloy.com/ai-video-generation-in-2026-where-seedance-stands-and-what-to-expect-from-seedance-3-0/": 1798614200.869833,
   "https://allhiphop.com/music-news/best-ai-song-generator-for-2027-makebestmusic-suno-udio-top-tools-compared/": 1798614200.869833,
-  "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/": 1798621469.581186
+  "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/": 1798621469.581186,
+  "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": 1798624909.5995064
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798276153.973331,
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "soha": "AI"
-  },
-  {
-   "t": 1798279297.8933818,
-   "title": "Uzbekistan Embraces AI in Vocational Education to Prepare Rural Youth for the Digital Economy",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798279297.8933818,
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "soha": "AI"
-  },
-  {
-   "t": 1798279297.8933818,
-   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-   "soha": "AI"
-  },
   {
    "t": 1798282958.8632827,
    "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
@@ -720,6 +701,11 @@
    "t": 1798621469.581186,
    "title": "MAGI AI Introduces 2027 Production-Governance Release Criteria for MAGI-2 AI Video Generator Online to Cut Prompt-to-Render Waste",
    "soha": "AI video"
+  },
+  {
+   "t": 1798624909.5995064,
+   "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -727,50 +713,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798448788.0331037,
-   "title": "Donald Trump chip eksporti qonuni bo'yicha ogohlantirdi",
-   "text": "Prezident Donald Trump respublikachilarga yuborgan xabarida yangi chip eksporti cheklovlari xavfli oqibatlarga olib kelishi mumkinligini bildirdi.",
-   "orig_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Chiplar eksportiga cheklovlar AQSh va Xitoy o‘rtasidagi savdo munosabatlarini yanada keskinlashtirishi, qishloq xo‘jaligi mahsulotlari savdosiga zarar yetkazishi va Tayvan atrofidagi harbiy xavfni oshirishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
-   "domains": [
-    "techcrunch.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "https://www.yahoo.com/news/politics/articles/trump-warns-chip-export-restrictions-235350668.html",
-    "https://www.yahoo.com/news/politics/articles/trump-says-not-sign-chip-225546408.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798452072.6236446,
-   "title": "Google OpenAI'dan o'zib ketdi, Gemini xotiraga ega bo'ldi",
-   "text": "Google sun'iy intellekt sohasida OpenAI'ni ortda qoldirdi, Gemini xotira funksiyasiga ega bo'ldi va boshqa ilg'or yangilanishlar taqdim etildi.",
-   "orig_title": "Google surpasses OpenAI, Gemini gets memory, Claude gets unleashed, GPT-4o gets worse",
-   "link": "https://www.msn.com/en-us/technology/artificial-intelligence/google-surpasses-openai-gemini-gets-memory-claude-gets-unleashed-gpt-4o-gets-worse/vi-AA2kreao",
-   "source": "msn.com",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt bozorida narxlarning tenglashishi va xotira chiplari yetishmovchiligi texnologiya kompaniyalari aksiyalarida keskin tebranishlarga olib kelishi mumkin. Shuningdek, xarajatlarning oshishi yakuniy qurilmalar narxining qimmatlashishiga va yirik texnologik IPO'larning kechikishiga sabab bo'lishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/google-gemini-4-argon-closes-235954585.html",
-    "https://finance.yahoo.com/technology/live/tech-stocks-live-tech-sells-off-as-openai-weighs-delaying-ipo-until-2027-143422690.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798456041.9166965,
    "title": "AI agentlar va sharhlar ilmiy tadqiqot usullarini standartlashtirmoqda",
@@ -1999,6 +1941,38 @@
     "https://finance.yahoo.com/technology/ai/articles/trustible-recognized-2026-gartner-magic-171600309.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798624909.5995064,
+   "title": "Meta AI rahbari Aleksandr Vangning odamlar haqidagi so‘zlari muhokamalarga sabab bo‘ldi",
+   "text": "Meta AI rahbari Aleksandr Vang sun'iy intellekt odamlarni ish o'rinlaridan siqib chiqarishi va global iqtisodiyotni nazorat qilishi haqida fikr bildirdi.",
+   "orig_title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu mojaro Meta kompaniyasining sun'iy intellekt sohasidagi strategiyasi va kadrlar siyosatiga salbiy ta'sir ko'rsatishi hamda kelgusida boshqa xodimlarning ham ishdan ketishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+    "https://finance.yahoo.com/news/alexandr-wang-says-unfair-metas-163710407.html",
+    "https://finance.yahoo.com/news/yann-lecun-calls-alexandr-wang-182614902.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/alexandr_wang/status/2138041488231879045",
+     "X"
+    ],
+    [
+     "https://x.com/lmckinley/status/2138031310996382004",
+     "X"
+    ]
+   ]
   }
  ]
 }
