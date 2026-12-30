@@ -285,7 +285,9 @@
   "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/": 1798646524.1660395,
   "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/": 1798650154.7554243,
   "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": 1798653679.6006856,
-  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/": 1798653679.6006856
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/": 1798653679.6006856,
+  "https://www.uzdaily.uz/en/uzbekistan-allocates-968bn-soums-for-ai-infrastructure/": 1798657356.6805618,
+  "https://daryo.uz/2026/12/30/toqqizinchi-sayyorani-izlagan-suniy-intellekt-quyosh-tizimida-boshqa-obyektni-topdi/": 1798657356.6805618
  },
  "fails": 0,
  "sent": [
@@ -753,6 +755,16 @@
    "t": 1798653679.6006856,
    "title": "When AI agents call, South Korea says it's OK to hang up",
    "soha": "AI"
+  },
+  {
+   "t": 1798657356.6805618,
+   "title": "Uzbekistan allocates 968bn soums for AI infrastructure",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798657356.6805618,
+   "title": "“Toʻqqizinchi sayyora”ni izlagan sunʼiy intellekt Quyosh tizimida boshqa obyektni topdi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -760,59 +772,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798480923.8024502,
-   "title": "Foydalanuvchilar AI agentlarining xatolari uchun javobgar bo'lishi mumkin",
-   "text": "Garvard, Stenford va MIT tadqiqotchilarining ogohlantirishicha, AI provayderlari foydalanuvchilarni xatolari uchun mas'ul qoldirib, dasturiy ta'minotni boshqarishi mumkin.",
-   "orig_title": "Users could be liable for what AI agents do, even when they have little control over them",
-   "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining xatti-harakatlari uchun foydalanuvchilar qonuniy javobgar bo'lishi kelgusida huquqiy va shartnomaviy nizolarning keskin oshishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-    "https://www.businessinsider.com/stanford-computer-science-ai-coding-software-engineers-2026-12"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798480923.8024502,
-   "title": "Tramp sun’iy intellekt eksportini nazorat qiluvchi qonun loyihasiga veto qo'ymaydi",
-   "text": "Prezident Donald Tramp Xitoyning ilg'or AI chiplariga kirishini cheklovchi eksport nazorati qonun loyihasiga imzo chekmasligini, biroq uning kuchga kirishiga yo'l qo'yishini bildirdi.",
-   "orig_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Andrew Yeh",
-     "lavozim": "Taiwan and Indo-Pacific direktori",
-     "fikr": "Donald Trumpning so'nggi bayonotlari uning Xitoyning Tayvan bo'yicha narrative'ini qabul qilganini ko'rsatadi, bu esa AQShning avvalgi siyosatidan sezilarli darajada chekinishdir.",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-us-bill-105122573.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt chiplari eksportini cheklovchi qonunning qabul qilinishi Xitoy bilan munosabatlarning yomonlashishi va Tayvan atrofidagi geosiyosiy tanglikning kuchayishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "https://www.yahoo.com/news/politics/articles/trump-refuses-sign-us-bill-105122573.html",
-    "https://www.yahoo.com/news/articles/trump-says-let-export-control-213945775.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798484629.918417,
    "title": "Toshkentda elektr energiyasi va gazdan noqonuniy foydalanish raqamli tizim orqali aniqlanmoqda",
@@ -2188,6 +2147,53 @@
     "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
     "https://www.yahoo.com/news/science/articles/south-korea-gives-every-citizen-134935932.html",
     "https://finance.yahoo.com/sectors/technology/articles/wrtn-technologies-unveils-ai-interactive-210000072.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798657356.6805618,
+   "title": "O'zbekistonda sun’iy intellekt infratuzilmasiga 968 milliard so'm ajratildi",
+   "text": "O'zbekistonda 2027-yilda sun’iy intellekt infratuzilmasi va loyihalari uchun 968 milliard so'm mablag' yo'naltirildi.",
+   "orig_title": "Uzbekistan allocates 968bn soums for AI infrastructure",
+   "link": "https://www.uzdaily.uz/en/uzbekistan-allocates-968bn-soums-for-ai-infrastructure/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt infratuzilmasini moliyalashtirish hajmiga qarab, kelgusida raqamli texnologiyalar va startaplarni rivojlantirish sur'atlari o'zgarishi, shuningdek, davlat budjeti mablag'larini taqsimlashda ustuvorliklar qayta ko'rib chiqilishi mumkin.",
+   "image": "https://www.uzdaily.uz/media/filer_public/eb/7b/eb7b4366-20f1-4b73-bde0-25b064f8536e/c68d9d5a047b60f7c555feaf59b3f787_20260613094133.webp",
+   "domains": [
+    "uzdaily.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/en/uzbekistan-allocates-968bn-soums-for-ai-infrastructure/",
+    "https://finance.yahoo.com/quote/AIIA/",
+    "https://finance.yahoo.com/quote/TCAI/holdings/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798657356.6805618,
+   "title": "Sun’iy intellekt Quyosh tizimida yangi obyektni aniqladi",
+   "text": "Tadqiqotda sun’iy intellekt yordamida Quyosh tizimidan yangi obyekt topildi va ilmiy kuzatuvlar olib borilmoqda.",
+   "orig_title": "“Toʻqqizinchi sayyora”ni izlagan sunʼiy intellekt Quyosh tizimida boshqa obyektni topdi",
+   "link": "https://daryo.uz/2026/12/30/toqqizinchi-sayyorani-izlagan-suniy-intellekt-quyosh-tizimida-boshqa-obyektni-topdi/",
+   "source": "daryo.uz",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining astronomik tadqiqotlarga tatbiq etilishi osmon jismlarini topish va ularning orbitasini aniqlash jarayonlarini sezilarli darajada tezlashtirishi, shuningdek, Quyosh tizimida yangi obyektlarni kashf etish imkoniyatlarini kengaytirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/uploads/62/6249bfcc0c70aabd46548797114d7a4bfc3c21e30efd117ebfb461b0ce7418d4.webp",
+   "domains": [
+    "daryo.uz",
+    "yahoo.com",
+    "sg.news.yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/30/toqqizinchi-sayyorani-izlagan-suniy-intellekt-quyosh-tizimida-boshqa-obyektni-topdi/",
+    "https://www.yahoo.com/news/science/articles/ai-powered-rubin-data-search-190700201.html",
+    "https://sg.news.yahoo.com/ai-helped-discover-hidden-world-150020692.html"
    ],
    "videos": []
   }
