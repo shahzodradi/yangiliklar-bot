@@ -284,7 +284,9 @@
   "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/": 1798628638.8649082,
   "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/": 1798628638.8649082,
   "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/": 1798632128.4579515,
-  "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/": 1798632128.4579515
+  "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/": 1798632128.4579515,
+  "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi/": 1798635784.0255191,
+  "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/": 1798635784.0255191
  },
  "fails": 0,
  "sent": [
@@ -717,6 +719,16 @@
    "t": 1798632128.4579515,
    "title": "Uzbekistan to allocate over $97mn to Tashkent’s digitalization in 2027",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798635784.0255191,
+   "title": "Toshkentdagi yana bir chorrahada sun’iy intellekt yordamida boshqariladigan svetofor ishga tushirildi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798635784.0255191,
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1974,6 +1986,53 @@
     "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/",
     "https://www.cnbc.com/2026/10/23/nvidia-huang-investment-kazakhstan-.html",
     "https://finance.yahoo.com/markets/article/nvidia-joins-wall-streets-ai-funding-wave-163231887.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798635784.0255191,
+   "title": "Toshkentda yana bir sun’iy intellektli svetofor ishga tushirildi",
+   "text": "Yangishahar va Chinobod ko‘chalari kesishmasida transport oqimining o‘rtacha tezligi 5 foizga, ertalabki tig‘iz vaqtda esa 7 foizgacha oshdi.",
+   "orig_title": "Toshkentdagi yana bir chorrahada sun’iy intellekt yordamida boshqariladigan svetofor ishga tushirildi",
+   "link": "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan svetoforlar va kichik modellarning joriy etilishi transport oqimini yaxshilash hamda korxonalar uchun hisoblash xarajatlarini kamaytirishga olib kelishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/30/14a4245b454b5b9afd7a0b77830e9d538d686130809647d997aa73c8a56c64ab.webp",
+   "domains": [
+    "daryo.uz",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi/",
+    "https://techcrunch.com/2026/03/19/multiverse-computing-pushes-its-compressed-ai-models-into-the-mainstream/",
+    "https://techcrunch.com/2026/01/20/humans-a-human-centric-ai-startup-founded-by-anthropic-xai-google-alums-raised-480m-seed-round/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798635784.0255191,
+   "title": "Anthropic limits Zero Data Retention for Claude Opus 5.6",
+   "text": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention agreements.",
+   "orig_title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ma'lumotlarni saqlash siyosatining o'zgarishi biznes mijozlarning xavfsizlik talablarini kuchaytirishi va kelgusidagi IPO jarayoniga ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "theverge.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
+    "https://finance.yahoo.com/technology/ai/articles/anthropic-debuts-claude-fable-mythos-210210527.html"
    ],
    "videos": []
   }
