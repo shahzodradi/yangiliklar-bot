@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes": 1797742999.7695293,
-  "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html": 1797742999.7695293,
-  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797742999.7695293,
   "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": 1797757296.8552668,
   "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 1797764647.2306898,
   "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": 1797764647.2306898,
@@ -279,25 +276,11 @@
   "https://www.usatoday.com/press-release/story/63571/zenmux-adds-seedance-2-6-video-generation-model-to-its-api-platform/": 1798599791.4131353,
   "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry": 1798603295.5336955,
   "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/": 1798603295.5336955,
-  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": 1798603295.5336955
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": 1798603295.5336955,
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": 1798607365.4923472
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798261421.9057896,
-   "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798261421.9057896,
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "soha": "AI"
-  },
-  {
-   "t": 1798261421.9057896,
-   "title": "Sun’iy intellekt inson salomatligi uchun xavfli maslahatlar berishi aniqlandi",
-   "soha": "AI"
-  },
   {
    "t": 1798272121.9411895,
    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
@@ -702,6 +685,11 @@
    "t": 1798603295.5336955,
    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "soha": "AI"
+  },
+  {
+   "t": 1798607365.4923472,
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -709,50 +697,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798430520.588093,
-   "title": "AI filmlar Nollywood biznes modeliga tahdid solmoqda",
-   "text": "Internetda ommalashayotgan sun'iy intellekt yordamida yaratilgan filmlar Nigeriya kino sanoatida raqobatni kuchaytirib, ish o'rinlari, investitsiyalar va an'anaviy ishlab chiqarish modellariga xavf tug'dirmoqda.",
-   "orig_title": "AI films threaten Nollywood’s business model",
-   "link": "https://www.msn.com/en-xl/money/other/ai-films-threaten-nollywood-s-business-model/ar-AA2kr7y6",
-   "source": "msn.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining kinomatografiyaga kirib kelishi Afrika bozorida infratuzilma muammolari va server nosozliklari sababli tarqatish hamda foydalanish jarayonlarini qiyinlashtirishi mumkin. Shuningdek, mahalliy studiyalar G'arb sun'iy intellekt modellariga qaram bo'lib qolmaslik uchun o'z til modellarini yaratishga intilishini kuchaytirishi ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-    "https://www.yahoo.com/entertainment/movies/articles/tilly-nollywood-african-filmmakers-ready-183657427.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798434178.8312438,
-   "title": "Huquqiy yo'nalishdagi AI hakatoniga 778 ta loyiha kelib tushdi",
-   "text": "Milliy hakaton 699 ta kollejdagi talabalardan 78 ta taklif qabul qildi, beshta finalchi jamoa o'z g'oyalarini hukumat vakillariga taqdim etadi.",
-   "orig_title": "Legal AI hackathon sees 778 proposals from students across 699 colleges",
-   "link": "https://www.msn.com/en-in/news/other/legal-ai-hackathon-sees-778-proposals-from-students-across-699-colleges/ar-AA2kbGo1",
-   "source": "msn.com",
-   "soha": "AI tanlov",
-   "baho": 10,
-   "experts": [],
-   "effect": "Talabalar va qishloq universitetlarining sun'iy intellekt loyihalariga jalb qilinishi qishloq hududlarida texnologik rivojlanish va yangi iste'dodlar kashf etilishiga olib kelishi mumkin. Shuningdek, yuridik sohada sun'iy intellekt vositalarining kundalik ish jarayonlariga chuqur integratsiya qilinishi yuristlar samaradorligini oshirishi kutilmoqda.",
-   "image": null,
-   "domains": [
-    "finance.yahoo.com",
-    "forbes.com"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/ai/articles/zoho-announces-finalists-ground-first-140000309.html",
-    "https://www.forbes.com/councils/forbestechcouncil/2026/04/03/legal-tech-in-2026-ais-impact-and-other-trends-to-look-out-for/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798437682.0245135,
    "title": "Sun’iy intellekt qo‘shiqlari xristian musiqa chartlarida ommalashmoqda",
@@ -1935,6 +1879,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798607365.4923472,
+   "title": "XPeng robotlari avtomobillardan ko'proq foyda keltirishi mumkin",
+   "text": "XPeng asoschisi va bosh direktori He Xiaopeng kompaniyaning gumanoid robototexnika biznesi uch-to'rt yil ichida avtomobil biznesidan ko'proq foyda keltirishini kutmoqda.",
+   "orig_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Gumanoid robotlar va avtomobil texnologiyalarining o'zaro uyg'unlashuvi kelgusida ishlab chiqarish samaradorligini oshirishi va yangi bozor segmentlarini yaratishi mumkin. Avtomobilsozlik va poyga jamoalarida esa homiylik qiziqishining ortishi qo'shimcha investitsiyalar jalb qilinishiga va yangi loyihalar kengaytirilishiga olib kelishi ehtimoli bor.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+   "domains": [
+    "techcrunch.com",
+    "sports.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "https://sports.yahoo.com/nascar/articles/love-third-car-kaulig-ceo-195215495.html",
+    "https://finance.yahoo.com/quote/FFAI/"
+   ],
+   "videos": []
   }
  ]
 }
