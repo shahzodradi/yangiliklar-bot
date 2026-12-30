@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": 1797757296.8552668,
   "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 1797764647.2306898,
   "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": 1797764647.2306898,
   "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/": 1797764647.2306898,
@@ -282,15 +281,11 @@
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": 1798610481.291866,
   "https://techcentral.co.za/gpt-ada-vs-gpt-6-3-astra-openai/289904/": 1798610481.291866,
   "https://www.techloy.com/ai-video-generation-in-2026-where-seedance-stands-and-what-to-expect-from-seedance-3-0/": 1798614200.869833,
-  "https://allhiphop.com/music-news/best-ai-song-generator-for-2027-makebestmusic-suno-udio-top-tools-compared/": 1798614200.869833
+  "https://allhiphop.com/music-news/best-ai-song-generator-for-2027-makebestmusic-suno-udio-top-tools-compared/": 1798614200.869833,
+  "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/": 1798621469.581186
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798272121.9411895,
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "soha": "AI"
-  },
   {
    "t": 1798276153.973331,
    "title": "Researchers test AI agents on cloning popular open-source software without source code",
@@ -720,6 +715,11 @@
    "t": 1798614200.869833,
    "title": "Best AI Song Generator for 2027: MakeBestMusic, Suno, Udio & Top Tools Compared",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798621469.581186,
+   "title": "MAGI AI Introduces 2027 Production-Governance Release Criteria for MAGI-2 AI Video Generator Online to Cut Prompt-to-Render Waste",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1976,6 +1976,28 @@
    "image": "https://allhiphop.com/wp-content/uploads/2026/12/MakeBestMusic-Suno-Udio-Top-Tools-Compared.png",
    "domains": [],
    "urls": [],
+   "videos": []
+  },
+  {
+   "t": 1798621469.581186,
+   "title": "MAGI AI MAGI-2 video generator uchun mezonlarni e'lon qildi",
+   "text": "MAGI AI kompaniyasi MAGI-2 AI Video Generator Online platformasi uchun 2027-yilgi operatsion va boshqaruv mezonlarini e'lon qildi.",
+   "orig_title": "MAGI AI Introduces 2027 Production-Governance Release Criteria for MAGI-2 AI Video Generator Online to Cut Prompt-to-Render Waste",
+   "link": "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/",
+   "source": "usatoday.com",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellekt va video yaratish vositalarida resurslarni tejash va boshqaruv mezonlarining joriy etilishi bozor ishtirokchilarining xarajatlarini qisqartirishi hamda texnologik jarayonlarni yanada tartibli qilish ehtimoli bor.",
+   "image": null,
+   "domains": [
+    "businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/amazons-just-walk-out-pullback-shows-ai-way-to-go",
+    "https://finance.yahoo.com/technology/ai/articles/trustible-recognized-2026-gartner-magic-171600309.html"
+   ],
    "videos": []
   }
  ]
