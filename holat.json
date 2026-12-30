@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://e.vnexpress.net/news/tech/personalities/meet-zeng-yan-the-29-year-old-chinese-engineer-behind-bytedance-s-hit-ai-video-model-seedance-5156436.html": 1797735955.3548546,
-  "https://www.kucoin.com/news/flash/jimeng-launches-seedance-2-6-bytedance-s-video-ai-reclaims-global-leadership": 1797739267.8979383,
-  "https://www.msn.com/en-us/entertainment/music/google-s-new-lyria-4-ai-model-can-turn-hummed-melodies-into-songs-swap-instruments-and-rewrite-lyrics/ar-AA2jSI8S": 1797739267.8979383,
   "https://www.kucoin.com/news/flash/bytedance-seedance-2-6-api-launches-with-pricing-adjustments-and-resolution-changes": 1797742999.7695293,
   "https://e.vnexpress.net/news/tech/personalities/16-year-old-us-student-builds-ai-video-app-overnight-generates-nearly-23-000-in-sales-in-one-day-5156336.html": 1797742999.7695293,
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": 1797742999.7695293,
@@ -279,15 +276,13 @@
   "https://www.uzdaily.uz/ru/uzbekneftegaz-vnedril-ii-monitoring-neftebaz-i-azs/": 1798571191.7117643,
   "https://www.digitalmusicnews.com/2026/12/29/wise-music-suno-lawsuit-schedule/": 1798571191.7117643,
   "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": 1798599791.4131353,
-  "https://www.usatoday.com/press-release/story/63571/zenmux-adds-seedance-2-6-video-generation-model-to-its-api-platform/": 1798599791.4131353
+  "https://www.usatoday.com/press-release/story/63571/zenmux-adds-seedance-2-6-video-generation-model-to-its-api-platform/": 1798599791.4131353,
+  "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry": 1798603295.5336955,
+  "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/": 1798603295.5336955,
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": 1798603295.5336955
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798257672.8736517,
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "soha": "AI"
-  },
   {
    "t": 1798261421.9057896,
    "title": "Ohio State Fair opens 2027 poster contest with AI ban after last winner drew backlash",
@@ -692,6 +687,21 @@
    "t": 1798599791.4131353,
    "title": "ZenMux Adds Seedance 2.6 Video Generation Model to Its API Platform",
    "soha": "AI video"
+  },
+  {
+   "t": 1798603295.5336955,
+   "title": "Higgsfield partners with Artue to support AI innovation in South Korea's creative industry",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798603295.5336955,
+   "title": "Higgsfield wants to turn your Claude chat into a creative studio",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798603295.5336955,
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1830,6 +1840,101 @@
     "https://finance.yahoo.com/news/seedance-2-0-platform-debuts-182000319.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798603295.5336955,
+   "title": "Higgsfield va Artue Janubiy Koreyada AI ijodiyotini qo'llab-quvvatlaydi",
+   "text": "San-Fransiskodagi Higgsfield va Madaniyat kompaniyasi Artue Janubiy Koreya ijodiy sanoatida sun'iy intellekt innovatsiyalarini rivojlantirish uchun hamkorlik o'rnatdi.",
+   "orig_title": "Higgsfield partners with Artue to support AI innovation in South Korea's creative industry",
+   "link": "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry",
+   "source": "digitaltoday.co.kr",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "David Morrison",
+     "lavozim": "katta bozor tahlilchisi",
+     "fikr": "Sun'iy intellektga sarflanayotgan xarajatlar bumi hali tugagani yo'q va AQShdagi sun'iy intellekt yo'nalishidagi kompaniyalarning kuchli natijalari bunga dalil bo'la oladi.",
+     "url": "https://www.cnbc.com/2026/08/13/south-korea-kospi-bull-market-sk-hynix-samsung-ai-trade.html",
+     "domain": "cnbc.com"
+    },
+    {
+     "kim": "Mark Newton",
+     "lavozim": "texnik strategiya rahbari",
+     "fikr": "Janubiy Koreya bozorining tiklanishi va xotira chiplarining tiklanishi texnologiyalar sektoriga qaytishni kengaytirib yubormoqda.",
+     "url": "https://www.cnbc.com/2026/08/13/south-korea-kospi-bull-market-sk-hynix-samsung-ai-trade.html",
+     "domain": "cnbc.com"
+    }
+   ],
+   "effect": "Mazkur hamkorlik va yirik investitsiyalar Janubiy Koreyaning global sun'iy intellekt infratuzilmasi va yarimo'tkazgichlar markazi sifatidagi mavqeini yanada mustahkamlashi hamda aksiyalar bozorida texnologiya sektorining tezkor tiklanishiga olib kelishi mumkin.",
+   "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/726290_673338_5730.jpg",
+   "domains": [
+    "digitaltoday.co.kr",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry",
+    "https://finance.yahoo.com/technology/ai/articles/nvidia-lands-500-billion-ai-124459911.html",
+    "https://www.cnbc.com/2026/08/13/south-korea-kospi-bull-market-sk-hynix-samsung-ai-trade.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798603295.5336955,
+   "title": "Higgsfield Claude uchun ijodiy studiya imkoniyatini taqdim etdi",
+   "text": "Foydalanuvchilar Higgsfield'ni Claude'ga maxsus ulagich sifatida qo'shib, 35 dan ortiq turli modellarga kirish imkoniyatini olishlari mumkin.",
+   "orig_title": "Higgsfield wants to turn your Claude chat into a creative studio",
+   "link": "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/",
+   "source": "digitaltrends.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt vositalarining chat muhitiga bevosita integratsiya qilinishi foydalanuvchilarga loyihalarni tashqi ilovalarga o'tmasdan bajarish imkonini berib, ijodiy jarayonlarni soddalashtirishi va xarajatlarni qat'iy nazorat qilish zaruriyatini keltirib chiqarishi mumkin.",
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Untitled-Design-5.jpg?resize=1200%2C630&ssl=1",
+   "domains": [
+    "digitaltrends.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/",
+    "https://finance.yahoo.com/technology/ai/articles/solver-agent-studio-connector-studio-122500124.html",
+    "https://finance.yahoo.com/healthcare/articles/paubox-launches-mcp-connector-plugin-192600422.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798603295.5336955,
+   "title": "Meta AI rahbari kelajakdagi jamiyat va sun'iy intellekt haqida fikr bildirdi",
+   "text": "Meta kompaniyasining yosh AI rahbari yopiq tadbirda kelajakda sun'iy intellekt imkoniyatlari insonnikidan ustun kelishi haqida gapirdi.",
+   "orig_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Soha rahbarlarining sun'iy intellektning kelajagi va uning xulq-atvorini tartibga solish bo'yicha ziddiyatli bayonotlari yirik texnologiya kompaniyalaridagi rahbarlar almashinuviga hamda sun'iy intellekt xavfsizligi borasidagi yondashuvlarning o'zgarishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "domains": [
+    "theverge.com",
+    "finance.yahoo.com",
+    "businessinsider.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "https://finance.yahoo.com/news/mark-zuckerbergs-patience-ran-hyperbolic-193106491.html",
+    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
+   ],
+   "videos": [
+    [
+     "https://x.com/alexandr_wang/status/2138041488231879045",
+     "X"
+    ],
+    [
+     "https://x.com/lmckinley/status/2138029905581682933",
+     "X"
+    ]
+   ]
   }
  ]
 }
