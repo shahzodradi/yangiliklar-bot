@@ -277,7 +277,10 @@
   "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry": 1798603295.5336955,
   "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/": 1798603295.5336955,
   "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": 1798603295.5336955,
-  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": 1798607365.4923472
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": 1798607365.4923472,
+  "https://daryo.uz/2026/12/30/toshkentni-raqamlashtirishga-2027-yilda-1-2-trln-som-yonaltiriladi/": 1798610481.291866,
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": 1798610481.291866,
+  "https://techcentral.co.za/gpt-ada-vs-gpt-6-3-astra-openai/289904/": 1798610481.291866
  },
  "fails": 0,
  "sent": [
@@ -689,6 +692,21 @@
   {
    "t": 1798607365.4923472,
    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "soha": "AI"
+  },
+  {
+   "t": 1798610481.291866,
+   "title": "Toshkentni raqamlashtirishga 2027-yilda 1,2 trln so‘m yo‘naltiriladi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798610481.291866,
+   "title": "The latest AI news we announced in December 2026",
+   "soha": "AI"
+  },
+  {
+   "t": 1798610481.291866,
+   "title": "What you’re missing without access to OpenAI’s GPT-Ada",
    "soha": "AI"
   }
  ],
@@ -1901,6 +1919,73 @@
     "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "https://sports.yahoo.com/nascar/articles/love-third-car-kaulig-ceo-195215495.html",
     "https://finance.yahoo.com/quote/FFAI/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798610481.291866,
+   "title": "Toshkentni raqamlashtirishga 1,2 trln so‘m yo‘naltiriladi",
+   "text": "Toshkent shahrini raqamlashtirish ishlariga 1,2 trillion so‘m ajratilib, sun’iy intellektga asoslangan loyihalar soni 35 taga yetkaziladi.",
+   "orig_title": "Toshkentni raqamlashtirishga 2027-yilda 1,2 trln so‘m yo‘naltiriladi",
+   "link": "https://daryo.uz/2026/12/30/toshkentni-raqamlashtirishga-2027-yilda-1-2-trln-som-yonaltiriladi/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Toshkent shahrini raqamlashtirish va sun’iy intellekt loyihalarini kengaytirishga ajratiladigan mablag‘larning keskin oshishi elektron xizmatlar ko‘lamini yanada kengaytirishi hamda kommunal tarmoqlar va xavfsizlik tizimlaridagi muammolarni bartaraf etish vaqtini qisqartirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/30/693d7009f1cbbeedd0a46f05b323caddbe7e2e2fc20e3efe792792549e074e41.webp",
+   "domains": [
+    "daryo.uz"
+   ],
+   "urls": [
+    "https://daryo.uz/2026/12/30/toshkentni-raqamlashtirishga-2027-yilda-1-2-trln-som-yonaltiriladi/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798610481.291866,
+   "title": "Google Dezember 2026 AI updates and models",
+   "text": "Google kompaniyasi dekabr oyida Gemini Titanium, Nano Banana 3 va Lyria 4 modellari taqdim etilganini e'lon qildi.",
+   "orig_title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Yangi ixtisoslashgan sun’iy intellekt modellarining joriy etilishi dasturiy ta'minotni ishlab chiqish xarajatlarini sezilarli darajada kamaytirishi hamda kiberxavfsizlik va bulutli himoya tizimlarining samaradorligini oshirishi mumkin.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-models-2784x1566.width-1300.png",
+   "domains": [
+    "blog.google",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "https://finance.yahoo.com/news/google-launches-gemini-titanium-ai-102427874.html",
+    "https://finance.yahoo.com/technology/ai/articles/google-launches-gemini-helium-lower-171253034.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798610481.291866,
+   "title": "OpenAI releases GPT-Ada for vetted partners",
+   "text": "OpenAI faqat maxsus tekshirilgan hamkorlar uchun mo'ljallangan GPT-Ada modelini taqdim etdi va test natijalari e'lon qilindi.",
+   "orig_title": "What you’re missing without access to OpenAI’s GPT-Ada",
+   "link": "https://techcentral.co.za/gpt-ada-vs-gpt-6-3-astra-openai/289904/",
+   "source": "techcentral.co.za",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Ilg‘or sun’iy intellekt modellarining taqdim etilishi chip dizayni va ma'lumotlar markazi dasturiy ta'minotini ishlab chiqish xarajatlarini keskin kamaytirishi hamda ilmiy tadqiqotlar va dori vositalarini yaratish jarayonini tezlashtirishi mumkin.",
+   "image": "https://techcentral.co.za/wp-content/uploads/2026/12/GPT-Ada-1500x800-1.jpg",
+   "domains": [
+    "techcentral.co.za",
+    "tech.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://techcentral.co.za/gpt-ada-vs-gpt-6-3-astra-openai/289904/",
+    "https://tech.yahoo.com/ai/gemini/articles/google-launches-gemini-titanium-cyber-160442210.html",
+    "https://finance.yahoo.com/healthcare/articles/openai-buys-orchestra-bio-put-214604385.html"
    ],
    "videos": []
   }
