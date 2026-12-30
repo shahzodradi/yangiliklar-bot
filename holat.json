@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/": 1797786170.5604599,
-  "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/": 1797786170.5604599,
-  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": 1797786170.5604599,
-  "https://www.msn.com/en-us/entertainment/general/she-tried-using-ai-to-bring-her-thumbnails-to-life-but-now-she-s-traumatized/vi-AA2jZxEK": 1797789668.203728,
-  "https://wersm.com/google-lyria-4-ai-music-collaboration-editing/": 1797789668.203728,
   "https://markets.businessinsider.com/news-release/2026/12/16/3422883/0/en/no-camera-no-editing-remipop-launches-ai-video-generator-and-opens-its-first-christmas-challenge-qfo3sd": 1797793790.2412736,
   "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 1797793790.2412736,
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": 1797822192.472467,
@@ -288,7 +283,9 @@
   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": 1798639359.370876,
   "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/": 1798642993.9594321,
   "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/": 1798646524.1660395,
-  "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/": 1798650154.7554243
+  "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/": 1798650154.7554243,
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": 1798653679.6006856,
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/": 1798653679.6006856
  },
  "fails": 0,
  "sent": [
@@ -746,6 +743,16 @@
    "t": 1798650154.7554243,
    "title": "В Ташкенте второй перекрёсток оснастили светофором с ИИ",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798653679.6006856,
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "soha": "AI"
+  },
+  {
+   "t": 1798653679.6006856,
+   "title": "When AI agents call, South Korea says it's OK to hang up",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -753,42 +760,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798477395.9302592,
-   "title": "Anthropic Claude ilovalaridagi ma'lumotlarni yig'ish tanqidga uchradi",
-   "text": "Anthropic foydalanuvchi shikoyatidan so'ng Claude Desktop ilovasidagi qurilmani tekshirish testini to'xtatdi, mazkur modul klaviatura va sichqoncha faoliyatini kuzatgani aniqlangandi.",
-   "orig_title": "Anthropic faces criticism over hidden data collection in Claude apps",
-   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Maxfiylik va ma'lumotlarni yashirin yig'ish bilan bog'liq tanqidlar kompaniyaning obro'siga salbiy ta'sir ko'rsatishi va foydalanuvchilarning ishonchini pasaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-   "domains": [
-    "the-decoder.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-    "https://www.businessinsider.com/markets/stocks/ant-stock",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
-   ],
-   "videos": [
-    [
-     "https://x.com/WildVariable01/status/2137028909870858703",
-     "X"
-    ],
-    [
-     "https://x.com/addyosmani/status/2137276318526148657",
-     "X"
-    ],
-    [
-     "https://x.com/addyosmani/status/2137377593381032216",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798480923.8024502,
    "title": "Foydalanuvchilar AI agentlarining xatolari uchun javobgar bo'lishi mumkin",
@@ -2169,6 +2140,54 @@
     "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/",
     "https://www.yahoo.com/news/articles/traffic-lights-busy-cranberry-township-133957359.html",
     "https://au.news.yahoo.com/aussie-council-gifts-drivers-more-green-lights-with-exciting-road-upgrade-020000231.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798653679.6006856,
+   "title": "SpaceX Grok modelini o'qitishda Anthropic ma'lumotlaridan foydalangani ma'lum bo'ldi",
+   "text": "The New York Times xabariga ko'ra, SpaceX bir yildan ortiq vaqt davomida Grok modelini o'qitish uchun Anthropic modellaridan yashirincha foydalangan.",
+   "orig_title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Kompaniyalar o'rtasidagi raqobat va intellektual mulk himoyasi kuchayishi, sun'iy intellekt modellarini o'rgatishda taqiqlangan usullardan foydalanish holatlari qattiqroq tekshirilishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+   "domains": [
+    "the-decoder.com",
+    "ca.finance.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "https://ca.finance.yahoo.com/news/spacex-covertly-used-anthropic-ai-165400475.html",
+    "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798653679.6006856,
+   "title": "Janubiy Koreyada hukumat xodimlariga sun'iy intellekt agentlari qo'ng'irog'ini uzishga ruxsat berildi",
+   "text": "Janubiy Koreya hukumati xodimlarga AI agentlari qo'ng'iroqlarini uzish huquqini beruvchi favqulodda ko'rsatma chiqardi.",
+   "orig_title": "When AI agents call, South Korea says it's OK to hang up",
+   "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Davlat idoralari va xizmat ko'rsatish markazlari sun'iy intellekt agentlarining haddan tashqari ko'p qo'ng'iroqlari va so'rovlaridan aziyat chekishi, davlat xizmatchilari esa bunday qo'ng'iroqlarni rad etish huquqiga ega bo'lishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "https://www.yahoo.com/news/science/articles/south-korea-gives-every-citizen-134935932.html",
+    "https://finance.yahoo.com/sectors/technology/articles/wrtn-technologies-unveils-ai-interactive-210000072.html"
    ],
    "videos": []
   }
