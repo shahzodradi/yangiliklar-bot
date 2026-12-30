@@ -283,15 +283,12 @@
   "https://www.techloy.com/ai-video-generation-in-2026-where-seedance-stands-and-what-to-expect-from-seedance-3-0/": 1798614200.869833,
   "https://allhiphop.com/music-news/best-ai-song-generator-for-2027-makebestmusic-suno-udio-top-tools-compared/": 1798614200.869833,
   "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/": 1798621469.581186,
-  "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": 1798624909.5995064
+  "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": 1798624909.5995064,
+  "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/": 1798628638.8649082,
+  "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/": 1798628638.8649082
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798282958.8632827,
-   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-   "soha": "AI musiqa"
-  },
   {
    "t": 1798286470.9913292,
    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
@@ -706,6 +703,16 @@
    "t": 1798624909.5995064,
    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
    "soha": "AI"
+  },
+  {
+   "t": 1798628638.8649082,
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "soha": "AI"
+  },
+  {
+   "t": 1798628638.8649082,
+   "title": "Higgsfield partners with Artu to support Korean AI content production",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1973,6 +1980,62 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798628638.8649082,
+   "title": "Google Gemini kodlari o'g'irlandi",
+   "text": "Xaker xodimning ma'lumotlaridan foydalanib test muhitiga kirdi va Gemini 4 Hydrogen hamda Gemini 4 Carbon kodlarini o'g'irladi.",
+   "orig_title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Cynthia Kaiser",
+     "lavozim": "kiberxavfsizlik firmasi ransomware eksperti va FQB kiberdiviziyasining sobiq direktor o'rinbosari",
+     "fikr": "Xitoy va Rossiya o'g'irlangan texnologiyani olishi mumkin bo'lgan potentsial davlatlar qatoridadir. Nima uchun yillar va milliardlab dollar sarflab texnologiya yaratish kerak, agar uni shunchaki o'g'irlash mumkin bo'lsa?",
+     "url": "https://www.yahoo.com/news/us/articles/fbi-probes-theft-googles-gemini-210307748.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Bu holat yetakchi sun'iy intellekt kompaniyalari xavfsizligini kuchaytirishga va sanoat josusligiga qarshi mudofaa choralarini yanada oshirishga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "theguardian.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+    "https://www.yahoo.com/news/us/articles/fbi-probes-theft-googles-gemini-210307748.html",
+    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798628638.8649082,
+   "title": "Higgsfield va Artu hamkorlik o'rnatdi",
+   "text": "AQShning sun'iy intellekt video startapi Higgsfield Koreyaning Artu madaniy kontent kompaniyasi bilan kontent bo'yicha hamkorlik kelishuvini tuzdi.",
+   "orig_title": "Higgsfield partners with Artu to support Korean AI content production",
+   "link": "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/",
+   "source": "biz.chosun.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Koreya bozorida sun'iy intellekt yordamida kontent ishlab chiqarish hajmi ortishi va mahalliy studiyalar uchun yangi imkoniyatlar ochilishi mumkin.",
+   "image": "https://biz.chosun.com/resizer/v2/RAYTONQ5BRHTFOLOAX2ZGOOTZE.jpg?auth=d63e62b3079a256a315496fd575b53ecce2d79d83c482ca24f0d071d82625c39&width=1200&height=630&smart=true",
+   "domains": [
+    "biz.chosun.com",
+    "markets.businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/",
+    "https://markets.businessinsider.com/news/currencies/iman-gadzhi-acquires-stake-in-higgsfield-a-5-4-billion-ai-powerhouse-1036608339",
+    "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
+   ],
+   "videos": []
   }
  ]
 }
