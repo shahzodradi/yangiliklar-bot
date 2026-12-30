@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 1797764647.2306898,
-  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": 1797764647.2306898,
-  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/": 1797764647.2306898,
   "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": 1797771866.9780715,
   "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": 1797771866.9780715,
   "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": 1797775274.643325,
@@ -285,15 +282,12 @@
   "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/": 1798621469.581186,
   "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": 1798624909.5995064,
   "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/": 1798628638.8649082,
-  "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/": 1798628638.8649082
+  "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/": 1798628638.8649082,
+  "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/": 1798632128.4579515,
+  "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/": 1798632128.4579515
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798286470.9913292,
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "soha": "AI"
-  },
   {
    "t": 1798290556.605441,
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -713,6 +707,16 @@
    "t": 1798628638.8649082,
    "title": "Higgsfield partners with Artu to support Korean AI content production",
    "soha": "AI video"
+  },
+  {
+   "t": 1798632128.4579515,
+   "title": "Центр кибербезопасности изучает данные Group-IB о возможной кибератаке на Узбекистан",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798632128.4579515,
+   "title": "Uzbekistan to allocate over $97mn to Tashkent’s digitalization in 2027",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -720,118 +724,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798456041.9166965,
-   "title": "AI agentlar va sharhlar ilmiy tadqiqot usullarini standartlashtirmoqda",
-   "text": "Sun'iy intellekt agentlari olimlarga statistik usullarni tanlashda ta'sir ko'rsatmoqda. 1.4 million preprint tahlili arXiv'da muayyan tadqiqot amaliyotlari 2026 yilda 16 barobargacha oshganini ko'rsatdi.",
-   "orig_title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-   "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ilmiy tadqiqotlarda sun'iy intellekt agentlari va avtomatlashtirilgan taqrizlarning ommalashuvi statistik usullarning standartlashuviga olib kelishi, shuningdek, tadqiqot sifatiga ijobiy va salbiy ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_resaerch_impact.jpg",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-    "https://finance.yahoo.com/quote/SOUN/key-statistics/",
-    "https://finance.yahoo.com/quote/TEM/key-statistics/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "Samarqand viloyatida sun’iy intellekt asosida jinoyatlarni prognoz qilish tizimi sinovdan o‘tkaziladi",
-   "text": "2027 yil iyuligacha Samarqand viloyatida jinoyatlarni prognoz qiluvchi sun’iy intellekt tizimi sinovdan o‘tkaziladi. Tizim potentsial jinoyatchilar va jabrlanuvchilarni aniqlashga mo‘ljallangan.",
-   "orig_title": "ИИ для прогнозирования преступлений испытают в Самаркандской области",
-   "link": "https://uz.kursiv.media/2026-12-28/ii-dlya-prognozirovaniya-prestuplenii/",
-   "source": "uz.kursiv.media",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ta'lim, sun'iy intellekt etikasi, raqamli meros va xotin-qizlar yetakchiligini rivojlantirish bo'yicha xalqaro hamkorlikni kengaytirish hamda yashil siyosatni ilgari surish kutilmoqda.",
-   "image": null,
-   "domains": [
-    "ca.news.yahoo.com"
-   ],
-   "urls": [
-    "https://ca.news.yahoo.com/uzbekistan-unveils-education-ai-initiatives-181801310.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "Google sun’iy intellekt agentlarining reklama menejeri platformalariga kirishini cheklaydi",
-   "text": "2027 yil yanvardan boshlab sun’iy intellekt agentlari va avtomatlashtirilgan brauzerlar Google Ad Manager platformasiga kirish uchun maxsus ruxsat olishi kerak bo‘ladi.",
-   "orig_title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-   "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ruxsatsiz sun'iy intellekt agentlari va avtonom brauzerlardan foydalanadigan kompaniyalar o'z ish jarayonlarini rasmiy API yoki ruxsat etilgan integratsiyalarga o'tkazishga majbur bo'lishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-   "domains": [
-    "the-decoder.com",
-    "brandcom.ng",
-    "wersm.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-    "https://brandcom.ng/2026/12/27/google-moves-to-restrict-unauthorised-ai-agents-on-advertising-platforms/",
-    "https://wersm.com/google-ai-agent-policy-not-blanket-ban-google-ads/"
-   ],
-   "videos": [
-    [
-     "https://x.com/adsliaison/status/2135733213532127522",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "Deepmind tadqiqotchilari sun’iy intellekt hali birgalikda ishlashda qiynalayotganini aytdi",
-   "text": "Zamonaviy sun’iy intellekt modellari alohida vazifalarni bajarishda ajoyib natija ko‘rsatsa-da, hali ham o‘zaro hamkorlik qilishda qiyinchiliklarga duch kelmoqda.",
-   "orig_title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-   "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt tizimlari o'rtasida o'zaro muvofiqlashuv va hamkorlik qilish qobiliyati cheklangani sababli yaqin kelajakda ish o'rinlari xavfsiz saqlanib qolishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence-1200x678.png",
-   "domains": [
-    "the-decoder.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "AI startaplari dekabr oyida beshta moliyalashtirish bitimi orqali 446 million dollar mablag‘ yig‘di",
-   "text": "Sun’iy intellekt sohasidagi startaplar 2026 yil 21-23 dekabr kunlari investorlardan 446 million dollardan ortiq sarmoya jalb qilishga muvaffaq bo‘ldi.",
-   "orig_title": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026",
-   "link": "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026",
-   "source": "analyticsinsight.net",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Startaplar tadqiqot, mahsulot ishlab chiqish, infratuzilma va global kengayish ishlarini jadallashtirib, multimodal sun'iy intellekt hamda sanoat robototexnikasi bozorida raqobatni kuchaytirishi mumkin.",
-   "image": "https://media.assettype.com/analyticsinsight%2F2026-12-28%2Fy1ocs0w6%2FAI-Startups-Raise-US446-Million-in-Five-Funding-Deals-in-December-2026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-   "domains": [
-    "analyticsinsight.net"
-   ],
-   "urls": [
-    "https://www.analyticsinsight.net/news/ai-startups-raise-us446-million-in-five-funding-deals-in-december-2026"
-   ],
-   "videos": []
-  },
   {
    "t": 1798466484.4726212,
    "title": "O'zbekistonning sun'iy intellekt ambitsiyalari",
@@ -2034,6 +1926,54 @@
     "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/",
     "https://markets.businessinsider.com/news/currencies/iman-gadzhi-acquires-stake-in-higgsfield-a-5-4-billion-ai-powerhouse-1036608339",
     "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798632128.4579515,
+   "title": "O‘zbekistondagi axborot tizimlariga mumkin bo‘lgan kiberhujum o‘rganilmoqda",
+   "text": "Group-IB xabar qilishicha, oktabr oyida tajovuzkor sun’iy intellekt agentlari yordamida 16 soat ichida O‘zbekistondagi 37 ta axborot tizimiga kirish imkoniyatiga ega bo‘lishi mumkin edi.",
+   "orig_title": "Центр кибербезопасности изучает данные Group-IB о возможной кибератаке на Узбекистан",
+   "link": "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/",
+   "source": "gazeta.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu kiberxavfsizlik hodisasi davlat organlari va yirik tashkilotlar o‘z axborot tizimlarining himoyasini kuchaytirishiga hamda sun'iy intellekt yordamida uyushtiriladigan hujumlarga qarshi qo‘shimcha choralarni ko‘rishiga olib kelishi mumkin.",
+   "image": "https://www.gazeta.uz/media/img/2020/02/z0sojm15813259276481_214418_og.webp?r=1798631914",
+   "domains": [
+    "gazeta.uz",
+    "wired.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/",
+    "https://www.wired.com/story/project-maven-katrina-manson-book-excerpt/",
+    "https://finance.yahoo.com/news/group-ib-high-tech-crime-080000195.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798632128.4579515,
+   "title": "Toshkent shahrini raqamlashtirishga 97 million dollardan ortiq mablag‘ ajratiladi",
+   "text": "O‘zbekiston 2027-yilda Toshkent shahrini raqamlashtirish uchun moliyalashtirish hajmini uch baravar oshirib, 97,55 million dollarga yetkazishni, sun’iy intellekt loyihalarini kengaytirishni rejalashtirmoqda.",
+   "orig_title": "Uzbekistan to allocate over $97mn to Tashkent’s digitalization in 2027",
+   "link": "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Toshkent shahrini raqamlashtirishga ajratiladigan mablag‘larning keskin oshishi kommunal tarmoqlar va xavfsizlik tizimlarini modernizatsiya qilish, elektron xizmatlar sifatini yaxshilash hamda sun'iy intellekt loyihalarini kengaytirish imkonini berishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2026/12/30/693d7009f1cbbeedd0a46f05b323caddbe7e2e2fc20e3efe792792549e074e41.webp",
+   "domains": [
+    "daryo.uz",
+    "cnbc.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/",
+    "https://www.cnbc.com/2026/10/23/nvidia-huang-investment-kazakhstan-.html",
+    "https://finance.yahoo.com/markets/article/nvidia-joins-wall-streets-ai-funding-wave-163231887.html"
    ],
    "videos": []
   }
