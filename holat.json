@@ -287,7 +287,8 @@
   "https://anons.uz/uz/news/vyspites-na-prazdnikah-sozdatel-claude-predupredil-o-desyatikratnom-uskorenii-razvitiya-ii-v-2027-godu": 1798639359.370876,
   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": 1798639359.370876,
   "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/": 1798642993.9594321,
-  "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/": 1798646524.1660395
+  "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/": 1798646524.1660395,
+  "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/": 1798650154.7554243
  },
  "fails": 0,
  "sent": [
@@ -740,6 +741,11 @@
    "t": 1798646524.1660395,
    "title": "Adobe Firefly Combines Multi-Model Video Generation With Clip Editing",
    "soha": "AI video"
+  },
+  {
+   "t": 1798650154.7554243,
+   "title": "В Ташкенте второй перекрёсток оснастили светофором с ИИ",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -2139,6 +2145,30 @@
     "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",
     "https://tech.yahoo.com/ai/copilot/articles/agentic-ai-actually-means-creatives-090000347.html",
     "https://techcrunch.com/2025/12/16/adobe-firefly-now-supports-prompt-based-video-editing-adds-more-third-party-models/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798650154.7554243,
+   "title": "Toshkentdagi yana bir chorrahada sun’iy intellekt asosidagi svetofor ishga tushirildi",
+   "text": "Yangi Шахар va Чинобод ko‘chalari kesishmasida o‘rnatilgan adaptiv svetofor transport oqimining o‘rtacha tezligini 5 foizga oshirdi.",
+   "orig_title": "В Ташкенте второй перекрёсток оснастили светофором с ИИ",
+   "link": "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan svetoforlar transport oqimini samarali taqsimlab, kesishmalardagi harakat tezligini oshirishi va kutish vaqtlarini qisqartirishi mumkin. Bunday texnologiyalarni bosqichma-bosqich joriy etish yo'llardagi tirbandliklarni kamaytirishga yordam berishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/1b/34/1b3412f0-282d-449b-9223-496aa8dbb5a8/doroga3_20260813125944.webp",
+   "domains": [
+    "uzdaily.uz",
+    "yahoo.com",
+    "au.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/",
+    "https://www.yahoo.com/news/articles/traffic-lights-busy-cranberry-township-133957359.html",
+    "https://au.news.yahoo.com/aussie-council-gifts-drivers-more-green-lights-with-exciting-road-upgrade-020000231.html"
    ],
    "videos": []
   }
