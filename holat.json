@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.geeky-gadgets.com/midjourney-v9-live-preview-features/": 1797865391.2442465,
-  "https://openai.com/index/gpt-ada-physics": 1797865391.2442465,
-  "https://openai.com/index/voyager": 1797865391.2442465,
   "https://www.msn.com/en-ca/news/other/hbo-max-acquires-three-ai-generated-films-including-two-with-entirely-ai-generated-visuals-music-and-narration/ar-AA2k37WJ": 1797872569.7201917,
   "https://www.uzdaily.uz/ru/ii-i-perevod-ekspert-iz-iuzhnoi-korei-provela-lektsii-v-tashkente/": 1797872569.7201917,
   "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/": 1797872569.7201917,
@@ -280,21 +277,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798380080.8078198,
-   "title": "With AI-generated short dramas fiercely competing in the historical niche, who has come out as the biggest winner?",
-   "soha": "AI tanlov"
-  },
-  {
-   "t": 1798380080.8078198,
-   "title": "ByteDance unveils Seedance 2.5 to take on OpenAI, Google and Kling in AI video race",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798380080.8078198,
-   "title": "What exactly is Tencent purchasing under this AI film and television agreement?",
-   "soha": "AI video"
-  },
   {
    "t": 1798383964.8932397,
    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
@@ -761,38 +743,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798556571.0483103,
-   "title": "Anthropic foydalanuvchilar ma'lumotlarini to'plagani uchun uzr so'radi",
-   "text": "Anthropic kompaniyasi Claude foydalanuvchilarining qurilma ma'lumotlarini yashirincha yig'gani uchun uzr so'radi va ularni o'chirib tashlashini ma'lum qildi.",
-   "orig_title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-   "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyaning foydalanuvchilar ma'lumotlarini yashirin ravishda yig'gani fosh etilishi mijozlar o'rtasida ishonchsizlikni keltirib chiqarib, obunalarning bekor qilinishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
-   "domains": [
-    "the-decoder.com",
-    "tech.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-    "https://tech.yahoo.com/ai/claude/articles/anthropic-hid-device-inspection-tool-181033754.html",
-    "https://tech.yahoo.com/ai/claude/articles/anthropics-hidden-tracking-tool-could-142836608.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/addyosmani/status/2137782466043654191",
-     "X"
-    ],
-    [
-     "https://x.com/WildVariable01/status/2137028909870858703",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798560125.345938,
    "title": "Qozog'istonda yaratilgan Higgsfield AI filmlari kinoteatrlarda namoyish etiladi",
