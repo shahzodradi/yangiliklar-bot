@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": 1797876092.5959704,
-  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": 1797876092.5959704,
-  "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": 1797876092.5959704,
-  "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": 1797876092.5959704,
-  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/": 1797876092.5959704,
-  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/": 1797879761.230966,
-  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": 1797879761.230966,
   "https://www.jsonline.com/press-release/story/281969/mixvio-ai-adds-kling-4-5-preview-and-seedance-2-6-reaching-50-model-families/": 1797908709.7028625,
   "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747": 1797908709.7028625,
   "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/": 1797908709.7028625,
@@ -275,11 +268,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798394466.888531,
-   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-   "soha": "AI"
-  },
   {
    "t": 1798398359.136783,
    "title": "108 Minute AI Generated Anime – Homer Iliad and 3.5 Hour Bible Anime",
@@ -736,30 +724,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798567279.3710265,
-   "title": "Gemini modellaridan kod o'g'irlandi",
-   "text": "Noma'lum shaxs xodimning ma'lumotlaridan foydalanib sinov muhitiga kirdi va Gemini 4 Hydrogen hamda Gemini 4 Carbon modellarining kodini o'g'irladi.",
-   "orig_title": "Hacker steals code from two of Google's Gemini AI models",
-   "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 9,
-   "experts": [],
-   "effect": "Bu kabi xavfsizlik zaifliklari sun'iy intellekt laboratoriyalarida maxfiy kodlar va modellarning o'g'irlanish xavfini oshirishi mumkin. Shuningdek, sanoat miqyosida kiberxurujlarga qarshi jamoaviy himoya choralarini kuchaytirish zaruriyatini keltirib chiqarishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "domains": [
-    "the-decoder.com",
-    "wired.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-    "https://www.wired.com/video/watch/this-guy-made-two-bots-talk-to-each-other-because-he-was-so-fed-up-with-ai-interviews",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
-   ],
-   "videos": []
-  },
   {
    "t": 1798571191.7117643,
    "title": "Uzbekneftgaz neftbazalar va AQShlarda sun'iy intellekt monitoringini joriy qildi",
