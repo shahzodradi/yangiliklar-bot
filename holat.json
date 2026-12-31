@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O": 1797847282.2971468,
   "https://www.analyticsinsight.net/artificial-intelligence/seedance-30-vs-leading-ai-video-models-a-2027-outlook": 1797850996.892716,
   "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/": 1797850996.892716,
   "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": 1797850996.892716,
@@ -282,7 +281,9 @@
   "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": 1798686493.424599,
   "https://www.uzdaily.uz/ru/v-uzbekistane-v-2027-godu-na-ii-infrastrukturu-vydeliat-968-mlrd-sumov/": 1798689676.9170318,
   "https://www.omanobserver.om/article/1201859/oman/inaugural-omani-film-festival-concludes-today-celebrating-local-talent-and-ai-film-making": 1798707771.878509,
-  "https://www.uzdaily.uz/en/uzbekistans-central-bank-tightens-banks-cybersecurity-rules/": 1798707771.878509
+  "https://www.uzdaily.uz/en/uzbekistans-central-bank-tightens-banks-cybersecurity-rules/": 1798707771.878509,
+  "https://www.i-scoop.eu/magi-2-5/": 1798711285.9447944,
+  "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/": 1798711285.9447944
  },
  "fails": 0,
  "sent": [
@@ -755,6 +756,16 @@
    "t": 1798707771.878509,
    "title": "Uzbekistan's central bank tightens banks' cybersecurity rules",
    "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798711285.9447944,
+   "title": "MAGI-2.5 beats MAGI-2 in most blind votes, but Higgsfield may train its AI on what you upload",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798711285.9447944,
+   "title": "ByteDance reportedly plans conversational video editing for Seedance 3.0",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -2117,6 +2128,53 @@
     "https://www.uzdaily.uz/en/uzbekistans-central-bank-tightens-banks-cybersecurity-rules/",
     "https://www.cnbc.com/central-banks/",
     "https://finance.yahoo.com/quote/BUG/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798711285.9447944,
+   "title": "MAGI-2.5 modeli ko'pchilik ovozlarda g'olib chiqdi",
+   "text": "MAGI-2.5 ko'r-ko'rona ovoz berish jarayonida MAGI-2 modelini ortda qoldirib, ovozlarning 61 foizini qo'lga kiritdi.",
+   "orig_title": "MAGI-2.5 beats MAGI-2 in most blind votes, but Higgsfield may train its AI on what you upload",
+   "link": "https://www.i-scoop.eu/magi-2-5/",
+   "source": "i-scoop.eu",
+   "soha": "AI video",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video va rasmgeneratsiya modellari bozori yanada faollashib, brendlar va kontent yaratuvchilar uchun vizual mahsulotlar tayyorlash jarayoni tezlashishi va osonlashishi mumkin. Yangi modellarning keng tarqalishi professional ijodkorlar va kinoshunoslar o'rtasida mualliflik huquqi va ijodiy kasblarning kelajagi borasida xavotirlarni kuchaytirishi ehtimoli bor.",
+   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/magi-2-5-credits-per-clip.webp",
+   "domains": [
+    "i-scoop.eu",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.i-scoop.eu/magi-2-5/",
+    "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html",
+    "https://finance.yahoo.com/technology/ai/articles/higgsfields-showcases-soul-2-0-140000562.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798711285.9447944,
+   "title": "ByteDance Seedance 3.0 uchun suhbat asosidagi video tahrirlashni rejalashtirmoqda",
+   "text": "ByteDance kompaniyasi 2027-yil fevral oyida video generatsiya va tahrirlashni yagona modelga birlashtiruvchi Seedance 3.0 versiyasini taqdim etishi kutilmoqda.",
+   "orig_title": "ByteDance reportedly plans conversational video editing for Seedance 3.0",
+   "link": "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/",
+   "source": "technode.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellektga asoslangan video tahrirlash va generatsiya qilish vositalarining tez rivojlanishi Hollywood kinoindustriyasini tubdan o'zgartirishi va mualliflik huquqi bilan bog'liq huquqiy muammolarni keltirib chiqarishi mumkin. Shuningdek, bunday texnologiyalar bozorda raqobatni kuchaytirib, kontent yaratuvchilar uchun ish jarayonlarini sezilarli darajada qisqartirishi kutilmoqda.",
+   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
+   "domains": [
+    "technode.com",
+    "yahoo.com",
+    "markets.businessinsider.com"
+   ],
+   "urls": [
+    "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/",
+    "https://www.yahoo.com/news/articles/bytedance-responds-copyright-infringement-concerns-210507661.html",
+    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
    ],
    "videos": []
   }
