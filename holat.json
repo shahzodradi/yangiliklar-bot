@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://modern.az/uz/dunyo/860999/suniy-intellekt-rasmingizga-qarab-qachon-olishingizni-aytadi/": 1797836741.7265518,
-  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": 1797836741.7265518,
   "https://www.forbes.com/sites/maureenkerr/2026/12/21/from-disney-to-tiktok---director-paul-becker-uses-ai-to-plan-his-first-vertical-drama/": 1797840069.4022305,
   "https://www.msn.com/en-us/technology/tech-companies/exclusive-desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/ar-AA2k1U4O": 1797847282.2971468,
   "https://www.analyticsinsight.net/artificial-intelligence/seedance-30-vs-leading-ai-video-models-a-2027-outlook": 1797850996.892716,
@@ -753,30 +751,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798527960.947669,
-   "title": "AI modellarini baholash uchun so‘z topish o‘yini sinovdan o‘tkazilmoqda",
-   "text": "Tadqiqotchilar Perplexity ko‘rsatkichi va so‘z topish usullari orqali ilg‘or sun’iy intellekt modellarining real imkoniyatlarini aniqroq o‘lchashni taklif qilmoqda.",
-   "orig_title": "Can a word-guessing game keep AI under control?",
-   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun’iy intellekt xavfsizligini nazorat qilish uchun yagona standartlarning joriy etilishi yetakchi laboratoriyalar o‘rtasida modellarni o‘qitish sur’atini sekinlashtirishi va raqobatni tartibga solishi mumkin.",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "https://www.businessinsider.com/ai-frontier-models-expensive-consultants-2026-8",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-talks-back-jeff-bezos-061321007.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798531272.0654695,
    "title": "Markaziy bank banklarga sun'iy intellekt yordamida kiberhujumlar bo'lganini tasdiqladi",
