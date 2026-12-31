@@ -287,7 +287,8 @@
   "https://daryo.uz/2026/12/30/bir-yilda-sakkizta-mukofot-olgan-avstraliyalik-yozuvchi-hikoyalarini-suniy-intellekt-bilan-yozganlikda-gumonlanmoqda/": 1798686493.424599,
   "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": 1798686493.424599,
   "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/": 1798686493.424599,
-  "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": 1798686493.424599
+  "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": 1798686493.424599,
+  "https://www.uzdaily.uz/ru/v-uzbekistane-v-2027-godu-na-ii-infrastrukturu-vydeliat-968-mlrd-sumov/": 1798689676.9170318
  },
  "fails": 0,
  "sent": [
@@ -765,6 +766,11 @@
    "t": 1798686493.424599,
    "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
    "soha": "AI"
+  },
+  {
+   "t": 1798689676.9170318,
+   "title": "В Узбекистане в 2027 году на ИИ-инфраструктуру выделят 968 млрд. сумов",
+   "soha": "AI O'zbekiston"
   }
  ],
  "mavzu": {
@@ -2179,6 +2185,30 @@
     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
     "https://finance.yahoo.com/video/openai-halts-experimental-ai-agents-124056927.html",
     "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798689676.9170318,
+   "title": "O‘zbekistonda 2027-yilda sun’iy intellekt infratuzilmasiga 968 milliard so‘m ajratiladi",
+   "text": "Raqamli texnologiyalarni rivojlantirish jamg‘armasi 2027-yilda sun’iy intellekt infratuzilmasi va loyihalariga 968 milliard so‘m yo‘naltiradi.",
+   "orig_title": "В Узбекистане в 2027 году на ИИ-инфраструктуру выделят 968 млрд. сумов",
+   "link": "https://www.uzdaily.uz/ru/v-uzbekistane-v-2027-godu-na-ii-infrastrukturu-vydeliat-968-mlrd-sumov/",
+   "source": "uzdaily.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Ajratilayotgan mablag'lar va texnologik investitsiyalar sun'iy intellekt infratuzilmasini rivojlantirish hamda ma'lumotlar markazlari quvvatini oshirishga xizmat qilishi mumkin. Bu o'z navbatida raqamli xizmatlar bozorining kengayishiga va ilg'or texnologiyalarni amaliyotga joriy etish imkoniyatlarini yaratishiga olib kelishi ehtimoli bor.",
+   "image": "https://www.uzdaily.uz/media/filer_public/eb/7b/eb7b4366-20f1-4b73-bde0-25b064f8536e/c68d9d5a047b60f7c555feaf59b3f787_20260613094133.webp",
+   "domains": [
+    "uzdaily.uz",
+    "markets.businessinsider.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.uzdaily.uz/ru/v-uzbekistane-v-2027-godu-na-ii-infrastrukturu-vydeliat-968-mlrd-sumov/",
+    "https://markets.businessinsider.com/2026/12/23/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-a6oh2x",
+    "https://finance.yahoo.com/technology/ai/articles/brics-bank-plans-dlt-push-105510536.html"
    ],
    "videos": []
   }
