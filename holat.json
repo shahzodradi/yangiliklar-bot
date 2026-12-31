@@ -283,7 +283,8 @@
   "https://www.omanobserver.om/article/1201859/oman/inaugural-omani-film-festival-concludes-today-celebrating-local-talent-and-ai-film-making": 1798707771.878509,
   "https://www.uzdaily.uz/en/uzbekistans-central-bank-tightens-banks-cybersecurity-rules/": 1798707771.878509,
   "https://www.i-scoop.eu/magi-2-5/": 1798711285.9447944,
-  "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/": 1798711285.9447944
+  "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/": 1798711285.9447944,
+  "https://newsadvance.com/news/nation-world/business/article_83016764-377b-5bb0-89b5-759b8de115f2.html": 1798714980.891591
  },
  "fails": 0,
  "sent": [
@@ -765,6 +766,11 @@
   {
    "t": 1798711285.9447944,
    "title": "ByteDance reportedly plans conversational video editing for Seedance 3.0",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798714980.891591,
+   "title": "Disney to invest $1 billion in OpenAI, license characters for Sora video tool",
    "soha": "AI video"
   }
  ],
@@ -2175,6 +2181,30 @@
     "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/",
     "https://www.yahoo.com/news/articles/bytedance-responds-copyright-infringement-concerns-210507661.html",
     "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798714980.891591,
+   "title": "Disney OpenAI bilan 1 milliard dollarlik shartnoma imzoladi",
+   "text": "Walt Disney Star Wars, Pixar va Marvel qahramonlarini OpenAI kompaniyasining Sora AI video generatorida ishlatishga ruxsat berdi.",
+   "orig_title": "Disney to invest $1 billion in OpenAI, license characters for Sora video tool",
+   "link": "https://newsadvance.com/news/nation-world/business/article_83016764-377b-5bb0-89b5-759b8de115f2.html",
+   "source": "newsadvance.com",
+   "soha": "AI video",
+   "baho": 10,
+   "experts": [],
+   "effect": "Bu hamkorlik sun'iy intellekt va kino sanoatining yaqinlashuviga turtki berib, boshqa studiyalarning ham shunga o'xshash litsenziyalash bitimlarini tuzishiga olib kelishi mumkin.",
+   "image": "https://bloximages.newyork1.vip.townnews.com/newsadvance.com/content/tncms/assets/v3/editorial/8/30/83016764-377b-5bb0-89b5-759b8de115f2/693afce5781f6.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+   "domains": [
+    "newsadvance.com",
+    "yahoo.com",
+    "uk.movies.yahoo.com"
+   ],
+   "urls": [
+    "https://newsadvance.com/news/nation-world/business/article_83016764-377b-5bb0-89b5-759b8de115f2.html",
+    "https://www.yahoo.com/news/politics/articles/congress-summoning-ai-leaders-talk-203000540.html",
+    "https://uk.movies.yahoo.com/biggest-movie-tv-news-2026-141228366.html"
    ],
    "videos": []
   }
