@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/": 1797926505.339187,
   "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": 1797930405.0134566,
   "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": 1797930405.0134566,
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": 1797933714.170868,
@@ -255,7 +254,10 @@
   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": 1798772595.8285515,
   "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/": 1798772595.8285515,
   "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": 1798772595.8285515,
-  "https://www.msn.com/en-xl/entertainment/general/suno-launches-feature-to-record-ai-music-creation-process/ar-AA2kItOD": 1798783277.9040139
+  "https://www.msn.com/en-xl/entertainment/general/suno-launches-feature-to-record-ai-music-creation-process/ar-AA2kItOD": 1798783277.9040139,
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": 1798794287.721173,
+  "https://www.forbes.com/sites/dbloom/2026/12/31/will-hollywood-finally-surrender-more-widely-adopt-ai-tools-in-2027/": 1798794287.721173,
+  "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": 1798794287.721173
  },
  "fails": 0,
  "sent": [
@@ -718,6 +720,21 @@
    "t": 1798783277.9040139,
    "title": "Suno launches feature to record AI music creation process",
    "soha": "AI musiqa"
+  },
+  {
+   "t": 1798794287.721173,
+   "title": "2026’s biggest power play",
+   "soha": "AI"
+  },
+  {
+   "t": 1798794287.721173,
+   "title": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027?",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798794287.721173,
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -725,28 +742,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798621469.581186,
-   "title": "MAGI AI MAGI-2 video generator uchun mezonlarni e'lon qildi",
-   "text": "MAGI AI kompaniyasi MAGI-2 AI Video Generator Online platformasi uchun 2027-yilgi operatsion va boshqaruv mezonlarini e'lon qildi.",
-   "orig_title": "MAGI AI Introduces 2027 Production-Governance Release Criteria for MAGI-2 AI Video Generator Online to Cut Prompt-to-Render Waste",
-   "link": "https://www.usatoday.com/press-release/story/63594/magi-ai-introduces-2027-production-governance-release-criteria-for-magi-2-ai-video-generator-online-to-cut-prompt-to-render-waste/",
-   "source": "usatoday.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt va video yaratish vositalarida resurslarni tejash va boshqaruv mezonlarining joriy etilishi bozor ishtirokchilarining xarajatlarini qisqartirishi hamda texnologik jarayonlarni yanada tartibli qilish ehtimoli bor.",
-   "image": null,
-   "domains": [
-    "businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.businessinsider.com/amazons-just-walk-out-pullback-shows-ai-way-to-go",
-    "https://finance.yahoo.com/technology/ai/articles/trustible-recognized-2026-gartner-magic-171600309.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798624909.5995064,
    "title": "Meta AI rahbari Aleksandr Vangning odamlar haqidagi so‘zlari muhokamalarga sabab bo‘ldi",
@@ -1715,6 +1710,84 @@
    "urls": [
     "https://www.yahoo.com/entertainment/articles/varietys-121-most-powerful-entertainment-222554128.html",
     "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798794287.721173,
+   "title": "Meta Luizianadagi 27 milliard dollarlik AI ma’lumotlar markazi uchun energiya quvvatlarini kengaytirmoqda",
+   "text": "Meta kompaniyasining Luizianadagi 27 milliard dollarlik yangi AI ma’lumotlar markazi Yangi Orlean shahridan uch baravar ko‘p elektr energiyasini talab qilishi kutilmoqda.",
+   "orig_title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "Katta AI markazlari sababli elektr tarmoqlari zo‘riqishi, yangi gaz stansiyalari qurilishi va yer egalari bilan sudlashuvlar oqibatida aholi uchun elektr energiyasi tariflari ko‘tarilishi xavfi bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "https://www.yahoo.com/news/us/articles/americans-fighting-power-lines-built-185453286.html",
+    "https://finance.yahoo.com/energy/articles/meta-louisiana-ai-push-triggers-171000908.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798794287.721173,
+   "title": "Gollivud 2027-yilda generativ AI vositalarini kengroq qo‘llashga o‘tishi mumkin",
+   "text": "Kinoijodkorlar to‘liq metrajli filmlar va teleseriallar yaratishda sun’iy intellekt vositalaridan asta-sekin foydalanishni kengaytirmoqda, biroq bahslar hamon davom etmoqda.",
+   "orig_title": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027?",
+   "link": "https://www.forbes.com/sites/dbloom/2026/12/31/will-hollywood-finally-surrender-more-widely-adopt-ai-tools-in-2027/",
+   "source": "forbes.com",
+   "soha": "AI video",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kino sanoatida AI vositalarining keng joriy etilishi ishlab chiqarish xarajatlarini pasaytirishi va loyihalarni tezlashtirishi, biroq ijodiy kasb egalarining mehnat huquqlari bo‘yicha yangi nizolarga sabab bo‘lishi mumkin.",
+   "image": null,
+   "domains": [
+    "theguardian.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theguardian.com/culture/2023/oct/01/hollywood-writers-strike-artificial-intelligence",
+    "https://www.yahoo.com/entertainment/movies/articles/open-ai-hollywood-embracing-artificial-150000086.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798794287.721173,
+   "title": "Tibbiyotda bemorlar qabulini yozib oluvchi AI skrayblar ommalashmoqda",
+   "text": "Tibbiy muassasalarda shifokor va bemor suhbatlarini avtomatik yozib olish hamda transkripsiya qilish uchun sun’iy intellekt vositalari keng joriy etilmoqda.",
+   "orig_title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "source": "Wired AI",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [
+    {
+     "kim": "Joshua Winowiecki",
+     "lavozim": "Hamshiralik ishi professori",
+     "fikr": "Bemor yonida AI kotiblardan foydalanish rozilik va maxfiylik bo‘yicha yangi savollarni keltirib chiqaradi hamda tibbiy yozuvlarda xatoliklar xavfini oshiradi.",
+     "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+     "domain": "wired.com"
+    }
+   ],
+   "effect": "AI qaydnoma vositalari shifokorlarning qog‘ozbozligini kamaytirsa-da, avtomatlashtirilgan kodlash xatoliklari tufayli bemorlarga asossiz hisoblar chiqarilishi va maxfiylik muammolari ko‘payishi mumkin.",
+   "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/191:100/w_1280,c_limit/GettyImages-1405875628.jpg",
+   "domains": [
+    "wired.com",
+    "yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+    "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html",
+    "https://finance.yahoo.com/healthcare/articles/petvivo-invites-veterinary-clinics-try-130000620.html"
    ],
    "videos": []
   }
