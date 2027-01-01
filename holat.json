@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html": 1797940905.7659426,
-  "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html": 1797940905.7659426,
   "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/": 1797951948.3635347,
   "https://www.uzdaily.uz/ru/uzbekistan-i-iuzhnaia-koreia-rasshiriaiut-sotrudnichestvo-v-sfere-ii/": 1797951948.3635347,
   "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/": 1797955288.6125507,
@@ -254,30 +252,11 @@
   "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": 1798797682.6722167,
   "https://daryo.uz/2027/01/01/aqshda-suniy-intellekt-yordamida-trakchilar-ogirini-yengil-qilayotgan-ozbekistonlik-mutaxassis-komron-olimov/": 1798801472.914571,
   "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": 1798801472.914571,
-  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798801472.914571
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798801472.914571,
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": 1798808853.9820018
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798459286.6520536,
-   "title": "ИИ для прогнозирования преступлений испытают в Самаркандской области",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-   "soha": "AI"
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-   "soha": "AI"
-  },
-  {
-   "t": 1798459286.6520536,
-   "title": "AI Startups Raise US$446 Million in Five Funding Deals in December 2026",
-   "soha": "AI"
-  },
   {
    "t": 1798466484.4726212,
    "title": "Uzbekistan’s AI ambitions depend on infrastructure, skills and digital sovereignty, HPE says",
@@ -742,6 +721,11 @@
    "t": 1798801472.914571,
    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
    "soha": "AI"
+  },
+  {
+   "t": 1798808853.9820018,
+   "title": "Meet the new tech laws of 2027",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -749,101 +733,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798632128.4579515,
-   "title": "O‘zbekistondagi axborot tizimlariga mumkin bo‘lgan kiberhujum o‘rganilmoqda",
-   "text": "Group-IB xabar qilishicha, oktabr oyida tajovuzkor sun’iy intellekt agentlari yordamida 16 soat ichida O‘zbekistondagi 37 ta axborot tizimiga kirish imkoniyatiga ega bo‘lishi mumkin edi.",
-   "orig_title": "Центр кибербезопасности изучает данные Group-IB о возможной кибератаке на Узбекистан",
-   "link": "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/",
-   "source": "gazeta.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu kiberxavfsizlik hodisasi davlat organlari va yirik tashkilotlar o‘z axborot tizimlarining himoyasini kuchaytirishiga hamda sun'iy intellekt yordamida uyushtiriladigan hujumlarga qarshi qo‘shimcha choralarni ko‘rishiga olib kelishi mumkin.",
-   "image": "https://www.gazeta.uz/media/img/2020/02/z0sojm15813259276481_214418_og.webp?r=1798631914",
-   "domains": [
-    "gazeta.uz",
-    "wired.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.gazeta.uz/ru/2026/12/30/cyber-attacks-uzbekistan/",
-    "https://www.wired.com/story/project-maven-katrina-manson-book-excerpt/",
-    "https://finance.yahoo.com/news/group-ib-high-tech-crime-080000195.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798632128.4579515,
-   "title": "Toshkent shahrini raqamlashtirishga 97 million dollardan ortiq mablag‘ ajratiladi",
-   "text": "O‘zbekiston 2027-yilda Toshkent shahrini raqamlashtirish uchun moliyalashtirish hajmini uch baravar oshirib, 97,55 million dollarga yetkazishni, sun’iy intellekt loyihalarini kengaytirishni rejalashtirmoqda.",
-   "orig_title": "Uzbekistan to allocate over $97mn to Tashkent’s digitalization in 2027",
-   "link": "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Toshkent shahrini raqamlashtirishga ajratiladigan mablag‘larning keskin oshishi kommunal tarmoqlar va xavfsizlik tizimlarini modernizatsiya qilish, elektron xizmatlar sifatini yaxshilash hamda sun'iy intellekt loyihalarini kengaytirish imkonini berishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/30/693d7009f1cbbeedd0a46f05b323caddbe7e2e2fc20e3efe792792549e074e41.webp",
-   "domains": [
-    "daryo.uz",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/en/2026/12/30/uzbekistan-to-allocate-over-97mn-to-tashkents-digitalization-in-2027/",
-    "https://www.cnbc.com/2026/10/23/nvidia-huang-investment-kazakhstan-.html",
-    "https://finance.yahoo.com/markets/article/nvidia-joins-wall-streets-ai-funding-wave-163231887.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798635784.0255191,
-   "title": "Toshkentda yana bir sun’iy intellektli svetofor ishga tushirildi",
-   "text": "Yangishahar va Chinobod ko‘chalari kesishmasida transport oqimining o‘rtacha tezligi 5 foizga, ertalabki tig‘iz vaqtda esa 7 foizgacha oshdi.",
-   "orig_title": "Toshkentdagi yana bir chorrahada sun’iy intellekt yordamida boshqariladigan svetofor ishga tushirildi",
-   "link": "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi/",
-   "source": "daryo.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan svetoforlar va kichik modellarning joriy etilishi transport oqimini yaxshilash hamda korxonalar uchun hisoblash xarajatlarini kamaytirishga olib kelishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/30/14a4245b454b5b9afd7a0b77830e9d538d686130809647d997aa73c8a56c64ab.webp",
-   "domains": [
-    "daryo.uz",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/30/toshkentdagi-yana-bir-chorrahada-suniy-intellekt-yordamida-boshqariladigan-svetofor-ishga-tushirildi/",
-    "https://techcrunch.com/2026/03/19/multiverse-computing-pushes-its-compressed-ai-models-into-the-mainstream/",
-    "https://techcrunch.com/2026/01/20/humans-a-human-centric-ai-startup-founded-by-anthropic-xai-google-alums-raised-480m-seed-round/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798635784.0255191,
-   "title": "Anthropic limits Zero Data Retention for Claude Opus 5.6",
-   "text": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention agreements.",
-   "orig_title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Ma'lumotlarni saqlash siyosatining o'zgarishi biznes mijozlarning xavfsizlik talablarini kuchaytirishi va kelgusidagi IPO jarayoniga ta'sir ko'rsatishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "theverge.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
-    "https://www.theverge.com/podcast/1021322/anthropic-ipo-filing-s-1-claude-semianalysis-joey-brookhart-interview",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-debuts-claude-fable-mythos-210210527.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798639359.370876,
    "title": "Sun’iy intellekt agentlari O‘zbekistondagi tizimlarga kiberhujum qildi",
@@ -1866,6 +1755,29 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798808853.9820018,
+   "title": "2027-yilgi yangi texnologiya qonunlari",
+   "text": "Ko'pgina shtatlarda sun'iy intellekt va ijtimoiy tarmoq foydalanuvchilari uchun onlayn xavflar, energiyalar narxi va oshkora bo'lmagan deepfake'larni cheklashga qaratilgan yangi qoidalar kuchga kirdi.",
+   "orig_title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Yangi texnologiya qonunlari sun'iy intellekt kompaniyalari va yirik bizneslardan xavfsizlik choralarini kuchaytirish hamda mijozlarga inson bilan bog'lanish imkonini berishni talab qilishi mumkin. Bu qoidalar kompaniyalar uchun qo'shimcha xarajatlar va jarimalarga olib kelishi ehtimoli bor.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "domains": [
+    "theverge.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "https://www.yahoo.com/news/politics/articles/major-ai-companies-register-york-220723618.html",
+    "https://www.yahoo.com/news/politics/articles/california-law-makes-easier-bypass-195037802.html"
+   ],
+   "videos": []
   }
  ]
 }
