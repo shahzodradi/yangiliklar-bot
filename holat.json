@@ -253,7 +253,8 @@
   "https://daryo.uz/2027/01/01/aqshda-suniy-intellekt-yordamida-trakchilar-ogirini-yengil-qilayotgan-ozbekistonlik-mutaxassis-komron-olimov/": 1798801472.914571,
   "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": 1798801472.914571,
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798801472.914571,
-  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": 1798808853.9820018
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": 1798808853.9820018,
+  "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/": 1798812080.9823344
  },
  "fails": 0,
  "sent": [
@@ -725,6 +726,11 @@
   {
    "t": 1798808853.9820018,
    "title": "Meet the new tech laws of 2027",
+   "soha": "AI"
+  },
+  {
+   "t": 1798812080.9823344,
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
    "soha": "AI"
   }
  ],
@@ -1776,6 +1782,30 @@
     "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
     "https://www.yahoo.com/news/politics/articles/major-ai-companies-register-york-220723618.html",
     "https://www.yahoo.com/news/politics/articles/california-law-makes-easier-bypass-195037802.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798812080.9823344,
+   "title": "SpaceXSI Grok 5 modelini sinovdan o'tkazmoqda",
+   "text": "SpaceXSI platformasida kod yozish va muhandislik ishlariga mo'ljallangan Grok 5 flagman sun'iy intellekt modeli beta-test rejimida ishga tushirildi.",
+   "orig_title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt bozorida raqobat yanada kuchayishi va sun'iy intellekt agentlarining imkoniyatlari kengayishi mumkin. Kompaniyaning moliyaviy ko'rsatkichlari va sun'iy intellekt yo'nalishidagi daromadlari sezilarli darajada o'sish ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "https://finance.yahoo.com/video/meta-muse-grok-bot-openai-225014891.html",
+    "https://www.cnbc.com/2026/10/20/spacex-spcx-earnings-live-updates-q3-2026html.html"
    ],
    "videos": []
   }
