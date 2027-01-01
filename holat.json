@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/": 1797937573.7155192,
-  "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/": 1797937573.7155192,
-  "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article": 1797937573.7155192,
   "https://zamin.uz/uz/madaniyat/230504-sevinch-mominova-yuzidan-ruxsatsiz-foydalanib-suniy-intellekt-yordamida-yoqimsiz-videolar-yasagan-yigitni-sudga-berdi-video.html": 1797940905.7659426,
   "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html": 1797940905.7659426,
   "https://www.wirralglobe.co.uk/news/26839097.wirral-bar-screen-nine-short-films-made-ai/": 1797951948.3635347,
@@ -261,11 +258,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798456041.9166965,
-   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-   "soha": "AI"
-  },
   {
    "t": 1798459286.6520536,
    "title": "ИИ для прогнозирования преступлений испытают в Самаркандской области",
