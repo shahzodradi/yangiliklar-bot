@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/uz/%C3%B6zbekiston-va-janubiy-koreya-suniy-intellekt-sohasidagi-hamkorlikni-kengaytirmoqda/": 1797955288.6125507,
-  "https://finance.yahoo.com/technology/ai/articles/clixie-ai-completes-1-million-134300675.html": 1797958963.735647,
   "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-plan-digital-livestock-project/": 1797962490.0702748,
   "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": 1797962490.0702748,
   "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": 1797962490.0702748,
@@ -253,15 +251,11 @@
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798801472.914571,
   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": 1798808853.9820018,
   "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/": 1798812080.9823344,
-  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": 1798815824.8668058
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": 1798815824.8668058,
+  "https://www.cnbctv18.com/entertainment/ai-in-indian-cinema-creative-people-embrace-technology-guard-creativity-as-2027-dawns-20064263.htm": 1798823168.8592527
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798477395.9302592,
-   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-   "soha": "AI"
-  },
   {
    "t": 1798480923.8024502,
    "title": "Users could be liable for what AI agents do, even when they have little control over them",
@@ -721,6 +715,11 @@
    "t": 1798815824.8668058,
    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
    "soha": "AI"
+  },
+  {
+   "t": 1798823168.8592527,
+   "title": "AI in Indian cinema: Creative people embrace technology, guard creativity as 2027 dawns",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -728,54 +727,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798646524.1660395,
-   "title": "Adobe Firefly video generatsiyasi va tahrirni birlashtirdi",
-   "text": "Adobe Firefly matnli buyruqlar va rasmlar asosida video yaratish, modelni o'zgartirish, klip tahrirlash va audio vositalarini bitta ish maydonida jamladi.",
-   "orig_title": "Adobe Firefly Combines Multi-Model Video Generation With Clip Editing",
-   "link": "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",
-   "source": "provideocoalition.com",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellekt yordamida video yaratish va tahrirlash imkoniyatlarining kengayishi ijodiy soha mutaxassislari uchun ish jarayonini tezlashtirishi va raqobatni kuchaytirishi mumkin.",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2c779.webp",
-   "domains": [
-    "provideocoalition.com",
-    "tech.yahoo.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/",
-    "https://tech.yahoo.com/ai/copilot/articles/agentic-ai-actually-means-creatives-090000347.html",
-    "https://techcrunch.com/2025/12/16/adobe-firefly-now-supports-prompt-based-video-editing-adds-more-third-party-models/"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798650154.7554243,
-   "title": "Toshkentdagi yana bir chorrahada sun’iy intellekt asosidagi svetofor ishga tushirildi",
-   "text": "Yangi Шахар va Чинобод ko‘chalari kesishmasida o‘rnatilgan adaptiv svetofor transport oqimining o‘rtacha tezligini 5 foizga oshirdi.",
-   "orig_title": "В Ташкенте второй перекрёсток оснастили светофором с ИИ",
-   "link": "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan svetoforlar transport oqimini samarali taqsimlab, kesishmalardagi harakat tezligini oshirishi va kutish vaqtlarini qisqartirishi mumkin. Bunday texnologiyalarni bosqichma-bosqich joriy etish yo'llardagi tirbandliklarni kamaytirishga yordam berishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/1b/34/1b3412f0-282d-449b-9223-496aa8dbb5a8/doroga3_20260813125944.webp",
-   "domains": [
-    "uzdaily.uz",
-    "yahoo.com",
-    "au.news.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/v-tashkente-vtoroi-perekriostok-osnastili-svetoforom-s-ii/",
-    "https://www.yahoo.com/news/articles/traffic-lights-busy-cranberry-township-133957359.html",
-    "https://au.news.yahoo.com/aussie-council-gifts-drivers-more-green-lights-with-exciting-road-upgrade-020000231.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798653679.6006856,
    "title": "SpaceX Grok modelini o'qitishda Anthropic ma'lumotlaridan foydalangani ma'lum bo'ldi",
@@ -1694,6 +1645,30 @@
      "X"
     ]
    ]
+  },
+  {
+   "t": 1798823168.8592527,
+   "title": "Hind kinoijodkorlari sun’iy intellekt texnologiyalarini tadqiqot va ishlab chiqarishga faol joriy qilmoqda",
+   "text": "Imtiaz Ali kabi hind rejissorlari sun’iy intellektdan ijodiy jarayonni saqlab qolgan holda ssenariy tahlili, tadqiqot va samaradorlikni oshirishda keng foydalana boshladi.",
+   "orig_title": "AI in Indian cinema: Creative people embrace technology, guard creativity as 2027 dawns",
+   "link": "https://www.cnbctv18.com/entertainment/ai-in-indian-cinema-creative-people-embrace-technology-guard-creativity-as-2027-dawns-20064263.htm",
+   "source": "cnbctv18.com",
+   "soha": "AI video",
+   "baho": 6,
+   "experts": [],
+   "effect": "Kino sanoatida sun'iy intellektni faqat texnik yordamchi sifatida qo'llash ijodiy jarayonni saqlab qolgan holda xarajatlarni qisqartirishi mumkin. Shuningdek, sun'iy intellekt mavzusidagi filmlarning prokatda muvaffaqiyat qozonishi studiyalarning ushbu yo'nalishdagi loyihalarga qiziqishini yanada oshirishi ehtimoli bor.",
+   "image": "https://images.cnbctv18.com/uploads/2026/10/hclsoftware-10-2026-10-0a1458d8fb69f0a3b979a26ea9d7c79e.jpg?im=FitAndFill,width=1200,height=675",
+   "domains": [
+    "cnbctv18.com",
+    "sg.news.yahoo.com",
+    "ca.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.cnbctv18.com/entertainment/ai-in-indian-cinema-creative-people-embrace-technology-guard-creativity-as-2027-dawns-20064263.htm",
+    "https://sg.news.yahoo.com/andrew-garfield-says-film-artificial-110613184.html",
+    "https://ca.news.yahoo.com/artificial-scores-91-000-per-202336829.html"
+   ],
+   "videos": []
   }
  ]
 }
