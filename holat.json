@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": 1797933714.170868,
-  "https://www.msn.com/en-us/news/other/google-nano-banana-3-for-architectural-design/vi-AA2k6z0N": 1797933714.170868,
-  "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1797933714.170868,
   "https://techpoint.africa/coverage/nigerian-startup-reepeet-launches/": 1797937573.7155192,
   "https://www.edmtunes.com/2026/12/21/mathame-teams-up-with-google-flow-music-in-milan-to-test-lyria-4s-new-ai-studio-tools/": 1797937573.7155192,
   "https://www.screendaily.com/features/south-korea-sees-surge-in-ai-generated-films-but-finding-an-audience-has-proven-a-challenge/5223463.article": 1797937573.7155192,
@@ -257,7 +254,10 @@
   "https://www.forbes.com/sites/dbloom/2026/12/31/will-hollywood-finally-surrender-more-widely-adopt-ai-tools-in-2027/": 1798794287.721173,
   "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": 1798794287.721173,
   "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/": 1798797682.6722167,
-  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": 1798797682.6722167
+  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": 1798797682.6722167,
+  "https://daryo.uz/2027/01/01/aqshda-suniy-intellekt-yordamida-trakchilar-ogirini-yengil-qilayotgan-ozbekistonlik-mutaxassis-komron-olimov/": 1798801472.914571,
+  "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": 1798801472.914571,
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798801472.914571
  },
  "fails": 0,
  "sent": [
@@ -735,6 +735,21 @@
    "t": 1798797682.6722167,
    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
    "soha": "AI"
+  },
+  {
+   "t": 1798801472.914571,
+   "title": "AQSHda sun’iy intellekt yordamida “trakchi”lar og‘irini yengil qilayotgan o‘zbekistonlik mutaxassis — Komron Olimov",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798801472.914571,
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "soha": "AI"
+  },
+  {
+   "t": 1798801472.914571,
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -742,94 +757,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798624909.5995064,
-   "title": "Meta AI rahbari Aleksandr Vangning odamlar haqidagi so‘zlari muhokamalarga sabab bo‘ldi",
-   "text": "Meta AI rahbari Aleksandr Vang sun'iy intellekt odamlarni ish o'rinlaridan siqib chiqarishi va global iqtisodiyotni nazorat qilishi haqida fikr bildirdi.",
-   "orig_title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
-   "link": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Bu mojaro Meta kompaniyasining sun'iy intellekt sohasidagi strategiyasi va kadrlar siyosatiga salbiy ta'sir ko'rsatishi hamda kelgusida boshqa xodimlarning ham ishdan ketishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_alexandr_wang.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
-    "https://finance.yahoo.com/news/alexandr-wang-says-unfair-metas-163710407.html",
-    "https://finance.yahoo.com/news/yann-lecun-calls-alexandr-wang-182614902.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/alexandr_wang/status/2138041488231879045",
-     "X"
-    ],
-    [
-     "https://x.com/lmckinley/status/2138031310996382004",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798628638.8649082,
-   "title": "Google Gemini kodlari o'g'irlandi",
-   "text": "Xaker xodimning ma'lumotlaridan foydalanib test muhitiga kirdi va Gemini 4 Hydrogen hamda Gemini 4 Carbon kodlarini o'g'irladi.",
-   "orig_title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-   "link": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "Cynthia Kaiser",
-     "lavozim": "kiberxavfsizlik firmasi ransomware eksperti va FQB kiberdiviziyasining sobiq direktor o'rinbosari",
-     "fikr": "Xitoy va Rossiya o'g'irlangan texnologiyani olishi mumkin bo'lgan potentsial davlatlar qatoridadir. Nima uchun yillar va milliardlab dollar sarflab texnologiya yaratish kerak, agar uni shunchaki o'g'irlash mumkin bo'lsa?",
-     "url": "https://www.yahoo.com/news/us/articles/fbi-probes-theft-googles-gemini-210307748.html",
-     "domain": "yahoo.com"
-    }
-   ],
-   "effect": "Bu holat yetakchi sun'iy intellekt kompaniyalari xavfsizligini kuchaytirishga va sanoat josusligiga qarshi mudofaa choralarini yanada oshirishga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-    "https://www.yahoo.com/news/us/articles/fbi-probes-theft-googles-gemini-210307748.html",
-    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798628638.8649082,
-   "title": "Higgsfield va Artu hamkorlik o'rnatdi",
-   "text": "AQShning sun'iy intellekt video startapi Higgsfield Koreyaning Artu madaniy kontent kompaniyasi bilan kontent bo'yicha hamkorlik kelishuvini tuzdi.",
-   "orig_title": "Higgsfield partners with Artu to support Korean AI content production",
-   "link": "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/",
-   "source": "biz.chosun.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Koreya bozorida sun'iy intellekt yordamida kontent ishlab chiqarish hajmi ortishi va mahalliy studiyalar uchun yangi imkoniyatlar ochilishi mumkin.",
-   "image": "https://biz.chosun.com/resizer/v2/RAYTONQ5BRHTFOLOAX2ZGOOTZE.jpg?auth=d63e62b3079a256a315496fd575b53ecce2d79d83c482ca24f0d071d82625c39&width=1200&height=630&smart=true",
-   "domains": [
-    "biz.chosun.com",
-    "markets.businessinsider.com",
-    "techcrunch.com"
-   ],
-   "urls": [
-    "https://biz.chosun.com/en/en-it/2026/12/30/J3VOMWG3WNCNHD2VWGIIYSYVX4/",
-    "https://markets.businessinsider.com/news/currencies/iman-gadzhi-acquires-stake-in-higgsfield-a-5-4-billion-ai-powerhouse-1036608339",
-    "https://techcrunch.com/2026/01/15/ai-video-startup-higgsfield-founded-by-ex-snap-exec-lands-1-3b-valuation/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798632128.4579515,
    "title": "O‘zbekistondagi axborot tizimlariga mumkin bo‘lgan kiberhujum o‘rganilmoqda",
@@ -1851,6 +1778,102 @@
     "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
    ],
    "videos": []
+  },
+  {
+   "t": 1798801472.914571,
+   "title": "O‘zbekistonlik mutaxassis AQSHda yuk tashish uchun AI vositalarini ishlab chiqmoqda",
+   "text": "Londonda tahsil olgan dasturchi Komron Olimov AQSHda yuk mashinasi haydovchilari uchun yuk izlash va brokerlar bilan muzokara olib boruvchi AI tizimini yaratdi.",
+   "orig_title": "AQSHda sun’iy intellekt yordamida “trakchi”lar og‘irini yengil qilayotgan o‘zbekistonlik mutaxassis — Komron Olimov",
+   "link": "https://daryo.uz/2027/01/01/aqshda-suniy-intellekt-yordamida-trakchilar-ogirini-yengil-qilayotgan-ozbekistonlik-mutaxassis-komron-olimov/",
+   "source": "daryo.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Yuk tashishda sun’iy intellekt agentlarining keng joriy etilishi brokerlik xarajatlarini qisqartirishi va logistika operatsiyalarini tezlashtirishi mumkin.",
+   "image": "https://gocdn.daryo.uz/large/2027/01/01/7074bc6485f8b471ab056d704c51e239c39f521911af86f270c1e867f6594e06.webp",
+   "domains": [
+    "daryo.uz",
+    "theguardian.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://daryo.uz/2027/01/01/aqshda-suniy-intellekt-yordamida-trakchilar-ogirini-yengil-qilayotgan-ozbekistonlik-mutaxassis-komron-olimov/",
+    "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798801472.914571,
+   "title": "Bitta so‘zni o‘zgartirish Pangram AI detektorining xulosasini butunlay o‘zgartirib yubordi",
+   "text": "Matndagi birgina so‘zni almashtirish Pangram AI detektori natijasini 100 foiz sun’iy intellektdan 100 foiz inson yozganiga aylantirib qo‘ydi.",
+   "orig_title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AI detektorlarining beqarorligi tufayli ta’lim va huquq sohalarida matnlarni avtomat tekshirishga bo‘lgan ishonch pasayishi va ulardan voz kechilishiga olib kelishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "bbc.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+    "https://www.bbc.com/news/articles/cm879zv1v791o",
+    "https://www.wired.com/story/mark-zuckerbergs-ai-manifesto-is-6500-words-and-barely-says-anything/"
+   ],
+   "videos": [
+    [
+     "https://x.com/aliceisplaying/status/2138449891395313732",
+     "X"
+    ],
+    [
+     "https://x.com/AdamIAchebe/status/2137785172976165025",
+     "X"
+    ],
+    [
+     "https://x.com/addyosmani/status/2137803867345780904",
+     "X"
+    ],
+    [
+     "https://x.com/shanksontherox/status/2137841509211021759",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798801472.914571,
+   "title": "Muvaffaqiyatsizlikka uchragan AI startaplari va loyihalari ro‘yxati e’lon qilindi",
+   "text": "TechCrunch kutilgan natijani bermagan va yopilgan sun’iy intellekt loyihalari hamda startaplarining yangilangan ro‘yxatini taqdim etdi.",
+   "orig_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "source": "TechCrunch AI",
+   "soha": "AI",
+   "baho": 6,
+   "experts": [],
+   "effect": "AI startaplarining ommaviy yopilishi venchur investorlarni ehtiyotkor bo‘lishga majbur qilishi hamda sun’iy intellekt bozoridagi shishgan baholarni pasaytirishi mumkin.",
+   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+   "domains": [
+    "techcrunch.com",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "https://www.theverge.com/2019/12/20/21029499/decade-fails-flops-tech-science-culture-apple-google-data-kickstarter-2010-2019"
+   ],
+   "videos": [
+    [
+     "https://x.com/thsottiaux/status/2077928427936710901",
+     "X"
+    ],
+    [
+     "https://x.com/rabbit_hmi/status/2017075843785502789",
+     "X"
+    ]
+   ]
   }
  ]
 }
