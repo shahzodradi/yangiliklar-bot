@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-and-south-korea-plan-digital-livestock-project/": 1797962490.0702748,
-  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": 1797962490.0702748,
-  "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": 1797962490.0702748,
-  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": 1797962490.0702748,
-  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/": 1797962490.0702748,
   "https://www.afp.com/en/external-communications/japanese-ai-native-original-universe-tomorrow-factory-launches-youtube": 1797966347.1341321,
   "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-viral-claims/": 1797966347.1341321,
   "https://daryo.uz/2026/12/22/dictator-telegramning-yangi-si-agenti-nega-kutilganidek-foyda-bermadi/": 1797966347.1341321,
@@ -727,54 +722,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798653679.6006856,
-   "title": "SpaceX Grok modelini o'qitishda Anthropic ma'lumotlaridan foydalangani ma'lum bo'ldi",
-   "text": "The New York Times xabariga ko'ra, SpaceX bir yildan ortiq vaqt davomida Grok modelini o'qitish uchun Anthropic modellaridan yashirincha foydalangan.",
-   "orig_title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-   "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kompaniyalar o'rtasidagi raqobat va intellektual mulk himoyasi kuchayishi, sun'iy intellekt modellarini o'rgatishda taqiqlangan usullardan foydalanish holatlari qattiqroq tekshirilishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
-   "domains": [
-    "the-decoder.com",
-    "ca.finance.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-    "https://ca.finance.yahoo.com/news/spacex-covertly-used-anthropic-ai-165400475.html",
-    "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798653679.6006856,
-   "title": "Janubiy Koreyada hukumat xodimlariga sun'iy intellekt agentlari qo'ng'irog'ini uzishga ruxsat berildi",
-   "text": "Janubiy Koreya hukumati xodimlarga AI agentlari qo'ng'iroqlarini uzish huquqini beruvchi favqulodda ko'rsatma chiqardi.",
-   "orig_title": "When AI agents call, South Korea says it's OK to hang up",
-   "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Davlat idoralari va xizmat ko'rsatish markazlari sun'iy intellekt agentlarining haddan tashqari ko'p qo'ng'iroqlari va so'rovlaridan aziyat chekishi, davlat xizmatchilari esa bunday qo'ng'iroqlarni rad etish huquqiga ega bo'lishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
-   "domains": [
-    "the-decoder.com",
-    "yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-    "https://www.yahoo.com/news/science/articles/south-korea-gives-every-citizen-134935932.html",
-    "https://finance.yahoo.com/sectors/technology/articles/wrtn-technologies-unveils-ai-interactive-210000072.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798657356.6805618,
    "title": "O'zbekistonda sun’iy intellekt infratuzilmasiga 968 milliard so'm ajratildi",
