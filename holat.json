@@ -257,7 +257,8 @@
   "https://www.uzdaily.uz/en/five-million-ai-leaders-is-the-classroom-ready/": 1798772595.8285515,
   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": 1798772595.8285515,
   "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/": 1798772595.8285515,
-  "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": 1798772595.8285515
+  "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": 1798772595.8285515,
+  "https://www.msn.com/en-xl/entertainment/general/suno-launches-feature-to-record-ai-music-creation-process/ar-AA2kItOD": 1798783277.9040139
  },
  "fails": 0,
  "sent": [
@@ -720,6 +721,11 @@
    "t": 1798772595.8285515,
    "title": "Claude made a biology problem more complicated than it needed to be, critics say",
    "soha": "AI"
+  },
+  {
+   "t": 1798783277.9040139,
+   "title": "Suno launches feature to record AI music creation process",
+   "soha": "AI musiqa"
   }
  ],
  "mavzu": {
@@ -727,30 +733,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798607365.4923472,
-   "title": "XPeng robotlari avtomobillardan ko'proq foyda keltirishi mumkin",
-   "text": "XPeng asoschisi va bosh direktori He Xiaopeng kompaniyaning gumanoid robototexnika biznesi uch-to'rt yil ichida avtomobil biznesidan ko'proq foyda keltirishini kutmoqda.",
-   "orig_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "source": "TechCrunch AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Gumanoid robotlar va avtomobil texnologiyalarining o'zaro uyg'unlashuvi kelgusida ishlab chiqarish samaradorligini oshirishi va yangi bozor segmentlarini yaratishi mumkin. Avtomobilsozlik va poyga jamoalarida esa homiylik qiziqishining ortishi qo'shimcha investitsiyalar jalb qilinishiga va yangi loyihalar kengaytirilishiga olib kelishi ehtimoli bor.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-   "domains": [
-    "techcrunch.com",
-    "sports.yahoo.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "https://sports.yahoo.com/nascar/articles/love-third-car-kaulig-ceo-195215495.html",
-    "https://finance.yahoo.com/quote/FFAI/"
-   ],
-   "videos": []
-  },
   {
    "t": 1798610481.291866,
    "title": "Toshkentni raqamlashtirishga 1,2 trln so‘m yo‘naltiriladi",
@@ -1818,6 +1800,28 @@
    "urls": [
     "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798783277.9040139,
+   "title": "Suno sun'iy intellekt musiqa yaratish jarayonini yozib olish funksiyasini taqdim etdi",
+   "text": "Suno musiqa yaratish platformasi ijodiy jarayonni yozib olish funksiyasini ishga tushirdi, chunki sun'iy intellekt yordamida yaratilgan qo'shiqlar uchun mualliflik huquqi standartlari o'zgarib bormoqda.",
+   "orig_title": "Suno launches feature to record AI music creation process",
+   "link": "https://www.msn.com/en-xl/entertainment/general/suno-launches-feature-to-record-ai-music-creation-process/ar-AA2kItOD",
+   "source": "msn.com",
+   "soha": "AI musiqa",
+   "baho": 9,
+   "experts": [],
+   "effect": "Sunoning yangi funksiyasi foydalanuvchilarga sun'iy intellekt yordamida musiqani yanada oson tahrirlash imkonini berib, platformaning raqobatbardoshligini oshirishi va uning ijodiy imkoniyatlarini kengaytirishi mumkin.",
+   "image": null,
+   "domains": [
+    "yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/articles/varietys-121-most-powerful-entertainment-222554128.html",
+    "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
    ],
    "videos": []
   }
