@@ -254,25 +254,11 @@
   "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": 1798801472.914571,
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 1798801472.914571,
   "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": 1798808853.9820018,
-  "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/": 1798812080.9823344
+  "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/": 1798812080.9823344,
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": 1798815824.8668058
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798466484.4726212,
-   "title": "Uzbekistan’s AI ambitions depend on infrastructure, skills and digital sovereignty, HPE says",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798466484.4726212,
-   "title": "How this AI creator made a viral Hanuman video for ₹10,000",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798470206.2345114,
-   "title": "Kling 4.5 Brings 45-Second AI Video Drafts to Higgsfield",
-   "soha": "AI video"
-  },
   {
    "t": 1798477395.9302592,
    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
@@ -732,6 +718,11 @@
    "t": 1798812080.9823344,
    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
    "soha": "AI"
+  },
+  {
+   "t": 1798815824.8668058,
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -739,142 +730,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798639359.370876,
-   "title": "Sun’iy intellekt agentlari O‘zbekistondagi tizimlarga kiberhujum qildi",
-   "text": "Xaker avtonom sun'iy intellektdan foydalanib O‘zbekiston internet infratuzilmasini skanerladi va qariyb 16 soat ichida o‘nlab tizimlarga kirish huquqini qo‘lga kiritdi.",
-   "orig_title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "source": "therecord.media",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Kiberxavfsizlik sohasida avtonom sun'iy intellekt agentlaridan foydalanish ko'lami kengayishi davlat idoralari va moliyaviy muassasalarga qilingan hujumlar xavfini oshirishi hamda zaifliklarni aniqlash va bartaraf etish jarayonlarini murakkablashtirishi mumkin.",
-   "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
-   "domains": [
-    "therecord.media",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-    "https://www.yahoo.com/news/us/article/chilling-new-psas-feature-real-conversations-kids-have-had-with-ai-chatbots-152417139.html",
-    "https://www.yahoo.com/news/us/articles/artex-ai-hacking-tool-linked-200603679.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798639359.370876,
-   "title": "Alibaba Qwen-Image-3.5 modelini taqdim etdi",
-   "text": "Alibaba kompaniyasi tasvirlarni yaratish va tahrirlash uchun mo‘ljallangan yangi Qwen-Image-3.5 modelini chiqardi. Model yuzlab tahrirlar davomida tafsilotlarni saqlab qolish va shaffof fonli fayllar yaratish imkoniyatiga ega.",
-   "orig_title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-   "source": "The Decoder",
-   "soha": "AI rasm",
-   "baho": 9,
-   "experts": [],
-   "effect": "Raqamli tasvirlarni tahrirlash va avtomobilsozlikda sun'iy intellekt modellarining rivojlanishi bozordagi raqobatni kuchaytirib, texnologik xizmatlar sifatini oshirishi va bulutli infratuzilmaga bo'lgan talabning yanada o'sishiga olib kelishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-    "https://finance.yahoo.com/markets/stocks/articles/microsoft-vs-alibaba-ai-cloud-142300812.html",
-    "https://finance.yahoo.com/technology/ai/articles/vla-large-models-automobiles-robots-140800543.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798639359.370876,
-   "title": "Anthropic asoschisi 2027-yilda sun’iy intellekt tezlashishini aytdi",
-   "text": "Anthropic kompaniyasi hammuassisi 2027-yilda sun’iy intellekt rivoji o‘n barobar tezlashishi va fan hamda robototexnikada inqilobiy o‘zgarishlar yuz berishidan ogohlantirdi.",
-   "orig_title": "“Bayramlarda yaxshilab uxlab oling”: Claude yaratuvchisi 2027-yilda sun’iy intellekt rivoji o‘n barobar tezlashishidan ogohlantirdi",
-   "link": "https://anons.uz/uz/news/vyspites-na-prazdnikah-sozdatel-claude-predupredil-o-desyatikratnom-uskorenii-razvitiya-ii-v-2027-godu",
-   "source": "anons.uz",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt texnologiyalarining jadal rivojlanishi ilm-fan va robototexnika sohalarida yangi kashfiyotlarga yo'l ochishi hamda yetakchi kompaniyalarning moliyaviy ko'rsatkichlari va daromadlari keskin o'sishiga olib kelishi mumkin.",
-   "image": "https://anons.uz/storage/uploads/2026/12/30/1798608433_IMG_6646.jpg",
-   "domains": [
-    "anons.uz",
-    "finance.yahoo.com",
-    "ca.news.yahoo.com"
-   ],
-   "urls": [
-    "https://anons.uz/uz/news/vyspites-na-prazdnikah-sozdatel-claude-predupredil-o-desyatikratnom-uskorenii-razvitiya-ii-v-2027-godu",
-    "https://finance.yahoo.com/technology/ai/articles/2027-feel-10-times-says-104028158.html",
-    "https://ca.news.yahoo.com/anthropic-co-founder-says-ai-211254389.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/eladgil/status/2132882844922073562",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798639359.370876,
-   "title": "Nvidia tomonidan moliyalashtirilgan neokloud kompaniyalarini murakkab yil kutmoqda",
-   "text": "Nvidia chiplarini sotib olib, uni sun’iy intellekt modellari bilan ishlovchi kompaniyalarga ijaraga beruvchi neokloudlar 2027-yilda qiyin davrga duch kelishi mumkin.",
-   "orig_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [
-    {
-     "kim": "Sir Michael Moritz",
-     "lavozim": "Sequoia Capital sobiq hamkori",
-     "fikr": "Kelgusi yilda bozorlarda ancha ko'p kapital intizomi bo'ladi, shuning uchun investorlar pul berishdan oldin qattiqroq talablar qo'yadilar.",
-     "url": "https://sg.finance.yahoo.com/news/ai-startups-may-much-harder-180700027.html",
-     "domain": "sg.finance.yahoo.com"
-    }
-   ],
-   "effect": "Sun'iy intellekt infratuzilmasini moliyalashtirishda kapital intizomining kuchayishi startaplar va ma'lumotlar markazlarini quruvchi kompaniyalar uchun mablag' jalb qilishni qiyinlashtirishi hamda bozorda moliyaviy qiyinchiliklarni keltirib chiqarishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com",
-    "sg.finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-just-flagged-risk-ai-222002725.html",
-    "https://sg.finance.yahoo.com/news/ai-startups-may-much-harder-180700027.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/elonmusk/status/2121613402846204253",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798642993.9594321,
-   "title": "ByteDance SeedWorld 4D dunyolarni yaratish modelini taqdim etdi",
-   "text": "ByteDance jismoniy qonuniyatlar va ovozni qo'llab-quvvatlaydigan, interaktiv 4D dunyolarni yaratuvchi SeedWorld dasturlashtiriladigan dunyo modelini ishga tushirdi.",
-   "orig_title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-   "source": "The Decoder",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Bu dasturlashtiriladigan dunyo modeli 3D va 4D kontent yaratish jarayonini soddalashtirib, sun'iy intellekt va robototexnika sohasidagi raqobatni yanada kuchaytirishi mumkin.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-1200x675.png",
-   "domains": [
-    "the-decoder.com",
-    "cnbc.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-    "https://www.cnbc.com/world-politics/",
-    "https://finance.yahoo.com/news/aevitas-therapeutics-fortress-biotech-subsidiary-120000648.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798646524.1660395,
    "title": "Adobe Firefly video generatsiyasi va tahrirni birlashtirdi",
@@ -1808,6 +1663,39 @@
     "https://www.cnbc.com/2026/10/20/spacex-spcx-earnings-live-updates-q3-2026html.html"
    ],
    "videos": []
+  },
+  {
+   "t": 1798815824.8668058,
+   "title": "River AI arzon va tezkor sun’iy intellekt modellarini o‘qitish usulini taqdim etdi",
+   "text": "River AI 2.66 trillion parametrli yangi modelini $8 milliondan kam apparat ta'minoti va to'rt kishilik jamoa yordamida yaratdi.",
+   "orig_title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Tez va arzon sun'iy intellekt modellarini yaratish yirik texnologiya gigantlariga bog'liqlikni kamaytirishi hamda ochiq kodli tizimlar o'rtasidagi raqobatni yanada kuchaytirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
+   "domains": [
+    "the-decoder.com",
+    "sg.news.yahoo.com",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "https://sg.news.yahoo.com/four-people-60-days-could-142743261.html",
+    "https://finance.yahoo.com/technology/ai/articles/cross-river-builds-internal-ai-140000577.html"
+   ],
+   "videos": [
+    [
+     "https://x.com/river_ai_inc/status/2138699333369495631",
+     "X"
+    ],
+    [
+     "https://x.com/ibab/status/2138700042487873969",
+     "X"
+    ]
+   ]
   }
  ]
 }
