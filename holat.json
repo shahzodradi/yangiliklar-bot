@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/it-park-and-500-global-agree-terms-for-eurasia-venture-fund/": 1797912068.7851796,
-  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": 1797915757.449115,
-  "https://www.invenglobal.com/articles/30313/openais-gpt-ada-makes-a-playable-unreal-game-you-can-download-right-now": 1797915757.449115,
-  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": 1797915757.449115,
-  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": 1797915757.449115,
-  "https://www.msn.com/en-us/news/other/openai-released-51-ai-models-this-year-nearly-one-a-week-and-its-newest-two-are-only-for-customers-who-apply-and-get-picked/ar-AA2k4A5F": 1797915757.449115,
   "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": 1797919294.037542,
   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": 1797919294.037542,
   "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/": 1797919294.037542,
@@ -267,16 +261,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798430520.588093,
-   "title": "AI films threaten Nollywood’s business model",
-   "soha": "AI video"
-  },
-  {
-   "t": 1798434178.8312438,
-   "title": "Legal AI hackathon sees 778 proposals from students across 699 colleges",
-   "soha": "AI tanlov"
-  },
   {
    "t": 1798437682.0245135,
    "title": "AI-Generated Songs Are Flooding Christian Music Charts: Should Believers Care?",
@@ -743,101 +727,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798603295.5336955,
-   "title": "Higgsfield va Artue Janubiy Koreyada AI ijodiyotini qo'llab-quvvatlaydi",
-   "text": "San-Fransiskodagi Higgsfield va Madaniyat kompaniyasi Artue Janubiy Koreya ijodiy sanoatida sun'iy intellekt innovatsiyalarini rivojlantirish uchun hamkorlik o'rnatdi.",
-   "orig_title": "Higgsfield partners with Artue to support AI innovation in South Korea's creative industry",
-   "link": "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry",
-   "source": "digitaltoday.co.kr",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [
-    {
-     "kim": "David Morrison",
-     "lavozim": "katta bozor tahlilchisi",
-     "fikr": "Sun'iy intellektga sarflanayotgan xarajatlar bumi hali tugagani yo'q va AQShdagi sun'iy intellekt yo'nalishidagi kompaniyalarning kuchli natijalari bunga dalil bo'la oladi.",
-     "url": "https://www.cnbc.com/2026/08/13/south-korea-kospi-bull-market-sk-hynix-samsung-ai-trade.html",
-     "domain": "cnbc.com"
-    },
-    {
-     "kim": "Mark Newton",
-     "lavozim": "texnik strategiya rahbari",
-     "fikr": "Janubiy Koreya bozorining tiklanishi va xotira chiplarining tiklanishi texnologiyalar sektoriga qaytishni kengaytirib yubormoqda.",
-     "url": "https://www.cnbc.com/2026/08/13/south-korea-kospi-bull-market-sk-hynix-samsung-ai-trade.html",
-     "domain": "cnbc.com"
-    }
-   ],
-   "effect": "Mazkur hamkorlik va yirik investitsiyalar Janubiy Koreyaning global sun'iy intellekt infratuzilmasi va yarimo'tkazgichlar markazi sifatidagi mavqeini yanada mustahkamlashi hamda aksiyalar bozorida texnologiya sektorining tezkor tiklanishiga olib kelishi mumkin.",
-   "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/726290_673338_5730.jpg",
-   "domains": [
-    "digitaltoday.co.kr",
-    "finance.yahoo.com",
-    "cnbc.com"
-   ],
-   "urls": [
-    "https://www.digitaltoday.co.kr/en/view/144984/higgsfield-partners-with-artue-to-support-ai-innovation-in-south-koreas-creative-industry",
-    "https://finance.yahoo.com/technology/ai/articles/nvidia-lands-500-billion-ai-124459911.html",
-    "https://www.cnbc.com/2026/08/13/south-korea-kospi-bull-market-sk-hynix-samsung-ai-trade.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798603295.5336955,
-   "title": "Higgsfield Claude uchun ijodiy studiya imkoniyatini taqdim etdi",
-   "text": "Foydalanuvchilar Higgsfield'ni Claude'ga maxsus ulagich sifatida qo'shib, 35 dan ortiq turli modellarga kirish imkoniyatini olishlari mumkin.",
-   "orig_title": "Higgsfield wants to turn your Claude chat into a creative studio",
-   "link": "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/",
-   "source": "digitaltrends.com",
-   "soha": "AI video",
-   "baho": 8,
-   "experts": [],
-   "effect": "Sun'iy intellekt vositalarining chat muhitiga bevosita integratsiya qilinishi foydalanuvchilarga loyihalarni tashqi ilovalarga o'tmasdan bajarish imkonini berib, ijodiy jarayonlarni soddalashtirishi va xarajatlarni qat'iy nazorat qilish zaruriyatini keltirib chiqarishi mumkin.",
-   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Untitled-Design-5.jpg?resize=1200%2C630&ssl=1",
-   "domains": [
-    "digitaltrends.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.digitaltrends.com/computing/higgsfield-mcp-3-0-in-claude/",
-    "https://finance.yahoo.com/technology/ai/articles/solver-agent-studio-connector-studio-122500124.html",
-    "https://finance.yahoo.com/healthcare/articles/paubox-launches-mcp-connector-plugin-192600422.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798603295.5336955,
-   "title": "Meta AI rahbari kelajakdagi jamiyat va sun'iy intellekt haqida fikr bildirdi",
-   "text": "Meta kompaniyasining yosh AI rahbari yopiq tadbirda kelajakda sun'iy intellekt imkoniyatlari insonnikidan ustun kelishi haqida gapirdi.",
-   "orig_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Soha rahbarlarining sun'iy intellektning kelajagi va uning xulq-atvorini tartibga solish bo'yicha ziddiyatli bayonotlari yirik texnologiya kompaniyalaridagi rahbarlar almashinuviga hamda sun'iy intellekt xavfsizligi borasidagi yondashuvlarning o'zgarishiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-   "domains": [
-    "theverge.com",
-    "finance.yahoo.com",
-    "businessinsider.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-    "https://finance.yahoo.com/news/mark-zuckerbergs-patience-ran-hyperbolic-193106491.html",
-    "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12"
-   ],
-   "videos": [
-    [
-     "https://x.com/alexandr_wang/status/2138041488231879045",
-     "X"
-    ],
-    [
-     "https://x.com/lmckinley/status/2138029905581682933",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798607365.4923472,
    "title": "XPeng robotlari avtomobillardan ko'proq foyda keltirishi mumkin",
