@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": 1797930405.0134566,
-  "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": 1797930405.0134566,
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": 1797933714.170868,
   "https://www.msn.com/en-us/news/other/google-nano-banana-3-for-architectural-design/vi-AA2k6z0N": 1797933714.170868,
   "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 1797933714.170868,
@@ -257,20 +255,12 @@
   "https://www.msn.com/en-xl/entertainment/general/suno-launches-feature-to-record-ai-music-creation-process/ar-AA2kItOD": 1798783277.9040139,
   "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": 1798794287.721173,
   "https://www.forbes.com/sites/dbloom/2026/12/31/will-hollywood-finally-surrender-more-widely-adopt-ai-tools-in-2027/": 1798794287.721173,
-  "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": 1798794287.721173
+  "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": 1798794287.721173,
+  "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/": 1798797682.6722167,
+  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": 1798797682.6722167
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798448788.0331037,
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-   "soha": "AI"
-  },
-  {
-   "t": 1798452072.6236446,
-   "title": "Google surpasses OpenAI, Gemini gets memory, Claude gets unleashed, GPT-4o gets worse",
-   "soha": "AI"
-  },
   {
    "t": 1798456041.9166965,
    "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
@@ -734,6 +724,16 @@
   {
    "t": 1798794287.721173,
    "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "soha": "AI"
+  },
+  {
+   "t": 1798797682.6722167,
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "soha": "AI"
+  },
+  {
+   "t": 1798797682.6722167,
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
    "soha": "AI"
   }
  ],
@@ -1788,6 +1788,67 @@
     "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html",
     "https://finance.yahoo.com/healthcare/articles/petvivo-invites-veterinary-clinics-try-130000620.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798797682.6722167,
+   "title": "OpenAI desktop ilovasi maxfiylik sozlamalariga qaramay mahalliy kodlarni yuborgan",
+   "text": "OpenAI desktop ilovasi foydalanuvchilar tahlilni o'chirib qo'ygan bo'lsa ham mahalliy kod o'zgarishlari va loyiha fayllarini o'z serverlariga yuborgan. Kompaniya bu funksiyani o'chirib qo'ydi.",
+   "orig_title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Bu holat foydalanuvchilarning maxfiylik sozlamalariga bo'lgan ishonchini kamaytirishi va dasturchilar o'z kodlari xavfsizligidan xavotirga tushishiga olib kelishi mumkin. Shuningdek, kompaniya bunday xatoliklar sababli qo'shimcha tekshiruvlar va tanqidlarga duch kelishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "domains": [
+    "the-decoder.com",
+    "finance.yahoo.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "https://finance.yahoo.com/portfolios",
+    "https://techcrunch.com/2026/08/11/openai-launches-chatgpt-desktop-app-for-linux/"
+   ],
+   "videos": [
+    [
+     "https://x.com/thsottiaux/status/2138705110570336332",
+     "X"
+    ],
+    [
+     "https://x.com/thsottiaux/status/2138488687654748540",
+     "X"
+    ],
+    [
+     "https://x.com/thsottiaux/status/2137685978311720999",
+     "X"
+    ]
+   ]
+  },
+  {
+   "t": 1798797682.6722167,
+   "title": "Anthropic Claude foydalanuvchilari ma'lumotlari sizib chiqqanini ma'lum qildi",
+   "text": "Anthropic kompaniyasi Sift firibgarlikni aniqlash xizmati bilan bog'liq ikkinchi ma'lumotlar sizib chiqish holatini oshkor qildi. Hodisa sahifa havolalari va chat nomlariga ta'sir ko'rsatgan.",
+   "orig_title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Foydalanuvchi ma'lumotlarining uchinchi tomon xizmatlariga sizib chiqishi sun'iy intellekt kompaniyalarining obro'siga jiddiy putur yetkazishi va sud jarayonlariga sabab bo'lishi mumkin. Shuningdek, korporativ mijozlar maxfiylikni ta'minlash uchun qattiqroq nazorat talab qilishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "domains": [
+    "the-decoder.com",
+    "businessinsider.com",
+    "techcrunch.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+    "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
    ],
    "videos": []
   }
