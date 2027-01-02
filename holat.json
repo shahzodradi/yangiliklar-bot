@@ -227,15 +227,11 @@
   "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/": 1798902236.960243,
   "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/": 1798902236.960243,
   "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-guide/": 1798905859.9674544,
-  "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/": 1798905859.9674544
+  "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/": 1798905859.9674544,
+  "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-114829459.html": 1798912895.8396125
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798567279.3710265,
-   "title": "Hacker steals code from two of Google's Gemini AI models",
-   "soha": "AI"
-  },
   {
    "t": 1798571191.7117643,
    "title": "«Узбекнефтегаз» внедрил ИИ-мониторинг нефтебаз и АЗС",
@@ -650,6 +646,11 @@
    "t": 1798905859.9674544,
    "title": "Letting AI suggest research topics could narrow the scope of science",
    "soha": "AI"
+  },
+  {
+   "t": 1798912895.8396125,
+   "title": "Berlinale film festival head says some AI scenes look like video games",
+   "soha": "AI video"
   }
  ],
  "mavzu": {
@@ -1598,6 +1599,30 @@
     "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
     "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
     "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798912895.8396125,
+   "title": "Berlinale festivali rahbari AI videokliplari haqida fikr bildirdi",
+   "text": "Berlin xalqaro kinofestivali rahbari sun'iy intellekt yordamida yaratilgan ba'zi sahnalar hali ham videoo'yinlarga o'xshab ko'rinishini ta'kidladi.",
+   "orig_title": "Berlinale film festival head says some AI scenes look like video games",
+   "link": "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-114829459.html",
+   "source": "yahoo.com",
+   "soha": "AI video",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellekt texnologiyalarining jadal rivojlanishi va avtomatlashtirilgan vositalarning bozorga chiqishi ish o'rinlari qisqarishiga va xavfsizlik mexanizmlarining yetishmasligiga olib kelishi mumkin. Shuningdek, kinorejissyorlik va dasturiy ta'minot sohalarida sun'iy intellektning sifati hamda axloqiy jihatlari bo'yicha jamoatchilik muhokamalari kuchayishi ehtimoli bor.",
+   "image": "https://s.yimg.com/lo/mysterio/api/1513c45a334884aa4eb9e1652ed42460e8f8edf6ea5a333509ddae6726df8916/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2Fddead0109d26a7c3df834aaca3d1ba5b.jpg",
+   "domains": [
+    "yahoo.com",
+    "theguardian.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-114829459.html",
+    "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
    ],
    "videos": []
   }
