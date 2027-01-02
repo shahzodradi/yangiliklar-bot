@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": 1797998475.4698436,
-  "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": 1797998475.4698436,
-  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": 1797998475.4698436,
-  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": 1797998475.4698436,
-  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": 1797998475.4698436,
   "https://www.uzdaily.uz/ru/mintsifry-obiasnilo-perenos-zakupok-chipov-dlia-ii/": 1798002564.8886185,
   "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/": 1798002564.8886185,
   "https://openai.com/index/openai-safety-cases-update": 1798005694.5533164,
@@ -236,25 +231,12 @@
   "https://www.cnbctv18.com/entertainment/ai-in-indian-cinema-creative-people-embrace-technology-guard-creativity-as-2027-dawns-20064263.htm": 1798823168.8592527,
   "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/": 1798830357.8647301,
   "https://fstoppers.com/legal/oscar-wilde-photo-case-cant-save-award-winning-ai-art-judge-rules-906435": 1798858945.845026,
-  "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/": 1798862467.8376126
+  "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/": 1798862467.8376126,
+  "https://belta.by/world/view/predsedatelstvo-v-sng-pereshlo-k-uzbekistanu-818081-2027/": 1798866306.796487,
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": 1798866306.796487
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798516954.32615,
-   "title": "Tojikistonda 2027 yil «Sun’iy intellekt yili» deb e’lon qilindi",
-   "soha": "AI O'zbekiston"
-  },
-  {
-   "t": 1798516954.32615,
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "soha": "AI"
-  },
-  {
-   "t": 1798516954.32615,
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "soha": "AI"
-  },
   {
    "t": 1798527960.947669,
    "title": "Can a word-guessing game keep AI under control?",
@@ -684,6 +666,16 @@
    "t": 1798862467.8376126,
    "title": "AI Film Festival New Zealand offers $5000 prize for AI-made films",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1798866306.796487,
+   "title": "Председательство в СНГ перешло к Узбекистану",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798866306.796487,
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -691,30 +683,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798689676.9170318,
-   "title": "O‘zbekistonda 2027-yilda sun’iy intellekt infratuzilmasiga 968 milliard so‘m ajratiladi",
-   "text": "Raqamli texnologiyalarni rivojlantirish jamg‘armasi 2027-yilda sun’iy intellekt infratuzilmasi va loyihalariga 968 milliard so‘m yo‘naltiradi.",
-   "orig_title": "В Узбекистане в 2027 году на ИИ-инфраструктуру выделят 968 млрд. сумов",
-   "link": "https://www.uzdaily.uz/ru/v-uzbekistane-v-2027-godu-na-ii-infrastrukturu-vydeliat-968-mlrd-sumov/",
-   "source": "uzdaily.uz",
-   "soha": "AI O'zbekiston",
-   "baho": 10,
-   "experts": [],
-   "effect": "Ajratilayotgan mablag'lar va texnologik investitsiyalar sun'iy intellekt infratuzilmasini rivojlantirish hamda ma'lumotlar markazlari quvvatini oshirishga xizmat qilishi mumkin. Bu o'z navbatida raqamli xizmatlar bozorining kengayishiga va ilg'or texnologiyalarni amaliyotga joriy etish imkoniyatlarini yaratishiga olib kelishi ehtimoli bor.",
-   "image": "https://www.uzdaily.uz/media/filer_public/eb/7b/eb7b4366-20f1-4b73-bde0-25b064f8536e/c68d9d5a047b60f7c555feaf59b3f787_20260613094133.webp",
-   "domains": [
-    "uzdaily.uz",
-    "markets.businessinsider.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.uzdaily.uz/ru/v-uzbekistane-v-2027-godu-na-ii-infrastrukturu-vydeliat-968-mlrd-sumov/",
-    "https://markets.businessinsider.com/2026/12/23/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-a6oh2x",
-    "https://finance.yahoo.com/technology/ai/articles/brics-bank-plans-dlt-push-105510536.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798707771.878509,
    "title": "O‘mon kinofestivalida sun’iy intellekt filmlari taqdirlandi",
@@ -1509,6 +1477,48 @@
     "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
     "https://uk.news.yahoo.com/77-movies-could-light-festivals-140000926.html",
     "https://sg.news.yahoo.com/pop-culture-moments-defined-2026-120147892.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798866306.796487,
+   "title": "O'zbekistonda Sirdaryo va boshqa hududlarda yangi AI markazlari ochilishi rejalashtirilmoqda",
+   "text": "O'zbekistonning MDHga raisligi doirasida yangi texnologiyalar, sun'iy intellekt va iqtisodiyot masalalari ustuvor yo'nalish sifatida belgilandi.",
+   "orig_title": "Председательство в СНГ перешло к Узбекистану",
+   "link": "https://belta.by/world/view/predsedatelstvo-v-sng-pereshlo-k-uzbekistanu-818081-2027/",
+   "source": "belta.by",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Aholining real daromadlari va xarid qobiliyati o‘sishi ko‘chmas mulk va avtomobil bozorlarida talabni yanada oshirishi, shuningdek, raqamli xizmatlar sohasiga investitsiyalar oqimini kuchaytirishi mumkin.",
+   "image": "https://img.belta.by/images/storage/news/with_archive/2027/000026_1798752471_818081_big.jpg",
+   "domains": [
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/uzbekistan-economy-grows-2025-driven-115219188.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798866306.796487,
+   "title": "Plaud AI xakerlik hujumi tufayli foydalanuvchilar ma'lumotlari sizib chiqqanini e'lon qildi",
+   "text": "Mashhur Plaud AI ovoz yozish moslamasi ma'lumotlar bazasiga xakerlar kirib, foydalanuvchilarning shaxsiy yozuvlari, transkriptlari va AI xulosalarini qo'lga kiritgan bo'lishi mumkin.",
+   "orig_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge AI",
+   "soha": "AI",
+   "baho": 9,
+   "experts": [],
+   "effect": "Foydalanuvchilarning maxfiy suhbatlari tarqalib ketishi Plaud gadjetlariga bo‘lgan ishonchni pasaytirishi va kiberxavfsizlik talablarining kuchaytirilishiga olib kelishi mumkin.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+   "domains": [
+    "theverge.com",
+    "cnbc.com"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
    ],
    "videos": []
   }
