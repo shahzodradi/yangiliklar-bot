@@ -230,7 +230,8 @@
   "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": 1798866306.796487,
   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": 1798869676.8139458,
   "https://www.usatoday.com/press-release/story/63789/kling3-io-rolls-out-kling-4-5-video-generator-with-mcp-tooling-for-2027-pipelines/": 1798880803.9945807,
-  "https://zamin.uz/uz/dunyo/231412-suniy-intellekt-yoshlarning-ish-orinlarini-egallayaptimi-britaniyada-jiddiy-pasayish.html": 1798880803.9945807
+  "https://zamin.uz/uz/dunyo/231412-suniy-intellekt-yoshlarning-ish-orinlarini-egallayaptimi-britaniyada-jiddiy-pasayish.html": 1798880803.9945807,
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/": 1798884066.9409027
  },
  "fails": 0,
  "sent": [
@@ -677,6 +678,11 @@
   {
    "t": 1798880803.9945807,
    "title": "Sun’iy intellekt yoshlarning ish o‘rinlarini egallayaptimi? Britaniyada jiddiy pasayish",
+   "soha": "AI"
+  },
+  {
+   "t": 1798884066.9409027,
+   "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
    "soha": "AI"
   }
  ],
@@ -1554,6 +1560,26 @@
     "https://zamin.uz/uz/dunyo/231412-suniy-intellekt-yoshlarning-ish-orinlarini-egallayaptimi-britaniyada-jiddiy-pasayish.html",
     "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
     "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798884066.9409027,
+   "title": "Google Deepmind tadqiqotchisi AI boshqariladigan resurs ekanligini aytdi",
+   "text": "Google Deepmind xodimi Sébastien Krier AI'ni raqobatdosh tur sifatida emas, balki nazorat qilinadigan resurs sifatida ko'rib chiqishni va uni muhandislik tamoyillari orqali boshqarishni ta'kidladi.",
+   "orig_title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+   "link": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Sun'iy intellektni mustaqil tirik mavjudot sifatida emas, balki resurs sifatida ko'rish uni tartibga solish va xavfsizlikni ta'minlash yondashuvlarini o'zgartirishi mumkin. Iqtisodiy bosimlar yagona monopoliyadan ko'ra ixtisoslashgan xizmatlar tarmog'ini shakllantirishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_as_resource.jpg",
+   "domains": [
+    "the-decoder.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/"
    ],
    "videos": []
   }
