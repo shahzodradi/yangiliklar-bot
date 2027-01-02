@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.chinadaily.com.cn/a/202612/23/WS6b2b67e0e4b03ebf851a3fb4.html": 1798009603.521769,
   "https://zamin.uz/uz/texnologiya/230572-openai-suniy-intellekt-agentlari-virtual-toy-otkazib-farzand-yaratdi.html": 1798012884.6711905,
   "https://cybernews.com/partner-content/how-ai-music-video-generators-are-bridging-the-gap-between-music-creation-and-visual-storytelling/": 1798016686.573089,
   "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/": 1798020086.5804093,
@@ -235,11 +234,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798527960.947669,
-   "title": "Can a word-guessing game keep AI under control?",
-   "soha": "AI"
-  },
   {
    "t": 1798531272.0654695,
    "title": "Markaziy bank banklarga SI yordamida kiberhujumlar uyushtirishga urinishlar bo‘lganini tasdiqladi",
