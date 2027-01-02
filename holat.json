@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/": 1798027319.7269087,
-  "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": 1798027319.7269087,
   "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": 1798031161.643913,
   "https://www.thehypemagazine.com/2026/12/23/hollywood-veteran-jeff-rector-the-ai-media-festival-giving-new-ai-filmmakers-the-red-carpet-treatment/": 1798034480.6997497,
   "https://markets.businessinsider.com/news-release/2026/12/23/3426769/0/en/opendesign-launches-opentv-with-200-templates-to-expand-its-open-source-ai-creative-suite-jru5yi": 1798038329.2767844,
@@ -235,21 +233,6 @@
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798545755.5292122,
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "soha": "AI"
-  },
-  {
-   "t": 1798545755.5292122,
-   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-   "soha": "AI"
-  },
-  {
-   "t": 1798545755.5292122,
-   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-   "soha": "AI"
-  },
   {
    "t": 1798549523.3675117,
    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
@@ -706,34 +689,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798718484.0534523,
-   "title": "Anthropic xavfsizlikni ustuvor vazifa deb e'lon qildi",
-   "text": "Anthropic kompaniyasi xavfsizlikni o'zining bosh maqsadiga aylantirib, eng yaxshi dasturchilarini shu yo'nalishga yo'naltirdi va kiberhujumlardan himoyalandi.",
-   "orig_title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-   "link": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 8,
-   "experts": [],
-   "effect": "Kiberxurujlar xavfi fonida sun'iy intellekt kompaniyalari xavfsizlikka investitsiyalarni keskin oshirishi va model yaratish tezligini sekinlashtirishi mumkin. Bu holat raqobat muhitiga ham ta'sir ko'rsatib, sohada xavfsizlik standartlarini kuchaytirishga olib kelishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-    "https://finance.yahoo.com/technology/ai/articles/anthropic-avoided-being-compromised-week-013511614.html",
-    "https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/DarioAmodei/status/2138418069097906601",
-     "X"
-    ]
-   ]
-  },
   {
    "t": 1798722358.0462925,
    "title": "Frontier AI modellarining sifati pasayib bormoqdami?",
