@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/": 1798024217.565344,
-  "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/": 1798024217.565344,
-  "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html": 1798024217.565344,
   "https://www.uzdaily.uz/en/uzbekistan-explains-delay-in-ai-chip-purchases/": 1798027319.7269087,
   "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": 1798027319.7269087,
   "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": 1798031161.643913,
@@ -232,7 +229,9 @@
   "https://zamin.uz/uz/dunyo/231412-suniy-intellekt-yoshlarning-ish-orinlarini-egallayaptimi-britaniyada-jiddiy-pasayish.html": 1798880803.9945807,
   "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/": 1798884066.9409027,
   "https://www.varsity.co.uk/sponsored/how-student-filmmakers-can-use-the-claude-ai-video-generator-to-plan-short-films-before-the-shoot": 1798888041.573649,
-  "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html": 1798888041.573649
+  "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html": 1798888041.573649,
+  "https://zamin.uz/uz/dunyo/231462-200-yillik-tarixiy-sirni-suniy-intellekt-22-daqiqada-ochdi.html": 1798891274.8658862,
+  "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/": 1798891274.8658862
  },
  "fails": 0,
  "sent": [
@@ -689,6 +688,16 @@
   {
    "t": 1798888041.573649,
    "title": "Milliarderlar kelajakda eng ko‘p daromad keltirishi mumkin bo‘lgan 8 ta sohani sanadi",
+   "soha": "AI"
+  },
+  {
+   "t": 1798891274.8658862,
+   "title": "200 yillik tarixiy sirni sun’iy intellekt 22 daqiqada ochdi",
+   "soha": "AI O'zbekiston"
+  },
+  {
+   "t": 1798891274.8658862,
+   "title": "China's proposed AI law would protect open-source developers from liability",
    "soha": "AI"
   }
  ],
@@ -1560,6 +1569,53 @@
     "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html",
     "https://finance.yahoo.com/sectors/technology/articles/kpmg-drops-ai-report-false-093631620.html",
     "https://finance.yahoo.com/quote/SPCX/analysis/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798891274.8658862,
+   "title": "Ikki yuz yillik tarixiy sir sun’iy intellekt yordamida ochildi",
+   "text": "AQShdagi universitet kutubxonasida asrlar davomida muallifi noma’lum bo‘lib kelgan noyob sayohat albomi sun’iy intellekt yordamida atigi 22 daqiqada o‘rganib chiqildi.",
+   "orig_title": "200 yillik tarixiy sirni sun’iy intellekt 22 daqiqada ochdi",
+   "link": "https://zamin.uz/uz/dunyo/231462-200-yillik-tarixiy-sirni-suniy-intellekt-22-daqiqada-ochdi.html",
+   "source": "zamin.uz",
+   "soha": "AI O'zbekiston",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun’iy intellekt texnologiyalarining tarixiy tadqiqotlarda qo‘llanilishi arxiv hujjatlarini tahlil qilish va qadimiy sir-asrorlarni ochish jarayonini keskin tezlashtirishi mumkin. Kelgusida olimlar va tadqiqotchilar noma’lum qo‘lyozmalarni o‘rganishda sun’iy intellektdan keng foydalanish imkoniyatiga ega bo‘ladilar.",
+   "image": "https://zamin.uz/uploads/posts/2027-01/8dc10d908d_3.webp",
+   "domains": [
+    "zamin.uz",
+    "finance.yahoo.com",
+    "sports.yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/dunyo/231462-200-yillik-tarixiy-sirni-suniy-intellekt-22-daqiqada-ochdi.html",
+    "https://finance.yahoo.com/quote/AIQ/performance/",
+    "https://sports.yahoo.com/alice-lee-14-old-north-102900434.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798891274.8658862,
+   "title": "Xitoyning yangi sun’iy intellekt qonuni loyihasi ochiq kodli dasturchilarni himoya qiladi",
+   "text": "Xitoyning keng qamrovli sun’iy intellekt qonun loyihasi mamlakat AI sanoatini qo‘llab-quvvatlash, ochiq kodli dasturchilarni mas’uliyatdan qisman ozod qilish va favqulodda vaziyatlarda tizimlarni o‘chirish vakolatini berishni nazarda tutadi.",
+   "orig_title": "China's proposed AI law would protect open-source developers from liability",
+   "link": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [],
+   "effect": "Xitoyning yangi sun’iy intellekt qonuni ochiq kodli dasturchilarni mas’uliyatdan ozod qilishi mamlakatda ochiq sun’iy intellekt modellarini rivojlantirish uchun qulay sharoit yaratishi mumkin. Shu bilan birga, bu holat sun’iy intellekt yordamida amalga oshiriladigan kiberhujjatlar va xavfsizlik xavflarini tartibga solishda yangi huquqiy yondashuvlarni keltirib chiqarishi ehtimoli bor.",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_china_wireframe.jpg",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+    "https://www.yahoo.com/news/world/articles/china-takes-first-step-toward-202952940.html",
+    "https://www.yahoo.com/news/politics/articles/full-transcript-face-nation-margaret-200417841.html"
    ],
    "videos": []
   }
