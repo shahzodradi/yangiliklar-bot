@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/": 1798020086.5804093,
   "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/": 1798024217.565344,
   "https://www.musicbusinessworldwide.com/us-musicians-union-moves-to-expand-ai-lawsuit-against-universal-and-warner-citing-universals-spotify-and-tyger-deals/": 1798024217.565344,
   "https://zamin.uz/uz/dunyo/230558-suniy-intellekt-serbiyalik-shifokorni-jiddiy-muammolarga-duchor-qildi.html": 1798024217.565344,
@@ -231,15 +230,12 @@
   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": 1798869676.8139458,
   "https://www.usatoday.com/press-release/story/63789/kling3-io-rolls-out-kling-4-5-video-generator-with-mcp-tooling-for-2027-pipelines/": 1798880803.9945807,
   "https://zamin.uz/uz/dunyo/231412-suniy-intellekt-yoshlarning-ish-orinlarini-egallayaptimi-britaniyada-jiddiy-pasayish.html": 1798880803.9945807,
-  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/": 1798884066.9409027
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/": 1798884066.9409027,
+  "https://www.varsity.co.uk/sponsored/how-student-filmmakers-can-use-the-claude-ai-video-generator-to-plan-short-films-before-the-shoot": 1798888041.573649,
+  "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html": 1798888041.573649
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798542310.983525,
-   "title": "Ask-Chat Adds AI Video, Image and Music Studios, Uniting Creative AI Tools Under One Roof",
-   "soha": "AI video"
-  },
   {
    "t": 1798545755.5292122,
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -684,6 +680,16 @@
    "t": 1798884066.9409027,
    "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
    "soha": "AI"
+  },
+  {
+   "t": 1798888041.573649,
+   "title": "How Student Filmmakers Can Use the Claude AI Video Generator to Plan Short Films Before the Shoot",
+   "soha": "AI video"
+  },
+  {
+   "t": 1798888041.573649,
+   "title": "Milliarderlar kelajakda eng ko‘p daromad keltirishi mumkin bo‘lgan 8 ta sohani sanadi",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -691,77 +697,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798711285.9447944,
-   "title": "MAGI-2.5 modeli ko'pchilik ovozlarda g'olib chiqdi",
-   "text": "MAGI-2.5 ko'r-ko'rona ovoz berish jarayonida MAGI-2 modelini ortda qoldirib, ovozlarning 61 foizini qo'lga kiritdi.",
-   "orig_title": "MAGI-2.5 beats MAGI-2 in most blind votes, but Higgsfield may train its AI on what you upload",
-   "link": "https://www.i-scoop.eu/magi-2-5/",
-   "source": "i-scoop.eu",
-   "soha": "AI video",
-   "baho": 9,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan video va rasmgeneratsiya modellari bozori yanada faollashib, brendlar va kontent yaratuvchilar uchun vizual mahsulotlar tayyorlash jarayoni tezlashishi va osonlashishi mumkin. Yangi modellarning keng tarqalishi professional ijodkorlar va kinoshunoslar o'rtasida mualliflik huquqi va ijodiy kasblarning kelajagi borasida xavotirlarni kuchaytirishi ehtimoli bor.",
-   "image": "https://www.i-scoop.eu/wp-content/uploads/2026/12/magi-2-5-credits-per-clip.webp",
-   "domains": [
-    "i-scoop.eu",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://www.i-scoop.eu/magi-2-5/",
-    "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html",
-    "https://finance.yahoo.com/technology/ai/articles/higgsfields-showcases-soul-2-0-140000562.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798711285.9447944,
-   "title": "ByteDance Seedance 3.0 uchun suhbat asosidagi video tahrirlashni rejalashtirmoqda",
-   "text": "ByteDance kompaniyasi 2027-yil fevral oyida video generatsiya va tahrirlashni yagona modelga birlashtiruvchi Seedance 3.0 versiyasini taqdim etishi kutilmoqda.",
-   "orig_title": "ByteDance reportedly plans conversational video editing for Seedance 3.0",
-   "link": "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/",
-   "source": "technode.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Sun'iy intellektga asoslangan video tahrirlash va generatsiya qilish vositalarining tez rivojlanishi Hollywood kinoindustriyasini tubdan o'zgartirishi va mualliflik huquqi bilan bog'liq huquqiy muammolarni keltirib chiqarishi mumkin. Shuningdek, bunday texnologiyalar bozorda raqobatni kuchaytirib, kontent yaratuvchilar uchun ish jarayonlarini sezilarli darajada qisqartirishi kutilmoqda.",
-   "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1",
-   "domains": [
-    "technode.com",
-    "yahoo.com",
-    "markets.businessinsider.com"
-   ],
-   "urls": [
-    "https://technode.com/2026/12/31/bytedance-reportedly-plans-conversational-video-editing-for-seedance-3-0/",
-    "https://www.yahoo.com/news/articles/bytedance-responds-copyright-infringement-concerns-210507661.html",
-    "https://markets.businessinsider.com/news/stocks/renoise-nine-months-after-launch-the-ai-creation-platform-serves-100-000-creators-with-an-agent-that-works-like-a-video-director-1036808889"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798714980.891591,
-   "title": "Disney OpenAI bilan 1 milliard dollarlik shartnoma imzoladi",
-   "text": "Walt Disney Star Wars, Pixar va Marvel qahramonlarini OpenAI kompaniyasining Sora AI video generatorida ishlatishga ruxsat berdi.",
-   "orig_title": "Disney to invest $1 billion in OpenAI, license characters for Sora video tool",
-   "link": "https://newsadvance.com/news/nation-world/business/article_83016764-377b-5bb0-89b5-759b8de115f2.html",
-   "source": "newsadvance.com",
-   "soha": "AI video",
-   "baho": 10,
-   "experts": [],
-   "effect": "Bu hamkorlik sun'iy intellekt va kino sanoatining yaqinlashuviga turtki berib, boshqa studiyalarning ham shunga o'xshash litsenziyalash bitimlarini tuzishiga olib kelishi mumkin.",
-   "image": "https://bloximages.newyork1.vip.townnews.com/newsadvance.com/content/tncms/assets/v3/editorial/8/30/83016764-377b-5bb0-89b5-759b8de115f2/693afce5781f6.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-   "domains": [
-    "newsadvance.com",
-    "yahoo.com",
-    "uk.movies.yahoo.com"
-   ],
-   "urls": [
-    "https://newsadvance.com/news/nation-world/business/article_83016764-377b-5bb0-89b5-759b8de115f2.html",
-    "https://www.yahoo.com/news/politics/articles/congress-summoning-ai-leaders-talk-203000540.html",
-    "https://uk.movies.yahoo.com/biggest-movie-tv-news-2026-141228366.html"
-   ],
-   "videos": []
-  },
   {
    "t": 1798718484.0534523,
    "title": "Anthropic xavfsizlikni ustuvor vazifa deb e'lon qildi",
@@ -1580,6 +1515,51 @@
    ],
    "urls": [
     "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798888041.573649,
+   "title": "Talaba rejissyorlar qisqa filmlarni rejalashtirishda Claude video generatoridan foydalanmoqda",
+   "text": "Kinochilik talabalari suratga olishdan oldin ssenariy sahnalarini vizuallashtirish va sinash uchun Claude AI video generatoridan foydalanishni boshladi.",
+   "orig_title": "How Student Filmmakers Can Use the Claude AI Video Generator to Plan Short Films Before the Shoot",
+   "link": "https://www.varsity.co.uk/sponsored/how-student-filmmakers-can-use-the-claude-ai-video-generator-to-plan-short-films-before-the-shoot",
+   "source": "varsity.co.uk",
+   "soha": "AI video",
+   "baho": 7,
+   "experts": [],
+   "effect": "AI vositalarining kino tayyorgarligi va o‘yin yaratishga kirib kelishi ijodiy guruhlarning vaqt va xarajatlarini tejashi, biroq mualliflik huquqini himoya qilish bo‘yicha yangi cheklovlarni keltirib chiqarishi mumkin.",
+   "image": "https://www.varsity.co.uk/images/dyn/eDYvtpCNEco/ecms/1200/628/2026/12/Picture1-1.png",
+   "domains": [
+    "varsity.co.uk",
+    "theverge.com"
+   ],
+   "urls": [
+    "https://www.varsity.co.uk/sponsored/how-student-filmmakers-can-use-the-claude-ai-video-generator-to-plan-short-films-before-the-shoot",
+    "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798888041.573649,
+   "title": "Milliarderlar AI va robototexnikani kelajakning eng serdaromad sohalari deb atadi",
+   "text": "UBS so‘rovida qatnashgan milliarderlar sun’iy intellekt, robototexnika va biotexnologiyani yaqin 15 yilda eng ko‘p daromad keltiruvchi sohalar sifatida belgiladi.",
+   "orig_title": "Milliarderlar kelajakda eng ko‘p daromad keltirishi mumkin bo‘lgan 8 ta sohani sanadi",
+   "link": "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html",
+   "source": "zamin.uz",
+   "soha": "AI",
+   "baho": 5,
+   "experts": [],
+   "effect": "Global venchur kapitalining asosiy qismi sun’iy intellekt, robototexnika va biotibbiyotga yo‘nalishi, bu esa an’anaviy sohalardan kapital oqib ketishiga va bozor raqobatining keskinlashishiga olib kelishi mumkin.",
+   "image": "https://zamin.uz/uploads/posts/2027-01/b8c49e129b_image.webp",
+   "domains": [
+    "zamin.uz",
+    "finance.yahoo.com"
+   ],
+   "urls": [
+    "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html",
+    "https://finance.yahoo.com/sectors/technology/articles/kpmg-drops-ai-report-false-093631620.html",
+    "https://finance.yahoo.com/quote/SPCX/analysis/"
    ],
    "videos": []
   }
