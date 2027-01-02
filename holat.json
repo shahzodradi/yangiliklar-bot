@@ -228,15 +228,12 @@
   "https://zamin.uz/uz/dunyo/231448-milliarderlar-kelajakda-eng-kop-daromad-keltirishi-mumkin-bolgan-8-ta-sohani-sanadi.html": 1798888041.573649,
   "https://zamin.uz/uz/dunyo/231462-200-yillik-tarixiy-sirni-suniy-intellekt-22-daqiqada-ochdi.html": 1798891274.8658862,
   "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/": 1798891274.8658862,
-  "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/": 1798898507.8710136
+  "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/": 1798898507.8710136,
+  "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/": 1798902236.960243,
+  "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/": 1798902236.960243
  },
  "fails": 0,
  "sent": [
-  {
-   "t": 1798556571.0483103,
-   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-   "soha": "AI"
-  },
   {
    "t": 1798560125.345938,
    "title": "AI films made with Kazakhstan’s Higgsfield set for cinema debut in 2027",
@@ -680,6 +677,16 @@
   {
    "t": 1798898507.8710136,
    "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+   "soha": "AI"
+  },
+  {
+   "t": 1798902236.960243,
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "soha": "AI"
+  },
+  {
+   "t": 1798902236.960243,
+   "title": "New US limits on China's access to advanced AI chip technology take effect",
    "soha": "AI"
   }
  ],
@@ -1530,6 +1537,68 @@
     "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
     "https://www.theverge.com/tech/1061014/google-deepmind-says-its-new-ai-security-system-blocks-agentic-attacks-before-they-happen",
     "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798902236.960243,
+   "title": "OpenAI agentlari matematika va informatika tadqiqotlarini mustaqil olib bormoqda",
+   "text": "OpenAI o‘z AI agentlariga matematika va informatika sohalarida mustaqil muammolarni tanlash va tadqiq qilish imkonini berdi. Agentlar murakkab ilmiy masalalarni yechishda qo‘llanilmoqda.",
+   "orig_title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "link": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "James Maynard",
+     "lavozim": "Oxford matematigi",
+     "fikr": "Sun'iy intellekt modellari o'ziga xos yangi nazariyalarni yaratib, haqiqiy nazariya qurishni boshlamoqda.",
+     "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+     "domain": "the-decoder.com"
+    },
+    {
+     "kim": "Terence Tao",
+     "lavozim": "UCLA professori",
+     "fikr": "Sun'iy intellekt fan asoslarini qimirlatib yuboradigan inqirozni keltirib chiqarishi mumkin.",
+     "url": "https://www.yahoo.com/news/science/articles/ai-broke-mathematics-100000676.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Matematika fanida tushunish va kashfiyot jarayonining ajralishi olimlar va yosh tadqiqotchilar uchun kelajakdagi moliyalashtirish hamda ish o'rinlari borasida xavotirlarni keltirib chiqarishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_lightcone.png",
+   "domains": [
+    "the-decoder.com",
+    "techcrunch.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "https://www.yahoo.com/news/science/articles/ai-broke-mathematics-100000676.html"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798902236.960243,
+   "title": "AQSHning Xitoyga ilg‘or AI chiplarini cheklovchi yangi qonuni kuchga kirdi",
+   "text": "AQSHda Xitoyning ilg‘or sun’iy intellekt chiplariga kirishini cheklovchi yangi qonun kuchga kirdi. Kompaniyalar kontrabandaning oldini olish uchun chiplarni qat’iy kuzatib borishi talab etiladi.",
+   "orig_title": "New US limits on China's access to advanced AI chip technology take effect",
+   "link": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 7,
+   "experts": [],
+   "effect": "AQShning sun'iy intellekt chip texnologiyasiga cheklovlari global yarimo'tkazgichlar ta'minot zanjirini buzishi hamda AMD, ASML va Nvidia kabi kompaniyalarning savdosiga salbiy ta'sir ko'rsatishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/china_usa_flag_AI-1200x670.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+    "https://www.yahoo.com/news/politics/articles/trump-says-not-sign-bill-215506709.html",
+    "https://www.yahoo.com/news/us/articles/know-us-chip-export-curbs-102843719.html"
    ],
    "videos": []
   }
