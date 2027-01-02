@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://openai.com/index/animating-worlds": 1798048976.0306282,
-  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": 1798048976.0306282,
-  "https://zamin.uz/uz/dunyo/230660-ilon-mask-2027-yil-suniy-intellekt-tufayli-juda-galati-bolishini-aytdi.html": 1798048976.0306282,
   "https://cryptobriefing.com/kling-4-5-preview-tops-video-rankings/": 1798052623.04053,
   "https://cryptobriefing.com/openai-previews-gpt-ada-editable-animations/": 1798052623.04053,
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": 1798081358.1747258,
@@ -228,7 +225,8 @@
   "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/": 1798902236.960243,
   "https://www.geeky-gadgets.com/openai-gpt-6-3-astra-guide/": 1798905859.9674544,
   "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/": 1798905859.9674544,
-  "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-114829459.html": 1798912895.8396125
+  "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-114829459.html": 1798912895.8396125,
+  "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/": 1798916608.7001567
  },
  "fails": 0,
  "sent": [
@@ -651,6 +649,11 @@
    "t": 1798912895.8396125,
    "title": "Berlinale film festival head says some AI scenes look like video games",
    "soha": "AI video"
+  },
+  {
+   "t": 1798916608.7001567,
+   "title": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+   "soha": "AI"
   }
  ],
  "mavzu": {
@@ -1622,6 +1625,45 @@
    "urls": [
     "https://www.yahoo.com/entertainment/movies/articles/berlinale-film-festival-head-says-114829459.html",
     "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798916608.7001567,
+   "title": "Matematik Geordie Williamson AI imkoniyatlarini yuqori baholadi",
+   "text": "Matematik Geordie Williamson ustida 3 000 soatdan ortiq ishlagan masalani OpenAI sun'iy intellekti bir necha soatda hal qildi.",
+   "orig_title": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+   "link": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+   "source": "The Decoder",
+   "soha": "AI",
+   "baho": 8,
+   "experts": [
+    {
+     "kim": "Geordie Williamson",
+     "lavozim": "Sidney matematik tadqiqotlar instituti rahbari",
+     "fikr": "Sun’iy intellektning matematik qobiliyatlari bir yil ichida taxminan mingdan bir million baravargacha oshdi.",
+     "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+     "domain": "the-decoder.com"
+    },
+    {
+     "kim": "Nestor Guillen",
+     "lavozim": "Nyu-York universiteti matematigi",
+     "fikr": "Kompaniyalar o‘rtasida ochko yig‘ish poygasi ketmoqda. Ular olti oydan keyin yo‘qoladigan PR foyda uchun matematikani talon-toroj qilayotgandek harakat qilmoqda.",
+     "url": "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html",
+     "domain": "yahoo.com"
+    }
+   ],
+   "effect": "Sun’iy intellektning tez rivojlanishi ilmiy jurnallarni tekshirilmagan maqolalar bilan to‘ldirishi, ammo murakkab matematik teoremalarni isbotlashni keskin tezlashtirishi mumkin.",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/beauty_of_math.png",
+   "domains": [
+    "the-decoder.com",
+    "yahoo.com",
+    "wired.com"
+   ],
+   "urls": [
+    "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+    "https://www.yahoo.com/news/science/articles/math-war-erupts-openai-undercuts-002000093.html",
     "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
    ],
    "videos": []
