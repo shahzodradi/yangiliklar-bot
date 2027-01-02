@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.msn.com/en-us/entertainment/music/wise-music-s-suno-and-anthropic-lawsuits-quickly-move-forward/ar-AA2ka9ij": 1797995208.1001334,
-  "https://www.tennessean.com/press-release/story/275686/protoface-launches-the-cheapest-seedance-2-6-api-supporting-native-4k-video-editing-and-extension/": 1797995208.1001334,
-  "https://finance.yahoo.com/technology/ai/articles/openart-ai-introduces-ip-safety-195200899.html": 1797995208.1001334,
-  "https://www.how2shout.com/ai/install-ace-step-ai-music-generator-windows-11.html": 1797995208.1001334,
-  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": 1797995208.1001334,
-  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": 1797995208.1001334,
-  "https://openai.com/index/chatgpt-financial-services-updates": 1797995208.1001334,
-  "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/": 1797995208.1001334,
   "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": 1797998475.4698436,
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": 1797998475.4698436,
   "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": 1797998475.4698436,
@@ -243,7 +235,8 @@
   "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": 1798815824.8668058,
   "https://www.cnbctv18.com/entertainment/ai-in-indian-cinema-creative-people-embrace-technology-guard-creativity-as-2027-dawns-20064263.htm": 1798823168.8592527,
   "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/": 1798830357.8647301,
-  "https://fstoppers.com/legal/oscar-wilde-photo-case-cant-save-award-winning-ai-art-judge-rules-906435": 1798858945.845026
+  "https://fstoppers.com/legal/oscar-wilde-photo-case-cant-save-award-winning-ai-art-judge-rules-906435": 1798858945.845026,
+  "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/": 1798862467.8376126
  },
  "fails": 0,
  "sent": [
@@ -686,6 +679,11 @@
    "t": 1798858945.845026,
    "title": "Oscar Wilde Photo Case Can't Save Award-Winning AI Art, Judge Rules",
    "soha": "AI tanlov"
+  },
+  {
+   "t": 1798862467.8376126,
+   "title": "AI Film Festival New Zealand offers $5000 prize for AI-made films",
+   "soha": "AI tanlov"
   }
  ],
  "mavzu": {
@@ -693,105 +691,6 @@
   "sent": []
  },
  "kunlik": [
-  {
-   "t": 1798686493.424599,
-   "title": "Sakkizta adabiy mukofot olgan avstraliyalik yozuvchi AI ishlatishda gumonlanmoqda",
-   "text": "Bir yil ichida sakkizta adabiy tanlov mukofotini qo‘lga kiritgan avstraliyalik yozuvchi o‘z hikoyalarini sun’iy intellekt yordamida yozganlikda ayblanmoqda.",
-   "orig_title": "Bir yilda sakkizta mukofot olgan avstraliyalik yozuvchi hikoyalarini sun’iy intellekt bilan yozganlikda gumonlanmoqda",
-   "link": "https://daryo.uz/2026/12/30/bir-yilda-sakkizta-mukofot-olgan-avstraliyalik-yozuvchi-hikoyalarini-suniy-intellekt-bilan-yozganlikda-gumonlanmoqda/",
-   "source": "daryo.uz",
-   "soha": "AI tanlov",
-   "baho": 8,
-   "experts": [],
-   "effect": "Adabiy jurnallar va tanlovlar mualliflarning asarlarini tekshirishda sun’iy intellektni aniqlovchi vositalardan faol foydalanishni boshlashi va ijodkorlar o‘z sha’nini himoya qilish uchun qat’iy choralarga murojaat qilishi mumkin.",
-   "image": "https://gocdn.daryo.uz/large/2026/12/30/ce70cff4bbe8b82c6920861ea12c6b85a60c9a58c2810930875506e195ee231c.webp",
-   "domains": [
-    "daryo.uz",
-    "bbc.com",
-    "yahoo.com"
-   ],
-   "urls": [
-    "https://daryo.uz/2026/12/30/bir-yilda-sakkizta-mukofot-olgan-avstraliyalik-yozuvchi-hikoyalarini-suniy-intellekt-bilan-yozganlikda-gumonlanmoqda/",
-    "https://www.bbc.com/news/articles/cjy55nv46xzpo",
-    "https://www.yahoo.com/entertainment/movies/articles/25-best-sci-fi-movies-193500801.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798686493.424599,
-   "title": "Google Pixel smartfonlaridagi Camera Coach AI funksiyasini to‘xtatmoqda",
-   "text": "Google Pixel 10 va 11 qurilmalaridagi fotosuratlarni yaxshilashga yordam beruvchi Camera Coach sun’iy intellekt funksiyasini Kamera ilovasidan olib tashlashini e’lon qildi.",
-   "orig_title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "source": "The Verge AI",
-   "soha": "AI",
-   "baho": 7,
-   "experts": [],
-   "effect": "Foydalanuvchilar orasida talab yuqori bo‘lmagan funksiyalarning tez-tez yopilishi texnologiya gigantlarining yangi ishlanmalarni bozorga chiqarishdan oldin ularning foydaliligini yanada qattiqroq baholashiga olib kelishi mumkin.",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-   "domains": [
-    "theverge.com",
-    "sports.yahoo.com"
-   ],
-   "urls": [
-    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-    "https://sports.yahoo.com/articles/curt-cignettis-google-result-nods-143537076.html",
-    "https://sports.yahoo.com/articles/lehman-high-school-removes-varsity-215928449.html"
-   ],
-   "videos": [
-    [
-     "https://x.com/julesagent/status/2115883717705261283",
-     "X"
-    ]
-   ]
-  },
-  {
-   "t": 1798686493.424599,
-   "title": "NEJM AI ilmiy maqolalarni tekshirishda sun’iy intellektdan standart sifatida foydalanadi",
-   "text": "Tibbiyot jurnali NEJM AI 2027-yildan tahririyat tekshiruvlarida sun’iy intellekt vositalaridan foydalanishni rasmiy standartga aylantirib, tashqi taqrizchilar sonini bittaga tushirdi.",
-   "orig_title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-   "source": "The Decoder",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Tibbiy nashrlarda taqriz qilish jarayonining avtomatlashtirilishi ilmiy maqolalarni chop etish tezligini oshirishi va sohadagi mutaxassislar tanqisligi muammosini qisman hal qilishi ehtimoli bor.",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical-1200x678.png",
-   "domains": [
-    "the-decoder.com",
-    "finance.yahoo.com"
-   ],
-   "urls": [
-    "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-    "https://finance.yahoo.com/sectors/healthcare/articles/abridge-partners-nejm-jama-integrate-120000794.html",
-    "https://finance.yahoo.com/healthcare/articles/becaris-publishing-leads-first-kind-140000613.html"
-   ],
-   "videos": []
-  },
-  {
-   "t": 1798686493.424599,
-   "title": "AI agentlari onlayn maxfiylikka yangi xavf solmoqda",
-   "text": "Tahlilchilar sun’iy intellekt agentlarining kundalik vazifalarni bajarishi foydalanuvchilarning shaxsiy ma’lumotlari va onlayn maxfiyligiga yangi tahdidlar yaratayotganini qayd etmoqda.",
-   "orig_title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-   "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-   "source": "Wired AI",
-   "soha": "AI",
-   "baho": 6,
-   "experts": [],
-   "effect": "Sun'iy intellekt agentlarining foydalanuvchilar shaxsiy ma'lumotlari va qurilmalariga ruxsatsiz kirishi onlayn maxfiylik me'yorlarining jiddiy buzilishiga hamda texnologiya kompaniyalariga nisbatan ishonchning pasayishiga olib kelishi mumkin.",
-   "image": "https://media.wired.com/photos/6b1c0a862209bfc9366f597d/191:100/w_1280,c_limit/Security_AI%20Agents%20Are%20Destroying%20Privacy%20In%20Whole%20New%20Ways_v1.jpg",
-   "domains": [
-    "wired.com",
-    "finance.yahoo.com",
-    "theguardian.com"
-   ],
-   "urls": [
-    "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-    "https://finance.yahoo.com/video/openai-halts-experimental-ai-agents-124056927.html",
-    "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-   ],
-   "videos": []
-  },
   {
    "t": 1798689676.9170318,
    "title": "O‘zbekistonda 2027-yilda sun’iy intellekt infratuzilmasiga 968 milliard so‘m ajratiladi",
@@ -1586,6 +1485,30 @@
     "https://fstoppers.com/legal/oscar-wilde-photo-case-cant-save-award-winning-ai-art-judge-rules-906435",
     "https://www.theguardian.com/technology/2023/sep/24/an-old-master-no-its-an-image-ai-just-knocked-up-and-it-cant-be-copyrighted",
     "https://www.bbc.com/future/article/20260414-the-monkey-selfie-that-predicted-the-ai-age"
+   ],
+   "videos": []
+  },
+  {
+   "t": 1798862467.8376126,
+   "title": "Yangi Zelandiyada AI film festivali o'tkaziladi",
+   "text": "Yangi Zelandiyaning birinchi sun'iy intellekt film festivalida sun'iy intellekt yordamida yaratilgan filmlar 5000 dollar mukofot uchun raqobatlashadi.",
+   "orig_title": "AI Film Festival New Zealand offers $5000 prize for AI-made films",
+   "link": "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
+   "source": "nzherald.co.nz",
+   "soha": "AI tanlov",
+   "baho": 10,
+   "experts": [],
+   "effect": "Sun'iy intellekt yordamida suratga olingan filmlarga bag'ishlangan festivalning o'tkzilishi ijodiy sohada yangi yo'nalishlarni ochib, yoshlar uchun qo'shimcha ish o'rinlarini yaratishi va sun'iy intellekt vositalaridan foydalanish bo'yicha qiziqishni oshirishi mumkin.",
+   "image": "https://www.nzherald.co.nz/resizer/v2/HH3DHNNJEFDMRLTBRGUE3HZH3A.jpg?auth=3fda8dddea6af5907f43979d92d3ae4e2627fd844ee07c62bbb24e3ac66bcd85&width=1200&height=675&quality=70&focal=963%2C477&smart=false",
+   "domains": [
+    "nzherald.co.nz",
+    "uk.news.yahoo.com",
+    "sg.news.yahoo.com"
+   ],
+   "urls": [
+    "https://www.nzherald.co.nz/nz/ai-film-festival-new-zealand-offers-5000-prize-for-ai-made-films/PKX7YTH3FVEPTD75UIVFOOIDTY/",
+    "https://uk.news.yahoo.com/77-movies-could-light-festivals-140000926.html",
+    "https://sg.news.yahoo.com/pop-culture-moments-defined-2026-120147892.html"
    ],
    "videos": []
   }
